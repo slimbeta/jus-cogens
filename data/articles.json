@@ -1,27 +1,27 @@
 {
- "updated": "2026-11-29T08:42:15+00:00",
+ "updated": "2026-11-29T17:46:15+00:00",
  "briefing": {
-  "headline": "Genocide, the ICC and victims and reparations",
-  "period": "Nov 22–28",
-  "made": "2026-11-28T10:20:58+00:00",
+  "headline": "The ICC, victims and reparations and genocide",
+  "period": "Nov 23–29",
+  "made": "2026-11-29T17:46:15+00:00",
   "bullets": [
+   {
+    "text": "En Côte d’Ivoire, Charles Blé Goudé célèbre les quatre ans de son retour au pays, après son acquittement définitif par la Cour pénale internationale, où il était poursuivi notamment pour crimes contre l’humanité.",
+    "source": "RFI Afrique",
+    "url": "https://www.rfi.fr/fr/afrique/20261129-c%C3%B4te-d-ivoire-charles-bl%C3%A9-goud%C3%A9-c%C3%A9l%C3%A8bre-les-quatre-ans-de-son-retour-au-pays-lors-d-un-meeting-%C3%A0-yopougon",
+    "theme": "the ICC"
+   },
+   {
+    "text": "Chaque année, du 25 novembre au 10 décembre, les 16 jours d’activisme mobilisent contre les violences basées sur le genre.",
+    "source": "Radio Ndeke Luka",
+    "url": "https://www.radiondekeluka.org/109082-table-ronde-violences-basees-sur-le-genre-en-centrafrique-proteger-les-victimes-et-combattre-limpunite",
+    "theme": "victims and reparations"
+   },
    {
     "text": "In its hotly-waited merits Judgment in The Gambia v Myanmar, the International Court of Justice held Myanmar responsible for committing genocide against the Rohingya group in northern Rakhine State, for failing to…",
     "source": "Opinio Juris",
     "url": "https://opiniojuris.org/2026/11/27/common-interests-and-compensation-what-next/",
     "theme": "genocide"
-   },
-   {
-    "text": "In her keynote lecture, ICC President Judge Tomoko Akane addressed the historical significance of the Rome Statute and the ownership that each person must have in the wake of current challenges.",
-    "source": "International Criminal Court",
-    "url": "https://www.icc-cpi.int/news/keio-university-collaboration-icc-holds-second-forum-asia-pacific-academic-network-apn",
-    "theme": "the ICC"
-   },
-   {
-    "text": "Former Philippine President Rodrigo Duterte's trial at the ICC for alleged crimes against humanity is a historic opportunity for justice for victims of the so-called \"war on drugs\".",
-    "source": "Amnesty International",
-    "url": "https://www.amnesty.org/en/latest/news/2026/11/philippines-duterte-trial-a-defining-test-for-justice-accountability-and-future-of-the-icc/",
-    "theme": "victims and reparations"
    },
    {
     "text": "On 19 November, the International Court of Justice delivered its much-anticipated judgment in The Gambia v.",
@@ -36,14 +36,71 @@
     "theme": "Myanmar"
    },
    {
-    "text": "Un système de santé défaillant abandonne la jeunesse centrafricaine face à l'insuffisance rénale.",
+    "text": "Un citoyen interroge sur la véritable nature des Wagner noirs en Centrafrique.",
     "source": "Corbeau News Centrafrique",
-    "url": "https://corbeaunews-centrafrique.org/insuffisance-renale-chez-les-jeunes-centrafricains-lechec-dun-systeme-de-sante-qui-abandonne-sa-jeunesse/",
+    "url": "https://corbeaunews-centrafrique.org/les-wagner-noirs-sont-ils-des-elements-de-larmee-nationale-ou-des-simples-miliciens-du-regime-formees-par-des-mercenaires-russes/",
     "theme": "the Central African Republic"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.ejiltalk.org/two-weeks-in-review-16-27-november-2026/",
+   "title": "Two Weeks in Review: 16—27 November 2026",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-11-29T12:00:17+00:00",
+   "seen": "2026-11-29T17:46:15+00:00",
+   "cats": [
+    "Two Weeks in Review",
+    "BBNJ COP",
+    "election of ICC prosecutor",
+    "ICC Afghanistan",
+    "INTERPOL data management",
+    "Karim Khan",
+    "Security Council deadlock",
+    "The Gambia v. Myanmar"
+   ],
+   "description": "The last fortnight has seen commentators turn their attention squarely on the classic institutions of international law, prompted by recent significant developments—some highly publicised, others l…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.ejiltalk.org/wp-content/uploads/2020/03/EUI-salvati3.jpg",
+   "paragraphs": [
+    "In a historic judgment on the merits in The Gambia v. Myanmar, the ICJ found by nine votes to six that Myanmar had committed genocide against the Rohingya. Commentators have taken a first measure of the issues raised.",
+    "Lizaveta Tarasevich examines the relationship between international humanitarian law and the Genocide Convention in the ICJ’s judgment, comparing its reasoning with that in Croatia v. Serbia. While the Court clarified that conduct lawful under IHL can constitute the underlying acts of genocide, it reaffirmed the potential relevance of IHL compliance to establishing both general and specific intent. The Court’s stance regarding the possible relevance of IHL compliance to determining genocidal intent is appropriately cautious. Compliance may have strong probative value, but it does not necessarily rule out a State’s genocidal intent. The Court’s rejection of IHL compliance as a categorical defence against genocide allegations is to be welcomed: but unresolved questions concerning its evidentiary weight in establishing genocidal intent remain, particularly with a view to South Africa v. Israel.",
+    "Across three posts, Marko Milanovic examines whether the ICJ departs from its earlier genocide jurisprudence. The principal departure: responsibility for failing to prevent genocide is no longer contingent upon genocide actually occurring—a reasonable development, but one the Court fails to acknowledge and justify. The interpretation of the definition of genocide has loosened, especially concerning what constitutes the physical or biological destruction of a group and the acceptance of dolus eventualis as sufficient for the general intent for several underlying acts. The clarification that genocidal intent can coexist with other compatible intentions is to be welcomed: while the Court’s finding that IHL-compliance will normally preclude genocidal intent must likewise by right (disagreeing here with Tarasevich).",
+    "The chief criticism concerns the assessment of evidence. While formally adhering to its previous ‘only reasonable inference’ test, the judgment substantially relaxes its application in practice. The majority’s rejection of forcible displacement as an alternative explanation for Myanmar’s conduct is not persuasive: while the evidence reasonably supports an inference of genocidal intent, it also reasonably supports an inference of an intention to ethnically cleanse the Rohingya. An equivalent evidentiary approach is unlikely to have produced the same outcomes in the Bosnian genocide litigation. But overall, the Court’s approach is legitimate, considering the institutional constraints on the ICJ’s fact-finding capacities in the absence of prior international criminal judgments. The deeper issue is the exceptional moral and political status accorded to genocide: its elevation above crimes against humanity and war crimes encourages competitive victimhood, distorts litigation strategies, and generates pressure on international courts to accommodate increasingly expansive understandings of genocide."
+   ],
+   "lede": "In a historic judgment on the merits in The Gambia v. Myanmar, the ICJ found by nine votes to six that Myanmar had committed genocide against the Rohingya.",
+   "tags": [
+    "icc"
+   ]
+  },
+  {
+   "url": "https://opiniojuris.org/2026/11/29/events-and-announcements-29-november-2026/",
+   "title": "Events and Announcements: 29 November 2026",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-11-29T08:00:37+00:00",
+   "seen": "2026-11-29T17:46:15+00:00",
+   "cats": [
+    "General"
+   ],
+   "description": "To have your event or announcement featured in next week’s post, please send a link and a brief description (1-2 paragraphs) to ojeventsandannouncements@gmail.com. Announcement The Remedy Finder: J…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/cropped-OJ_Favicon_400px.jpg?fit=512%2C512&ssl=1",
+   "paragraphs": [
+    "The Remedy Finder: Just Access e.V. has published the Remedy Finder, a free online tool mapping which international human rights complaint mechanisms are open to people in each country. Covering 196 countries and 21 mechanisms, including the UN treaty bodies, the regional human rights systems, the ECOWAS Court and the ICC Prosecutor, it offers an interactive map, a route finder and a comparison function, in five languages.",
+    "Annual Conference Cambridge International Law Journal – Between Sovereignty and Solidarity: The Cambridge International Law Journal (‘CILJ’) is pleased to invite submissions of abstracts for papers to be considered for presentation at the 16th Annual Conference of the CILJ. The Conference will take place at the Faculty of Law of the University of Cambridge on 22–23 April 2027, under the theme ‘Between Sovereignty and Solidarity: The Pursuit of Humanity’s Common Interests through International Law’. The deadline for submissions is 31 December 2026. More information here.",
+    "American Law in Transformation (Revue libre de Droit, Volume 14, 2027): The Revue libre de Droit, a peer-reviewed, open-access law review founded in Paris in 2014, invites articles, essays, case comments and book reviews on American law, in English or French, from the Supreme Court and presidential power, the administrative state after Loper Bright and the regulation of artificial intelligence, to sanctions, export controls, extraterritoriality, taxation and comparative perspectives. Manuscripts undergo double-blind peer review, with a decision usually within one week to one month, and are published in open access (CC BY 4.0). Optional abstracts are welcome by 31 January 2027; the deadline for full manuscripts is 31 March 2027. More information here.",
+    "European Yearbook of International Economic Law 2027 – Security in International and European Economic Law: The editors of the European Yearbook of International Economic Law (EYIEL) invite abstracts from scholars and practitioners at all career stages for the 2027 Focus Section, Security in International and European Economic Law. As geopolitical rivalry, economic dependencies and armed conflict bring security to the forefront, the Focus Section asks how economic law is changing and how it is used to pursue security objectives. Possible topics include economic coercion and anti-coercion instruments, unilateral sanctions, protecting property in armed conflict, how private (international) law responds to sanctions and export controls, and geoeconomics and the securitisation of the rules-based order. The General Section welcomes contributions on current developments in the field, as well as reviews of case law, practice and international organisations. Abstracts of up to 500 words should say which section they’re meant for, come with a short bio, and be sent as a single document to eyiel@leuphana.de by 15 December 2026. Authors will be notified in January 2027, and full papers (analytical, peer-reviewed, max. 12,000 words) are due 30 April 2027. Informal enquiries are welcome at the same address."
+   ],
+   "lede": "The Remedy Finder: Just Access e.V. has published the Remedy Finder, a free online tool mapping which international human rights complaint mechanisms are open to people in each country.",
+   "tags": [
+    "icc"
+   ]
+  },
   {
    "url": "https://www.radiondekeluka.org/109082-table-ronde-violences-basees-sur-le-genre-en-centrafrique-proteger-les-victimes-et-combattre-limpunite",
    "title": "Table Ronde: violences basées sur le genre en Centrafrique, protéger les victimes et combattre l’impunité",
@@ -169,7 +226,7 @@
    "lang": "fr",
    "description": "En Côte d’Ivoire, Charles Blé Goudé célèbre les quatre ans de son retour au pays, après son acquittement définitif par la Cour pénale internationale, où il était poursuivi notamment pour crimes contre l’humanité. Le président du Cojep, le Congrès panafricain pour la justice et l’égalité des peuples, a marqué cet anniversaire samedi après-midi à Yopougon, à l’ouest d’Abidjan, lors d’un meeting baptisé « Fête de la dignité et de l’espérance ». Une rencontre au cours de laquelle l’ex-leader des Jeunes Patriotes a réitéré ses ambitions de « diriger un jour la Côte d’Ivoire. »",
    "image": "https://s.rfi.fr/media/display/ea048b24-ebb4-11f1-9790-f9cf020caef6/w:1024/p:16x9/IMG-0425.jpg",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "En Côte d’Ivoire, Charles Blé Goudé célèbre les quatre ans de son retour au pays, après son acquittement définitif par la Cour pénale internationale, où il était poursuivi notamment pour crimes contre l’humanité.",
    "tags": [
     "icc"
@@ -6534,6 +6591,28 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUZpclFldkJlOVpxNUxqSUtfR29sQjlFSEFudXhxLURaOVJJa2FnRFp5T2hkV2ZfTUR4TUJXbEkxT1ByLW14TWhNcXhrVEJPTktjeUpacmZEekZTWUcyS2VmYmxuSU9HUW9lNm50RXJLRDRLckM4QmRGMFdybzBVWHpMa2oyMUl1N3hLeUFneExhNmM4QW5fYllPTTgxVW8?oc=5",
+   "title": "Why the ICJ ruling won’t stop the Rohingya genocide",
+   "source": "The New Humanitarian",
+   "desk": "courts",
+   "published": "2026-11-20T08:00:00+00:00",
+   "seen": "2026-11-29T17:46:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSF92eVhYSUFJdkFyNG9yVnlEUWhQSEQzWkxMcTIxWFZoMXgycW9mQU5uVG0xcF9RMXZkdzhpeGhqZHNESTBSbEJNOHgzYU5lNW5Zd2tMTVotX3J1aHEyX2pJUV9xc3lJeFNXa2s5U1d5bzFtUHNkVGtOTzZ0dzMtdnNQOVU3ekFVUlN6SVJHejdwc0o0X2V30gGcAUFVX3lxTE5RM1NvV1AzdzBpSF95NG9nNXBIWTRtdlNxSjhKWGs3T2EtQUViZklIOVduWlYxZ0phVjZPMTRXbTVVVGJSLWxiSGhhdVZVR1JubUFXa1I4R3h2d2JzYy1URkNHcVlDMk95alNqYkZyVmQtaUxJRTVoUmRZZ21mRTBpZzRUX3FyeThobEUyODlyblZZVElaUk96YmZSTA?oc=5",
+   "title": "Myanmar, China object to landmark ICJ ruling on Rohingya genocide",
+   "source": "Al Jazeera",
+   "desk": "courts",
+   "published": "2026-11-20T08:00:00+00:00",
+   "seen": "2026-11-29T17:46:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3NweGk2RnVvc0QwaHZwNFJmeTZyZHhjTU1fUXVNV3NvM185cFVsNXExVTNDMHB2SnJiOHViYmJGeU9mdk14ZWlWR3dKdWdUT3Rkb0xYSlhLTjdpTHd1VFFFNUFldWVMME02ZjFId3JIX1hNSXhYdGlOOElKZGprblRaSl9Tc2haTEJidGN3YUtzN09QaEQ2SlBXMG13ZEQ3ZEFRTUdEd2VscG5RSXc?oc=5",
    "title": "Myanmar dismisses the UN court's ruling on its responsibility for Rohingya genocide as 'unfair'",
    "source": "Associated Press",
@@ -8148,6 +8227,28 @@
    "lede": "In 2024 and 2025, INTERPOL restricted oversight of the largest channel of police cooperation it operates: direct messages between national police bureaus."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02SExCZjF0aGNsbWNpUWl3aXlQbXliOF9LWDJjaWZCcllCaWYyOVBPUjNXZU5jaXpxS2VtalhramtkV09yczc1d293NVo1enlXem9XT29TbEI3ZU1KX3c?oc=5",
+   "title": "Myanmar committed genocide against Rohingya minority, top UN court rules",
+   "source": "BBC",
+   "desk": "courts",
+   "published": "2026-11-19T08:00:00+00:00",
+   "seen": "2026-11-29T17:46:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUUdpd2cteWd2QktGZjBxMnU0ckNzRzVhUlhfUmIzbkpGNHJsUDJsN285SnFhMEpCc0dtRzdyOGVCbEpIbUhwVUtMTGFHZ3NfS0FsdXkxaG94bG1JeUF3MXduWVpHWTNyNWxqdTh6Smh6SEFQaE9vbzhsZlJBSE9za2ZoSkxmS3U2MmVGbQ?oc=5",
+   "title": "World Court finds Myanmar responsible for Rohingya genocide in landmark ruling",
+   "source": "Radio Free Asia",
+   "desk": "courts",
+   "published": "2026-11-19T08:00:00+00:00",
+   "seen": "2026-11-29T17:46:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTXN2b19jVXBDMm1xOGstNFEwVHk1MEktMEdIM3hpZWJFOGs5a0l1cHh3UDFOWTBSd1RzTkpTVHFlY3M2S2h1eGRhQUk4TXMtN044bWt4QTB6MnFfZ0tSUTl0Y3EtdlVyN1V3QkMwLVc4REswbWpiQ1hIYjA0N0h2TEJSaWJQQjE4dGU1Q2VxUk5uN1Zs?oc=5",
    "title": "What is the International Court of Justice?",
    "source": "Reuters",
@@ -9186,112 +9287,6 @@
    "tags": [
     "car"
    ]
-  },
-  {
-   "url": "https://oubanguimedias.com/2026/11/18/centrafrique-la-cvjrr-communique-sur-son-mandat/",
-   "title": "Centrafrique: la CVJRR communique sur son mandat",
-   "source": "Oubangui Médias",
-   "desk": "car",
-   "published": "2026-11-18T10:21:41+00:00",
-   "seen": "2026-11-19T02:21:19+00:00",
-   "cats": [
-    "Justice",
-    "Bangui",
-    "Centrafrique",
-    "CVJRR",
-    "RCA"
-   ],
-   "lang": "fr",
-   "description": "La Commission vérité, justice, réparation et réconciliation (CVJRR) organise ce mardi 17 novembre à Bangui, une campagne de communication sur son mandat. Objectif, mettre en lumière les activités réalisées, les défis rencontrés et les perspectives d’avenir. À l’issue de cette activité, la commission annonce de lancer le processus de saisine sur toute l’étendue du territoire…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://oubanguimedias.com/wp-content/uploads/2026/11/Ouverture-de-latelier-de-la-CXVJRR.-Photo-Caleb-Zimango.jpg",
-   "lede": "La Commission vérité, justice, réparation et réconciliation (CVJRR) organise ce mardi 17 novembre à Bangui, une campagne de communication sur son mandat.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHJpYkFmNFJ4WWUwUDA2YU5nWGJGRUFsZnZHOEtPSndaT01CYTI1MVNVWTdDbG1PSFJYTWgweXBNb3ZkeUx2RWNGZVpERi1WNzlxRTNVbEtnRU56LVJrUG5fVXdCaWdKeS1JMG1Rd1FuZi0zRmlJdU0zaHZrNVBJZ3ZoRVRlSnMwNVh5Vms5SlJ6YWN2Ri1fNmdRRQ?oc=5",
-   "title": "What to Know About the Myanmar Genocide Case at the World Court",
-   "source": "The New York Times",
-   "desk": "courts",
-   "published": "2026-11-18T10:03:51+00:00",
-   "seen": "2026-11-19T02:25:34+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "http://www.scp-ks.org/en/blogs/live-update-court/jakup-krasniqi-granted-custodial-visit-kosovo-november-2026",
-   "title": "Jakup Krasniqi granted custodial visit to Kosovo (November 2026)",
-   "source": "Kosovo Specialist Chambers",
-   "desk": "courts",
-   "published": "2026-11-18T09:52:09+00:00",
-   "seen": "2026-11-19T02:21:19+00:00",
-   "description": "Due to compelling humanitarian reasons, the Trial Panel has instructed the Registry to manage a custodial visit to Ko",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Due to compelling humanitarian reasons, the Trial Panel has instructed the Registry to manage a custodial visit to Kosovo for Jakup Krasniqi.",
-    "This is the 15th such visit by a detainee to Kosovo ordered by the judges of the Specialist Chambers for humanitarian reasons and managed by the court to date.",
-    "Such custodial visits are granted under Rule 56 of the KSC’s Rules of Procedure and Evidence, which were adopted by the judges and are based on international human rights law, including Article 5 of the European Convention on Human Rights and the United Nations Standard Minimum Rules for the Treatment of Prisoners.",
-    "When a detainee makes a request of this nature, the judge or judges dealing with the case assess all of the circumstances at the time that the request was made with the urgency and compassion that such situations require. They decide based on the KSC’s legal framework and international human rights standards."
-   ],
-   "lede": "Due to compelling humanitarian reasons, the Trial Panel has instructed the Registry to manage a custodial visit to Kosovo for Jakup Krasniqi."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS01fNTdrMm1FU1dhR2lZb3VrUXpFUmpkbHZEaEdVMGZOcGt4cnhZYi1oWmMyaUwxS1NLLUFlRElCcy15OHo2cVExUUNGbF90TE5DSS14R0VBVmtObTZvN0lOU1Q3UDhKM2pTc1NlbTlHVHlOeVp6Z0cteFVfMjRwTGtTVEhFVnlhUFdWRjB0dW90OW5vOHNxVmh4NDJtWHJUZmphUzBpMmtCN2ttU1pzWS1IcXZzeDFNVnRkMnFYZ2FUZUQxU3ZNQUpn?oc=5",
-   "title": "EXPLAINER – What to know ahead of ICJ ruling in Rohingya genocide case against Myanmar",
-   "source": "Anadolu Ajansı",
-   "desk": "courts",
-   "published": "2026-11-18T09:37:10+00:00",
-   "seen": "2026-11-19T02:25:34+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWROMzZicVdkNzk4UWdlZjlGR0M1S0dGQ2oyMEdfWWd6WjkxdnRMU0I3VzFjWVhwVk1ueHg4UFVhNlRWWWxBclJtdF9LRHNFNW9OZngtTElNVHhxczJvak9mRVpXdTg4dE5QTWdhYnJrWkc1bzFvS1hDaUFpM3cxdVJoanA1ZTJN?oc=5",
-   "title": "Human Rights by Renvoi? Not So Fast, Says ITLOS",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-11-18T09:01:35+00:00",
-   "seen": "2026-11-24T17:37:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://opiniojuris.org/2026/11/18/human-rights-by-renvoi-not-so-fast-says-itlos/",
-   "title": "Human Rights by Renvoi? Not So Fast, Says ITLOS",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-11-18T09:00:00+00:00",
-   "seen": "2026-11-19T02:21:19+00:00",
-   "cats": [
-    "Featured",
-    "General",
-    "International Human Rights Law",
-    "Law of the Sea",
-    "Public International Law",
-    "International Tribunal for the Law of the Sea",
-    "Marshall Islands",
-    "UNCLOS"
-   ],
-   "description": "[Agathe Niveleau is a PhD candidate in public international law at the University of Angers and a member of the Jean Bodin Research Centre. Her research focuses on renvois to external rules in the …",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/abtract-blue-green-watercolour.jpg?fit=1200%2C675&ssl=1",
-   "paragraphs": [
-    "[ Agathe Niveleau is a PhD candidate in public international law at the University of Angers and a member of the Jean Bodin Research Centre. Her research focuses on renvois to external rules in the Montego Bay Convention.",
-    "Romain Degorgue is a PhD candidate in public international law at the University of Angers and a member of the Jean Bodin Research Centre. His research focuses on the legal regime of disputed territories in international law.]",
-    "On 27 May 2026, a Special Chamber of the International Tribunal for the Law of the Sea (“The Special Chamber”) delivered its judgment in the M/T “Heroic Idun” (No. 2) case between the Marshall Islands and Equatorial Guinea. This dispute addresses the thorny issue of the content and normative functions of the so-called renvois contained in the United Nations Convention on the Law of the Sea (“UNCLOS”), i.e. a technique by which a legal text points to another rule through explicit reference rather than restating its content.",
-    "A growing trend has emerged over the past several years, whereby claimant States increasingly resorted to this legal technique in their pleadings (see for instance Chagos, South China Sea, and San Padre Pio cases). Through these claims, States sought to obtain a declaration that norms falling outside the material scope of UNCLOS had been infringed. Given ITLOS had never previously ruled on this matter in detail, this judgment could have provided much-needed clarification. Most notably, this decision raised the question of whether the jurisdiction ratione materiae of a tribunal competent to interpret and apply UNCLOS could be extended to cover human rights rules set out in other instruments such as the International Covenant on Civil and Political Rights (“ICCPR”).",
-    "The Special Chamber, in this case, declined to extend its jurisdiction to any rule of international law falling outside the scope of the UNCLOS. The reasoning has already been discussed by Lan Nguyen and Danae Georgoula. These two authors consider that the Special Chamber has adopted a “restrictive and perhaps one-dimensional reading” which tends to add complexity to the functioning of the renvois. The present authors differ on two points. First, they consider that the substantive renvoi clauses do not extend the Special Chamber’s jurisdiction. Second, while they agree that the Special Chamber’s reasoning blurs the line between jurisdiction and applicable law, they consider that this stems from the Special Chamber’s reliance on the Arctic Sunrise award without any attempt to justify the difference between the substantive renvoi clauses and the applicable law clause.",
-    "The M/T “Heroic Idun” is a crude carrier flying the flag of the Marshall Islands. In August 2022, it was denied the right to load crude oil in Nigeria’s EEZ. As a Nigerian Navy vessel approached, the crew of the M/T “Heroic Idun”, mistaking it for a pirate ship, fled. After passing through Equatorial Guinea’s EEZ, the vessel was intercepted in the waters of São Tomé and Príncipe by vessels of the Equatorial Guinean navy on suspicion of involvement in an illegal fuel supply operation. The crew members were subsequently arrested and detained in Equatorial Guinea before being transferred to Nigeria."
-   ],
-   "lede": "[ Agathe Niveleau is a PhD candidate in public international law at the University of Angers and a member of the Jean Bodin Research Centre. Her research focuses on renvois to external rules in the Montego Bay Convention."
   }
  ],
  "dropped": [
