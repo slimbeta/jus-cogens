@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:51:13+00:00",
+ "updated": "2026-12-02T08:57:59+00:00",
  "briefing": {
   "headline": "The ICC, genocide and the ICJ",
   "period": "Nov 25–Dec 1",
@@ -44,6 +44,811 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.ejiltalk.org/merchant-ships-as-drone-launchpads-maritime-law-and-aviation-law-at-the-crossroads/",
+   "title": "Merchant Ships as Drone Launchpads – Maritime Law and Aviation Law at the Crossroads",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-02T08:00:33+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "Armed Conflict",
+    "Arms Control",
+    "EJIL Analysis",
+    "Geneva Conventions",
+    "International Humanitarian Law",
+    "International Law and Technology",
+    "Jurisdiction",
+    "Law of the Sea"
+   ],
+   "description": "Background of the Discussion It was recently reported that two seafarers were prosecuted by the authorities of Singapore (in separate cases) under the Singaporean Air Navigation Act 1966 and the 20…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.ejiltalk.org/wp-content/uploads/2023/10/thomas-vimare-IZ01rjX0XQA-unsplash-scaled-1-scaled.jpg",
+   "paragraphs": [
+    "It was recently reported that two seafarers were prosecuted by the authorities of Singapore (in separate cases) under the Singaporean Air Navigation Act 1966 and the 2019 unmanned aircraft regulations of Singapore. Apparently, both seafarers flew drones – without a permit – from tankers anchored off Singapore, located in the Territorial Sea. Both seafarers operated the drones solely for recreational purposes. However, the drone flights took place within a five-kilometer exclusion zone, in the proximity of Changi Airport, at heights of roughly 43 and 76 meters. The administrative fines amounted to SGD 5,000 and SGD 3,000. One tanker was locally registered, the other tanker was foreign-registered. In October 2026, the Maritime and Port Authority followed up with Port Marine Notice No. 136 of 2026 (on “ Operation of Unmanned Aircraft over Singapore Port Waters ”) making reference to a notice of the Civil Aviation Authority of Singapore (CAAS). It reminded shipping companies and masters that aviation rules apply to unmanned aircraft (UA) launched from ships. Specifically, the reminder refers to the fact that “ it is an offence to operate an unregistered registrable UA within a No-Fly Zone without the requisite permits ”. Offenders could be fined with up to SGD 50,000 or jailed up to two years, or both.",
+    "In a broader context, this reminder raises interesting questions about legal regime interaction in areas of emerging technology. “Flyable equipment” will play an increasing role in commercial shipping operations. Singapore itself is the best practical example for this development because its port, one of the most important ports in the world, is leading in digitalization and has also authorized the official use of harbor drone services for a number of years already. Cargo-drone commercial delivery systems for ships at anchor and other commercial service uses of drones in ports and at sea will dramatically expand over the next years. This commercial development frequently just follows initial military usages: The war between Russia and Ukraine is widely seen as a massive catalyst for the deployment of weaponized drones and other types of service drones. In September 2026, the Black Sea witnessed the first ever autonomous naval drone-to-drone battle as part of which a Ukrainian drone boat destroyed a Russia naval drone. In another “world’s first”, in October 2026, Ukraine airlifted a wounded soldier from the front line by drone (in this case, the drone was a heavy “hexacopter”, piloted by a remote operator and, reportedly, the related evacuation capacities will soon scale up).",
+    "The following analysis is not centered in a military context. Warships and other State vessels are excluded from the discussion, and so are attribution and the law of armed conflict. Rather, the discussion will relate to “flyable equipment” on commercial ships and how this matter needs to be regulated efficiently at the crossroads of international maritime regulation and civil aviation law. However, the frequently used term “hybrid warfare” or “hybrid purposes” play a role in the discussion. There is a real-world risk of unidentified unmanned aerial vehicles (UAV)-based sabotage or espionage that could also be linked back to commercial vessels. Obviously, in the initial Singaporean example, the involved seafarers did not realize that flying a drone on board a tanker could be a matter of concern and did not intend to cause any harm. However, comparable cases have occurred in other parts of the world and the evidence on harmlessness is not always that clear: In September 2025, German authorities searched the cargo ship “Scanlark” in the Kiel Canal on suspicion that a drone had been launched from the ship to observe a warship. The most spectacular case occurred in the same month: French forces boarded the tanker “Boracay” off the Atlantic coast of western France in the Bay of Biscay near Saint-Nazaire to investigate the potentially fraudulent flag State registration of the ship. In March 2026, a court in Brest convicted the master of the “Boracay” (in absentia) for refusing to comply with the boarding order of the French naval authorities. One of the reasons for the boarding was initially linked to the fact that the ship had passed Denmark earlier, exactly during drone sightings that had forced the temporary closure of the airports of Copenhagen and Aalborg. At the same time, drones were also spotted near sensitive Danish military facilities and critical infrastructure in Denmark and northern Germany. Although the drone sightings in Denmark showed tracking matches with the earlier navigational patterns of the “Boracay”, this matter was later not fully investigated. Two other ships could have acted as potential launch platforms as well because they were also operating near the Danish coast during the drone incidents."
+   ],
+   "lede": "It was recently reported that two seafarers were prosecuted by the authorities of Singapore (in separate cases) under the Singaporean Air Navigation Act 1966 and the 2019 unmanned aircraft regulations of Singapore."
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/mahamat-zene-abrass-justice-kaga/",
+   "title": "Kaga-Bandoro: la famille de Mahamat Zène Abrass, dit « 11-11 », réclame justice et s’interroge sur le silence autour de sa mort",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-02T07:00:00+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "Actualités en Centrafrique"
+   ],
+   "lang": "fr",
+   "description": "La famille de Mahamat Zène Abrass exige toute la vérité sur sa mort à Kaga-Bandoro et dénonce le silence autour des 90 millions de FCFA emportés.",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/11/feu-mahamat-zene-abrass-connu-sous-le-nom-de-11-11.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "La famille de Mahamat Zène Abrass, originaire de Kaga-Bandoro, réclame l’ouverture d’une enquête sérieuse sur les circonstances de sa mort. Plusieurs éléments concernant ses activités commerciales et une somme de 90 millions de FCFA évoquée par ses proches alimentent les interrogations de la famille, qui déplore l’absence de réaction depuis les faits.",
+    "Dans un entretien exclusif accordé à la rédaction de Corbeau News Centrafrique, Abdelkarim Mahamat Zène, fils du défunt, demande que toute la lumière soit faite sur la mort de son père. Il affirme que sa famille attend toujours la vérité et que les responsables éventuels répondent de leurs actes devant la justice.",
+    "Mahamat Zène Abrass occupait le poste de délégué des commerçants au marché à bétail de Kaga-Bandoro. Dans le cadre de ses activités, il servait notamment d’intermédiaire dans les transactions commerciales portant sur l’achat de bœufs.",
+    "À lire aussi: Selon l’avocat Me MBOE Dédé-Vianney, la justice à Bangui sert d’arme politique cachée pour attaquer les partis d’opposition",
+    "Des commerçants installés à Bangui lui transféraient régulièrement de l’argent pour effectuer des achats de bétail à Kaga-Bandoro. Il assurait ainsi une fonction d’intermédiaire entre les acheteurs de la capitale et les vendeurs.",
+    "À lire aussi: 66 ans après l’indépendance, le Territoire centrafricain abandonné à Wagner, et l’État centrafricain échoue à garantir la simple sécurité de ses citoyens",
+    "Selon les déclarations de quelques proches de la victime, une somme de 90 millions de FCFA destinée à ces opérations commerciales aurait été emportée lors d’une perquisition effectuée à son domicile.",
+    "Dans sa déclaration à CNC, Abdelkarim Mahamat Zène insiste sur la nécessité d’obtenir des réponses judiciaires. Il affirme que sa famille ne recherche ni vengeance ni haine, mais souhaite connaître les circonstances exactes de la mort de son père.",
+    "« Nous demandons simplement la vérité, une enquête sérieuse et que les responsables de sa mort répondent de leurs actes devant la justice », déclare-il.",
+    "Le fils du défunt déplore également le temps écoulé sans que sa famille obtienne, selon lui, les réponses attendues."
+   ],
+   "lede": "La famille de Mahamat Zène Abrass exige toute la vérité sur sa mort à Kaga-Bandoro et dénonce le silence autour des 90 millions de FCFA emportés.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261202-abolition-de-l-esclavage-il-y-a-une-omission-totale-sur-la-traite-transsaharienne-pour-biram-dah-abeid",
+   "title": "Abolition de l'esclavage: «Il y a une omission totale sur la traite transsaharienne» pour Biram Dah Abeid",
+   "source": "RFI Afrique",
+   "desk": "car",
+   "published": "2026-12-02T06:16:50+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "Le grand invité Afrique"
+   ],
+   "lang": "fr",
+   "description": "Ce mercredi 2 décembre 2026 est la Journée internationale pour l'abolition de l'esclavage. Cette année a été marquée par l'adoption à l'ONU d'une résolution qui qualifie la traite des esclaves africains…",
+   "image": "https://s.rfi.fr/media/display/3fdf10b2-0e47-11ea-993f-005056a9aa4d/w:1024/p:16x9/000_par7911783_0.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Ce mercredi 2 décembre 2026 est la Journée internationale pour l'abolition de l'esclavage. Cette année a été marquée par l'adoption à l'ONU d'une résolution qui qualifie la traite des esclaves africains de « plus grave crime contre l'humanité ». C'était en mars dernier. Le projet de résolution était porté par le Ghana. Mais certains militants anti-esclavagistes dénoncent ce texte, ils appellent les Nations unies et l'Union africaine à revoir leur copie. C'est le cas de Biram Dah Abeid, président de l'IRA (Initiative pour la résurgence du mouvement abolitionniste) et figure de l'opposition mauritanienne. Il plaide pour une prise en compte de la traite intra-africaine, et dénonce aussi la persistance des pratiques esclavagistes en Mauritanie. Il répond aux questions de Magali Lagrange.",
+    "À lire aussi 178 ans après l'abolition de l'esclavage, les députés français abrogent à l'unanimité le Code noir"
+   ],
+   "lede": "Ce mercredi 2 décembre 2026 est la Journée internationale pour l'abolition de l'esclavage."
+  },
+  {
+   "url": "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings",
+   "title": "DR Congo: Islamist Armed Group’s Wave of Killings",
+   "source": "Human Rights Watch",
+   "desk": "rights",
+   "published": "2026-12-02T05:00:01+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "description": "The Islamic State-affiliated Allied Democratic Forces (ADF) killed several dozen villagers and attacked health centers on November 5, 2026 in an Ebola-affected area of North Kivu province, eastern Democratic Republic of Congo.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/11/202612afr_drc_beni_graves.jpeg?h=b3d415c6&itok=e9PirDqD",
+   "paragraphs": [
+    "(Kinshasa) – The Islamic State-affiliated Allied Democratic Forces (ADF) killed several dozen villagers and attacked health centers on November 5, 2026, in an Ebola-affected area of North Kivu province, eastern Democratic Republic of Congo, Human Rights Watch said today. The attack on the village of Cantine in Beni territory follows a wave of killings from May 30 to July 15 around the city of Beni that killed at least 61 civilians.",
+    "The ADF, which currently operates in areas heavily affected by the Ebola epidemic, has targeted and summarily killed civilians, including children, abducted others, and destroyed civilian property, acts that amount to war crimes. The earlier attacks were on the towns of Ngadi on May 30, Mbau on June 2, Munzambayi on June 11, Kididiwe on June 12, and Mangina on July 14 and 15.",
+    "“The brutal killings by the Allied Democratic Forces have put area residents in constant fear of the next attack,” said Janet Ngokadi, senior Congo researcher at Human Rights Watch. “The Congolese military’s failure to respond effectively after receiving repeated warnings underscores the urgent need for the government to strengthen measures to protect civilians.”",
+    "Between June 1 and November 10, Human Rights Watch interviewed 38 people by phone in North Kivu and 2 in person in Kinshasa, Congo’s capital, including witnesses to attacks, relatives of victims, local residents, civil society representatives, journalists, medical staff, United Nations staff, and Congolese authorities. Human Rights Watch also interviewed the military governor of North Kivu on November 13 and discussed the findings by phone with the Office of the Congolese Minister of Communications and Media on August 31. The minister responded to questions in a letter dated September 18.",
+    "The ADF has long been implicated in serious abuses against civilians in eastern Congo. Formed in Uganda, the ADF moved into eastern Congo in 1995. The armed group intensified attacks against civilians in 2014 and declared allegiance to the Islamic State in 2017. A joint operation by Ugandan and Congolese forces beginning in November 2021, known as “Operation Shujaa ,” pushed the ADF out of their strongholds around Beni, forcing them to retreat into more remote areas of North Kivu and Ituri, Haut-Uele, and Tshopo provinces.",
+    "Human Rights Watch documented numerous ADF massacres in Ituri and North Kivu in 2025 and early 2026. The attacks that began on May 30 were the first against Beni city and its surroundings since the ADF withdrew from the area more than three years ago.",
+    "“People started to flee their houses, but the [ADF] caught them and brought them back one by one,” said an Indigenous group member who witnessed the attack on Ngadi. “I was also caught, but thanks to God I managed to escape. Then they started to kill my people while I was still close by. I saw them decapitate them with machetes.”",
+    "The attack on Cantine followed rumors of an ADF presence near the village that caused some residents to flee and alert the authorities. Two residents reported that on November 5 at about 10 p.m., ADF fighters attacked the outskirts of the town, burning houses with people inside. The total number of casualties has not yet been established, but the World Health Organization reported that 66 civilians were killed, including three health workers, and that three health facilities were looted and burned."
+   ],
+   "lede": "The Islamic State-affiliated Allied Democratic Forces (ADF) killed several dozen villagers and attacked health centers on November 5, 2026 in an Ebola-affected area of North Kivu province, eastern Democratic Republic of Congo."
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/daniel-darlan-journaliste-radio-bangui/",
+   "title": "Centrafrique: Chris Can révèle une facette méconnue du parcours de Danièle Darlan, ancienne présidente de la Cour constitutionnelle",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-02T05:00:00+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "Actualités en Centrafrique",
+    "CourConstitutionnelle",
+    "politique"
+   ],
+   "lang": "fr",
+   "description": "Découvrez comment Daniel Darlan, figure majeure de Centrafrique, a fait ses débuts professionnels dans le journalisme à Radio Bangui en 1971.",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/daniele-darlan-de-la-cour-constitutionnelle.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Avant de devenir juriste, enseignante et présidente de la Cour constitutionnelle, Danièle Darlan avait fait ses premiers pas dans le journalisme à Radio Bangui, en 1971. Une découverte historique racontée par Chris Can, dit « l’attaquant de pointe », qui remet en lumière une page méconnue de la vie de cette grande personnalité centrafricaine.Danièle Darlan, ancienne présidente de la Cour constitutionnelle de la République centrafricaine, a commencé son parcours professionnel par une ambition que peu de Centrafricains lui connaissaient: devenir journaliste.",
+    "Cette information, rapportée par Chris Can, connu sous le surnom de « l’attaquant de pointe », constitue une découverte particulièrement intéressante sur les premières années de cette personnalité qui a marqué l’histoire institutionnelle et universitaire du pays.En 1971, après l’obtention de son baccalauréat, la jeune Danièle Darlan ne rêve pas encore de magistrature ni de responsabilités institutionnelles. Son ambition est de travailler dans une rédaction et de participer à la fabrication de l’information radiophonique.Pour concrétiser ce projet, elle prend elle-même l’initiative d’écrire au directeur de Radio Bangui.",
+    "Dans sa lettre, elle sollicite un stage pendant les vacances scolaires. Sa démarche aboutit favorablement. Elle est admise comme pigiste au sein de la rédaction de la radio nationale.Danièle Darlan, une jeune bachelière dans les studios de Radio BanguiAffectée au service du Journal parlé, elle travaille sous la supervision de Raymond Nzengou. Elle découvre les différentes étapes de préparation des éditions, apprend les méthodes rédactionnelles et se familiarise avec les exigences du journalisme radiophonique.Selon le récit de Chris Can, cette première expérience ne se limite pas à une simple observation.",
+    "À lire aussi: À l’école primaire de Mboki, un seul enseignant contractuel et 6 « maîtres-parents » pour tous les élèves",
+    "Danièle Darlan participe véritablement aux activités de la rédaction. Après plusieurs semaines d’apprentissage, elle a même l’occasion de prendre part à la présentation du Journal parlé.Elle précise toutefois qu’elle ne présentait pas seule les éditions, compte tenu de la durée relativement courte de sa formation.À cette époque, elle réside à Sica 1 et rejoint la station par ses propres moyens. Son passage à Radio Bangui dure environ deux à trois mois.",
+    "À lire aussi: Prison de Ngaragba à Bangui: dénonciations entre détenus, placements au cachot et affrontement entre le régisseur et le chef de sécurité",
+    "Une période courte, mais suffisamment importante pour lui laisser des souvenirs positifs.En octobre 1971, elle quitte déjà la République centrafricaine pour poursuivre ses études supérieures en France. Cette première expérience journalistique prend ainsi fin, avant que le droit et l’enseignement ne deviennent les principaux domaines de sa carrière.Une découverte remarquable sur une personnalité qui a marqué la CentrafriqueL’intérêt du récit de Chris Can réside dans cette facette rarement évoquée du parcours de Danièle Darlan."
+   ],
+   "lede": "Découvrez comment Daniel Darlan, figure majeure de Centrafrique, a fait ses débuts professionnels dans le journalisme à Radio Bangui en 1971.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.hrw.org/news/2026/12/02/lebanon-un-finds-serious-crimes-during-hostilities",
+   "title": "Lebanon: UN Finds Serious Crimes During Hostilities",
+   "source": "Human Rights Watch",
+   "desk": "rights",
+   "published": "2026-12-02T05:00:00+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "description": "The new United Nations report about serious international crimes in recent hostilities between Israel and Hezbollah should prompt additional domestic and international investigations of such crimes since October 2023.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/11/202611mena_lebanon_debl.JPG?h=577924d5&itok=8rtLFFsK",
+   "paragraphs": [
+    "(Geneva) – The new United Nations report finding serious international crimes in recent hostilities between Israel and Hezbollah should prompt additional domestic and international investigations of such crimes since October 2023, Human Rights Watch said today.",
+    "The December 1, 2026 Lebanon Assessment report from the UN Office of the High Commissioner for Human Rights found it likely that both parties committed war crimes, while Israeli forces likely also committed crimes against humanity. To advance justice and accountability in Lebanon, the UN Human Rights Council should establish an independent investigation into all international crimes during the current conflict.",
+    "“For more than three years, civilians in Lebanon have faced senseless harm, displacement, and deprivation as impunity enabled and emboldened perpetrators of grave crimes,” said Ramzi Kaiss, Lebanon researcher at Human Rights Watch. “The UN findings should prompt immediate action by the Lebanese government and other states to put an end to impunity once and for all, including by establishing new investigations and accountability mechanisms for violations by all parties.”",
+    "The UN examined the conduct of Israeli forces and Hezbollah’s fighters between March 2 and June 15, 2026, following the latest escalation of hostilities between Hezbollah and Israel. The investigators found “reasonable grounds to believe” that Israeli forces committed crimes against humanity in Lebanon, including forcible transfer of hundreds of thousands of civilians, murder and enforced disappearances, and persecution of the Shia religious group.",
+    "They found that some of the Israeli military attacks may amount to war crimes, including indiscriminate and deliberate attacks on civilians. They likewise found “reasonable grounds to believe” that Hezbollah intentionally directed attacks against civilians and civilian objects, amounting to war crimes, and called for further investigations.",
+    "Between March 2 and June 15, Israeli attacks in Lebanon killed at least 3,798 people, including at least 247 children, and injured 11,781 people, according to the report. Hezbollah’s attacks on Israel killed at least 2 civilians, 29 soldiers, and an Israeli military contractor operating in southern Lebanon.",
+    "Nearly 300,000 people remain displaced in Lebanon as the Israeli military continues to occupy large swaths of southern Lebanon, where it has demolished dozens of villages and effectively turned the Lebanon-Israel border area into a depopulated wasteland.",
+    "Human Rights Watch has extensively documented the Israeli military’s indiscriminate and deliberate attacks on civilians including journalists and medical workers, its unlawful use of incendiary weapons, and its apparent deliberate destruction of civilian objects. Human Rights Watch also found that Hezbollah committed violations including failing to take adequate precautions to protect civilians, for example by launching explosive weapons into populated areas in northern Israel. In March, Hezbollah also fired widely banned cluster munitions into northern Israel."
+   ],
+   "lede": "The new United Nations report about serious international crimes in recent hostilities between Israel and Hezbollah should prompt additional domestic and international investigations of such crimes since October 2023."
+  },
+  {
+   "url": "https://www.hrw.org/news/2026/12/02/protecting-girls-means-ensuring-they-can-choose-their-futures",
+   "title": "Protecting Girls Means Ensuring They Can Choose Their Futures",
+   "source": "Human Rights Watch",
+   "desk": "rights",
+   "published": "2026-12-02T05:00:00+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "description": "Every day, girls who have survived sexual violence struggle to get the services and support they need to recover and thrive.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612wrd_guatemala_girl.jpg?h=4161468a&itok=KVbnPuer",
+   "paragraphs": [
+    "In Peru’s Amazonian province of Condorcanqui, sexual abuse of Indigenous girls is a human rights and health crisis: The Follow-up Mechanism to the Belém do Pará Convention (MESECVI) has found cases of girls as young as 3 years old testing positive for HIV, and dozens of cases of girls enduring forced pregnancy. In Guatemala, 4,920 girls between the ages of 10-15 gave birth between January and September of this year alone.",
+    "Globally, an estimated 347,000 girls between the ages of 10-14 gave birth in 2023; for girls aged 15-19, that number exceeded 12 million in 2025.",
+    "Carrying unwanted pregnancies and being forced into motherhood can have devastating consequences, severely impacting girls’ physical, mental, and social health. Among 15- to 19-year-old girls, childbirth complications are a leading cause of death globally. Too often, the language of “protecting the family” is used to justify keeping essential information or care out of girls’ reach. Families are not protected when girls are left without services and support, forced to continue pregnancies that put their lives at risk, or to become mothers at the expense of their life projects, which includes their ability to shape and pursue their own goals with autonomy and dignity.",
+    "Every child has the right to pursue a project of life with support from public authorities so they can thrive and contribute to their society. Real protection starts by recognizing that access to confidential, non-stigmatizing sexual and reproductive health services is essential to fulfilling the right to health for adolescent girls and young women.",
+    "Care and justice must be available without stigma, unnecessary barriers, or delays that put a girl’s health and life at risk. Comprehensive sexuality education with age-appropriate information about their bodies, relationships, consent, and health helps children recognize violence and seek support when needed. Access to health care, including therapeutic abortion, is essential as girls face significantly higher pregnancy risks than adult women, with an increased likelihood of maternal mortality and mental health issues.",
+    "States need to hold perpetrators accountable and provide adequate reparation and support for girls. Protecting girls and their families should mean laws, policies, and services that are accessible, respectful, and responsive."
+   ],
+   "lede": "Every day, girls who have survived sexual violence struggle to get the services and support they need to recover and thrive."
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/ouham-fafa-conflit-eleveurs-cultivateurs/",
+   "title": "Ouham-Fafa: vols de bétail, miliciens anti-Balaka et assassinats, le conflit entre éleveurs peuls et cultivateurs menace de reprendre de plus belle",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-02T04:00:00+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "Sécurité en Centrafrique",
+    "GroupesArmés",
+    "MINUSCA"
+   ],
+   "lang": "fr",
+   "description": "Dans l'Ouham-Fafa en Centrafrique, le conflit éleveurs cultivateurs dégénère avec des attaques armées et des vols de bétail menaçant la région.",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2025/03/Un-cultivateur-centrafricain-qui-se-plaint-darrivee-massive-des-peuls-dans-son-village.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Dans la préfecture de l’Ouham-Fafa, les violences liées au conflit entre éleveurs peuls et cultivateurs continuent de faire des victimes. À Bêche, Wogo, Baltedji et dans le secteur de Gama-Kanto, les vols de bétail, les attaques armées et les destructions de champs alimentent une crise qui dure depuis plusieurs mois. À l’approche de la nouvelle campagne de transhumance, les populations redoutent une reprise des affrontements, alors que les initiatives de sensibilisation n’ont pas permis de rétablir durablement le calme.",
+    "À Batangafo, chef-lieu de la préfecture de l’Ouham-Fafa, le conflit entre les communautés d’éleveurs peuls et de cultivateurs prend une tournure de plus en plus violente. Les affrontements se poursuivent depuis plusieurs mois dans différentes localités, provoquant des pertes en vies humaines, des disparitions de troupeaux et une profonde méfiance entre les communautés.",
+    "Les villages concernés se trouvent à différentes distances de Batangafo. Il s’agit notamment de Bêche, situé à environ 30 kilomètres de la ville, de Baltedji, à près de 50 kilomètres au nord, et de Wogo, à environ 105 kilomètres. Le secteur de Gama, du côté de Kanto, figure également parmi les zones concernées par les tensions.",
+    "À lire aussi: Centrafrique: après Yaloké, Ombella-Mpoko, Nana-Mambéré, Ouham-Péndé et Ouaka, l’IMC, la société mafieuse chinoise des mines s’étend à Nzacko",
+    "Selon plusieurs éleveurs peuls interrogés par la rédaction du CNC, des jeunes de ces localités auraient constitué des groupes armés qui s’attaquent régulièrement aux troupeaux dans la brousse. Ils leur reprochent de voler des bœufs, de tuer des bergers et de faire disparaître des centaines d’animaux.",
+    "À lire aussi: Centrafrique: La persécution et l’insécurité auxquelles sont exposés les opposants politique sont-elles compatibles avec les exigences d’un État de droit et d’une démocratie pluraliste?",
+    "D’après les témoignages recueillis, ces jeunes mèneraient une double activité. Dans les villages, ils vivent normalement et se présentent comme de simples habitants. Mais lorsqu’ils partent dans la brousse, ils récupèrent des armes dissimulées dans des cachettes avant de s’en prendre aux éleveurs et à leurs troupeaux.",
+    "Les mêmes témoins expliquent que lorsque les forces de l’ordre tentent de les poursuivre, les intéressés cachent rapidement leurs armes et regagnent les villages. Ils reprennent alors leurs activités habituelles, donnant l’apparence de simples habitants.",
+    "Pour les éleveurs, les vols de bétail sont devenus une activité régulière. Des troupeaux entiers disparaissent dans la brousse, des bergers sont attaqués et certaines familles perdent en quelques heures leur principale source de revenus.",
+    "De leur côté, les habitants des villages concernés présentent une autre version des événements. Plusieurs cultivateurs reprochent aux éleveurs de laisser leurs troupeaux pénétrer dans les champs, détruisant ainsi les cultures et les récoltes."
+   ],
+   "lede": "Dans l'Ouham-Fafa en Centrafrique, le conflit éleveurs cultivateurs dégénère avec des attaques armées et des vols de bétail menaçant la région.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.rfi.fr/fr/afrique/20261202-la-justice-suisse-alourdit-en-appel-la-peine-de-l-ex-ministre-gambien-ousman-sonko-pour-crimes-contre-l-humanit%C3%A9",
+   "title": "La justice suisse alourdit en appel la peine de l'ex-ministre gambien Ousman Sonko pour crimes contre l'humanité",
+   "source": "RFI Afrique",
+   "desk": "car",
+   "published": "2026-12-02T03:46:16+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "Afrique"
+   ],
+   "lang": "fr",
+   "description": "La peine d’Ousman Sonko a été alourdie par la justice. Depuis près de 10 ans (2017), le ministre de l'Intérieur de l'ex-chef d'État Yahya Jammeh est poursuivi en Suisse pour des crimes contre l'humanité commis durant le régime du président déchu. Lors de son procès en appel mardi 1er décembre, Ousman Sonko, déjà condamné à 20 ans de prison en 2024, voit cette fois sa peine passer à la réclusion à perpétuité.",
+   "image": "https://s.rfi.fr/media/display/d5d741f0-ee02-11f1-a41d-1991d4929b54/w:1024/p:16x9/AFP-20240108-349R24K-v1-MidRes-SwitzerlandGambiaTrial.jpg",
+   "ftries": 1,
+   "lede": "La peine d’Ousman Sonko a été alourdie par la justice."
+  },
+  {
+   "url": "https://www.rfi.fr/fr/france/20261202-le-lanceur-d-alerte-centrafricain-ephrem-yalike-obtient-finalement-l-asile-en-france",
+   "title": "Le lanceur d’alerte centrafricain Ephrem Yalike obtient finalement l'asile en France",
+   "source": "RFI Afrique",
+   "desk": "car",
+   "published": "2026-12-02T02:25:23+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "France"
+   ],
+   "lang": "fr",
+   "description": "Le lanceur d’alerte centrafricain Ephrem Yalike a obtenu l’asile en France. Après s’être vu rejeter sa première demande, celui qui avait révélé l’emprise du groupe paramilitaire russe Wagner sur son pays a obtenu gain de cause devant la Cour nationale du droit d’asile.",
+   "image": "https://s.rfi.fr/media/display/25eeb21c-a8ec-11ef-a8f0-005056bf30b7/w:1024/p:16x9/AP24326510158966.jpg",
+   "ftries": 1,
+   "lede": "Le lanceur d’alerte centrafricain Ephrem Yalike a obtenu l’asile en France.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.hrw.org/news/2026/12/01/vietnam-5-sentenced-for-ho-chi-minh-book-0",
+   "title": "Vietnam: 5 Sentenced for Ho Chi Minh Book",
+   "source": "Human Rights Watch",
+   "desk": "rights",
+   "published": "2026-12-02T01:00:00+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "description": "A Hanoi court on November 30, 2026, convicted five people for their role in publishing a book about Vietnam’s communist founder, Ho Chi Minh, and sentenced them to up to six years in prison.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/07/202607asia_vietnam_ho_chi_minh.jpg?h=8fee283a&itok=asxJMzkU",
+   "paragraphs": [
+    "(London) – A Hanoi court on November 30, 2026, convicted five people for their role in publishing a book about Vietnam’s communist founder, Ho Chi Minh, and sentenced them to up to six years in prison, Human Rights Watch said today. Vietnamese authorities should quash the convictions and immediately release them.",
+    "In June and July, police arrested the book’s author, Nguyen Thanh Nam, 65; promoter Tran Viet Anh, 33; head of the publishing house, Nguyen Thuy Hang, 50; chief editor Dao Ba Doan, 55; and editor Nguyen Van Yen, 64, and charged them with carrying out anti-state propaganda. Their trial began on November 27. Copies of the book have been confiscated and destroyed.",
+    "“Prosecuting people for publishing a book about a historical figure is an egregious violation of the right to free expression,” said Elaine Pearson, Asia director at Human Rights Watch. “The authorities should immediately quash their convictions, which is damaging for all writers and publishers in Vietnam.”",
+    "Nguyen Thanh Nam, a former technology company executive, said that he wrote “In Conversation with Thanh: A New Account of the Light,” using conversational dialogue and contemporary vernacular to make history relevant to younger Vietnamese people. The book was published by the Writers’ Association Publishing House in Hanoi in April 2026.",
+    "The indictment singled out seven details in the book as “crimes” that Nguyen Thanh Nam and the others committed, stating these details “spread false information that caused public panic” and “distorted facts, made defamatory allegations, and insulted the nation, national figures, and national heroes.” One such alleged crime was the book’s description of Ho Chi Minh’s experience of traveling to Moscow to engage in communist activities, where, as “an activist who was energetic and action-oriented, and who paid little attention to doctrinaire theories,” he had “to sit and labor through dry teaching materials and translate theoretical works by famous scholars, [which] must have been a form of torture.”",
+    "The reason for the government’s antagonism toward the book is unclear, Human Rights Watch said. It widely draws on “Ho Chi Minh: A Life” by William Duiker, which state-run media previously reviewed positively, including on the Communist Party of Vietnam’s website, the army’s newspaper, the People’s Daily, and Voice of Vietnam. After Vietnamese readers pointed this out on social media, several state media outlets removed the articles from their websites without explanation.",
+    "One day before the trial, on November 26, the Communist Party expelled Nguyen Thuy Hang, Dao Ba Doan, and Nguyen Van Yen. The other two defendants were not party members. The party issued broad warnings and reprimands to dozens of party members and ordered many others to conduct self-criticism and accountability reviews to discourage future interpretations of Vietnamese history that deviate from the official narrative.",
+    "Nguyen Thanh Nam received six years in prison, Tran Viet Anh five years, Nguyen Thuy Hang four years, and Dao Ba Doan and Nguyen Van Yen each received three and a half years."
+   ],
+   "lede": "A Hanoi court on November 30, 2026, convicted five people for their role in publishing a book about Vietnam’s communist founder, Ho Chi Minh, and sentenced them to up to six years in prison."
+  },
+  {
+   "url": "https://www.amnesty.org/en/latest/news/2026/12/support-for-organisations-filling-healthcare-gaps-cut-and-conditioned/",
+   "title": "Global: Vital support for organisations filling healthcare gaps ‘cut and conditioned’ as authoritarian practices spread",
+   "source": "Amnesty International",
+   "desk": "rights",
+   "published": "2026-12-02T01:00:00+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "description": "Sweeping aid cuts are closing life-saving health services while stripping resources and power from civil society organizations.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/12/320100-1024x433.jpg",
+   "paragraphs": [
+    "Sweeping aid cuts are closing life-saving health services while stripping resources and power from civil society organizations that support and defend marginalized communities, Amnesty International said in a new report. The cuts have coincided with expanding authoritarian practices that spread discrimination and disinformation, shrink civic space and make it harder for these organizations to deliver healthcare, challenge abuses and hold governments to account.",
+    "The new report, Cut and Conditioned, continues Amnesty International’s work – and that of dozens of other public health specialists, UN agencies, and NGOs, – tracking the harms caused by aid cuts. It documents how reductions by high-income countries have forced civil society organizations to close programmes and scale back frontline health services supporting marginalized groups to access sexual and reproductive health services, HIV testing, counselling and treatment, and sexual and gender-based violence services, as well as health services in humanitarian settings.",
+    "In 2025, many major donors cut aid. Most of the 63 organizations responding to Amnesty International’s questionnaire reported losing funding since January 2025, with just under half losing 41% or more of their total budgets. The cuts have also triggered a domino effect. As multilateral donors, foundations and UN agencies lose funding, they are being forced to reduce their own support for civil society organizations.",
+    "“Whatever reasons governments give for cutting aid, the human consequences cannot be ignored. They are defunding life-saving services and stripping capacity from the organisations that reach communities that the state is unable or unwilling to reach,” said Marta Schaaf, Programme Director for Climate, Economic and Social Justice and Corporate Accountability at Amnesty International.",
+    "Whatever reasons governments give for cutting aid, the human consequences cannot be ignored.",
+    "The cuts have forced civil society organisations to close or reduce essential programmes worldwide. An organisation working across 20 countries said, “Projects have stopped that supported family planning and reproductive health services, as well as the distribution of emergency post-rape HIV prevention kits.”",
+    "For example, an organisation in Latin America reported that it ended a programme that had supported at least 1,200 women who had experienced gender-based violence.",
+    "The report finds that the defunding of frontline health organizations has coincided with an expansion of authoritarian practices, including disinformation and discrimination targeting women, LGBTIQ+ people, migrants and refugees, and the weaponisation of “gender” and sexuality to polarise societies.",
+    "Aid cuts have also occurred against a backdrop of attacks on multilateral institutions, public health science and a range of international human rights laws, standards and institutions. Together, these pressures hinder organisations providing sexual and reproductive healthcare, HIV services and support for survivors of sexual and gender-based violence, particularly to communities already marginalized or underserved by states."
+   ],
+   "lede": "Sweeping aid cuts are closing life-saving health services while stripping resources and power from civil society organizations."
+  },
+  {
+   "url": "https://www.icc-cpi.int/news/assembly-states-parties-rome-statute-elects-new-president-and-six-judges-0",
+   "title": "Assembly of States Parties to the Rome Statute elects a new President and six judges",
+   "source": "International Criminal Court",
+   "desk": "courts",
+   "published": "2026-12-01T19:39:52+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "The Assembly of States Parties to the Rome Statute of the International Criminal Court (“the Assembly”) opened its twenty-fifth session at the World Forum Convention Center in The Hague, which will last from 30 November to 7 December 2026.In her opening remarks, the President of the Assembly, H.E. Ms. Päivi Kaukoranta (Finland), called on all States to support the Court at a time when international criminal justice is being put to the test. She also recalled that the Rome Statute was established precisely for moments such as these, when impunity may appear all-powerful. She underscored the importance of a continued commitment to justice, accountability, and the protection of human dignity. President Kaukoranta concluded by saying that “international justice is not a commitment for times of convenience. It is a commitment that must endure precisely when it is most severely tested.” Nobel Peace Prize laureate and former ICC judge, Navanethem \"Navi\" Pillay, delivered a keynote speech in which she highlighted that “the Court must endure. A world without the ICC would not be a more peaceful or just world. It would be a world in which the law is expected to bow before the men with swords.”The President of the Court and the Acting Prosecutor of the Court also delivered statements. Further information is available in the press release of the Court that can be found at its website.The Assembly elected H.E. Nicolae Comănescu (Romania) as President of the Assembly for a three-year mandate that starts on 8 December 2026. The Assembly elected further six judges for a term of nine years:KNUDSEN, Mette​ LysterWestern European and Other States (Denmark), list A, femalePEYRÓ LLOPIS, AnaWestern European and Other States (Spain), list B, femaleYAMAUCHI, YoshimitsuAsia-Pacific States (Japan), list A, maleMETTRAUX​, Guénaël​ Western European and Other States (Switzerland), list A, maleWRIGHT, VeronicAfrican States (The Gambia), list A, femaleNDUNGU, NjokiAfrican States (Kenya), list A, femaleList A judges have established competence in criminal law, while List B judges have competence in relevant areas of international law, such as international humanitarian law as well as human rights law. More information on the elections is available here: https://asp.icc-cpi.int/elections/judges/2026.The Assembly also elected one member of the Board of Directors of the Trust Fund for Victims for a four-year mandate, and six members of the Committee on Budget and Finance for a three-year mandate, commencing on 1 January 2027. The Assembly will also consider, inter alia, a draft resolution concerning the election of the fourth Prosecutor of the International Criminal Court, the proposed programme budget for 2027, and other matters of relevance to the Assembly of States Parties and the International Criminal Court.For additional information, please contact the Assembly of States Parties via email at asp@icc-cpi.int.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.icc-cpi.int/sites/default/files/styles/press_release/public/2026-12/2026-12-01-asp-elected-six-judges.jpg?itok=IGdbzO0R",
+   "paragraphs": [
+    "In her opening remarks, the President of the Assembly, H.E. Ms. Päivi Kaukoranta (Finland), called on all States to support the Court at a time when international criminal justice is being put to the test. She also recalled that the Rome Statute was established precisely for moments such as these, when impunity may appear all-powerful. She underscored the importance of a continued commitment to justice, accountability, and the protection of human dignity. President Kaukoranta concluded by saying that “ international justice is not a commitment for times of convenience. It is a commitment that must endure precisely when it is most severely tested.”",
+    "Nobel Peace Prize laureate and former ICC judge, Navanethem \"Navi\" Pillay, delivered a keynote speech in which she highlighted that “ the Court must endure. A world without the ICC would not be a more peaceful or just world. It would be a world in which the law is expected to bow before the men with swords .”",
+    "The President of the Court and the Acting Prosecutor of the Court also delivered statements. Further information is available in the press release of the Court that can be found at its website.",
+    "The Assembly elected H.E. Nicolae Comănescu (Romania) as President of the Assembly for a three-year mandate that starts on 8 December 2026.",
+    "List A judges have established competence in criminal law, while List B judges have competence in relevant areas of international law, such as international humanitarian law as well as human rights law.",
+    "The Assembly also elected one member of the Board of Directors of the Trust Fund for Victims for a four-year mandate, and six members of the Committee on Budget and Finance for a three-year mandate, commencing on 1 January 2027.",
+    "The Assembly will also consider, inter alia, a draft resolution concerning the election of the fourth Prosecutor of the International Criminal Court, the proposed programme budget for 2027, and other matters of relevance to the Assembly of States Parties and the International Criminal Court.",
+    "For additional information, please contact the Assembly of States Parties via email at asp@icc-cpi.int."
+   ],
+   "lede": "The Assembly of States Parties to the Rome Statute of the International Criminal Court (“the Assembly”) opened its twenty-fifth session at the World Forum Convention Center in The Hague, which will last from 30 November…"
+  },
+  {
+   "url": "https://lieber.westpoint.edu/two-layers-hague-law/",
+   "title": "The Two Layers of the “Hague Law”",
+   "source": "Articles of War",
+   "desk": "analysis",
+   "published": "2026-12-01T18:36:09+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "AoW Posts",
+    "Blog",
+    "Law of Armed Conflict",
+    "AP I",
+    "Geneva Law",
+    "Hague Law",
+    "Hague Regulations",
+    "prohibition"
+   ],
+   "byline": "Lieber Institute",
+   "description": "This post will explore two layers of Hague Law, one of which is generally perceived, and another which remains shrouded in shadow and mystery.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://lieber.westpoint.edu/wp-content/uploads/2026/12/261027-A-CO672-9800.jpg",
+   "paragraphs": [
+    "The subcategory of the law of armed conflict known as Hague Law relates to the means and methods of warfare, i.e., the conduct of hostilities. It is complemented by what is known as Geneva Law, which relates to the protection of persons hors de combat.",
+    "This post will explore two layers of Hague Law, one of which is generally perceived, and another which remains shrouded in shadow and mystery. The former relates to negative regulation, which is generally more visible because it comprises explicit prohibitive rules. The latter category, however, is tacit, consisting of what I describe as a body of legal “antimatter” that allows positive belligerent action.",
+    "The first layer of Hague Law is based on explicit rules of a prohibitive nature. This is the layer where the rights and obligations of belligerents are set out. Thus, there is a legal obligation not to use certain weapons in warfare, either because of general international law (e.g., the rule prohibiting weapons producing excessive suffering) or on the basis of particular international law (e.g., the 2008 treaty prohibiting the use of cluster munitions). The same can be said of the rules of distinction, precautions, proportionality, non-use of human shields, and so on.",
+    "It must be noted that such rules set forth obligations for an “aggrieved” party and vest the belligerent with a subjective right to require distinction, precautions, respect of proportionality, non-use of certain weapons or human shields, and so on. There is thus a balance between rights and obligations. Hague Law being essentially of a prohibitive nature, the obligation is at the center of the system; the concomitant right is a consequence of the obligation. It is a projection of the obligation. The latter generates rights of a subjective nature, legal entitlements to ask for a certain omission, or, exceptionally, for action.",
+    "The core of these subjective legal positions (a web of subjective rights and obligations) is manifested in Article 22 of the Hague Regulations of 1907 (Hague Regulations) and, later, in Article 35(1) of Additional Protocol I of 1977 (AP I), both of which set out the cardinal principle of limitation.",
+    "Article 22 of the Hague Regulations reads, “The right of belligerents to adopt means of injuring the enemy is not unlimited.” This provision is slightly elliptic. The term “methods” should have been added to the term “means.” Indeed, it is not only the tangible means (such as weapons), but also the intangible methods or tactics (such as perfidy) which shall not be unlimitedly at the disposal of the belligerents. This is made clear by the list in Article 23 of the Hague Regulations, which sets out the prohibited actions in an illustrative, not exhaustive, manner. In the list set forth in Article 23, there are means (e.g., letter, poison) as well as methods (e.g., treachery).",
+    "Article 35(1) of AP I is formulated more precisely. “In any armed conflict, the right of the Parties to the conflict to choose methods and means of warfare is not unlimited.” The apparent gap as to “methods” has been filled, even more so since the methods are, unusually, mentioned before the means."
+   ],
+   "lede": "This post will explore two layers of Hague Law, one of which is generally perceived, and another which remains shrouded in shadow and mystery."
+  },
+  {
+   "url": "https://www.amnesty.org/en/latest/news/2026/12/slovakia-president-must-veto-discriminatory-law-that-puts-childrens-essential-social-support-at-risk/",
+   "title": "Slovakia: President must veto discriminatory law that puts children’s essential social support at risk",
+   "source": "Amnesty International",
+   "desk": "rights",
+   "published": "2026-12-01T17:59:52+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "description": "Reacting to today’s passing of the “No School, No Benefits” bill in Slovakia’s parliament which makes child benefit payments conditional on school attendance, Rado Sloboda, Director of Amnesty International Slovakia, said: “This discriminatory law risks deepening child poverty and disproportionately harming children from the Roma community and other disadvantaged groups experiencing poverty and discrimination. By…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.amnesty.org/en/wp-content/uploads/2021/06/236812-scaled.jpg",
+   "paragraphs": [
+    "“This discriminatory law risks deepening child poverty and disproportionately harming children from the Roma community and other disadvantaged groups experiencing poverty and discrimination. By significantly expanding the circumstances in which child allowance payments may be suspended and introducing additional restrictions on other forms of social support for children and families, the legislation would breach Slovakia’s international human rights obligations.",
+    "This discriminatory law risks deepening child poverty and disproportionately harming children from the Roma community and other disadvantaged groups",
+    "“Children must not bear the consequences of the state’s failure to remove barriers to education. Poverty, discrimination, and school and residential segregation cannot be addressed by withdrawing financial support that children and their families rely on to meet their basic needs. The right to education and the right to social security are interdependent. Slovakia has an obligation to guarantee both, without discrimination. Measures intended to improve school attendance must not undermine children’s access to essential resources.",
+    "“President Pellegrini has an opportunity to prevent legislation that risks making already marginalized children even more vulnerable to discrimination. We urge him to return the law to parliament and call for measures that address the underlying causes of school absenteeism and empower children to access education rather than punitive measures which will impose further financial hardship on them and their families.”",
+    "The legislation – Parliamentary Bill No.1471 – builds on existing mechanisms linking social benefits to school attendance and introduces additional grounds for suspending child allowance payments. The proposed changes also affect payments provided under other social protection schemes, including parental allowances, substitute maintenance payments and financial support associated with alternative care arrangements. Once the circumstances that led to the suspension of child allowance payments cease to exist and payments resume, the amounts withheld during the suspension period are not paid retrospectively.",
+    "The UN Committee on the Rights of the Child has repeatedly raised concerns about Slovakia’s use of conditional social security payments. In 2025, the Committee recommended that Slovakia consider revising its policy on conditional cash assistance for children, noting research evidence of their disproportionate impact on the Roma community.",
+    "Amnesty International Slovakia and the Human Rights Coalition, which brings together 27 civil society organizations and collectives, have raised concerns about the proposed measures throughout the legislative process.",
+    "According to the Ministry of Labour, Social Affairs and Family’s own estimates, approximately 5,350 children in 3,670 families could be affected by the withdrawal of child allowance alone. In 2025, the existing mechanism under which child allowance is paid to a designated third-party recipient rather than directly to parents or carers affected 13,297 children and 8,521 parents or carers. The new legislation expands this existing mechanism and enables the authorities to stop payments altogether."
+   ],
+   "lede": "“This discriminatory law risks deepening child poverty and disproportionately harming children from the Roma community and other disadvantaged groups experiencing poverty and discrimination."
+  },
+  {
+   "url": "https://www.coalitionfortheicc.org/document/open-letter-states-parties-rome-statute-protecting-jurisdiction-and-independence",
+   "title": "Open Letter to States Parties to the Rome Statute on protecting the jurisdiction and independence of the International Criminal Court",
+   "source": "Coalition for the ICC",
+   "desk": "courts",
+   "published": "2026-12-01T17:43:31+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "Date: 01 December 2026 Author: Anonymous Document type: Letter File: EN - Open Letter to States Parties to the Rome Statute ahead of the 25th Session of the Assembly of States Parties.pdf Body: As the Court faces existential threats and attacks, the Coalition for the ICC and +110 civil society organisations condemn, in the strongest possible terms, any attempts to weaken the International Criminal Court and the Rome Statute, curtail its jurisdiction, infringe the Court's independent mandate or interfere with its investigations. Civil society organisations will continue to defend the Court, its",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "This week States Parties are gathered in The Hague for the 25th session of the Assembly of States Parties (ASP25). This year’s session takes place against a backdrop of grave and unprecedented attacks against the International Criminal Court (ICC)’s independence and its ability to deliver justice to victims of the most serious crimes of concern to the international community.",
+    "Over the past 21 months, the United States has imposed sanctions on the Court, its officials and staff, a UN special Rapporteur and three Palestinian civil society organisations, while exerting diplomatic pressure on States Parties to withdraw from the Rome Statute, cease cooperation with the Court or defund its operations.",
+    "Against this backdrop, civil society is deeply concerned by reports that some States Parties are considering concessions to to US demands by limiting the Court's jurisdiction, including for nationals of non-state parties, sitting head of states, or through endorsing closing certain investigations, either through amendments to the Statute, or through resolutions by the Assembly of State Parties. There are also growing concerns about the US Administration’s purported efforts to influence the upcoming Prosecutor election.",
+    "Concessions to the United States would signal that international justice bends to power, emboldening attacks on all multilateral institutions and the international rule of law, and sending a dangerous message that accountability for the most serious international crimes can be negotiated away by powerful states.",
+    "In an open letter to States Parties, civil society organisations from around the world call on States Parties to:",
+    "Immediately, collectively and publicly reject any concessions to the United States’ demands, including any proposals to weaken the Court and Rome Statute's provisions, restrict the Court's jurisdiction, limit states’ cooperation obligations, or interfere with the Court's independent investigations;",
+    "Cooperate fully and promptly with the ICC, in accordance with Rome Statute obligations and the Court's jurisprudence, including on head of state immunities, and by executing arrest warrants as well as responding to requests for assistance, and collectively address instances of non-cooperation;",
+    "Ensure all upcoming elections are fair, merit-based and free from interference, including by non-states parties.",
+    "Adopt and enforce blocking legislations, including the immediate activation of the European Union Blocking Statute, to shield the Court, its officials, and cooperating individuals and entities from the extraterritorial effects of these unlawful sanctions;"
+   ],
+   "lede": "This week States Parties are gathered in The Hague for the 25th session of the Assembly of States Parties (ASP25)."
+  },
+  {
+   "url": "https://www.coalitionfortheicc.org/node/3909",
+   "title": "Lettre ouverte aux États parties au Statut de Rome sur la protection de la compétence et de l’indépendance de la Cour pénale internationale",
+   "source": "Coalition for the ICC",
+   "desk": "courts",
+   "published": "2026-12-01T17:37:46+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "Date: 01 December 2026 Author: Anonymous Document type: Letter File: FR - Lettre ouverte aux États parties au Statut de Rome à l’approche de la 25e session de l’Assemblée des États parties .pdf Topics: Global justice for atrocities Campaign for Global Justice Rome Statute",
+   "ftries": 1,
+   "fetched": true,
+   "lede": "Date: 01 December 2026 Author: Anonymous Document type: Letter File: FR - Lettre ouverte aux États parties au Statut de Rome à l’approche de la 25e session de l’Assemblée des États parties .pdf Topics: Global justice…"
+  },
+  {
+   "url": "https://www.coalitionfortheicc.org/node/3908",
+   "title": "Carta abierta a los Estados Parte en el Estatuto de Roma sobre la protección de la jurisdicción y la independencia de la Corte Penal Internacional",
+   "source": "Coalition for the ICC",
+   "desk": "courts",
+   "published": "2026-12-01T17:32:01+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "2026/12/01 Global justice for atrocities Campaign for Global Justice Rome Statute A strong International Criminal Court Civil society in the ICC system/civil society State support Carta abierta a los Estados Parte en el Estatuto de Roma sobre la protección de la jurisdicción y la independencia de la Corte Penal Internacional EN",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Ante las amenazas y los ataques existenciales que enfrenta la Corte, la Coalición por la Corte Penal Internacional y más de 110 organizaciones de la sociedad civil condenan, en los términos más enérgicos posibles, todo intento de debilitar a la Corte Penal Internacional y al Estatuto de Roma, restringir su jurisdicción, menoscabar el mandato independiente de la Corte o interferir en sus investigaciones. Las organizaciones de la sociedad civil seguirán defendiendo a la Corte, su mandato, su jurisdicción y su independencia.",
+    "Esta semana, los Estados Parte se reúnen en La Haya con motivo de la 25.ª sesión de la Asamblea de los Estados Partes (AEP25). El período de sesiones de este año se celebra en un contexto de graves ataques sin precedentes contra la independencia de la Corte Penal Internacional (CPI) y su capacidad para impartir justicia a las víctimas de los crímenes más graves de trascendencia para la comunidad internacional.",
+    "Durante los últimos 21 meses, Estados Unidos ha impuesto sanciones a la Corte, a sus funcionarios y personal, a una persona titular de una Relatoría Especial de las Naciones Unidas y a tres organizaciones palestinas de la sociedad civil, al tiempo que ha ejercido presión diplomática sobre los Estados Parte para que se retiren del Estatuto de Roma, dejen de cooperar con la Corte o retiren su financiación.",
+    "En este contexto, preocupa profundamente a la sociedad civil que, según se ha informado, algunos Estados Parte estén considerando ceder a las exigencias de Estados Unidos limitando la jurisdicción de la Corte, incluso respecto de nacionales de Estados no parte y de jefes de Estado en ejercicio, o respaldando el cierre de determinadas investigaciones, ya sea mediante enmiendas al Estatuto o mediante resoluciones de la Asamblea de los Estados Parte. También existe una creciente preocupación por los presuntos intentos de la Administración estadounidense de influir en la próxima elección para el cargo de Fiscal de la Corte.",
+    "Cualquier concesión a Estados Unidos transmitiría el mensaje de que la justicia internacional se doblega ante el poder, alentando los ataques contra todas las instituciones multilaterales y contra el Estado de derecho internacional, y enviando el peligroso mensaje de que los Estados poderosos pueden eludir, mediante negociaciones, la rendición de cuentas por los crímenes internacionales más graves.",
+    "En una carta abierta dirigida a los Estados Parte, organizaciones de la sociedad civil de todo el mundo instan a los Estados Parte a:",
+    "El 25.º período de sesiones de la Asamblea constituye una prueba decisiva de la voluntad de los Estados Parte de dar efecto en la práctica a su compromiso de que nadie, por muy poderoso que sea, quede exento de rendir cuentas por los crímenes más graves."
+   ],
+   "lede": "Ante las amenazas y los ataques existenciales que enfrenta la Corte, la Coalición por la Corte Penal Internacional y más de 110 organizaciones de la sociedad civil condenan, en los términos más enérgicos posibles, todo…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaXFMd3FPQjV6bVZTTUtUMWQwZXJDdFRxUm1MVkliRFRLdEg5NFBsM0NXTUkyY25YNTBnVnUzVVZiVUxEVjF3dnRTWnhnSmpmVnpSdjl6dG1acXBIOURMbHpMMk1kazM4aFE2R2xLcmdqS2JwX0toLTBWSkxSSWpzWTFJM2w4bk4yTGhqWWYtZmdvbVVKT05jQld2UUplSHRvdTNRdDNCeG4?oc=5",
+   "title": "The International Court of Justice Has Spoken on the Rohingya. Now Canada Must Act.",
+   "source": "Open Canada",
+   "desk": "courts",
+   "published": "2026-12-01T17:23:25+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.justsecurity.org/166360/congressional-oversight-federal-contractors/?utm_source=rss&utm_medium=rss&utm_campaign=congressional-oversight-federal-contractors",
+   "title": "Congressional Oversight, Federal Contractors, and the Specter of an Executive Order",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-01T16:26:35+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "Congress",
+    "Courts & Litigation",
+    "Democracy & Rule of Law",
+    "Executive Branch",
+    "Oversight",
+    "Rule of Law",
+    "Congressional Investigation",
+    "Congressional Oversight"
+   ],
+   "description": "A recent executive order may force contractors to risk being held in contempt of Congress for denying information requests.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/GettyImages-2303717550.jpg",
+   "paragraphs": [
+    "On Nov. 20, President Donald Trump issued Executive Order 14438, “Protecting the Executive’s Privileges and Enhancing Efficiencies in Federal Contracting.” By its terms, the Order requires government contractors to coordinate with their contracting agencies before responding to congressional requests for information to ensure that the contractors do not turn over confidential information. This is just the latest legal maneuver that the executive branch has deployed in anticipation of greater congressional oversight in the new year with divided government. The question is not whether the executive order is legally enforceable. The question is what the Order’s effect will be regardless of its legal enforceability.",
+    "The Order prohibits government contractors from making “uncoordinated disclosures of information to congressional requests.” To put this into practice, Section 2 requires federal contractors to notify the White House and contracting agencies of “any pending or future congressional request respecting the contractors’ communications or work with the executive branch” and obliges them to abide by instructions from the White House.",
+    "To justify such a requirement, the Order uses familiar arguments and rhetorical language about executive privilege and decisionmaking. Ostensibly, the Order is about protecting unauthorized disclosure of confidential government information.",
+    "The Order is further couched in government efficiency terms and claims that the White House will be chilled from using contractors for government functions. “A lack of coordination,” the Order asserts without evidence, “undermines the ability of contractors to provide economical and efficient goods and services.” If the executive branch cannot be assured of coordination, it “will be chilled from sharing sensitive information with contractors.” What’s more, the executive branch will “have to find alternative means of carrying out similar functions, reducing and even eliminating reliance on Federal contractors for certain purposes.”",
+    "To enforce the coordination requirement, the Executive Order gives agencies leeway to impose punishments up to and including “the potential termination or cancellation of contracts and the potential debarment or suspension of contractors.”",
+    "If a lack of coordination with the White House would so erode trust between the executive branch and its contractors as to push the administration to stop using government contractors, one might ask why Congress would want to cause such a thing. It wouldn’t. Like many actions in Washington DC, the Order is about something else entirely.",
+    "When Congress seeks information from the executive branch, it generally engages in a practice known as “accommodation.” It is a back-and-forth negotiation between the entity that has the information and the congressional committee that wants it. During the process, the executive’s negotiators—often in the Department of Justice Office of Legislative Affairs (OLA)—may offer some of the information that a congressional committee has requested or demanded. OLA may claim that some of that information involves national security issues or that some of it could be protected by executive privilege. Importantly, such a claim by OLA is not itself an assertion of executive privilege. In general, the two sides will reach an agreement. Perhaps the resolution will involve allowing the members of the congressional committee the ability to read certain documents in a secured facility with or without staff. Or perhaps it will involve some, but not all, of what the committee wants."
+   ],
+   "lede": "A recent executive order may force contractors to risk being held in contempt of Congress for denying information requests."
+  },
+  {
+   "url": "https://www.icc-cpi.int/vacancy/associate-video-producer-p-2-0",
+   "title": "Associate Video Producer (P-2)",
+   "source": "International Criminal Court",
+   "desk": "courts",
+   "published": "2026-12-01T15:32:53+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "Associate Video Producer (P-2) eunjune.jung@i… Tue, 12/01/2026 - 16:32 Duty Station The Hague, NL VAN 24586 Vacancy Category Professional Date Sun, 01/03/2027 - 23:59 Link https://career5.successfactors.eu/sfcareer/jobreqcareer?jobId=24586&company=1657261P",
+   "ftries": 1,
+   "fetched": true,
+   "lede": "Associate Video Producer (P-2) eunjune.jung@i… Tue, 12/01/2026 - 16:32 Duty Station The Hague, NL VAN 24586 Vacancy Category Professional Date Sun, 01/03/2027 - 23:59 Link…"
+  },
+  {
+   "url": "https://www.icc-cpi.int/vacancy/protocol-events-and-visits-assistant-g-4-2",
+   "title": "Protocol, Events and Visits Assistant (G-4)",
+   "source": "International Criminal Court",
+   "desk": "courts",
+   "published": "2026-12-01T14:47:35+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "Protocol, Events and Visits Assistant (G-4) Aleksandra.Mac… Tue, 12/01/2026 - 15:47 Vacancy Title Protocol, Events and Visits Assistant (G-4) Duty Station The Hague, NL VAN 24620 Vacancy Category General Service Date Tue, 12/08/2026 - 23:59 Link https://career5.successfactors.eu/sfcareer/jobreqcareer?jobId=24620&company=1657261P",
+   "ftries": 1,
+   "fetched": true,
+   "lede": "Protocol, Events and Visits Assistant (G-4) Aleksandra.Mac… Tue, 12/01/2026 - 15:47 Vacancy Title Protocol, Events and Visits Assistant (G-4) Duty Station The Hague, NL VAN 24620 Vacancy Category General Service Date…"
+  },
+  {
+   "url": "http://www.scp-ks.org/en/judge-kosovo-specialist-chambers-elected-international-criminal-court",
+   "title": "Judge of Kosovo Specialist Chambers Elected to the International Criminal Court",
+   "source": "Kosovo Specialist Chambers",
+   "desk": "courts",
+   "published": "2026-12-01T14:36:29+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "description": "On 30 November 2026, Judge Guénaël Mettraux of the Kosovo Specialist Chambers (KSC), was elected as a Judge of the International Criminal Court (ICC).",
+   "ftries": 1,
+   "fetched": true,
+   "image": "http://www.scp-ks.org/sites/default/files/public/media/image/20261201-Judge-Mettraux-InFocus.jpg",
+   "paragraphs": [
+    "On 30 November 2026, Judge Guénaël Mettraux of the Kosovo Specialist Chambers (KSC), was elected as a Judge of the International Criminal Court (ICC). Judge Mettraux was appointed as Judge of the KSC on 7 February 2017 and has served as Trial Judge in the cases of Messrs Hysni Gucati and Nasim Haradinaj, and Messrs Hashim Thaçi, Kadri Veseli, Rexhep Selimi and Jakup Krasniqi.",
+    "President Ekaterina Trendafilova congratulated Judge Mettraux and noted that “the election of Judge Mettraux is a reflection of his unwavering commitment to international justice and the rule of law. Given that this is the second election of a Judge from the Kosovo Specialist Chambers to the ICC, this election is also a testament to the excellence of judges serving at the KSC.”",
+    "President Trendafilova remarked that until Judge Mettraux is officially sworn in as Judge of the ICC, he will continue to serve as a Judge at the KSC and that the cases before the KSC will proceed without interruption."
+   ],
+   "lede": "On 30 November 2026, Judge Guénaël Mettraux of the Kosovo Specialist Chambers (KSC), was elected as a Judge of the International Criminal Court (ICC).",
+   "tags": [
+    "icc"
+   ]
+  },
+  {
+   "url": "https://www.justsecurity.org/165826/congress-authority-stop-killings-sea/?utm_source=rss&utm_medium=rss&utm_campaign=congress-authority-stop-killings-sea",
+   "title": "Congress Has the Authority to Stop Extrajudicial Killings at Sea",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-01T14:29:13+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "Armed Conflict",
+    "Civilian Harm",
+    "Congress",
+    "Executive Branch",
+    "International Human Rights Law",
+    "International Law",
+    "Law Enforcement",
+    "Military"
+   ],
+   "description": "If it leverages the National Defense Authorization Act, a unified Congress can end the extrajudicial killing of civilians at sea.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/11/GettyImages-2305776102.jpg",
+   "paragraphs": [
+    "This is part of Just Security’ s Collection: U.S. Lethal Strikes on Suspected Drug Traffickers, Operation Southern Spear, Operation Absolute Resolve.",
+    "Starting in September 2025, the Trump administration has carried out 72 strikes on boats in the Caribbean Sea and the eastern Pacific Ocean, killing more than 240 people. The most recent strike took place on Oct. 27, when five civilians were killed. U.S. officials call the boats’ crewmembers “narco-terrorists,” but have offered no public evidence that any boat met legal standards for attack or posed a deadly threat to U.S. forces. Furthermore, the initial strike on Sept. 2 resulted in shipwrecked survivors who were killed in a follow-up strike, flouting centuries of global maritime practice, as well as domestic and international law.",
+    "So far, Congress has done nothing to stop these extrajudicial killings, but that can change. Through bipartisan statutory restrictions and funding prohibitions in the Fiscal Year 2027 National Defense Authorization Act, a unified Congress can end the extrajudicial killing of civilians at sea.",
+    "The administration has not identified a single statute that authorizes force against suspected drug smugglers on the high seas, because no such statute exists. Instead, justifications have focused on the Trump administration’s claim that the United States is in a “non-international armed conflict” with gangs and cartels the president has designated in secret as terrorist organizations. A classified, nearly 50-page Justice Department opinion purportedly argues that the president’s Article II authority provides domestic legal justification for the strikes, and the memo also purports to provide legal immunity to the military members who carry them out. Legal scholars reject the premise that there is a non-international armed conflict, as it is simply not supported by the facts. Moreover, Congress has not authorized a war, let alone one against suspected gangs or “narco-terrorists.” Civilians suspected of violating drug trafficking laws cannot be transformed into enemy combatants by a domestic designation. Even if they could be, the laws of naval warfare mandate efforts to protect mariners aboard civilian vessels. In short, the crews, the drugs, and the boats are simply not targetable under a good faith reading of the law.",
+    "The lethal targeting of these boats is unlawful. In my service as a Judge Advocate General of the Coast Guard under both Democratic and Republican administrations, I helped ensure the Coast Guard strictly enforced the laws Congress enacted. The Coast Guard executed these practices as deck watch and boarding officers aboard naval vessels.",
+    "Because the Coast Guard continues to board vessels using established protocols, it appears the Department of Defense is keeping its boat strike operations separate from what it perceives as federal law enforcement carried out by the Coast Guard. We have seen no policies or protocols to believe otherwise.",
+    "By statute, the Defense Department conducts detection and monitoring of maritime traffic to provide information to Joint Interagency Task Forces, where the Coast Guard and other federal law enforcement agencies synthesize data and recommend patrol zones. Whether a boarding team is aboard a Coast Guard vessel, a Navy vessel, or a partner nation’s vessel, control shifts to the Coast Guard once an interdiction becomes imminent. The Coast Guard then executes its statutorily designated law enforcement mission: its team boards the suspect vessel, follows safety and law enforcement protocols, seizes contraband, detains the crew, and transfers them to the U.S. Marshals for prosecution."
+   ],
+   "lede": "If it leverages the National Defense Authorization Act, a unified Congress can end the extrajudicial killing of civilians at sea."
+  },
+  {
+   "url": "https://www.justsecurity.org/166010/law-friction-strategic-consequences-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=law-friction-strategic-consequences-international-law",
+   "title": "Law as “Friction”: The Strategic, Operational, and Tactical Consequences of International Law Compliance",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-01T14:04:34+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "Armed Conflict",
+    "Diplomacy",
+    "Featured Articles",
+    "International Criminal Law",
+    "International Law",
+    "Law of Armed Conflict/IHL",
+    "Rule of Law",
+    "UN Charter"
+   ],
+   "description": "Assessments of war that treat compliance with international law merely as a constraint systematically misjudge its effects.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/10/socials-just-security-studies-armed-conflict-use-of-force-featured-image.png",
+   "paragraphs": [
+    "In On War, Clausewitz observed that “[e]verything in war is very simple, but the simplest thing is difficult. The difficulties accumulate and end by producing a kind of friction that is inconceivable unless one has experienced war.” [1] International law is sometimes treated as a source of such friction. By this view, the laws of war – the UN Charter and customary international law ( jus ad bellum) rules governing the resort to force and the law of armed conflict (LOAC) rules addressing how hostilities must be conducted – unduly limit options, slow operations, and impose risks. Recent conflicts, and the debates surrounding them, have escalated such claims. Indeed, some argue that the law, as currently interpreted, asks more of commanders and warfighters than combat realities allow; that restraint makes little sense against an enemy that does not reciprocate; and that swift, decisive victory serves humanitarian ends better than legal constraints that prolong war.",
+    "Are they right? In Clausewitzian terms, is law, in fact, friction? To answer those questions, we examine the practical consequences of compliance, as well as non-compliance, with international law. Our answer is that sometimes law does cause friction. Compliance can require a State to refrain from action it believes is in its national interest. It can require a commander to forgo an advantageous attack, slow operational tempo while verifying targets and taking precautions to avoid civilian harm, accept greater risk to friendly forces, or operate within caveats stemming from coalition partners’ different legal obligations.",
+    "These costs are real, but, as we will explain, they are only part of the picture. At the same time and often more significantly, compliance reduces friction by, inter alia, preserving domestic support, access to locations essential for operations, coalition partnerships, intelligence sharing, and unit discipline. And non-compliance can generate friction of its own, sometimes much later and at different levels of war than the conduct that produced it.",
+    "To examine the practical consequences of these dynamics, we turn to the levels of war, from the strategic, where compliance or non-compliance influences whether military action supports political objectives, to the operational, where it can shape courses of action and affect operational synergies, and finally to the tactical, where it can have immediate impact on combat and the civilians it affects. As we shall see, the consequences of compliance or non-compliance vary by level. Failing to disaggregate them, or to understand that conduct at one level can generate consequences at another, inevitably skews assessments of international law.",
+    "Before turning to the consequences of compliance or non-compliance, we must first address a persistent, threshold objection. If international law exists to restrain military power, does it not follow that compliance diminishes that power at every level of war?",
+    "Not as a matter of course, for the objection miscomprehends the law’s origins and structure. Critics often overlook the fact that States craft international law to serve their interests. Accordingly, they seek a formula that maximizes a rule’s benefits while leaving enough leeway to safeguard those interests."
+   ],
+   "lede": "Assessments of war that treat compliance with international law merely as a constraint systematically misjudge its effects."
+  },
+  {
+   "url": "https://www.ejiltalk.org/the-uns-project-to-renew-the-international-tax-system-the-impasse-we-all-knew-was-coming/",
+   "title": "The UN’s Project to Renew the International Tax System: The Impasse We All Knew Was Coming",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-01T14:00:08+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "EJIL Analysis",
+    "International Economic Law",
+    "International Organizations",
+    "OECD",
+    "United Nations",
+    "double taxation agreements",
+    "fair international taxing rights",
+    "FTC"
+   ],
+   "description": "International taxation is undergoing a profound yet highly contested transformation. Traditionally, the field has been characterised by a pronounced emphasis on fiscal sovereignty and a fragmented …",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.ejiltalk.org/wp-content/uploads/2026/12/UN-New-York-scaled.jpg",
+   "paragraphs": [
+    "International taxation is undergoing a profound yet highly contested transformation. Traditionally, the field has been characterised by a pronounced emphasis on fiscal sovereignty and a fragmented institutional and normative architecture. Rather than being governed by a comprehensive multilateral framework, its international legal rules have developed predominantly through an extensive yet normatively narrow network of bilateral double taxation agreements (DTAs), complemented by the de facto leadership of the OECD in the development of soft-law instruments. While the UN has made important contributions, this institutional arrangement has reflected the disproportionate influence of high-income countries (HICs), which constitute the majority of OECD membership. The proposed UN Framework Convention on International Tax Cooperation (FTC) is meant to change this legacy paradigm. The Framework Tax Convention is perhaps the most prominent institutional expression of a broader shift in the position of taxation within the international legal order, although by no means the only one. This shift is also reflected in the growing recognition of commitments relating to fiscal capacity ( SDG 17.1 and Seville Declaration ), the increasing attention paid by human rights mechanisms to the adequacy of tax systems and international tax cooperation, and the emerging consideration of tax measures in recent climate jurisprudence ( ICJ Climate Change Advisory Opinion and IACtHR Climate Change Advisory Opinion paras 203, 263, 329, 350). The FTC’s stated aim is to create an international tax system that is to advance sustainable development, based on a fair allocation of international taxing rights, and guided by respect for human rights. Many of its objectives, principles, and commitments have already been more or less fixed through a series of General Assembly resolutions ( 77/244; 78/230; and 79/235 ). These secured majority support from the Global South, with some exceptions, while states of the Global North abstained or voted against.",
+    "Despite the lack of agreement on what the FTC should accomplish, especially concerning a North-South distribution of taxing rights, the project has steamed ahead in recent years, and the Intergovernmental Negotiating Committee (INC) now has until July 2027 to finalise the Convention and two Protocols. Before it can do so, however, it must resolve what is perhaps its most fundamental operational question: should the FTC’s rules in some way or another take priority over the expansive network of thousands of existing and future tax treaties?",
+    "It is tempting to interpret the tensions surrounding the FTC as yet another political contest between the Global South, bolstered by the voting power of the G77, and the Global North. Yet the debate also raises several doctrinal questions that warrant closer examination. These include whether, and by what means, the international legal system can accommodate an additional normative layer of equity in the allocation of taxing rights, alongside an existing network of bilaterally negotiated treaties."
+   ],
+   "lede": "International taxation is undergoing a profound yet highly contested transformation. Traditionally, the field has been characterised by a pronounced emphasis on fiscal sovereignty and a fragmented institutional and normative architecture."
+  },
+  {
+   "url": "https://trialinternational.org/latest-post/ousman-sonko-appeal-swiss-court-upholds-landmark-crimes-against-humanity-conviction/",
+   "title": "Ousman Sonko appeal: Swiss court upholds landmark crimes against humanity conviction",
+   "source": "TRIAL International",
+   "desk": "courts",
+   "published": "2026-12-01T13:53:40+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "description": "Bellinzona, 1 December 2026 – The Higher Appeals Chamber of the Swiss Federal Criminal Court has today upheld the conviction of Ousman Sonko and increased his sentence to life imprisonment. The decision against the former Gambian Interior Minister represents a major victory for victims. The ruling marks a historic milestone for international justice. Sonko’s is…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://trialinternational.org/wp-content/uploads/2026/12/facebook-sonko.png",
+   "paragraphs": [
+    "The ruling marks a historic milestone for international justice. Sonko’s is now the only standing conviction for crimes against humanity in Switzerland, and he remains the highest-ranking official ever convicted in Europe under the principle of universal jurisdiction.",
+    "In May 2024, Sonko was sentenced to 20 years in prison for multiple counts of crimes against humanity, including killings, torture and unlawful detention, committed between 2000 and 2016.",
+    "Today’s judgmentmarks a significant development in the recognition of sexual violence as a crime against humanity. While the first-instance Court discontinued all related charges and failed to recognise the sexual nature of certain acts of torture, the Higher Appeals Chamber has now recognised sexual violence as part of the crimes against humanity committed under the Jammeh regime.",
+    "“It is extraordinary,” stated Fatoumatta Sandeng, Founder and CEO of the Solo Sandeng Foundation, “I don’t know what to say beyond that the fight was worth it for all victims. We believed, we fought, we won the first time but even bigger again.”",
+    "The judgment comes weeks after the Swiss Federal Supreme Court overturned the crimes against humanity conviction of Alieu Kosiah on the grounds that the crimes were committed before the introduction of crimes against humanity into the Swiss Criminal Code in 2011.",
+    "In the Sonko case, however, the Higher Appeals Chamber relied on the fact that both Switzerland and The Gambia were parties to the Rome Statute as of 2002. The Court consequently upheld the convictions for crimes against humanity committed from 2002 onwards. Counts concerning a murder and rape committed before that date, were excluded.",
+    "“This conviction marks a turning point for international justice in Switzerland,” said Philip Grant, Executive Director of TRIAL International. “The judgment provides crucial legal guidance for future prosecutions of crimes against humanity before Swiss courts.”",
+    "Ousman Sonko was arrested in Switzerland in January 2017 following a criminal denunciation filed by TRIAL International. On 15 May 2024, he was sentenced to 20 years in prison for crimes against humanity. The appeal proceedings took place between 30 March and 16 April 2026 in Bellinzona."
+   ],
+   "lede": "The ruling marks a historic milestone for international justice."
+  },
+  {
+   "url": "https://www.justsecurity.org/166237/legal-recognition-mental-harm-war-genocide/?utm_source=rss&utm_medium=rss&utm_campaign=legal-recognition-mental-harm-war-genocide",
+   "title": "The Gambia v Myanmar: Advancing International Legal Recognition of Mental Harm in War and Genocide",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-01T13:48:07+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "Armed Conflict",
+    "Atrocities",
+    "Civilian Harm",
+    "Courts & Litigation",
+    "Featured Articles",
+    "Human Rights",
+    "International Criminal Law",
+    "International Human Rights Law"
+   ],
+   "description": "An expert examines the implications of the ICJ's genocide ruling against Myanmar for future mental harm claims in international legal fora.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/10/socials-just-security-studies-armed-conflict-use-of-force-featured-image.png",
+   "paragraphs": [
+    "[T]he evidence also establishes that acts of the Myanmar security forces resulted in serious mental harm to members of the [Rohingya] protected group. This includes the mental harm inflicted on persons prior to their deaths, the trauma of escaping death and of witnessing or knowing of the deaths of family members, the corresponding anguish of separation and loss, and the psychological suffering of relatives regarding family members whose circumstances were and remain unknown. (Judgment, The Gambia v Myanmar, Nov. 19, 2026, para. 330)",
+    "Mental harms can be among the most grave and long-term consequences of armed conflict and mass atrocity. Abuses during conflict frequently cause intense mental suffering and degradation, including months, years, or a lifetime of harm that can impact daily functioning and every facet of life from education, to family relationships, and work. World Health Organization (WHO) data suggest that “ nearly all” people who experience armed conflict have “psychological distress,” [1] and that 22.1 percent will develop a mental health condition such as depression or post-traumatic stress disorder (PTSD). [2] One in ten will develop moderate or severe conditions. [3] Yet despite both their severity and prevalence, such harms are too often marginalized, poorly understood, or seen as secondary to physical harms in international legal contexts. International legal recognition of mental harms in war has lagged behind humanitarian actors’ work on mental health and psychosocial support, [4] and behind the decades of scientific research in the fields of psychology, public health, and neuroscience examining different dimensions of such mental harm. [5]",
+    "The ICJ’s Nov. 19, 2026 decision in The Gambia v Myanmar is an important step forward for international legal recognition of the mental harms experienced by civilians during war and genocide. The judgment is also one of the most direct and lengthy treatments of the legal subject to date. The decision followed years of work by Rohingya advocates and their international allies in seeking recognition and redress for the serious mental harms the Rohingya suffered at the hands of Myanmar’s security forces. [6]",
+    "Serious mental harm is explicitly listed, alongside bodily harm, in the Genocide Convention as one of the actus reus that can constitute genocide (Article II(b)). In The Gambia v Myanmar, the ICJ found that Myanmar’s security forces intentionally caused serious mental harm within the meaning of Article II(b) to a “very significant number” of the Rohingya (paras. 330, 334, 336). The Court was “fully convinced” that the security forces caused serious mental harm and “that the actus reus set forth in Article II(b) is established” (para. 337). The Court found that Myanmar caused mental harms—as well as causing killings and bodily harms, and imposing measures intended to prevent births—with the intent to destroy a substantial part of the Rohingya population of Myanmar, and that Myanmar was responsible for committing genocide (paras. 468, 646)."
+   ],
+   "lede": "An expert examines the implications of the ICJ's genocide ruling against Myanmar for future mental harm claims in international legal fora."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xcWJtUVNWZWk3OW95NUQyZkQ0ck1MU19mX01RY1p3REdXSXVfT3dyeHFOUDJPRFVDaUZLNENEZGpGU0hjT1UwR2g2LVphamlUSzIzZUpFUlh5ajllajNLUVVybGdRQVVaMEZjZHVIT1hlRjA?oc=5",
+   "title": "ICJ could shift burden of proof onto Israel after Myanmar genocide ruling, legal expert warns",
+   "source": "The Jerusalem Post",
+   "desk": "courts",
+   "published": "2026-12-01T12:29:43+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.justsecurity.org/120753/collection-u-s-lethal-strikes-on-suspected-drug-traffickers/?utm_source=rss&utm_medium=rss&utm_campaign=collection-u-s-lethal-strikes-on-suspected-drug-traffickers",
+   "title": "Collection: U.S. Lethal Strikes on Suspected Drug Traffickers, Operation Southern Spear, Operation Absolute Resolve",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-01T12:00:34+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "Armed Conflict",
+    "Atrocities",
+    "Collections",
+    "Congress",
+    "Democracy & Rule of Law",
+    "Executive Branch",
+    "Featured Articles",
+    "Human Rights"
+   ],
+   "description": "Collection of expert analysis on the legality of the U.S. strike on Venezuelan vessels in the Caribbean, the consequences of the strike, and related issues.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2025/09/Venezuela-Collection.jpg",
+   "paragraphs": [
+    "Beginning on Sept. 2, 2025, the United States military has carried out a series of unprecedented strikes against vessels suspected of narcotics trafficking in the Caribbean and eastern Pacific. The Trump administration has claimed it is in a “non-international armed conflict” with unspecified gangs and drug cartels, governed by the law of armed conflict. On Jan. 3, 2026, the United States conducted a military operation capturing President Nicolás Maduro and bringing him to the United States for criminal prosecution.",
+    "In this collection, experts analyze the legality of these various operations under domestic and international law.",
+    "On the boast strikes, the articles address how suspected narcotics trafficking at sea is normally addressed by the U.S. government and how these strikes may deviate from that practice, the consequences for when and how the president may unilaterally order the military to employ lethal force, the applicability of domestic criminal laws prohibiting murder and international human rights law prohibiting extrajudicial killing, and a range of related issues.",
+    "The collection also includes analysis of the boarding and seizure of vessels, including U.S. sanctioned oil tankers.",
+    "Just Security ( Bluesky - Facebook - LinkedIn - Threads) is a forum on law, rights, and U.S. national security."
+   ],
+   "lede": "Collection of expert analysis on the legality of the U.S. strike on Venezuelan vessels in the Caribbean, the consequences of the strike, and related issues."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdkZzdmc5cE9FLU5UTnVGd0ljMklzbHpFcG10aUlpLTVuUGViMnB4cUhuenlJUEdNbGRfb095aHlQNFNqVzBBUFJIYmdVYzhnWF9Sc2VoX2pLaDFCQlB3aHRkbjFnUk1nN1BzcGJxRlIwckZXcjMtV0tLakQxNnBySkZzREtWVGxEV2gtUERpSzY?oc=5",
+   "title": "ICJ genocide ruling shows ‘justice has prevailed’ for the Rohingya",
+   "source": "International Bar Association | IBA",
+   "desk": "courts",
+   "published": "2026-12-01T11:45:26+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.icc-cpi.int/vacancy/fire-and-safety-officer-g-7",
+   "title": "Fire and Safety Officer (G-7)",
+   "source": "International Criminal Court",
+   "desk": "courts",
+   "published": "2026-12-01T11:21:51+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "Fire and Safety Officer (G-7) Davide.Fraioli… Tue, 12/01/2026 - 12:21 Vacancy Title Fire and Safety Officer (G-7) Duty Station The Hague - NL VAN 24622 Vacancy Category General Service Date Fri, 01/01/2027 - 23:59 Link https://career5.successfactors.eu/sfcareer/jobreqcareer?jobId=24622&company=1657261P",
+   "ftries": 1,
+   "fetched": true,
+   "lede": "Fire and Safety Officer (G-7) Davide.Fraioli… Tue, 12/01/2026 - 12:21 Vacancy Title Fire and Safety Officer (G-7) Duty Station The Hague - NL VAN 24622 Vacancy Category General Service Date Fri, 01/01/2027 - 23:59 Link…"
+  },
+  {
+   "url": "https://www.justiceinfo.net/en/169481-kenya-we-keep-postponing-what-needs-to-be-done.html",
+   "title": "Kenya: “We keep postponing what needs to be done”",
+   "source": "Justice Info",
+   "desk": "courts",
+   "published": "2026-12-01T11:08:22+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "In-Depth Interviews",
+    "Human rights"
+   ],
+   "description": "Nearly two decades after the disputed 2007 presidential election, police violence remains a serious concern in Kenya. George Kegoro speaks to Justice Info about what must change to prevent further abuses ahead of the 2027 general elections.",
+   "image": "https://www.justiceinfo.net/wp-content/uploads/Kenya_George-Kegoro_in-depth-interview-portrait_@Benoit-Peyrucq-Justice-Info.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "GEORGE KEGORO: Immediately after the violence of 2007 and early 2008, the leadership of the country and the leadership of the police projected the police as a national saviour, as having played a heroic role in saving the country from the post-election violence, which everybody accepted was an existential threat to the country.",
+    "The police were under pressure to show numbers of those injured, numbers of those killed, the circumstances of the killings, and to share as much truth as possible about what happened.",
+    "The commission heard that police records counted 616 deaths. However, the commission’s findings in the final report recorded 1,133. One of the things that became clear was that the violence was not uniform across the country.",
+    "In some places, like Kakamega [West of Kenya], it was the police who went out of their way with overwhelming force and shot large numbers of citizens who had come out to protest. The crime for which they were being killed was daring to protest.",
+    "In parts of the Rift Valley, significant amounts of the violence were citizen-on-citizen violence, and the question was what role the police played in suppressing that violence or bringing those huge public order situations under control, or not.",
+    "It was the most comprehensive discussion of generalised political violence in the country that I personally came across.",
+    "The report showed that the police were inadequately prepared for the roles that ended up falling under their remit during the 2007 election. That lack of preparation was based on the hubris of feeling that no situation was going to overwhelm them. Part of the reason they believed no situation would overwhelm them was because they could shoot their way into controlling that situation.",
+    "Policing should be based on deliberate and informed preparation, and that preparation should be based on humility. There should also be definite political leadership and definite political signalling about how policing should happen during contested political processes like elections.",
+    "The findings were that the political culture and the political leadership did not enable the police to prepare independently to address the questions that ended up confronting them. The political leadership actually exacerbated negative police behaviour during the violence.",
+    "That was the context that informed the conversation that led to a new Constitution in 2010."
+   ],
+   "lede": "Nearly two decades after the disputed 2007 presidential election, police violence remains a serious concern in Kenya. George Kegoro speaks to Justice Info about what must change to prevent further abuses ahead of the 2027 general elections."
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/a-la-minusca-et-au-gouvernement-les-centrafricains-vous-disent-que-la-paix-nest-pas-labsence-de-la-guerre/",
+   "title": "À la MINUSCA et au gouvernement, les centrafricains vous disent que la paix n’est pas l’absence de la guerre",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-01T11:00:00+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "cats": [
+    "Sécurité en Centrafrique",
+    "Twitter"
+   ],
+   "lang": "fr",
+   "description": "En République centrafricaine, les discours officiels sur le retour à la stabilité ne tiennent plus la route. Le gouvernement CENTRAFRICAIN et ses",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2025/05/portugais-ndele-1.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Le gouvernement CENTRAFRICAIN et ses alliés internationaux, MINUSCA et la Russie en tête, répètent les mêmes formules: les accords de paix auraient mis fin aux hostilités majeures, les groupes armés auraient déposé les armes, le pays avancerait vers une normalisation. Mais cette version soigneusement entretenue écrase une vérité que les Centrafricains vivent dans leur chair chaque jour: la paix ne se réduit pas à l’absence de batailles entre factions rivales. Elle suppose l’arrêt de la violence quotidienne, de la répression arbitraire, des intimidations et des morts inutiles. Or, en RCA d’aujourd’hui, ces maux perdurent, alimentés par des acteurs qui se présentent eux-mêmes comme les garants de la sécurité.",
+    "Les mercenaires de la milice russe Wagner, rebaptisés Africacorp pour faire bonne figure, opèrent toujours au pays de Boganda. Ces forces criminelles, venues droit de la Russie de Poutine, produisent un niveau de violence qui dépasse largement ce que les anciennes milices Séléka et Anti-Balaka ont jamais infligé au pays.",
+    "À l’époque des affrontements ouverts, les pertes se mesuraient à des batailles localisées. Aujourd’hui, les arrestations sans motif, les exécutions sommaires et les opérations punitives se multiplient, souvent couvertes par le prétexte du maintien de l’ordre.",
+    "Les chiffres parlent d’eux-mêmes: rien qu’à Bangui, où près d’un quart de la population vit entassée, 47 incidents violents ont été répertoriés entre début 2024 et fin 2025. Et cela sans compter les provinces, où ces forces conduisent des opérations qui sèment la terreur chez les civils, au nom de la chasse aux derniers rebelles.",
+    "Les partenaires internationaux, à commencer par la MINUSCA, portent une responsabilité directe dans cette fiction entretenue. Ils applaudissent les soi-disant avancées sécuritaires obtenues avec l’appui de la Russie et du Rwanda, mais détournent le regard dès qu’il s’agit des exactions commises.",
+    "Des appels à la transparence, comme celui de Fari Tahéruka Shabazz sur l’attaque de Kisangani, restent lettre morte. L’ONU elle-même a documenté des attaques délibérées de Wagner contre des populations civiles, et pourtant aucune sanction concrète n’a suivi. Ce vide judiciaire n’est pas un accident. Il dit exactement ce que vaut la vie d’un Centrafricain aux yeux de la communauté internationale. La question de savoir si Wagner sera remplacé par Africa Corps ne change rien au fond: la RCA reste enfermée dans une dépendance à des forces étrangères qui placent les intérêts russes — mines, influence géopolitique — bien au-dessus du bien-être des populations.",
+    "Cette paix de façade permet à l’État de justifier son immobilisme. Sans ennemi déclaré en face, on proclame la victoire. Mais les morts du quotidien, les intimidations persistantes et les disparitions qui ne font l’objet d’aucune enquête racontent une tout autre histoire. Le dictateur Touadéra lui-même est mis en cause pour ses liens avec ces mercenaires, et certaines sources évoquent même un soutien logistique apporté à des rebelles soudanais. Si cette spirale ne s’arrête pas, la Cour pénale internationale finira par s’en mêler."
+   ],
+   "lede": "Le gouvernement CENTRAFRICAIN et ses alliés internationaux, MINUSCA et la Russie en tête, répètent les mêmes formules: les accords de paix auraient mis fin aux hostilités majeures, les groupes armés auraient déposé les…",
+   "tags": [
+    "car"
+   ]
+  },
   {
    "url": "https://www.amnesty.org/en/latest/news/2026/12/europe-new-opportunity-for-european-broadcasting-union-to-suspend-israel-from-eurovision/",
    "title": "Europe: New opportunity for European Broadcasting Union to suspend Israel from Eurovision",
@@ -461,6 +1266,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZDYxQ1g3NGE4UzJzdkN1WWU1SEdSWUhtUFhvLTh3TDVtM05VY0VZMW56TjdkWWg2Z3FqSlgtSU1Vc3Fyb3RxYjFtLWlfSmc1eERuMEdlaDhvRDE2ei02ZEtQNW1MdExpa3ZUT2l1dVNBM0ZYb0kzUVJvYXhMMlJyd3hUNW9YTXN6RnhXcTlHRHpldEl5RHk5OWdLQUZJTTlzZnN4dUJEaDNHSVNHVGxVYVRqRHhYcHpGVzk4?oc=5",
+   "title": "The Trees and the Forest: Israel’s Healthcare Attacks, IHL, and the Genocide Convention",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-11-30T17:02:39+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://opiniojuris.org/2026/11/30/the-trees-and-the-forest-israels-healthcare-attacks-ihl-and-the-genocide-convention/",
    "title": "The Trees and the Forest: Israel’s Healthcare Attacks, IHL, and the Genocide Convention",
    "source": "Opinio Juris",
@@ -819,6 +1635,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmUnRIeHZJMWNTVEJtbFREMDRLQ3NFY1ZtbV83Z2FkWmxtOUlUd2RmbTBuNG9IcXVYWHc5bkVTTEYzTHVZSGRjZmZrQVlENWgwbno1LU5sRF9xMS1LczFMOUhzSzIxbERrMVd3Z25FSEc1cDEtNmZB?oc=5",
+   "title": "Symposium on Emotions and International Law: Emotions and Conflict Management",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-11-30T11:01:59+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://opiniojuris.org/2026/11/30/emotions-and-conflict-management/",
    "title": "Symposium on Emotions and International Law: Emotions and Conflict Management",
    "source": "Opinio Juris",
@@ -1164,6 +1991,17 @@
     "Gig workers in the EU reported similar conditions. A survey of more than 1,000 food delivery workers in Paris and Bordeaux, published in March 2026 by French public research institutes and Médecins du Monde, found they worked an average of 63 hours a week while earning less than €4 an hour after expenses. In Germany, a 2026 study by the Technical University of Dresden found that delivery riders had nearly one traffic accident a year on average, and about five a year in their first year on the job. Of seven major platforms assessed in Germany by the Fairwork project, only one could show that its workers earn the minimum wage after expenses."
    ],
    "lede": "European Union member states should urgently adopt national laws to transpose the EU Platform Work Directive, the first EU law to protect gig workers from exploitation."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzbjlNUUl5akdwTnFQWEFwV3dzaFM5ZWNCdXZmODZEZ3E2emI3SWJBUTdGTE5lUnB5bVlqTWRpQXEyNjEtZHdQTEVnS1hoOUdaUlJVd3JXSVpKZDBYaG5iSl9CTFRrMkNQYVlZaWlHMFltSE5N?oc=5",
+   "title": "The Rewind: The historic genocide ruling against Myanmar",
+   "source": "All Rise News",
+   "desk": "courts",
+   "published": "2026-11-30T02:41:01+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTF0OVlMcnVsakRfOC1UbzRvUUtGbTAxTklhT3AyUUVzRjVkQnlnSUJ1SG9lN1ZJaHEzS0ppelgzejZfY1pMMmM4YWczVVJTOWh2b3VXLTRBazg5b0JjVTV3TkIwbEY4amFmcU5pZmZReFJmdUJDLXhqN1FmVkxTeFMxX29VdFpxM2ZHUG5fT1kweTBSX3NnQVJueFhfcW0wQXc?oc=5",
@@ -2003,6 +2841,20 @@
    "lede": "Face aux violences des mercenaires russes en Centrafrique, le pasteur Charles Talingano exige la fin des crimes et la reconquête de la dignité.",
    "tags": [
     "car"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRFg2ODdSMXRuZlBHeGhneTVLamotMUU5UjZnQ05aN21HWkpQZEVwWjNKZW5UdUlENjBab3htcm13SFJuTEhqN0p1Ql9qVEJ0ekpOVE1VbnFGRF9RQmZ2TWhkOVBOcWNlYVA4SVZpNzQ5MEtMQVAwS0E5MzRETVdxdmthZ0d1TWNNektHQkVoX1lXTU1WYkc1UlFTYmtIY2VDdnoyS1hrYkNlc2htak43QkplYzhNOWxKZG9pODAzSEJmMXc0eVAwZ0pKT2NQRDlvOFlCeUxn?oc=5",
+   "title": "Governing Under Siege: A Guide to the 25th Session of the Assembly of States Parties to the Rome Statute",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-11-27T09:58:06+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "icc"
    ]
   },
   {
@@ -6758,6 +7610,17 @@
    "lede": "Much has already been written on the ICJ’s landmark judgment in The Gambia v. Myanmar case ( GvM ), and much more will no doubt be written in the coming days."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd29RUzR1NkVxX29MN1FQX1dSSWJiaU05YjhHNERlX1M3cDEwWG4xRkVTLTVDRXpmQ0N4Uk5zbTh6Wi00NFhXbkNCNi1lQ1FDeXFCX0lyTTRQX0xiUW5wbVloa0x2dFV0emo1RVFnTWhZOEc3aF9wWGgxY1BoRy01WGtZdmtPZ3d0WGcxYjFQOA?oc=5",
+   "title": "Following ICJ Ruling on Myanmar Genocide, Is Israel Next?",
+   "source": "Truthout",
+   "desk": "courts",
+   "published": "2026-11-21T08:00:00+00:00",
+   "seen": "2026-12-02T08:57:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcjNKWTc5MkJKaFV2c3lIRXkycm9FRll2cVlPNEZfd2N3U0F4eXNjOG9jX3dJaW1NQXJtOHplVzhBLWFlN2dfSEhSaGlaaktXQUJLZG55LXpjcDV1S2xYY09pWVkzUXR4OHZNZnA4bXU4OWpHeEZDRUM3VTFJdWtIVEtlZmdRcmtFU1prZFpRVnJNWkdSNTRkcENkLVE?oc=5",
    "title": "Myanmar genocide judgment may bolster Gaza case against Israel",
    "source": "The Japan Times",
@@ -8908,606 +9771,6 @@
    "tags": [
     "icc"
    ]
-  },
-  {
-   "url": "https://opiniojuris.org/2026/11/19/what-the-london-convention-and-protocols-new-assessment-frameworks-mean-for-marine-geoengineering-governance/",
-   "title": "What the London Convention and Protocol’s New Assessment Frameworks Mean for Marine Geoengineering Governance",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-11-19T13:00:00+00:00",
-   "seen": "2026-11-20T02:18:00+00:00",
-   "cats": [
-    "Featured",
-    "General",
-    "Law of the Sea",
-    "Public International Law",
-    "International Maritime Organization",
-    "London convention",
-    "ocean fertilization"
-   ],
-   "description": "[Stephanie Prufer J.D. has a Juris Doctor from Yale Law School and a Master in Environmental Management from the Yale School of the Environment. She was involved in negotiations at the London Conve…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/anking_painting_of_ocean_hyperrealistic_5556b56d-4f67-44d1-8ac5-3a5579afceb6.png?fit=1024%2C1024&ssl=1",
-   "paragraphs": [
-    "[ Stephanie Prufer J.D. has a Juris Doctor from Yale Law School and a Master in Environmental Management from the Yale School of the Environment. She was involved in negotiations at the London Convention and London Protocol, and Agreement under the United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ Agreement). She also interned at the International Tribunal for the Law of the Sea.",
-    "Dr James Kerry is Chief Scientist at OceanCare and an adjunct Senior Research Fellow at James Cook University. He was involved in negotiations at the London Convention and London Protocol on marine geoengineering.]",
-    "At this year’s LC/LP Governing Body meeting, via a resolution, the Parties adopted a Revised AF for Scientific Research Involving Ocean Fertilization (hereinafter, Revised Ocean Fertilization AF), along with two new AFs for scientific research in ocean alkalinity enhancement and biomass sinking. Each AF details procedures for evaluating the scientific justification, environmental risks, and uncertainties associated with the proposed research, and for determining whether the activities constitute legitimate scientific research and are consistent with the aims of the LC/LP. Together, these AFs provide detailed guidance for assessing the environmental risks and scientific uncertainties associated with marine geoengineering research and determining whether proposed activities constitute legitimate scientific research consistent with the aims of the LC/LP.",
-    "For almost two decades, Parties to the LC/LP have sought to regulate ocean fertilization. The LC/LP Parties first took up ocean fertilization, when they issued a “statement of concern” in 2007. In 2008, through a resolution, Parties agreed that ocean fertilization activities other than legitimate scientific research should not be allowed, and they directed the treaties’ Scientific Groups to develop an Assessment Framework for evaluating research proposals on a case-by-case basis. That framework was adopted in 2010 through Resolution LC-LP.2, as the Assessment Framework for Ocean Fertilization.",
-    "In 2013, Resolution LP.4(8) took the next step by proposing to amend the London Protocol to prohibit the placement of matter for marine geoengineering activities listed in Annex 4, which includes ocean fertilization, unless the listing provides that the activity can be authorized under a permit. The amendment also added Annex 5, which provides that activities listed in Annex 4 should be assessed using “specific assessment frameworks” tailored to each technique. To date, this amendment has not yet entered into force. Importantly, the 2013 resolution expressly reaffirmed the continued application of the 2008 and 2010 resolutions pending entry into force of the 2013 amendment.",
-    "Therefore, Parties to the LC/LP have not only agreed that ocean fertilization falls within the scope of the LC/LP through previous decisions but also have repeatedly established that only legitimate scientific research on ocean fertilization should move forward. These successive decisions establish an expectation that Contracting Parties apply the Revised Ocean Fertilization AF when assessing ocean fertilization research proposals, irrespective of whether the 2013 amendment has entered into force. While these resolutions are not themselves legally binding, they may help to define what due diligence requires under existing LC/LP obligations. A Party that authorizes such research without applying the Revised Ocean Fertilization AF, or undertaking an equivalent level of environmental assessment and precaution, could therefore face difficulties demonstrating that it has fulfilled its existing due diligence obligations."
-   ],
-   "lede": "[ Stephanie Prufer J.D. has a Juris Doctor from Yale Law School and a Master in Environmental Management from the Yale School of the Environment."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd0V5OVJWb2wwdWV4MHVKQXNBT1JUWlZoWmJHS000SjlBc2VoTzBjbnM0ZDRCOEs0TmVpMkhoQTRoVDZTcU1kc3lYNlU4c3lReFR0ZmM4dXR0TEsydk53TTMydEM5UkNITzVObG9nNDk2RUhhOGVHTlFCQlF0a3Z3Tk1halpMXzY2X2NKdkJrdEh6WDdnaVAtRjFEdVBsLTlxc0YxemNIWWQxeGdQR2dVUng5NkJEYktTb2FR?oc=5",
-   "title": "Top U.N. court rules Myanmar committed genocide against the Rohingya",
-   "source": "Little Rock Public Radio",
-   "desk": "courts",
-   "published": "2026-11-19T12:50:18+00:00",
-   "seen": "2026-11-20T02:18:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0EyUnN4b3RDbGxpZDF5U2lBQlVvOEdvVnJDckU3OUI4R3BQdkloRlZTcDZmSU1FNlR1WlIzdWNzaGhKR0o0UHduOERjc2lUZkllRG04ZHJ4SXhxR2RFd3RPNUdqdXBGSHVkUUxibXRLMXRhQTY3SWp5YWJ4WWkyLU42bmp1ZGN0dXNXaW54R3J6RFA0ZGFGVzJEa0w3cmc1eE5HLV9Wdw?oc=5",
-   "title": "Top U.N. court rules Myanmar committed genocide against the Rohingya",
-   "source": "KOSU",
-   "desk": "courts",
-   "published": "2026-11-19T12:48:27+00:00",
-   "seen": "2026-11-21T09:45:14+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "http://www.scp-ks.org/en/blogs/live-update-court/ksc-weekly-press-briefing-19-november-2026-transcript",
-   "title": "KSC Weekly Press Briefing on 19 November 2026: transcript",
-   "source": "Kosovo Specialist Chambers",
-   "desk": "courts",
-   "published": "2026-11-19T12:44:52+00:00",
-   "seen": "2026-11-19T20:31:58+00:00",
-   "description": "The transcript of the KSC Weekly Press Briefing",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "the archive of all previous press briefings is available on this page and the video files can be found on our youtube channel"
-   ],
-   "lede": "the archive of all previous press briefings is available on this page and the video files can be found on our youtube channel"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMzQ5ckI0STlBN1oza2p0NWVWd1JPa0ZqekNvaFhIVUhoRDdfVEduNVZKZk9GRGNIOEVEdEdSc09aekhqWWFfQnlxSVpud2h6dlczcHVVRXFDZVZ5RFZRaUgzSHhVZFg3dmlJQzZ0emNUa1dUbUhndFJzR3gtdDFwUW9kOUUtemFOMHpNWGwzOTZ0QlB3WnpjYTZMdmgteTBNZkhXc2RHenRKQXYwdGpqVnJ2UjBMRjRLM3htcTNwbnQ?oc=5",
-   "title": "The ICJ’s Historic Genocide Judgment on Myanmar Demands Justice for the Rohingya",
-   "source": "Special Advisory Council for Myanmar",
-   "desk": "courts",
-   "published": "2026-11-19T12:41:51+00:00",
-   "seen": "2026-11-23T08:58:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93YVhRYjZpMTV3bVY0QkJ6eGU5X3pOeHVNWVBfdlFNZFhnUEdIMmp2T3ZBTmFiYVpJM1NlQkxfRHpVOGFFRzh1QmJHV0VTTl9qa1lpWmNaaEc4ZE5PTlJPQk1tcjFVMnlQNHc?oc=5",
-   "title": "Gambia v. Myanmar: The Bottom Line",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-11-19T12:40:42+00:00",
-   "seen": "2026-11-19T20:31:58+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUlYR1llNHZtNWNYT1o3d3JiVjNHWVZvVlNPNGtDa1ZHQzM1QUF2WHdrTHNadXdleTQtSjI0ZnJXZE9UV1dVQV9QMXRkZjk1WG5rRnJVOEFrVnFmWUdscVAyZ2lxSmc5TThBNnFEQ2wzdHlzWEtPLWhNM3hkdjRBMXl5a3RiUEM2LXBWXzE0SU41a3NTR0Nva09sN2dqSXB3RmZCazMyajdpanRNanU0RDIyZVJIRFRaR0pWdG9IUWxJSm5hVC0yQTdrWnVTZFBHZ2hxZmlhZw?oc=5",
-   "title": "Myanmar guilty of genocide against Rohingya, top UN court rules",
-   "source": "Le Monde.fr",
-   "desk": "courts",
-   "published": "2026-11-19T12:32:52+00:00",
-   "seen": "2026-11-24T17:37:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHVhOXZJckQwZHVKTl95bzkyLU8wVHhvUEFnQnZoTHlkcVJ3ZC12VUlwZ05ZMU9oc09LNzBsVjJQTDhkMEU3V1lIZ1ZFRTcwcEx6MF9oRGwzb0lVUm0xWGpKVEpwOFpyMXhrS1ZIdnR2cUhrZi16eWhKVFpvLXlrNVpacw?oc=5",
-   "title": "The U.N.'s top court rules Myanmar committed genocide against the Rohingya",
-   "source": "NPR",
-   "desk": "courts",
-   "published": "2026-11-19T12:29:41+00:00",
-   "seen": "2026-11-20T02:18:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRGNNVTlWdmlVb3lHV19iOGVVNERUQkY2ZldaeEc0RW5WeHRpSTZvUmNUVnB2bjFQY2ZFQ0FEa3hfbUdPSFU2MGs5S1JiSlc2N2pHVnlpMkt2Y0huZmxzLWVpVkpDQnBucVJSbmM5WnJZbHZRWHd3cjhVMmtRZFhWNTRMaEItUW5Y?oc=5",
-   "title": "Myanmar guilty of genocide against Rohingya, says top UN court",
-   "source": "AFP.com",
-   "desk": "courts",
-   "published": "2026-11-19T12:02:19+00:00",
-   "seen": "2026-11-19T20:31:58+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Yb3U1cTdRNk1qbXhzSkhYVnB1aG1VOUxLZzhRX1FsWGZ5OTBXOXFuSUhkOEFUbGY5U25ONDQwNS0yTUIwcjVUY1kzRlJtRXlyazBUUlRCdV9sOS1qVmFsbXFB?oc=5",
-   "title": "International Court of Justice Delivers Judgment Concerning Application of Convention on Prevention and Punishment of Crime of Genocide (The Gambia v. Myanmar)",
-   "source": "UN Media",
-   "desk": "courts",
-   "published": "2026-11-19T12:00:00+00:00",
-   "seen": "2026-11-27T08:22:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EQXQ5MGsxV2tXNEtwQWg3ZHFsdXkwWDhmckZmOTItMTJTUkk0QUk1NkEwWERQOTVBbXdSRzFhNHNrUklaZEJyRF9ubmNyRmFqXzJ4SVpud3QyNzdseXh3bklB?oc=5",
-   "title": "International Court of Justice Delivers Judgment Concerning Application of Convention on Prevention and Punishment of Crime of Genocide (The Gambia v. Myanmar)",
-   "source": "UN Media",
-   "desk": "courts",
-   "published": "2026-11-19T12:00:00+00:00",
-   "seen": "2026-11-25T02:22:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd1F1WWFKeXhEUHhhVlU3MzU4bmpPazgtY2FtdzlTVVZJMjZRRU16WU56R014VFNjdXpZRHg0UzdkLXpiZE5USk9GSk8ybmFqOV9iQzV6VUd5RGFTWlRqMEk2eDBVQzh0TDRGTzNPQ18wOVk1bWJTWjRHb3JnNXJZUVpGVWVPZzQ2b21Kck56d2tCZVl1OXBoRms5UWFraV9rZHRHVENpZ3hrdkFmdmlCcGdBb3J5OHlSS090RzlRQQ?oc=5",
-   "title": "Former UN Special Rapporteurs Call for International Action Following ICJ Ruling that Myanmar is Responsible for Genocide Against the Rohingya",
-   "source": "Harvard Kennedy School",
-   "desk": "courts",
-   "published": "2026-11-19T12:00:00+00:00",
-   "seen": "2026-11-21T01:29:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.un.org/feed/view/en/story/2026/11/1168841",
-   "title": "‘Losing the battle’: AI hands predators new ways to target children",
-   "source": "UN News",
-   "desk": "rights",
-   "published": "2026-11-19T12:00:00+00:00",
-   "seen": "2026-11-19T20:31:58+00:00",
-   "description": "Artificial intelligence (AI) is handing predators and criminal groups new ways to groom, extort and exploit children, while efforts to protect them are failing to keep pace, senior UN officials warned on Thursday.",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/29-06-2026-AdobeStock_AI_06.jpg/image560x340cropped.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "“We lost the battle on social media because we were lagging behind, and we are now losing the battle on artificial intelligence because we are still lagging behind,” said Dr. Najat Maalla M’jid, the UN Special Representative of the Secretary-General on Violence against Children.",
-    "She was speaking during a high-level event in the General Assembly on the risks and opportunities of AI to help end the scourge.",
-    "In the past year alone, at least 1.2 million children in 11 countries had their images manipulated into sexually explicit deepfakes, UN Deputy Secretary-General Amina Mohammed told the event at UN Headquarters in New York, citing a recent study by the UN Children’s Fund ( UNICEF ).",
-    "Reports of child sexual abuse material linked to generative AI rose by 1,325 per cent between 2023 and 2024, according to the US National Center for Missing and Exploited Children, said Dr. M’jid, noting that most AI-facilitated crimes against children remain unreported and under prosecuted.",
-    "Chatbots are being used to gain children’s trust, gather personal information and coerce them into sharing explicit images, she said, while deepfakes made with “nudification” apps are used to humiliate, threaten and exploit them.",
-    "Profiling and predictive targeting allow predators, traffickers and criminal groups to reach vulnerable children more easily.",
-    "John Trenary who has worked on child exploitation investigations for more than 25 years, said predators have always sought ways of “weaponizing technology to exploit our kids”.",
-    "But because AI can scale so efficiently – automate and create wholly synthetic content – its weaponisation is “self-perpetuating”, he warned. As soon as investigators get a handle on one way predators misuse it, “something else comes out”.",
-    "Kay Chau of the Tech Coalition – a non-profit alliance focused on child protection – said perpetrators may be using chatbots to facilitate abusive role-play or generate grooming scripts, while agentic AI (systems that can carry out tasks independently) is introducing new risks."
-   ],
-   "lede": "Artificial intelligence (AI) is handing predators and criminal groups new ways to groom, extort and exploit children, while efforts to protect them are failing to keep pace, senior UN officials warned on Thursday."
-  },
-  {
-   "url": "https://news.un.org/feed/view/en/story/2026/11/1168837",
-   "title": "No government approval needed to form or join a group, UN rights committee says",
-   "source": "UN News",
-   "desk": "rights",
-   "published": "2026-11-19T12:00:00+00:00",
-   "seen": "2026-11-19T20:31:58+00:00",
-   "description": "People do not need their government’s permission to form or join an association, the UN Human Rights Committee said on Thursday, issuing new guidance as civic space shrinks around the world.",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-07-2025-UN-Photo-ICJ-advisory-opinion-03.jpg/image560x340cropped.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "General Comment No. 38 sets out how Article 22 of the International Covenant on Civil and Political Rights should be interpreted. Article 22 guarantees the right to freedom of association.",
-    "The guidance comes at a time when civil society groups, human rights defenders, trade unions, political parties and grassroots movements face growing legal and administrative hurdles.",
-    "Freedom of association allows people to come together voluntarily – including at work – to pursue shared goals. The committee called it a cornerstone of democracy and essential to the enjoyment of other rights.",
-    "“ Attacks and infringements on the right to freedom of association are thus a crucial barometer of a broader crackdown on human rights, the rule of law and democracy ,” it said.",
-    "“The right to freedom of association is not conditioned by a State’s authorisation or acknowledgement. This means that no prior authorisation is needed for its enjoyment and exercise.”",
-    "The committee stressed that people must be free to choose whether to form or join registered or informal associations, a decision that “rests solely with the individuals themselves”.",
-    "Simply joining or belonging to an unregistered association “must not be criminalised or sanctioned”, it added.",
-    "The right also covers ideas and activities that may be seen as “controversial, dissent or disruptive”, including “peaceful collective civil disobedience actions”.",
-    "The committee warned against misusing counter-terrorism and national security laws, including vaguely worded laws targeting so-called “extremist” or “undesirable” organizations."
-   ],
-   "lede": "People do not need their government’s permission to form or join an association, the UN Human Rights Committee said on Thursday, issuing new guidance as civic space shrinks around the world."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOFpKNWxON2hXTERXRXFUbVA5M2pla1cyTjYzWWxJSmt2anpudW9KbjhIMzJSdXBDSXJhUlZHYVI5UUtncE9yQjlaZUtqbU42MFBPQTR4NlJvOHVzek9ZVE5JTW1mRkZHY3hwRE5Cdk40TmNHWVlGckpZWDRPWTNzQXhLeVU2azlxaVlfNFdYakM0Zi1zc3hQMDFBSkFnZENzOG9Cd21aOEFXa3BPZ3k5REJsaUI5Ml9KQWVtLWhEaElIRU9rMVF0UzVUeHJudEw0a1VhS3lUYl9XRFpxWURiOHNESW9Bbk9teHF1WTFEOWY4dw?oc=5",
-   "title": "Foley Hoag Leads The Gambia to Landmark Victory in Genocide Case Against Myanmar at the International Court of Justice",
-   "source": "Foley Hoag",
-   "desk": "courts",
-   "published": "2026-11-19T11:57:38+00:00",
-   "seen": "2026-11-20T11:30:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUY4N0s0LUQyM3k5aXRSaGRrdGFCVDJEUUlhVmQyZUhUM3ltSEFMSW9OcXplTTJoZHFpZkxpSEZ4bTc3ckJ2MExYQUVSRXFqZzFSNW53UXd1OGY1QVhrWk4xZVprLXFLd0JwVGdoYm1pZUZtRElXZmxrRVd0ZGV4SzZJbUtrXzjSAYcBQVVfeXFMTUd2aGN3ZG5CenZaYUVFbTNLOVNPVFBGVFZ0Wk1EaUFkdUdEYmJTMG5DcVZiZzVhMk5ER1ZXVlB3cC14ejBZcGFNZk1MLUtZZ1pzRFh5TVZjUUVmZmxuZ0ZZR1B0UjVSNVJtbV93X1ZuNmw3Z1BxQnZ6dEpTVElyeVhvajZLMmsw?oc=5",
-   "title": "ICJ: Myanmar committed genocide against Rohingya",
-   "source": "DW.com",
-   "desk": "courts",
-   "published": "2026-11-19T11:57:01+00:00",
-   "seen": "2026-11-21T01:29:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.rfi.fr/fr/afrique/20261119-d%C3%A9tention-de-moussa-kaka-au-niger-l-union-des-journalistes-de-rca-appelle-%C3%A0-la-solidarit%C3%A9-de-toute-la-profession",
-   "title": "Détention de Moussa Kaka au Niger: l'Union des journalistes de RCA «appelle à la solidarité de toute la profession»",
-   "source": "RFI Afrique",
-   "desk": "car",
-   "published": "2026-11-19T11:55:10+00:00",
-   "seen": "2026-11-19T20:31:58+00:00",
-   "cats": [
-    "Afrique"
-   ],
-   "lang": "fr",
-   "description": "Le 31 août, Moussa Kaka quittait les locaux de son média à Niamey pour regagner son domicile. Mais il n'y est jamais arrivé. Début octobre, après plusieurs semaines de silence, le ministre nigérien de…",
-   "image": "https://s.rfi.fr/media/display/d3f84574-d821-11f1-8c66-1beafce15fea/w:1024/p:16x9/000-Par1759225-1.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Le 31 août, Moussa Kaka quittait les locaux de son média à Niamey pour regagner son domicile. Mais il n'y est jamais arrivé. Début octobre, après plusieurs semaines de silence, le ministre nigérien de la Justice avait affirmé à Reporters sans frontières (RSF) que le journaliste, que vous avez entendu raconter l'actualité nigérienne pendant des années sur notre antenne, était détenu et en vie. « Nous demandons aux autorités nigériennes la transparence, qu'elles disent où il se trouve, ce qu'on lui reproche et qu'elles garantissent ses droits fondamentaux », souligne aujourd’hui le président de l'Union des journalistes centrafricains (UJCA).",
-    "C'était le 31 août dernier au Niger. Ce soir-là, notre confrère Moussa Kaka quittait les locaux de son média à Niamey, la Radiotélévision Saraounia (RTS) pour regagner son domicile. Il n'y est jamais arrivé.",
-    "Après plusieurs semaines de silence, début octobre, le ministre nigérien de la Justice, Alio Daouda, a affirmé à Reporters sans frontières (RSF) que Moussa Kaka, que vous avez entendu raconter l'actualité nigérienne pendant des années sur notre antenne, était détenu et en vie. Il n'a toujours pas pu voir sa famille ni son avocat.",
-    "Organisations internationales et voix du continent continuent de dénoncer la violation des droits de notre confrère et d'appeler à sa libération, à l’instar d’Eustache Michael Mounzatela, président de l'Union des journalistes centrafricains (UJCA).",
-    "« Moussa Kaka est un journaliste respecté, une voix importante pour l'information au Niger et dans la sous-région, souligne-t-il au micro de Magali Lagrange. Le fait qu'il soit détenu sans que l'on connaisse clairement son lieu de détention, les motifs qui lui sont reprochés, ni qu'il puisse voir sa famille ou son avocat, est très préoccupant. Donc, nous demandons aux autorités nigériennes la transparence, qu'elles disent où il se trouve, ce qu'on lui reproche et qu'elles garantissent ses droits fondamentaux ».",
-    "Il poursuit: « La détention au secret d'un journaliste fragilise la liberté de la presse et le droit des citoyens à l'information. Donc, en tant que président de l'Union des journalistes centrafricains, j'appelle à la solidarité de toute la profession africaine. Moussa Kaka doit être retrouvé, protégé, et sa place est devant un micro ou bien dans sa rédaction, pas dans l'ombre. »",
-    "Ousmane Diallo, chercheur sur le Sahel pour Amnesty International: «On a de sérieuses appréhensions pour son intégrité physique»"
-   ],
-   "lede": "Le 31 août, Moussa Kaka quittait les locaux de son média à Niamey pour regagner son domicile. Mais il n'y est jamais arrivé.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTU9rUzVlSXRWX0EycDBpYl9XaFlYbTRRbWd2Q1ZNV3ZNM1VsaWo5YnNGQURhNDNJcS1HcFJaWlJYbXpzYm0ybU1md29iQzg0TVZvQjJBd042TVdPTkQ0bVpWa2tNVTM4VF9xSC1neW1ERkRuYzU4MTZVMjBJSEJISlBfM3dTQVZNR2RqakxiWnl4QVRXa29XQ01lUXpUTFpRazZLMDhBOHhTWkNLMk1LQVkzWWZIZF9SNldESkc0eDZwQVdQWlRWbUdwbHU5VDFjMmh4VkJ2bFlhTGVMeXc?oc=5",
-   "title": "Historic UN ruling that Myanmar committed genocide against Rohingya is rare victory for survivors",
-   "source": "Amnesty International",
-   "desk": "courts",
-   "published": "2026-11-19T11:25:59+00:00",
-   "seen": "2026-11-21T01:29:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/11/historic-un-ruling-that-myanmar-committed-genocide-against-rohingya-is-rare-victory-for-survivors/",
-   "title": "Historic UN ruling that Myanmar committed genocide against Rohingya is rare victory for survivors",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-11-19T11:25:59+00:00",
-   "seen": "2026-11-19T11:33:51+00:00",
-   "description": "Responding to the ruling by the International Court of Justice (ICJ), the United Nations’ top court, that Myanmar authorities committed the crime of genocide in their clearance operations against Rohingya people in 2017, Amnesty International’s Secretary General Agnes Callamard said: “Genocide. This is the unequivocal finding of the ICJ. After years of denial, impunity and…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/11/320101-scaled.jpg",
-   "paragraphs": [
-    "“Genocide. This is the unequivocal finding of the ICJ. After years of denial, impunity and suppression of truth, this ruling is a historic and authoritative recognition of the atrocities committed against the Rohingya and a rare moment of justice for survivors, victims and their families.",
-    "“For decades, Myanmar governments and military authorities have denied the Rohingya citizenship and subjected them to an institutionalized system of segregation, discrimination and persecution that amounts to the crime against humanity of apartheid. They have confined Rohingya to refugee camps, burned their homes and villages, and committed widespread unlawful killings and sexual violence, including during the horrors of the military’s 2017 campaign.",
-    "“This final judgment by the ICJ to must serve as a wake-up call to the international community at a critical juncture in Myanmar’s history. The findings of independent investigators and international courts must not simply be ignored. This decision comes only because the government of The Gambia set the wheels of justice in motion, exemplifying how all states can and should respond to crimes that shock the conscience of humanity.",
-    "“The Court’s clarification that genocidal intent can coexist with other goals, including military aims, is especially significant for other cases pending at the ICJ, such as the case brought by South Africa against Israel for alleged genocide against Palestinians in Gaza.",
-    "“The man who oversaw a campaign of crimes against humanity and other crimes under international law against the Rohingya, the former head of the armed forces Senior General Min Aung Hlaing, is now Myanmar’s president following engineered elections. Governments should not welcome him on the international stage, especially as grave violations continue unchecked inside Myanmar. Instead they should stop any transfer of all weapons, security and surveillance equipment, and military and security assistance to Myanmar. The UN Security Council should impose a global arms embargo and refer the entire situation in Myanmar to the International Criminal Court.",
-    "“The Myanmar authorities must comply with the ICJ’s ruling immediately. All other states, including ASEAN Member States, must also act to uphold it by meeting their own obligations under the Genocide Convention and general international law and doing everything within their power to prevent and punish genocide. Failure to uphold this judgment would only embolden the Myanmar military’s defiance of international law and perpetuate the cycle of impunity.",
-    "“This should not be the end of the struggle for justice for the Rohingya. Survivors and victims are entitled to full and effective reparations for the harms they have suffered. They also need sustained international support, including humanitarian assistance, resettlement opportunities and strong political and financial backing for international accountability mechanisms."
-   ],
-   "lede": "This is the unequivocal finding of the ICJ."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYUItaVZHcUt1bEd0VzVGNG9Wb21xaHhRRDREMG5zWHZVYUFHcEJNYnctR0dEQnlYZ20wWVNya2FMN0JRcTlybGw3X25PSzcwZXYzVDI1RFA0emo0N21lR0RIcGN6OHZPLVdraGRPUEJGMDIyZmstM2pUUGpOVlp3WjdiSVU3WmVrVzZucnI1R1BKZXpVOURNME1WSQ?oc=5",
-   "title": "World Court Finds Myanmar Responsible for Rohingya Genocide",
-   "source": "Human Rights Watch",
-   "desk": "courts",
-   "published": "2026-11-19T11:25:53+00:00",
-   "seen": "2026-11-19T11:33:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmV3ZHFqcUdsMFBzaXBCa243Y1Bua1pja3VXUGMyaHc3NUpCbktpT3FybVZTTHh3MFJTSU9QckpoRE5zNzRfWDQtSU9Wd1dhdlUxR3VGMjV2VlhsLWZPRl9paDhWaWlQZUZhUGlVbWtxc0pNNnlDMFFaZWs3dDQtOTJSUzVnMzFQN1hUWDgzNV9rUWFncUlZREhsbi1Lc043a0wyMWV5MThpU0lNS1E?oc=5",
-   "title": "Myanmar committed acts of genocide against Rohingya minority, world’s top court rules",
-   "source": "The Guardian",
-   "desk": "courts",
-   "published": "2026-11-19T11:08:00+00:00",
-   "seen": "2026-11-19T11:33:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQamtISWZmZ2x5RnV3aldObmgyNU9tT1RSbUdVS3lyME1TVm9SYVo1ZklER25ZbkdyTVh6LVJsSFpEa2FPejdzRGpDR2dGbGYtNUwxcHBKS3hBZWo4bHNKQ0Jub1pIMGFhOC16SXlsRnJzWEtyYXZZNUU1M0dlSHNOd3FjakJDeWxUYVh2Q2Y0VTZMYmxONDI5R1NzZmZjcVZKUXFtU3lPV0NVeWdZMjJLMUVLeV9UbDdQeU50Rk9EdlpiWVF6QjhXeVlLMWh5TUs1NW9Ja0c4VlBrLXZ4S2FXMnItUGZmUDJFbHY2b1I4Yjd4Q0Zsc2gzM2ZiT01CUWVtbFU0OURkWUwtN3I4SEdLTTZPX0pnTTdP?oc=5",
-   "title": "ICJ Rules Myanmar Committed Genocide in Historic First-of-Its-Kind Ruling",
-   "source": "Haaretz",
-   "desk": "courts",
-   "published": "2026-11-19T11:02:00+00:00",
-   "seen": "2026-11-26T23:49:04+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzdaM042aEFITkh3eDkxZ1EtWlltTy10bkx1MGRIYjBpc3dENG9Zemxsd1NMazRuY2dlS2p6ekZybXVFbG82ZzR4aHpJMTJyTTl3d2V5RFhZbV91TjVnM3lhYTN5bFkxOHdqYUFxV3VzZllBeTZseHpyb29QdTRMbExtYlN0SEQ2eGpZRjFTdHpEcjRIU2RHUTB4TzliTElaOTZIZldzTdIBrAFBVV95cUxNVDJEUEs3OG1ZVHBzYXBETVBVeTN0MTFURXNfemc0NGE2QUVNMUZkNkVoNl91VWN0Zm9FLWhvWUdWaXlJM2djM215WWszT2thZjZQeWFZUnBLTnR1X1UzTUlLSHRBTXFJbWE2ZFVleUw1eWN1clp6cm5zQnZDYTU3Mm9lZWlTY0RyYlJoS2dlMHlwUV9ON2Q1WGtwX1FyWkx2QXEyTXhMSWhKdzdV?oc=5",
-   "title": "Top UN court set to rule in a case alleging Myanmar committed genocide against Rohingya",
-   "source": "Breaking News, Latest News and Videos",
-   "desk": "courts",
-   "published": "2026-11-19T10:01:24+00:00",
-   "seen": "2026-11-19T11:33:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/ngaragba-taxes-nourriture-prison-bangui/",
-   "title": "Ngaragba, le couloir de la mort: On taxe la nourriture des prisonniers pendant qu’ils meurent de maladie",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-11-19T10:00:00+00:00",
-   "seen": "2026-11-19T11:33:51+00:00",
-   "cats": [
-    "Droits de l'homme",
-    "Twitter",
-    "Corruption"
-   ],
-   "lang": "fr",
-   "description": "À la prison de Ngaragba à Bangui, les familles paient des taxes illégales sur la nourriture pendant que les détenus meurent de maladie sans soins.",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/sortie-ambullance-de-ngaragba-avec-la-mort-du-detenu-de-coronavirus-le-21-mai-2020.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "À la prison centrale de Ngaragba, dans le 7e arrondissement de Bangui, les familles des détenus doivent désormais payer des taxes injustifiables pour faire entrer de la nourriture destinée à leurs proches incarcérés. Une pratique mafieuse dénoncée par les prisonniers, alors que l’établissement traverse une grave crise sanitaire et alimentaire. La tuberculose se propage comme une traînée de poudre dans les cellules, près de 50 % des détenus seraient contaminés et trois prisonniers, Nbassade Junior, Dawe Cyrille et Erick Bernard, viennent de perdre la vie en quelques jours, abandonnés dans un dénuement médical total.",
-    "La situation à la maison centrale de Ngaragba prend une tournure particulièrement scandaleuse. Alors que les détenus dépendent largement de leurs familles pour ne pas mourir de faim, des agents pénitentiaires véreux leur imposent des prélèvements financiers cyniques sur les moindres produits alimentaires apportés par leurs proches. Parmi ces agents impitoyables, les détenus pointent directement du doigt le redoutable agent Léonce Romuald Sépese, mais surtout l’agent Foxy Saze, qualifiée de « terrible de terrible », ainsi que Bengari Cristand Gérard et Sarakaba, qui font régner leur loi à coups de taxes et de restrictions.",
-    "Selon plusieurs témoignages accablants recueillis par la rédaction du CNC, chaque cuvette de manioc introduite dans la prison est soumise au paiement de 500 francs CFA. Un paquet de cigarettes coûte 250 francs CFA de taxe, tandis que le moindre paquet de sucre est également frappé d’un prélèvement de 500 francs CFA.",
-    "Ces sommes sont extorquées aux familles à l’entrée même de la prison, au moment où elles tentent désespérément d’apporter de quoi maintenir leurs proches en vie. Les restrictions absurdes se multiplient également. Le charbon est interdit d’entrée, tout comme les beignets préparés à domicile et d’autres produits de première nécessité. Autrement dit, les familles doivent payer pour avoir le droit de nourrir les leurs, tout en se heurtant à un mur d’interdictions qui compliquent davantage la survie des détenus.",
-    "À lire aussi: VAKAGA: après l’assassinat crapuleux de quatre Wagner noirs, la machine de propagande des mercenaires russes se mobilise pour tenter de les blanchir",
-    "À lire aussi: Le business de la propagande: comment des médias africains se font payer pour vendre le récit du Kremlin",
-    "Ces pratiques dénoncées prennent une dimension encore plus révoltante au regard du chaos sanitaire qui règne actuellement dans l’établissement. En quelques jours à peine, trois détenus ont rendu leur dernier souffle. Il s’agit de Nbassade Junior, décédé le vendredi 6 novembre, suivi de près par Dawe Cyrille et Erick Bernard, morts le dimanche 8 novembre.",
-    "Selon les informations recueillies par la rédaction du CNC, la tuberculose se propage à un rythme alarmant et incontrôlé. Le taux de contamination avoisinerait 50 % de la population carcérale. Les malades continuent d’être entassés avec les détenus encore sains, faute de structures adaptées permettant leur prise en charge et leur isolement."
-   ],
-   "lede": "À la prison de Ngaragba à Bangui, les familles paient des taxes illégales sur la nourriture pendant que les détenus meurent de maladie sans soins.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0ZHN2N6SlM4SlJpUjQ1bWZqZ3BvYk9LaUJzTDhjRnFPMHpsbnR2Z0tXUnZfbFpPcFJkUlVieW5uMG56VXZsV3hNak9ucmdyc285Qjh4LU9uSHQyTFBUM0xJc3V2U1NnMVdGNHM2TERmMno5N09zaFRSdU9BRFNzV01GZVhoNmdGa0xzWnNmMjhhZkpNa3IzaGY4WGg4cWVuUHEyLTV0OTFLNzNRYWg0Q2dxZEg?oc=5",
-   "title": "International Court of Justice issues ruling on Myanmar genocide case",
-   "source": "NPR",
-   "desk": "courts",
-   "published": "2026-11-19T09:45:26+00:00",
-   "seen": "2026-11-19T20:31:58+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORHZoWXZFSHFHR2cyZzZiRHFaZE9IblEyRG00SXdDNHV5VG1STVE5SW5fUGlzSkxUY2U4eWc0bVlwbjR1R1cwNE1JMENqd0NWNkRCUTE5eUNweWdCbjlkN0JuV19NOFFuYi1zYjNwcWczbmpES3R3VDR6THZMWVpBaThoZUdqdzdXNVVYdWc2WVd2cy1XZ0NFckJwQXRwMXV5eGhOb215VEJxZnRSSkdoLTdlUGhGZkE?oc=5",
-   "title": "International Court of Justice to issue ruling on Myanmar genocide case",
-   "source": "NPR",
-   "desk": "courts",
-   "published": "2026-11-19T09:45:26+00:00",
-   "seen": "2026-11-19T11:33:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.justsecurity.org/165228/icj-judgment-gambia-myanmar-genocide/?utm_source=rss&utm_medium=rss&utm_campaign=icj-judgment-gambia-myanmar-genocide",
-   "title": "The International Court of Justice Finds that Myanmar Committed Genocide Against the Rohingya: A Preliminary Analysis",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-11-19T09:39:27+00:00",
-   "seen": "2026-11-19T20:31:58+00:00",
-   "cats": [
-    "Atrocities",
-    "Featured Articles",
-    "International Law",
-    "Gambia v. Myanmar",
-    "Gaza",
-    "genocide",
-    "International Court of Justice (ICJ)",
-    "International Criminal Law"
-   ],
-   "description": "A preliminary analysis of the International Court of Justice's judgment in The Gambia v. Myanmar on genocide.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/11/Screenshot-2026-11-19-at-4.27.38-AM.png",
-   "paragraphs": [
-    "Today, the International Court of Justice found that the Republic of the Union of Myanmar committed genocide against the Rohingya ethnic group during its “clearance operations” in Northern Rakhine State in 2017. The Court applied its established interpretation of the Genocide Convention and its established standard of proof by fully convincing evidence. The Court found that Myanmar is legally obligated to offer restitution and compensation to surviving victims, with specific measures and amounts to be determined in future proceedings.",
-    "First, the Court found that Myanmar’s government and security forces committed acts of: (1) killing members of the Rohingya group, (2) causing serious bodily or mental harm to members of the Rohingya group, and (3) imposing measures intended to prevent births within the Rohingya group under article 2(a), (b), and (d), respectively, of the Genocide Convention. In particular, the Court found that Myanmar’s security forces killed at least 10,000 Rohingya, including through “the direct targeting of civilians, including women and very young children, and killings with knives and burning of people in houses. They also included killing by widespread indiscriminate shooting.”",
-    "The Court further found that Myanmar’s security forces caused “injuries resulting from shooting, knife wounds and burning. Widespread acts of rape, including gang and mass rape, and other forms of sexual violence, often accompanied by beatings or mutilation, also resulted in serious physical harm.” The Court also found that:",
-    "At least 1,834 acts of rape caused severe suffering for the victims, as well as suffering for their family members and persons who witnessed the acts. Approximately 326,000 Rohingya had their homes burned, leaving them with no place to return to, and many personally experienced the burning of their homes and villages. Finally, while not all of the approximately 700,000 Rohingya who were forced to flee experienced extreme hardship during the journey to Bangladesh, the evidence establishes that many of them did, and those who fled have not been allowed to return. (internal citations omitted)",
-    "taken together, the restrictions on marriages and births on Rohingya in Maungdaw Township, where nearly 500,000 Rohingya resided, the denial of legal registration for Rohingya children and the commission of at least 1,834 acts of rape targeting the Rohingya population during the 2017 clearance operations, when viewed in the context of the Government’s messages regarding uncontrolled Rohingya population growth, establish an intent to impact the capacity of members of the Rohingya community to reproduce normally and thus an intent to prevent births within the group.",
-    "Accordingly, the Court found that the evidence conclusively establishes the commission of acts listed in article 2(a), (b), and (d) of the Genocide Convention",
-    "Second, the Court found that the “only reasonable inference” supported by the evidence is that Myanmar’s government and security forces acted with the specific intent to destroy the Rohingya group, in substantial part, as such. The Court inferred genocidal intent from several factors, including: the general context, including the perpetration of other culpable acts systematically directed against the group; selective targeting of the Rohingya; perpetration of acts that violate the foundations of the Rohingya group, including sexual violence and targeting children; and the systematic nature and scale of the relevant conduct. Notably, the Court found “that the fact that Myanmar did not take every opportunity it had to destroy members of the Rohingya group does not preclude an inference of genocidal intent.”"
-   ],
-   "lede": "A preliminary analysis of the International Court of Justice's judgment in The Gambia v."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU3VYbnREYlVfTEpudHdiX3dqcDdwb24xakNjV3BvTGVYbVNNYnA3ZE5kc2h4Tkg0enNQVUtzLVZ4MmVucENWSlFyLXBvNWwxZDBuQ0tlY3hxVU5lbTVVRVcxdUQ1cUlSTGdlWWN0c1l0alRpVEg4U3BBbzktLWNTa1VQbHZwYU4zZnJoU0dyWGtpRTZJcE5UNjdmOTVEX2habTd5T1o1RkpyV1NHUEJkVWR4aWRVWHRtT0E?oc=5",
-   "title": "World Court finds Myanmar forces killed thousands of Rohingya, ruling ongoing - Al-Monitor",
-   "source": "Google News",
-   "desk": "courts",
-   "published": "2026-11-19T09:38:10+00:00",
-   "seen": "2026-11-19T11:33:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSURmc0tGeUM0X25YSjBNT1pXM1BESGl1aWFFTEZTU09iUi1vOFRRR0RQR045d2tudDlrQjRuc2xJZXF5VE5JNUFpT0cwZmlZRm9tcWl4Snc3TlhsS3RMMVloM09tbVpfOGhlaXo0MVpLZlpKak5jT25uY0xlTnA3Y3E4bGsyZWJDTWk2R2p5RFZYNVZmT0FSYjlZV3daV3F5UDAwZ2dzdXd4QXdGZ2F6OVg3bHRpMkdQMEVyaXp3?oc=5",
-   "title": "Who Decides Who Pays for the AU Mission in Somalia? December’s Test for Resolution 2719",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-11-19T09:05:09+00:00",
-   "seen": "2026-11-24T17:37:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://opiniojuris.org/2026/11/19/who-decides-who-pays-for-the-au-mission-in-somalia-decembers-test-for-resolution-2719/",
-   "title": "Who Decides Who Pays for the AU Mission in Somalia? December’s Test for Resolution 2719",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-11-19T09:00:00+00:00",
-   "seen": "2026-11-19T11:33:51+00:00",
-   "cats": [
-    "Africa",
-    "Featured",
-    "General",
-    "Public International Law",
-    "United Nations Security Council",
-    "African Union"
-   ],
-   "description": "[Lincoln Booth is an MSc candidate at the University of Oxford, a member of the Inner Temple and a research contributor to Oxford Pro Bono Publico, and spent more than two decades on cross-border i…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/African-Union-flags.jpeg?fit=620%2C413&ssl=1",
-   "paragraphs": [
-    "[ Lincoln Booth is an MSc candidate at the University of Oxford, a member of the Inner Temple and a research contributor to Oxford Pro Bono Publico, and spent more than two decades on cross-border infrastructure and investment transactions across Asia, Europe and the Middle East.]",
-    "Resolution 2719 was meant to give African Union peace operations a route to United Nations (UN) assessed financing. The African Union Support and Stabilization Mission in Somalia (AUSSOM) still depends on voluntary contributions for the mission’s own budget. In December, the UN Security Council must decide whether to renew AUSSOM. The mission’s mandate and United States funding both end on 31 December 2026. The question is whether the formal, step-by-step approach of the resolution and the UN’s structures for taking decisions hinder accountability and the development or implementation of the financing model AUSSOM needs.",
-    "On 1 July 2026 the United States told the African Union that funding would end with the mandate authorised by Resolution 2809. The three-year review of Resolution 2719 required by paragraph 17 falls in December 2026, alongside the decision on AUSSOM’s renewal.",
-    "Resolution 2719 does not itself oblige UN members to pay for AUSSOM. Article 17(2) of the UN Charter requires payment once the General Assembly apportions an expense. Before then, the African Union Peace and Security Council (AUPSC) must request support, and the UN Security Council must authorise access to assessed contributions. The question is whether these separate decisions allow AUSSOM to continue without anyone settling how the mission will be paid. The answer is yes. The Security Council can renew AUSSOM without opening the route to assessed financing. December will test whether the Council does so again.",
-    "Adopted on 21 December 2023, Resolution 2719 answered a durable grievance. UN peacekeeping is financed by assessed contributions that every member must pay, while African Union missions have relied largely on voluntary contributions for their own budgets. For AUSSOM, those contributions come from a few donors. The European Union approved a further EUR 75 million in April 2026, mainly for allowances, the United Kingdom pledged GBP 16.5 million for 2025, and the African Union contributed USD 40 million. The troop-contributing countries carry the shortfall, and their personnel have gone long periods without stipends.",
-    "Two paragraphs carry the mechanism. Paragraph 2 provides that the Security Council “agrees to consider on a case-by-case basis” requests from the AUPSC for assessed financing. Paragraph 6 caps this support at “not exceeding 75 per cent” of the mission’s annual budget, and provides for the remainder to be jointly mobilised by the African Union and the UN from the international community as extra-budgetary resources.",
-    "Several further acts are needed before assessed money reaches AUSSOM’s own budget, and paragraph 3 sets them out. Joint strategic assessment and planning by the African Union and the UN must come first. The AUPSC must then decide to request support. The Security Council must next decide whether the operation may receive assessed contributions. Only after this can a budget be proposed for the UN General Assembly to approve and apportion. Paragraph 4 sends the proposed budget through the Advisory Committee on Administrative and Budgetary Questions and the Fifth Committee before the General Assembly decides whether to approve it under Article 17 of the UN Charter. Article 17(2) requires UN members to pay the expenses apportioned to them by the General Assembly. The obligation attaches to the apportionment, not to the authorisation of the mission."
-   ],
-   "lede": "Resolution 2719 was meant to give African Union peace operations a route to United Nations (UN) assessed financing."
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/11/haiti-kenscoff-violence-highlights-continued-risk-of-killing-abduction-and-other-abuses-against-children-by-gangs-new-research/",
-   "title": "Haiti: Kenscoff violence highlights continued risk of killing, abduction and other abuses against children by gangs",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-11-19T08:58:39+00:00",
-   "seen": "2026-11-19T11:33:51+00:00",
-   "description": "Children in Haiti remain at risk of killings, abductions, sexual violence and other abuses by armed gangs, Amnesty International said in new research ahead of World Children’s Day. Amnesty International interviewed witnesses to the Kenscoff gang raid on 23 August 2026, in which 55 people were killed and 15 more were injured, according to a…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/11/Haiti-1024x683.jpg",
-   "paragraphs": [
-    "Amnesty International interviewed witnesses to the Kenscoff gang raid on 23 August 2026, in which 55 people were killed and 15 more were injured, according to a municipal official. The UN said at least three boys and two girls were among those killed. A further 67 people, including 13 children, were abducted, according to municipal data.",
-    "Witnesses told Amnesty International that the attack began when dozens of gang members raided various parts of the commune of Kenscoff, south of Port-au-Prince. They attacked people in their homes, shooting them and setting houses on fire. They looted belongings and shot residents as they tried to escape. They also attacked displaced people who were taking shelter in the Ark of the New Covenant Church and shot many of them.",
-    "“Survivors of the Kenscoff August attack, which came just weeks after another massacre in the same commune, described how they watched as gang members killed their relatives and friends, and how they were raped, beaten and abducted,” said Scott Edwards, Director of Amnesty International’s Crisis Response Programme.",
-    "“Children’s lives have been devastated by these horrors. Survivors must have access to mental health support and necessary protection services.",
-    "“On World Children’s Day, we are again calling for the Haitian authorities and the international community to urgently increase efforts to protect Haiti’s children as escalating gang violence continues to threaten their lives. Additionally, intensified security operations must not expose children to further harm.”",
-    "World Children’s Day, celebrated annually on 20 November, marks the anniversary of the adoption of the Convention on the Rights of the Child (CRC), which outlines the rights of every child and what governments must do to protect them. Haiti is a state party to the CRC.",
-    "Organized gangs – namely Grand Ravine, Ti Bwa, 5 Segon and 400 Mawozo – started attacking the mountainous commune of Kenscoff in January 2025. All four gangs are part of the Viv Ansanm coalition.",
-    "Kenscoff borders Pétion-Ville, where many government offices, embassies and key commercial interests are situated. The 23 August attack on the population, which began around 9pm and was primarily led by a group from the 5 Segon gang, further appeared to be a retaliation for intensified security operations against the gangs.",
-    "One teenage girl told Amnesty International that she hid under her bed as gunshots rang out: “When they came inside the house, they said everybody should get out [or else] they would kill us.”"
-   ],
-   "lede": "Amnesty International interviewed witnesses to the Kenscoff gang raid on 23 August 2026, in which 55 people were killed and 15 more were injured, according to a municipal official."
-  },
-  {
-   "url": "https://www.ejiltalk.org/the-channel-interpol-has-chosen-not-to-watch/",
-   "title": "The Channel INTERPOL Has Chosen Not to Watch",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-11-19T08:00:48+00:00",
-   "seen": "2026-11-19T11:33:51+00:00",
-   "cats": [
-    "Arrest Warrants",
-    "EJIL Analysis",
-    "Extradition",
-    "International Organizations",
-    "INTERPOL",
-    "channels of cooperation",
-    "Commission for the Control of INTERPOL's Files",
-    "confidentiality"
-   ],
-   "description": "In 2024 and 2025, INTERPOL restricted oversight of the largest channel of police cooperation it operates: direct messages between national police bureaus. Amendments to its rules now prevent INTERP…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.ejiltalk.org/wp-content/uploads/2026/11/5.-INTERPOL.jpg",
-   "paragraphs": [
-    "In 2024 and 2025, INTERPOL restricted oversight of the largest channel of police cooperation it operates: direct messages between national police bureaus. Amendments to its rules now prevent INTERPOL’s General Secretariat and the Commission for the Control of INTERPOL’s Files (CCF), the organization’s independent oversight body, from accessing the content of those messages unless they have permission or become aware of a potential breach of the rules. Ironically, the change came while INTERPOL was introducing NEXUS, a new messaging platform that makes messages easier to search.",
-    "Consider the situation of a dissident living abroad whose Red Notice has been refused or deleted by the CCF because the case is political. No INTERPOL check now prevents the same government that sought a Red Notice from turning to INTERPOL’s messaging system the next day to ask its counterparts abroad to locate or arrest that person on the same facts. Unless the General Secretariat is copied in, neither it nor the CCF will see the message, and the dissident will ordinarily never know it exists. As legal experts on INTERPOL have argued, these facts could have serious implications for INTERPOL’s accountability and legal immunity.",
-    "Each member country has a National Central Bureau (NCB), its liaison office for INTERPOL matters. Notices are requested by an NCB and published by the General Secretariat after a compliance check. Diffusions, which an NCB sends directly to other members, are recorded in INTERPOL’s databases and usually also reviewed, though they reach other countries first.",
-    "Direct messages are INTERPOL’s third channel. Through INTERPOL’s secure communication system, I-24/7, an NCB writes to one or more counterparts on any operational matter, including requesting the location or arrest of a named person. Unlike notices and diffusions, these messages are not recorded in INTERPOL’s databases unless the General Secretariat is copied or the sender consents ( Rules on the Processing of Data (RPD), Article 9(4)). INTERPOL puts messages in the tens of millions a year, against 27,525 notices and 30,015 diffusions in 2025.",
-    "At its General Assembly in Glasgow in November 2024, INTERPOL adopted the current text of Article 22(6) of the RPD. Where the General Secretariat “is not a recipient of, or has not accessed the exchange”, its role is now primarily to keep the channel secure. It must act to examine compliance when it “becomes aware of a potential violation” of the rules, but otherwise may not access the content without “explicit authorization by the entity concerned”. The provision applies notwithstanding the General Secretariat’s obligations under Title 1, Chapter II of the RPD (Articles 10 to 18, including the rights of access in Article 18) and Article 22(5), under which it manages data processing in the system, including through spot checks. In other words, the General Secretariat cannot access direct messages it was not copied in on unless it has explicit permission or becomes aware of a potential breach of INTERPOL’s rules."
-   ],
-   "lede": "In 2024 and 2025, INTERPOL restricted oversight of the largest channel of police cooperation it operates: direct messages between national police bureaus."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTlVT1pqRkh2Z3Q4d0ZzRHV2OHJTNTlnX3NyaVhicnJ3dHdVdkxFOVRkaFJwS0Jpa09WcUdqOFVCYjdNcndCd3RybEMzelFCOWlfakhNczd4TzM5M19lNWRhTTZ1SVJybl83VXR0cHhNRjktZDBzUnU3TzJNd0hUZVROdnZCd1Q5NnJZdQ?oc=5",
-   "title": "“Recognition and justice matter” for the Rohingya",
-   "source": "Doctors Without Borders",
-   "desk": "courts",
-   "published": "2026-11-19T08:00:00+00:00",
-   "seen": "2026-12-01T10:51:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSnpTTEM4UUNIZi1KbDViNGdmVlV2MTgxSUVGWjdra045RXVoZWhYbnNGcUFob1d1OUljd01LNGo1NGV5UDN6emRwVlZ2R0dtamU5RFo0SVBVSmVGR1MyUF9aSmlqZVRST0V2eE5vVGE1QS1sb2oyV05VVWF5T25XQ1lBVjhhN1FRV2VHMFVKak00TkluZzdrbzk0Q1BXOENRbjNHLXE1S3F6LWpYeHlXOVk0QWhpcE1vY1pObkxpT1FNV2xYSkZr?oc=5",
-   "title": "World Court finds Myanmar forces killed thousands of Rohingya, ruling ongoing",
-   "source": "Reuters",
-   "desk": "courts",
-   "published": "2026-11-19T08:00:00+00:00",
-   "seen": "2026-12-01T10:51:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTHNqVnRpaGlBX3ptcGJnbVpEWlZVRktjNTNlTGVpX3hMWjRMdkdlTFRzaXFNSHM5XzU3ZUxCN2tMMDN2d1BTMEtiRmlzOWtpclppTlB2alJrQklTU3AwcnFRMG5JSGxqZ3J5ZmlfQVFCSGN4NmljR1hrRndOZWhfSlh6TFJBRnA4MUE?oc=5",
-   "title": "Myanmar’s regime is convicted of genocide",
-   "source": "The Economist",
-   "desk": "courts",
-   "published": "2026-11-19T08:00:00+00:00",
-   "seen": "2026-12-01T10:51:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fSmlMbWJUY2FUQzhTYXNDN3ZvQmNlam8zcW96dXUzVEpldGRXYmFmamx4VkNBRUg0RVp1REdqYldJMlFVd1d4MzFMMlp2aV9kMU5tVzBjTU4?oc=5",
-   "title": "The Jerusalem Post",
-   "source": "The Jerusalem Post",
-   "desk": "courts",
-   "published": "2026-11-19T08:00:00+00:00",
-   "seen": "2026-12-01T10:51:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85c3BMWmlDanhLRlpOX0ZvNllwV1ZyQjh4X0VzcVJuUzdzTEY1X29VNjlRTGppZjZpaE1hU1I2a0JOQTMxN0pWZVM4M1dELWhrdWd4NHBnRzE?oc=5",
-   "title": "World court finds Myanmar committed genocide against the Rohingya population",
-   "source": "The Jerusalem Post",
-   "desk": "courts",
-   "published": "2026-11-19T08:00:00+00:00",
-   "seen": "2026-12-01T10:51:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02SExCZjF0aGNsbWNpUWl3aXlQbXliOF9LWDJjaWZCcllCaWYyOVBPUjNXZU5jaXpxS2VtalhramtkV09yczc1d293NVo1enlXem9XT29TbEI3ZU1KX3c?oc=5",
-   "title": "Myanmar committed genocide against Rohingya minority, top UN court rules",
-   "source": "BBC",
-   "desk": "courts",
-   "published": "2026-11-19T08:00:00+00:00",
-   "seen": "2026-11-29T17:46:15+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUUdpd2cteWd2QktGZjBxMnU0ckNzRzVhUlhfUmIzbkpGNHJsUDJsN285SnFhMEpCc0dtRzdyOGVCbEpIbUhwVUtMTGFHZ3NfS0FsdXkxaG94bG1JeUF3MXduWVpHWTNyNWxqdTh6Smh6SEFQaE9vbzhsZlJBSE9za2ZoSkxmS3U2MmVGbQ?oc=5",
-   "title": "World Court finds Myanmar responsible for Rohingya genocide in landmark ruling",
-   "source": "Radio Free Asia",
-   "desk": "courts",
-   "published": "2026-11-19T08:00:00+00:00",
-   "seen": "2026-11-29T17:46:15+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [
