@@ -1,49 +1,623 @@
 {
- "updated": "2026-12-04T07:53:00+00:00",
+ "updated": "2026-12-04T16:57:20+00:00",
  "briefing": {
-  "headline": "The ICC, Myanmar and sanctions",
-  "period": "Nov 27–Dec 3",
-  "made": "2026-12-03T11:29:06+00:00",
+  "headline": "The ICC, Myanmar and Ukraine",
+  "period": "Nov 28–Dec 4",
+  "made": "2026-12-04T16:57:20+00:00",
   "bullets": [
    {
-    "text": "The Office of the Prosecutor (OTP) of the International Criminal Court (ICC) today launched its Annual Report 2026, highlighting continued responsiveness to calls from victims and affected communities, and tangible…",
+    "text": "The Republic of San Marino, a State Party to the Rome Statute of the International Criminal Court (ICC) since 2002, has pledged a voluntary contribution of EUR 20.000 to the Trust Fund for Victims (TFV).",
     "source": "International Criminal Court",
-    "url": "https://www.icc-cpi.int/news/icc-office-prosecutor-launches-annual-report-2026-collective-resolve-service-justice",
+    "url": "https://www.icc-cpi.int/news/san-marino-pledged-first-time-voluntary-contribution-trust-fund-victims",
     "theme": "the ICC"
    },
    {
-    "text": "The Malaysian government plans to deport nearly 7,000 people to Myanmar in December 2026, Human Rights Watch said today.",
-    "source": "Human Rights Watch",
-    "url": "https://www.hrw.org/news/2026/12/02/malaysia-thousands-face-deportation-to-myanmar",
+    "text": "[ Aashish Yadav is a PhD Candidate and Research Assistant at the Peter McMullin Centre on Statelessness, Melbourne Law School.",
+    "source": "Opinio Juris",
+    "url": "https://opiniojuris.org/2026/12/04/the-presence-and-absence-of-citizenship-in-the-gambia-v-myanmar-decision/",
     "theme": "Myanmar"
    },
    {
-    "text": "Amnesty International and the International Federation for Human Rights call on the EU to urgently ensure ICC can access the European Central Bank and other public banking solutions.",
-    "source": "Amnesty International",
-    "url": "https://www.amnesty.org/en/latest/news/2026/12/eu-protect-the-icc-from-us-sanctions/",
-    "theme": "sanctions"
+    "text": "Almost five years into its war against Ukraine, Russia's demands are not only unlikely to be achieved, but are structurally unachievable.",
+    "source": "Just Security",
+    "url": "https://www.justsecurity.org/166829/russia-war-on-ukraine-already-failed/?utm_source=rss&utm_medium=rss&utm_campaign=russia-war-on-ukraine-already-failed",
+    "theme": "Ukraine"
    },
    {
-    "text": "Les mercenaires Kouango imposent un racket systématique aux éleveurs peuls en Centrafrique, provoquant une grave pénurie de viande.",
-    "source": "Corbeau News Centrafrique",
-    "url": "https://corbeaunews-centrafrique.org/mercenaires-kouango-pillage-eleveurs-peuls/",
+    "text": "Cette mission fait suite à un cas de justice populaire enregistré en septembre dernier.",
+    "source": "Radio Ndeke Luka",
+    "url": "https://www.radiondekeluka.org/109305-centrafrique-des-autorites-locales-du-fertit-sensibilisent-contre-la-justice-populaire",
     "theme": "the Central African Republic"
    },
    {
-    "text": "UN Secretary-General António Guterres on Tuesday strongly condemned an arson attack by Israeli settlers on a church in the Palestinian village of Taybeh and a separate attack on another church near the village of Aboud…",
+    "text": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being…",
     "source": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
     "theme": "Israel and Palestine"
    },
    {
-    "text": "The opening of the trial of former Philippine President Rodrigo Duterte before the International Criminal Court (ICC) marks a historic milestone (…)",
-    "source": "FIDH",
-    "url": "https://www.fidh.org/en/issues/international-justice/international-criminal-court-icc/philippines-opening-of-duterte-s-icc-trial-marks-a-historic-step",
-    "theme": "victims and reparations"
+    "text": "“These sickening attacks, coming just over a week after the International Court of Justice (ICJ) found that Myanmar committed genocide against the Rohingya people in 2017 clearance operations, should serve as an urgent…",
+    "source": "Amnesty International",
+    "url": "https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/",
+    "theme": "genocide"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN0gzdHhUTkZqdi1Ncnc0dFExQW5JV1V1R28tS3dCTzhxMG1qcEpzOVpfR0pNeXNwVW4xWmxmODBKYTFwZ2hXRHVrUGtNQlJBakw5b2RHdjM3dXYxYkVUckt1dm9LZEZNdWxRSGZCS0VSWk8yazgtZ1pHaGt5a1hyYw?oc=5",
+   "title": "Genocide by Preventing Births: A Legal First in the ICJ’s Myanmar Judgment",
+   "source": "Just Security",
+   "desk": "courts",
+   "published": "2026-12-04T15:53:47+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://lieber.westpoint.edu/algorithmic-amnesia-architecture-post-strike-accountability/",
+   "title": "Algorithmic Amnesia and the Architecture of Post-Strike Accountability",
+   "source": "Articles of War",
+   "desk": "analysis",
+   "published": "2026-12-04T15:30:24+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Accountability",
+    "AI",
+    "AoW Posts",
+    "Blog",
+    "accountability",
+    "algorithm",
+    "algorithmic amnesia",
+    "artificial intelligence"
+   ],
+   "byline": "Lieber Institute",
+   "description": "This post focuses on the evidentiary record needed to assess a decision and accountability for it after a strike.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://lieber.westpoint.edu/wp-content/uploads/2026/12/Drone.jpg",
+   "paragraphs": [
+    "These works provide context, not legal authority; this post stands on existing law and can be read independently. The author thanks LTC Doug Reisinger and his talented team in the Contract and Fiscal Law Department of The U.S. Army Judge Advocate General’s Legal Center and School for their technical review of this note.",
+    "In Stanley Kubrick’s 2001: A Space Odyssey, when astronaut Dave Bowman demands that the pod doors be opened so he can disconnect the onboard supercomputer HAL 9000, HAL famously replies, “ I’m sorry, Dave, I’m afraid I can’t do that .” If a commander or investigating officer asks an artificial intelligence (AI) system to reconstruct the exact basis for a contested airstrike, the machine’s answer may be much the same, not out of malice or defiance, but because the architecture suffers from engineered algorithmic amnesia.",
+    "In an earlier post on Articles of War, I examined how AI decision-support systems can generate “algorithmic friction” before an engagement, compressing decision timelines, obscuring underlying uncertainty, and creating an illusion of positive control while hollowing out its substance. The architectural challenge continues after a strike. At that point, the evidentiary record may be too thin to evaluate whether the use of force was lawful.",
+    "Consider a hypothetical airstrike under investigation. An AI-assisted targeting application synthesizes multi-sensor intelligence and nominates a vehicle in a convoy as an enemy mobile launcher. The commander approves the engagement, and subsequent reporting indicates disproportionate civilian casualties. An investigating officer is appointed to determine the facts. The command produces the digital approval log bearing the commander’s credentials, but the targeting application did not preserve a transient sensor-degradation warning that accompanied its recommendation. In the weeks since the strike, the software’s model weights have been updated through routine patching. Meanwhile, the system logs and version history necessary to reconstruct what appeared on the operator’s screen reside on servers managed by a defense contractor and the procurement contract never guaranteed government investigators timely forensic access. The command can prove who authorized the strike. It cannot reliably establish what informed the judgment.",
+    "The scenario leaves the strike’s lawfulness unresolved. A missing record can frustrate an inquiry into misconduct, deprive a diligent commander of the evidence that reasonable precautions were taken, and leave victims without a credible account. The accountability gap may begin months or years before a strike, in engineering and acquisition decisions about what a system records, how long those records survive, and who has the legal right to examine them.",
+    "For military AI systems that materially inform the use of force, the ability to reconstruct consequential decisions should be an operational design requirement. Before fielding, the government should require and test whether an authorized investigator can recover the material basis for a decision. A bounded record can preserve the decision environment humans encountered without capturing every internal mathematical weight of a neural network or requiring the transfer of a vendor’s proprietary source code. The architecture and contract should define how investigators will access that record."
+   ],
+   "lede": "This post focuses on the evidentiary record needed to assess a decision and accountability for it after a strike."
+  },
+  {
+   "url": "https://www.amnesty.org/en/latest/news/2026/12/global-kosovos-ratification-of-the-ljubljana-the-hague-convention-important-step-towards-better-prosecuting-crimes-under-international-law/",
+   "title": "Global: Kosovo’s ratification of the Ljubljana-The Hague Convention important step towards better prosecuting crimes under international law",
+   "source": "Amnesty International",
+   "desk": "rights",
+   "published": "2026-12-04T15:22:11+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "description": "Reacting to yesterday’s adoption by Kosovo’s Assembly of the law ratifying the Ljubljana-The Hague Convention, Carolyn Horn, Programme Director for Law and Policy at Amnesty said: “By ratifying this landmark Convention, Kosovo has put itself on the right side of history and helped move the world closer to ensuring effective cooperation among states for the…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.amnesty.org/en/wp-content/uploads/2025/09/294030-scaled.jpg",
+   "paragraphs": [
+    "“By ratifying this landmark Convention, Kosovo has put itself on the right side of history and helped move the world closer to ensuring effective cooperation among states for the investigation and prosecution of crimes under international law, including genocide, crimes against humanity and war crimes. Kosovo must now promptly implement the Convention fully under domestic law.",
+    "“Kosovo’s ratification means that this Convention should enter into force in the near future. This is a huge step forward for strengthening the framework of international justice and improving victims and survivors’ access to justice, truth and reparations, at a time when multilateral institutions are under threat. Other nations should follow Kosovo’s example and promptly ratify the treaty without reservations.",
+    "By ratifying this landmark Convention, Kosovo helped move the world closer to ensuring effective cooperation for the investigation and prosecution of crimes under international law",
+    "“The Convention is an international instrument that provides new and urgently needed additional tools that will help deliver justice and ensure better human rights protection. With atrocity crimes being committed across the world, the broadest possible adoption of the Convention is one crucial element to close the accountability gap in international law.",
+    "“This Convention provides concrete mechanisms to facilitate accountability for crimes under international crimes, and for more effectively combating impunity. It better enables states to fulfil their duty to pursue individuals who have committed crimes under international law and ensures that there are fewer ‘safe havens’ for those suspected of those crimes.”",
+    "Following the adoption of the negotiated final text by 68 states in Ljubljana, Slovenia, in 2023, the Ljubljana-The Hague Convention on International Cooperation in the Investigation and Prosecution of Genocide, Crimes against Humanity, War Crimes and other International Crimes, also known as the Mutual Legal Assistance Treaty (MLA), was opened for signature in The Hague in February 2024.",
+    "Since two States, Latvia and Albania, have already ratified the Convention, it will enter into force three months after the deposit of its instrument of ratification by Kosovo. Thirty-seven further countries have signed the Convention, indicating their intent to ratify in the future.",
+    "The treaty fills a gap in the international justice framework by clarifying and cementing the duties and obligations of states to cooperate with each other in cases involving crimes under international law. The Convention sets out international obligations of states in the investigation and prosecution of crimes under international law, including on mutual legal assistance and extradition.",
+    "It includes a number of ground-breaking provisions, such as on enforcing orders between states for reparations to victims, and setting out victims’ rights within transnational criminal justice processes. The Convention emphasizes the duty to provide fair treatment throughout; statutes of limitations for the crimes falling under the Convention have largely been outlawed; and language on gender was improved."
+   ],
+   "lede": "“By ratifying this landmark Convention, Kosovo has put itself on the right side of history and helped move the world closer to ensuring effective cooperation among states for the investigation and prosecution of crimes…",
+   "tags": [
+    "icc"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0hzV290dFVqUzBpbU53a2ZhcmhvdmU2dWtFc3hfaW82dDJ3YmFtOU9SSDkwaGxlUTlCcy11WjU4ME9EODFOY0UtWTFYMjgzZG1JNmRNVHVkNHpXa3ltdU5IOFFESnBKeDk1dVZBOUJPUU03U1Q1U2lYQVpYRjc1N3lIUDBRazhTSERSaDBWWU5YS1Y2WVJpcS1pVXR3VW5ORVY2czVkbTRHVFJtX2t3X2NxNErSAboBQVVfeXFMTUxFdDQzYVpiVkVKWXJsZ3pTcklRNXgxcVppQW4xNWJIT0hUazlyanRhcTVtcTRvRF9rdTlac09GUWNncEF4SVlSRmhMQlFuX1ZDZEVFQnVmTDRIQXlGM1M2TWhEYnZhOTg1T0NKU29faXhsZGl4RU9JcTBxX3JyZHpRS1NQdVo4ZUFFNW5CdzJvQWVRZ1laRTZmWVYxMl9OOVJOQng2NExYVnR2cUZQSmZjY01KLVk4a3p3?oc=5",
+   "title": "Nationalist protesters in Myanmar rally against UN court’s genocide ruling",
+   "source": "Al Jazeera",
+   "desk": "courts",
+   "published": "2026-12-04T15:11:43+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.radiondekeluka.org/109305-centrafrique-des-autorites-locales-du-fertit-sensibilisent-contre-la-justice-populaire",
+   "title": "Centrafrique: des autorités locales du Fertit sensibilisent contre la justice populaire",
+   "source": "Radio Ndeke Luka",
+   "desk": "car",
+   "published": "2026-12-04T15:10:42+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Justice",
+    "Le Reste de l'Actu"
+   ],
+   "lang": "fr",
+   "description": "À Ouadda Maïkaga, située à 204 kilomètres de Bria, dans la Haute-Kotto, les initiatives se multiplient pour lutter contre la justice populaire. Des autorités administratives et judiciaires de Bria, accompagnées de défenseurs locaux des droits de l’homme, ont organisé la semaine dernière une rencontre de sensibilisation à l’intention de la population. Cette mission fait suite…",
+   "image": "https://www.radiondekeluka.org/wp-content/uploads/2026/12/Ouadda.jpeg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Cette mission fait suite à un cas de justice populaire enregistré en septembre dernier. Trois personnes accusées de sorcellerie avaient été battues à mort après le décès d’une femme à la suite d’un accouchement. Une situation qui suscite l’inquiétude des habitants.",
+    "Face à ces violences, Fatime Annie Colette, présidente de l’Organisation des femmes centrafricaines (OFCA) de Ouadda, plaide pour le déploiement des forces de l’ordre dans la localité.",
+    "« Nous enregistrons beaucoup de violences de toutes sortes parce qu’il n’y a pas d’officiers de police judiciaire (OPJ) dans notre localité. Nous demandons au gouverneur de tout faire pour que des OPJ soient affectés à la sous-préfecture de Ouadda », sollicite-t-elle.",
+    "Le gouverneur de la région du Fertit, Thierry Evariste Biguinendi, condamne ces pratiques qu’il estime contraires aux efforts de consolidation de la paix dans cette partie du pays. Il appelle la population à mettre fin à toute forme de justice privée.",
+    "«Lorsqu’une personne tombe malade, certaines personnes sont accusées de pratiques occultes et tenues pour responsables de son état de santé. Si le malade venait à décéder, les personnes accusées seraient alors prises pour cibles. Les trois victimes ont été torturées, enfermées dans des sacs, puis noyées. Une pratique condamnable qui doit cesser immédiatement », déplore-t-il.",
+    "Le gouverneur affirme avoir également interpellé les chefs locaux sur leur responsabilité dans la prévention de ces actes.",
+    "«J’ai averti les chefs locaux que toute personne impliquée dans de tels actes pourrait être appelée à répondre de ses actes devant la justice. Il en va de même pour les notables qui resteraient passifs face à ces pratiques », met-il en garde.",
+    "Face à cette situation, les habitants de la localité demande le déploiement rapide des forces de sécurité intérieure (FSI) dans la sous-préfecture ainsi que le renforcement des campagnes de sensibilisation au respect des droits humains."
+   ],
+   "lede": "Cette mission fait suite à un cas de justice populaire enregistré en septembre dernier. Trois personnes accusées de sorcellerie avaient été battues à mort après le décès d’une femme à la suite d’un accouchement.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.icc-cpi.int/news/san-marino-pledged-first-time-voluntary-contribution-trust-fund-victims",
+   "title": "San Marino pledged for the first time a voluntary contribution to the Trust Fund for Victims",
+   "source": "International Criminal Court",
+   "desk": "courts",
+   "published": "2026-12-04T15:09:42+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "The Republic of San Marino, a State Party to the Rome Statute of the International Criminal Court (ICC) since 2002, has pledged a voluntary contribution of EUR 20.000 to the Trust Fund for Victims (TFV). Their contribution would be the first to TFV, which reaffirms their commitment to international justice and to the rights of victims of crimes under the Rome Statute.Unrestricted contributions to the TFV advance its mandate to raise awareness of the plight of victims, mobilise resources for their benefit and implement programmes that serve them – encompassing both ICC-ordered reparations and other programmes for the benefit of victims that address the physical, psychological, and material needs of victims and affected communities.Judge O-Gon Kwon, Member of the Board of Directors of the TFV, stated: “San Marino’s pledge to the Trust Fund for Victims shows that every State, whatever its size, can help ensure that victims of the gravest crimes are not forgotten. We are deeply grateful for this commitment which will contributes to measures delivered on behalf of the ICC to set the conditions to prevent the most heinous crimes from reoccurring.”H.E. Mr. Luca Beccari, Minister of Foreign and Political Affairs of San Marino, stated: “San Marino is proud to become part of the family of countries supporting the TFV, so as to enable the Fund to continue implementing its activities. San Marino highly values the TFV’s work in fostering trust in justice and contributing to long-term peace and stability in affected communities. At a time when the ICC and the Rome Statute are under unprecedented pressure, San Marino reaffirms, its relentless support to the Court, its bodies and the entire rule-based international order.”This pledge marks the first time in its history that San Marino has committed resources to the TFV. With San Marino's contribution, all States Parties of the Group of Western Europe and Others have contributed at least once to the programmes for the benefit of victims of the TFV.For more information about the Trust Fund for Victims at the ICC, please contact trustfundforvictims@icc-cpi.int or visit www.trustfundforvictims.org. You can also follow the TFV’s activities on X, LinkedIn, Bluesky, and Facebook.Background information about the Trust Fund for VictimsVoluntary contributions to the Trust Fund for Victims ensure the delivery of the reparative mandate of the International Criminal Court by funding services and activities that provide recognition, commemoration and material support through rehabilitative programmes.The TFV appeals to States Parties and other entities to contribute to the delivery of reparations to victims in dire need, particularly in relation to the Ntaganda and Ongwen cases. The annual programme funding target of the TFV is set at a minimum of EUR 10 million.Contributions to the Trust Fund for Victims support peace and stabilisation efforts to prevent violence from reoccurring and qualify as Official Development Assistance (ODA)-eligible. TFV programmes for the benefit of victims of crimes under the jurisdiction of the ICC contribute to the broader impact of several United Nations Sustainable Development Goals (SDGs), including peace, justice, and strong institutions (SDG 16), poverty reduction (SDG 1), good health and well-being (SDG 3), gender equality (SDG 5), decent work and economic growth (SDG 8), reduced inequalities (SDG 10) and climate action (SDG 13).",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.icc-cpi.int/sites/default/files/styles/press_release/public/2026-12/PR%20San%20Marino.JPG?itok=0YD7y8Sf",
+   "paragraphs": [
+    "Unrestricted contributions to the TFV advance its mandate to raise awareness of the plight of victims, mobilise resources for their benefit and implement programmes that serve them – encompassing both ICC-ordered reparations and other programmes for the benefit of victims that address the physical, psychological, and material needs of victims and affected communities.",
+    "Judge O-Gon Kwon, Member of the Board of Directors of the TFV, stated: “San Marino’s pledge to the Trust Fund for Victims shows that every State, whatever its size, can help ensure that victims of the gravest crimes are not forgotten. We are deeply grateful for this commitment which will contributes to measures delivered on behalf of the ICC to set the conditions to prevent the most heinous crimes from reoccurring.”",
+    "H.E. Mr. Luca Beccari, Minister of Foreign and Political Affairs of San Marino, stated: “San Marino is proud to become part of the family of countries supporting the TFV, so as to enable the Fund to continue implementing its activities. San Marino highly values the TFV’s work in fostering trust in justice and contributing to long-term peace and stability in affected communities. At a time when the ICC and the Rome Statute are under unprecedented pressure, San Marino reaffirms, its relentless support to the Court, its bodies and the entire rule-based international order.”",
+    "This pledge marks the first time in its history that San Marino has committed resources to the TFV. With San Marino's contribution, all States Parties of the Group of Western Europe and Others have contributed at least once to the programmes for the benefit of victims of the TFV.",
+    "For more information about the Trust Fund for Victims at the ICC, please contact trustfundforvictims@icc-cpi.int or visit www.trustfundforvictims.org. You can also follow the TFV’s activities on X, LinkedIn, Bluesky, and Facebook.",
+    "Background information about the Trust Fund for Victims Voluntary contributions to the Trust Fund for Victims ensure the delivery of the reparative mandate of the International Criminal Court by funding services and activities that provide recognition, commemoration and material support through rehabilitative programmes.",
+    "The TFV appeals to States Parties and other entities to contribute to the delivery of reparations to victims in dire need, particularly in relation to the Ntaganda and Ongwen cases. The annual programme funding target of the TFV is set at a minimum of EUR 10 million.",
+    "Contributions to the Trust Fund for Victims support peace and stabilisation efforts to prevent violence from reoccurring and qualify as Official Development Assistance (ODA)-eligible. TFV programmes for the benefit of victims of crimes under the jurisdiction of the ICC contribute to the broader impact of several United Nations Sustainable Development Goals (SDGs), including peace, justice, and strong institutions (SDG 16), poverty reduction (SDG 1), good health and well-being (SDG 3), gender equality (SDG 5), decent work and economic growth (SDG 8), reduced inequalities (SDG 10) and climate action (SDG 13)."
+   ],
+   "lede": "The Republic of San Marino, a State Party to the Rome Statute of the International Criminal Court (ICC) since 2002, has pledged a voluntary contribution of EUR 20.000 to the Trust Fund for Victims (TFV)."
+  },
+  {
+   "url": "https://www.radiondekeluka.org/109303-centrafrique-la-minusca-devoile-son-nouveau-plan-daction-apres-la-reconduction-de-son-mandat",
+   "title": "Centrafrique: la Minusca dévoile son nouveau plan d’action après la reconduction de son mandat",
+   "source": "Radio Ndeke Luka",
+   "desk": "car",
+   "published": "2026-12-04T15:06:03+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Sécurité",
+    "Le Reste de l'Actu"
+   ],
+   "lang": "fr",
+   "description": "Fr : Sa : Après la prolongation de son mandat jusqu’en novembre 2027, la Minusca s’engage dans une nouvelle phase de son action en République centrafricaine. Face à la presse le jeudi 03 décembre 2026, la porte-parole de la mission onusienne a présenté les principales priorités de ce nouveau mandat. L’organisation entend désormais passer de…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.radiondekeluka.org/wp-content/uploads/2026/02/HCCF3VuWUAAxeGi.jpeg",
+   "paragraphs": [
+    "Après la prolongation de son mandat jusqu’en novembre 2027, la Minusca s’engage dans une nouvelle phase de son action en République centrafricaine. Face à la presse le jeudi 03 décembre 2026, la porte-parole de la mission onusienne a présenté les principales priorités de ce nouveau mandat. L’organisation entend désormais passer de la stabilisation à la consolidation des acquis. Les précisions avec Emmanuel Samboli Fils."
+   ],
+   "lede": "Après la prolongation de son mandat jusqu’en novembre 2027, la Minusca s’engage dans une nouvelle phase de son action en République centrafricaine.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.radiondekeluka.org/109298-cps-le-general-theophile-tchimangoa-entendu-pour-la-1ere-fois-dans-laffaire-bossembele",
+   "title": "CPS: le général Théophile Tchimangoa entendu pour la 1ère fois dans l’affaire Bossembele",
+   "source": "Radio Ndeke Luka",
+   "desk": "car",
+   "published": "2026-12-04T14:56:12+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Justice",
+    "Le Reste de l'Actu"
+   ],
+   "lang": "fr",
+   "description": "La Cour pénale spéciale (CPS) a entendu, ce 3 décembre, le général Thomas Théophile Tchimangoa, ancien directeur général de la garde présidentielle sous le régime de François Bozizé. Ce témoignage intervient dans le cadre du procès portant sur des crimes contre l’humanité présumés commis entre 2009 et 2012 à Bangui, Bossembélé et Bouar. L’ancien président…",
+   "image": "https://www.radiondekeluka.org/wp-content/uploads/2026/12/General-Tchimangoa-1.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "La Cour pénale spéciale (CPS) a entendu, ce 3 décembre, le général Thomas Théophile Tchimangoa, ancien directeur général de la garde présidentielle sous le régime de François Bozizé. Ce témoignage intervient dans le cadre du procès portant sur des crimes contre l’humanité présumés commis entre 2009 et 2012 à Bangui, Bossembélé et Bouar. L’ancien président est inculpé aux côtés d’Eugène Ngaïkosset, de Vianney Semndiro et de Firmin Junior Danboy.",
+    "Pendant plus de six heures, le général Thomas Théophile Tchimangoa a répondu aux questions des juges, des avocats de la défense et de la partie civile. Appelé à la barre à la demande de la défense d’Eugène Ngaïkosset, l’ancien responsable de la garde présidentielle a notamment évoqué les conditions de détention des prisonniers et le fonctionnement du centre militaire de Bossembélé.",
+    "À propos du transfèrement de Charles Massi à Bangui, le témoin a désigné le capitaine Vianney Semndiro et le lieutenant Ngaïboy, aujourd’hui décédé, comme les personnes qui auraient assuré cette opération. Selon lui, une telle mission ne pouvait être effectuée sans l’accord d’une autorité supérieure. Il rapporte également que l’un des membres de l’équipe aurait déclaré qu’ils avaient capturé un « gros oiseau ».",
+    "Cette version rejoint en partie les déclarations du fils de Charles Massi, précédemment entendu par la Cour. Celui-ci avait également désigné Vianney Semndiro comme étant la personne qui avait ramené son père à Bangui.",
+    "Interrogé par les juges sur l’origine de ses informations, le général a reconnu ne pas avoir assisté aux faits. « Je l’ai écouté à la radio. Mais demandez à l’intéressé qui est là. Il vous en dira davantage, car j’étais affecté à Ndélé à l’époque », a-t-il répondu.",
+    "Sur la présence de la garde présidentielle au sein de la prison civile, le témoin a expliqué que son intervention était encadrée par un décret présidentiel. En revanche, il a déclaré ne pas savoir quelle autorité ordonnait les détentions. Il a toutefois indiqué que les responsables du centre se plaignaient régulièrement des conditions d’alimentation des prisonniers.",
+    "Le général Thomas Théophile Tchimangoa a également affirmé que des actes de torture étaient infligés aux détenus. Il a expliqué que cette situation motivait notamment ses déplacements à Bossembélé. Interrogé sur l’autorité qui exerçait le contrôle sur ce centre militaire, il a cité l’ancien président François Bozizé et son fils, Francis Bozizé, qui occupait alors le poste de ministre délégué à la Défense.",
+    "Les avocats de la partie civile ont également voulu savoir qui exerçait son autorité sur le caporal Yaya, présenté comme le responsable de la prison civile. « Je ne sais pas, les ordres peuvent être indirects ou directs », a répondu le témoin.",
+    "De son côté, la défense de François Bozizé lui a demandé s’il détenait des informations selon lesquelles l’ancien chef de l’État aurait donné des instructions concernant Charles Massi. « Non », a-t-il répondu.",
+    "Concernant Eugène Ngaïkosset, le général a indiqué que celui-ci avait déjà été nommé au bataillon amphibie alors qu’il effectuait un stage à l’étranger. Il a ajouté qu’il l’avait souvent aperçu avec ses hommes sur l’axe de Bocaranga et dans d’autres régions du pays."
+   ],
+   "lede": "La Cour pénale spéciale (CPS) a entendu, ce 3 décembre, le général Thomas Théophile Tchimangoa, ancien directeur général de la garde présidentielle sous le régime de François Bozizé.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.icc-cpi.int/news/international-criminal-court-and-unafei-hold-2nd-joint-seminar-advancing-witness-protection",
+   "title": "International Criminal Court and UNAFEI hold 2nd joint seminar on advancing Witness Protection",
+   "source": "International Criminal Court",
+   "desk": "courts",
+   "published": "2026-12-04T14:51:51+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "From 1 to 4 December 2026, the International Criminal Court (ICC) in partnership with the United Nations Asia and Far East Institute for the Prevention of Crime and the Treatment of Offenders (UNAFEI), held a seminar on “Advancing Witness Protection: Challenges, Insights, and Good Practices” at UNAFEI premises in Tokyo, Japan. The event brought together prosecutors, judges, public officials, police officers, investigators and other criminal justice practitioners from 7 countries worldwide, with a view to enhancing witness protection capacities in participating criminal justice authorities. Participants had the chance to discuss challenges and good practices, including on topics such as witness protection measures against organized criminal groups and practical support to mitigate psychological harm of witnesses. Presentations were given by ICC representatives, Japanese law enforcement experts, and UNAFEI staff on protection and victim support.The event was organised as part of the ongoing collaboration between the ICC and UNAFEI in the areas of witness protection and victim support. It marks the second jointly organised event under this partnership. This seminar was organised with the financial support of the European Union.For further information, please contact the ICC Public Affairs Unit: PublicAffairs.Unit@icc-cpi.int . You can also follow the Court’s activities on Twitter/X, Facebook, YouTube, Instagram and Flickr.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.icc-cpi.int/sites/default/files/styles/press_release/public/2026-12/image%20%283%29%20%281%29.png?itok=lK_fiFhH",
+   "paragraphs": [
+    "Participants had the chance to discuss challenges and good practices, including on topics such as witness protection measures against organized criminal groups and practical support to mitigate psychological harm of witnesses. Presentations were given by ICC representatives, Japanese law enforcement experts, and UNAFEI staff on protection and victim support.",
+    "The event was organised as part of the ongoing collaboration between the ICC and UNAFEI in the areas of witness protection and victim support. It marks the second jointly organised event under this partnership. This seminar was organised with the financial support of the European Union.",
+    "For further information, please contact the ICC Public Affairs Unit: PublicAffairs.Unit@icc-cpi.int. You can also follow the Court’s activities on Twitter/X, Facebook, YouTube, Instagram and Flickr."
+   ],
+   "lede": "From 1 to 4 December 2026, the International Criminal Court (ICC) in partnership with the United Nations Asia and Far East Institute for the Prevention of Crime and the Treatment of Offenders (UNAFEI), held a seminar on…"
+  },
+  {
+   "url": "https://www.justsecurity.org/166829/russia-war-on-ukraine-already-failed/?utm_source=rss&utm_medium=rss&utm_campaign=russia-war-on-ukraine-already-failed",
+   "title": "Russia is Still Fighting its War Against Ukraine",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-04T14:48:06+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Armed Conflict",
+    "Atrocities",
+    "Civilian Harm",
+    "Congress",
+    "Executive Branch",
+    "Human Rights",
+    "International and Foreign",
+    "Military"
+   ],
+   "description": "Almost five years into its war against Ukraine, Russia's demands are not only unlikely to be achieved, but are structurally unachievable.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/GettyImages-2291696003.jpg",
+   "paragraphs": [
+    "Expectations of a diplomatic breakthrough in the nearly five-year full-scale Russian invasion of Ukraine remain dim, despite recent talks in Abu Dhabi. While negotiators projected high hopes, envoys left with what have become familiar outcomes of the format: no ceasefire, no halt to strikes on infrastructure, and no pause to Russian raids on Black Sea shipping. As has become a pattern, Ukraine proposed a ceasefire and Russia rejected it out of hand, with a prisoner swap, however laudable, being the only tangible outcome.",
+    "Similarly, in a recent appearance on the U.S. news magazine program 60 Minutes, President Donald Trump obliquely reiterated his expectation that Ukraine would have to surrender territory in exchange for Russian forbearance. “I think we’re gonna have it done, and I think it’s gonna happen,” said the president, emphasizing his belief that the war never would have happened if he had been in office. “[T]hey’re gonna end up with a little bit different shape, Ukraine.”",
+    "At least in key respects, both Trump and the Russian leadership continue to articulate the notion that only Ukrainian concessions can finally end the war. This is, on the one hand, intuitive based on casual assumptions about Russia’s manifold advantages in materiel and manpower, not to mention Russia’s historical reputation (if overstated) for sustaining and eventually winning dogged, grueling wars of attrition. By that logic, the arithmetic — and time — favors grinding Russian progress and inexorable, if slow, Ukrainian collapse.",
+    "Yet, this is not what has been happening on the battlefield. Certainly, Russian forces have and continue to inflict a grievous — and what should be deemed genocidal — toll on Ukraine and its people, including innocent civilians and children. But Russia’s offensives have made virtually no net progress in 2026, while Ukrainian forces have made clear net gains in their own autumn counteroffensives. Even in 2025, which had been widely covered in the international press as a banner year for Russian advances, Moscow had only managed to wrest less than 0.8 percent of Ukrainian territory, to little operational, much less strategic, effect. At that pace, Russian troops would have needed 52 years before they could take Kyiv, and they would have captured the rest of Ukraine only by 2131. And that was before Russia’s military progress fully sputtered this year. Moreover, the negligible gains have come at an astounding cost of lives lost even for Russia — a credible new estimate reportedly based on leaked Russian data determined that the number of Russian soldiers killed in the war now exceeds 700,000.",
+    "The media, and even top analysts and decisionmakers, can be drawn into cycles of over-exuberance and fatalism over the varying shifts on the battlefield. But on the whole, a n analytically honest net assessment of Russia’s prosecution of its war against its stated political goals must be one of failure. Despite hopes and even expectations in some quarters that Russia would be satisfied with minor territorial concessions in the Donbas, Moscow’s broader strategic aims have been consistent — and consistently maximalist — since 2022: territorial concessions in the Donbas, including Ukrainian-held territories, and Crimea; strategic neutrality with conditions barring NATO membership or robust security guarantees; limitations on Ukraine’s own capacity for self-defense; NATO rollback; and regime change in Kyiv. Taken together, they read like a laundry list of poison pills. The Kremlin wants a new Yalta in exchange for peace but realistically has even less leverage than it did when it launched the full-scale invasion and many observers believed Russia could take Kyiv in three days. The world balked at those demands even then."
+   ],
+   "lede": "Almost five years into its war against Ukraine, Russia's demands are not only unlikely to be achieved, but are structurally unachievable."
+  },
+  {
+   "url": "https://www.justsecurity.org/161502/cbp-demands-dna-sample-immigration-enforcement/?utm_source=rss&utm_medium=rss&utm_campaign=cbp-demands-dna-sample-immigration-enforcement",
+   "title": "He Was Leaving the U.S. CBP Demanded His DNA Anyway.",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-04T13:49:04+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Civil Liberties",
+    "Democracy & Rule of Law",
+    "Executive Branch",
+    "Featured Articles",
+    "Human Rights",
+    "Immigration",
+    "Intelligence & Surveillance",
+    "Rule of Law"
+   ],
+   "description": "Even after CBP agents verified his fingerprints, passport and national ID, Ronald Genao-Díaz was prosecuted for not giving up a DNA sample.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/10/gettyimages-2238878954-594x594-1.jpg",
+   "paragraphs": [
+    "On May 3, 2025, Ronald Genao-Díaz stood at a boarding gate in the Carolina, Puerto Rico international airport, when U.S. immigration officers approached him. He never made it on the plane.",
+    "Genao-Díaz was leaving the U.S., headed home to the Dominican Republic. But because his Dominican Republic passport “did not have a visa that would allow [him] to be present in the United States,” federal agents held Genao-Díaz “for a closer inspection.” In the search that followed, Customs and Border Protection (CBP) agents say they found a counterfeit permanent resident card in his belongings. The government later agreed that he was trying to fly home, carrying a “route letter” issued by the Dominican government authorizing the return.",
+    "Despite collecting and submitting Genao-Díaz’s fingerprints to the FBI, having his passport, and confirming his identity through the Dominican Republic’s national ID database, CBP officers demanded that Genao-Díaz provide his DNA sample “on at least five occasions.” He refused each time, saying “No,” turning away from the officers and placing a disposable mask over his mouth.",
+    "Prosecutors charged Genao-Díaz on May 6, 2025, with possessing a permanent resident card he allegedly knew was counterfeit in violation of 18 U.S.C. § 1546(a). But they also went a step further, charging him with a separate federal crime: failure to cooperate in DNA collection, in violation of 34 U.S.C. § 40702(a)(5). On May 21, 2025, a magistrate judge found probable cause on both counts, and, in October 2025, Genao-Díaz pleaded guilty to both counts. He was sentenced to time served.",
+    "As researchers at The Privacy Center studying the federal government’s DNA collection activities, we have long expected a case like this one, in which the federal government charges someone for refusing to provide DNA in the immigration context. Now that it has happened, it illustrates two important points about the U.S. immigration enforcement apparatus. First, the Department of Homeland Security’s DNA-collection authority has nothing to do with the justification the government has given for it, which is identifying people in its custody. Second, and more fundamentally, it shows how the current immigration enforcement system is not only about ensuring people comply with immigration laws, but about asserting state power and expanding the reach of social control.",
+    "Congress granted federal agencies like DHS the authority to collect DNA “from non-United States persons who are detained” for the first time in 2005, when it passed the DNA Fingerprint Act (codified at 34 U.S.C. § 40702). Once collected, DHS sends DNA samples to an FBI lab, which turns them into genetic profiles and adds them to the Combined DNA Index System (CODIS)—a database law enforcement agencies use nationwide to match crime scene evidence against genetic profiles when investigating serious crimes. A profile that lands in CODIS stays there indefinitely.",
+    "In 2020, during the first Trump administration, the Justice Department revised its regulations to eliminate an exemption that had let DHS forgo collecting DNA from most detainees, kicking off a big expansion of the program. The new rule acknowledged DNA’s crime-solving value, but it relied on the 2013 Supreme Court decision Maryland v. King and its “identification” rationale. In King, the Court upheld a state’s warrantless, suspicionless DNA collection from people arrested for serious crimes in large part because the state said it needed the DNA not for traditional criminal policing activities but instead to “identify” those in the state’s custody. The identification rationale mattered because the police who arrested King had no probable cause to believe he was involved in any crime for which his DNA would be relevant evidence. Instead, the Court likened the swab to fingerprinting and photographing, a routine part of booking someone already lawfully arrested for a serious offense. It is this “identification” rationale that has allowed law enforcement to drastically expand DNA collection, first in criminal policing and now in immigration enforcement."
+   ],
+   "lede": "Even after CBP agents verified his fingerprints, passport and national ID, Ronald Genao-Díaz was prosecuted for not giving up a DNA sample."
+  },
+  {
+   "url": "https://opiniojuris.org/2026/12/04/love-law-and-justice/",
+   "title": "Symposium on Emotions and International Law: Love, Law, and Justice",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-12-04T13:00:00+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Featured",
+    "General",
+    "Symposia",
+    "Themes",
+    "emotions",
+    "justice"
+   ],
+   "description": "[Anne Saab is Associate Professor of International Law at the Geneva Graduate Institute and Principal Investigator on a project titled ‘Emotions and International Law’ funded by the Swiss National …",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/anking_abstract_watercolour_shapes_f5456d61-a4f8-45a8-8d0f-ddd1987f3fa1.png?fit=1024%2C1024&ssl=1",
+   "paragraphs": [
+    "[ Anne Saab is Associate Professor of International Law at the Geneva Graduate Institute and Principal Investigator on a project titled ‘Emotions and International Law’ funded by the Swiss National Science Foundation (2023-2027).]",
+    "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute.",
+    "‘ Love makes the world go round ’, ‘ all you need is love ’, ‘ make love not war ’. I could fill this piece with endless examples of references to love in songs, literature, and films. But I do not think I need to do that to convince my readers that love has a central role in human lives and societies. Despite this everywhereness of love in our human world, love appears almost entirely absent from the legal discipline. Even though I have been studying the role of emotions in international law for several years now, it still surprised me to find hardly any published literature explicitly engaging with love in law by lawyers or legal scholars.",
+    "At the top of their introduction (p.1) to the Research Handbook on Law and Emotion, Susan Bandes, Jody Madeira, Kathryn Temple, and Emily Kidd White write that research on law and emotion has been “hampered by the suspicion that emotions are too ephemeral or subjective to be understood in any systematic way”. They further note that “For too long, the result has been a strange, unproductive stasis: a legal system buffeted by emotional influences it refuses to investigate—or even to name.” These observations are certainly relevant for love, which remains astonishingly undertheorized in law. A case in point is Jean D’Aspremont’s writing on international lawyers’ ‘love’ for international organizations, without offering an account of what love is.",
+    "The few spaces where love is more directly acknowledged in law relate to questions around identity and belonging. These include implicit conceptions of love that underlie family relations, for instance around marriage rights. One very specific legal space where love plays an important role in immigration law, where love between people is used to assess the credibility of asylum, visa, or citizenship applications. The only explicit reference to love in an international law treaty is found in the Preamble of the UN Convention on the Rights of the Child, which states: “Recognizing that the child, for the full and harmonious development of his or her personality, should grow up in a family environment, in an atmosphere of happiness, love and understanding.”",
+    "Despite the evident relevance of love in legal questions around human relationships under the broad umbrella of human rights, and even with a rare explicit mention of love, I have yet to discover a legal scholar attempting to define love. I should be clear here that it is not the lack of the definition of love that I am concerned with, but rather the lack of any effort to engage with what love means and what it does in particular legal contexts. As part of a wider turn to emotions across disciplines, scholars of international relations have begun to explore the role of love in the normative ordering of power. Some questions that are relevant for the legal discipline include: Which love and whose love is recognized in law? Who gets to marry one another? Who is considered to have family ties based on ‘real love’? Which love and whose love is worth fighting for? What real consequences do dominant – and mostly implicit – understandings of love have on real people’s lives?"
+   ],
+   "lede": "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute."
+  },
+  {
+   "url": "https://opiniojuris.org/2026/12/04/infectious-disease-related-stigma-and-the-international-health-regulations/",
+   "title": "Symposium on Emotions and International Law: Infectious Disease-related Stigma and the International Health Regulations",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-12-04T11:00:00+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Featured",
+    "General",
+    "Global Health Law",
+    "International Human Rights Law",
+    "Symposia",
+    "Themes",
+    "disease-related stigma",
+    "emotions"
+   ],
+   "description": "[Portia Mbabazi Karegeya is a PhD researcher in international law at the Geneva Graduate Institute, where she works on the SNSF project “Emotions and International Law” researching infectious disea…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/anking_abstract_watercolour_shapes_93d1b597-ec69-4b08-86eb-ccfe307af64a.png?fit=1024%2C1024&ssl=1",
+   "paragraphs": [
+    "[ Portia Mbabazi Karegeya is a PhD researcher in international law at the Geneva Graduate Institute, where she works on the SNSF project “Emotions and International Law” researching infectious disease-related stigma in international health law. She previously served as a law clerk and Associate Legal Officer at the International Court of Justice and holds LL.M.s from UCLA and McGill University.]",
+    "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute.",
+    "In September 2026, at the second UN General Assembly High-Level Meeting on Pandemic Prevention, Preparedness and Response, world leaders stressed the urgent need to finalize the Pathogen Access and Benefit-Sharing (PABS) annex to the WHO Pandemic Agreement. Until it is finalized, states cannot begin ratifying the Agreement. Having missed its May 2026 deadline, and after an eighth round of negotiations in Geneva the previous month, the Global North (GN) and Global South (GS) remain far apart. The dispute follows an earlier concession: pressured by G7 states, GS countries abandoned their push for mandatory technology transfer and accepted voluntary, mutually agreed terms. This legal deadlock is also emotional and follows an old affective script, with fear driving the North’s demands, and mistrust driving the South.",
+    "Our shared vulnerability to disease, as individuals and collectives, makes universal health provision an obvious common goal, enshrined by the World Health Organization (WHO) and in human rights treaties. Nonetheless, international health statistics continue to reflect historical patterns of inequality. From the international sanitary conferences between 1851 and 1938, which resulted in the first international health treaties, to today’s PABS negotiations, international health cooperation has consistently prioritized Western trade and biosecurity interests over subaltern health, sovereignty and life.",
+    "Despite appearances, international health law is neither neutral, nor a progressive narrative of scientific advancement. It operates as what Imogen Tyler would call a ‘stigma machine’. Stigma is an emotional process as well as a social one that attaches shame, blame, and status loss to populations. The machine rests on what I call ‘colonial emotional disease frames’ – orientalist fear, disgust, suspicion, superiority and anxiety – that repeatedly transform geopolitical anxieties about contagion into physical controls over non-Western bodies, protecting Western commerce and capital under the guise of public health.",
+    "How does a colonial past keep shaping a legal regime that formally no longer speaks its language? In ‘Reverberations of Empire’, Sociologist Julian Go offers four ‘modes of reverberation’ through which colonialism shapes the present: continued colonialism; the institutionalization of colonial instruments of power; path-dependent structural trajectories, or ‘colonial institutionalism’; and colonialism’s archive of meaning. While Go’s modes are structural, they also carry emotions like fear, suspicion, and disgust forward. What follows reads the history of the International Health Regulations (IHR) through each mode, tracing how these emotions circulate."
+   ],
+   "lede": "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute."
+  },
+  {
+   "url": "http://www.scp-ks.org/en/blogs/live-update-court/haradinajs-first-appearance-broadcast-delay-45-minutes",
+   "title": "Haradinaj’s first appearance: Broadcast with a delay of 45 minutes",
+   "source": "Kosovo Specialist Chambers",
+   "desk": "courts",
+   "published": "2026-12-04T10:47:33+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "description": "The first appearance of Nasim Haradinaj before the court, scheduled to begin today at 16:00, will be broadcast with a",
+   "ftries": 1,
+   "fetched": true,
+   "lede": "The first appearance of Nasim Haradinaj before the court, scheduled to begin today at 16:00, will be broadcast with a"
+  },
+  {
+   "url": "https://www.hrw.org/news/2026/12/04/georgia-financial-measures-misused-to-silence-civil-society",
+   "title": "Georgia: Financial Measures Misused to Silence Civil Society",
+   "source": "Human Rights Watch",
+   "desk": "rights",
+   "published": "2026-12-04T10:26:53+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "description": "Georgian authorities are misusing financial control measures, including freezing bank accounts, to cripple independent civil society organizations, Human Rights Watch said today, following its submission of a third-party intervention to the European Court of Human Rights.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612eca_france_european_court.jpg?h=ac778ff2&itok=LAXzVTiC",
+   "paragraphs": [
+    "(Berlin, December 4, 2026) – Georgian authorities are misusing financial control measures, including freezing bank accounts, to cripple independent civil society organizations, Human Rights Watch said today, following its submission of a third-party intervention to the European Court of Human Rights.",
+    "The Court is considering the case of Social Justice Center and Others. v. Georgia (no. 2), brought by five Georgian civil society organizations about the freezing of their bank accounts in August 2025. The freezes were imposed as part of a sweeping politically motivated criminal investigation into alleged sabotage and other offenses against the state following anti-government protests. The Human Rights Watch submission draws on its research in Georgia, Azerbaijan, and Ecuador to illustrate how governments misuse financial, administrative, and investigative powers to paralyze independent civil society groups and prevent them from carrying out their legitimate work.",
+    "“Governments do not need to formally ban civil society organizations to shut them down,” said Aisling Reidy, senior legal adviser at Human Rights Watch. “By cutting off access to funding, freezing bank accounts, and threatening staff with criminal prosecution, the Georgian authorities are creating conditions in which independent groups can no longer function.”",
+    "Since 2024, the Georgian authorities have adopted a series of repressive laws that have progressively tightened government control over independent groups. These include the Law on Transparency of Foreign Influence, the Foreign Agents Registration Act, and successive amendments to the law on grants. Together, these measures impose stigmatizing registration requirements, intrusive reporting obligations, prior government approval of foreign funding, and severe financial and criminal penalties.",
+    "Human Rights Watch documented the severe cumulative impact of these measures, finding that they have undermined organizations’ ability to secure funding, retain staff, and carry out their work. Many groups have suspended or substantially curtailed their activities, while others face the prospect of closure.",
+    "The consequences extend far beyond the organizations themselves. Communities across Georgia have lost access to essential services, including legal assistance, health care, vocational education, and social and economic support. Intrusive disclosure requirements have also deterred some people from seeking assistance, fearing that their sensitive personal information could be exposed to the authorities.",
+    "In its submission, Human Rights Watch emphasized that the ability to seek, receive, and use financial resources is an integral part of the right to freedom of association, protected under article 11 of the European Convention on Human Rights. While the governments may have legitimate reasons to monitor financial transactions and prevent financial crime, any restrictions must be lawful, pursue a legitimate aim, and be necessary and proportionate in a democratic society. Governments should not use financial regulations as a pretext to silence independent voices."
+   ],
+   "lede": "Georgian authorities are misusing financial control measures, including freezing bank accounts, to cripple independent civil society organizations, Human Rights Watch said today, following its submission of a…"
+  },
+  {
+   "url": "https://oubanguimedias.com/2026/12/04/la-minusca-presente-les-nouvelles-orientations-de-son-mandat/",
+   "title": "La MINUSCA présente les nouvelles orientations de son mandat",
+   "source": "Oubangui Médias",
+   "desk": "car",
+   "published": "2026-12-04T09:16:10+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Politique",
+    "Bangui",
+    "Centrafrique",
+    "Minusca",
+    "RCA"
+   ],
+   "lang": "fr",
+   "description": "La MINUSCA entend poursuivre son accompagnement du pays tout en préparant progressivement le transfert de certaines de ses responsabilités aux autorités nationales. C’est l’une des principales orientations du nouveau mandat de la Mission, présenté ce jeudi 3 décembre 2026 aux professionnels des médias, au sein de sa base située dans le 2ᵉ arrondissement de Bangui.…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://oubanguimedias.com/wp-content/uploads/2026/12/La-MINUSCA-presente-les-nouvelles-orientations-de-son-mandat.-Photo-BVIII-Pappus-.jpg",
+   "lede": "La MINUSCA entend poursuivre son accompagnement du pays tout en préparant progressivement le transfert de certaines de ses responsabilités aux autorités nationales.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://oubanguimedias.com/2026/12/04/centrafrique-la-minusca-forme-25-officiers-des-faca-pour-devenir-des-relais-des-droits-de-lhomme/",
+   "title": "Centrafrique: la MINUSCA forme 25 officiers des FACA pour devenir des relais des droits de l’homme",
+   "source": "Oubangui Médias",
+   "desk": "car",
+   "published": "2026-12-04T09:15:47+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "droit de l'homme",
+    "Justice",
+    "Bangui",
+    "Centrafrique",
+    "FACA",
+    "Minusca",
+    "RCA"
+   ],
+   "lang": "fr",
+   "description": "La Division des droits de l’homme de la MINUSCA a organisé, du 2 au 3 décembre 2026, une session de formation des formateurs à l’intention de 25 officiers des Forces armées centrafricaines (FACA). Cette initiative vise à renforcer les capacités des militaires en matière de respect et de promotion des droits de l’homme dans l’exercice…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://oubanguimedias.com/wp-content/uploads/2026/12/Formation-de-25-officiers-des-FACA-sur-les-droits-de-lhomme.-Photo-DR.jpg",
+   "lede": "La Division des droits de l’homme de la MINUSCA a organisé, du 2 au 3 décembre 2026, une session de formation des formateurs à l’intention de 25 officiers des Forces armées centrafricaines (FACA).",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://oubanguimedias.com/2026/12/04/affaire-bossembele-audition-du-temoin-thomas-tchimangoua-ancien-directeur-general-de-la-securite-de-francois-bozize/",
+   "title": "Affaire Bossembélé: audition du témoin Thomas Tchimangoua, ancien Directeur général de la sécurité de François Bozizé",
+   "source": "Oubangui Médias",
+   "desk": "car",
+   "published": "2026-12-04T09:08:36+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Non classé",
+    "Bangui",
+    "Centrafrique",
+    "CPS",
+    "justice",
+    "RCA"
+   ],
+   "lang": "fr",
+   "description": "Le procès dans l’affaire dite de Bossembélé a repris ce jeudi 3 décembre 2026 devant la Cour pénale spéciale (CPS), à Bangui. L’audience a été consacrée à l’audition du témoin Thomas Théophile Tchimangoua, ancien Directeur général de la sécurité de François Bozizé. Après sa présentation aux différentes parties, la Cour lui a demandé, en sa…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://oubanguimedias.com/wp-content/uploads/2026/12/Thomas-Tchimangoua-ancien-Directeur-general-de-la-securite-de-Francois-Bozize.-Photo-DR.jpg",
+   "lede": "Le procès dans l’affaire dite de Bossembélé a repris ce jeudi 3 décembre 2026 devant la Cour pénale spéciale (CPS), à Bangui.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/martial-pabandji-denonce-recul-libertes/",
+   "title": "Centrafrique: arrestations, restrictions des manifestations et peur des représailles, Martial Pabandji dénonce le recul des libertés publiques sous Touadéra",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-04T09:00:00+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Gouvernance",
+    "Twitter",
+    "BRDC",
+    "politique",
+    "Touadéra"
+   ],
+   "lang": "fr",
+   "description": "À Bangui, Martial Pabandji dénonce les arrestations et la peur des représailles qui musèlent les citoyens sous le régime de Faustin-Archange Touadéra.",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/intervention-de-la-police-militaire.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Sur la Radio Ndeke Luka, Martial Pabandji dénonce les intimidations contre les citoyens et conteste la manière dont le régime Touadéra traite les revendications populaires.",
+    "La peur des arrestations, les menaces contre les citoyens et les restrictions entourant les manifestations publiques préoccupent le docteur Martial Pabandji, membre du Haut Conseil de la communication (HCC). Invité de l’émission Patara sur Radio Ndeke Luka, il a dénoncé la dégradation du climat des libertés en République centrafricaine sous la présidence de Faustin-Archange Touadéra. Face au journaliste Anissé Lappel, qui défendait le bilan du régime, il a décrit une société dans laquelle les citoyens hésitent désormais à critiquer leurs dirigeants, même lorsqu’ils réclament simplement une amélioration de leurs conditions de vie.",
+    "Au cours de ce débat, Martial Pabandji a posé une question particulièrement embarrassante à son contradicteur: existe-t-il aujourd’hui en République centrafricaine une personne capable de critiquer ouvertement le pouvoir sans craindre des conséquences?",
+    "À lire aussi: Centrafrique: à Kouango, le sous-préfet et le maire sortant Oukono mènent une vaste opération de racket criminel organisée contre la population",
+    "« Donnez-moi quelqu’un qui peut parler sans pour autant craindre soit l’arrestation, soit les menaces, soit les injures ou les caricatures », a-t-il lancé.",
+    "À lire aussi: Entre viols à ciel ouvert et impunité des mercenaires russes: Le fiasco de la loi en RCA",
+    "Pour le membre du HCC, cette interrogation traduit une réalité qui dépasse les seuls milieux politiques. Les fonctionnaires, les journalistes, les enseignants et les citoyens ordinaires sont également concernés.",
+    "Il estime que la liberté d’expression, pourtant garantie par les textes, devient difficile à exercer lorsqu’une critique des autorités peut provoquer des attaques personnelles ou des pressions professionnelles.",
+    "Martial Pabandji a insisté sur les conséquences de cette peur. Des citoyens préfèrent garder le silence plutôt que de dénoncer les dysfonctionnements administratifs ou les difficultés rencontrées dans leurs quartiers.",
+    "Cette autocensure prive progressivement les responsables publics d’informations importantes sur les problèmes vécus par la population."
+   ],
+   "lede": "À Bangui, Martial Pabandji dénonce les arrestations et la peur des représailles qui musèlent les citoyens sous le régime de Faustin-Archange Touadéra.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://opiniojuris.org/2026/12/04/emotions-and-international-protection-of-refugees/",
+   "title": "Symposium on Emotions and International Law: Emotions and International Protection of Refugees",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-12-04T09:00:00+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Featured",
+    "General",
+    "International Human Rights Law",
+    "International Humanitarian Law",
+    "Symposia",
+    "Themes",
+    "emotions",
+    "Refugee Law"
+   ],
+   "description": "[Magdalena Kmak is Professor of Public International Law, with a specialisation in Migration and Minority Research, at the Department of Business and Economics, and Law, Åbo Akademi University, Fin…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/anking_abstract_watercolour_shapes_ff095052-61a6-434c-a343-aaf3a1861056-1.png?fit=1024%2C1024&ssl=1",
+   "paragraphs": [
+    "[ Magdalena Kmak is Professor of Public International Law, with a specialisation in Migration and Minority Research, at the Department of Business and Economics, and Law, Åbo Akademi University, Finland.]",
+    "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute.",
+    "Refugee protection in Europe faces multiple, overlapping crises, including a crisis of international refugee law, a crisis of the Common European Asylum System, and an epistemological crisis of refugee law expertise. Together, these crises reveal the extent to which European states are renegotiating fundamental principles of the international refugee regime, including the right to seek asylum and the principle of non-refoulement. Increasingly, states openly challenge their international and human rights obligations, justifying these actions by the need to protect national security and respond to an existential threat caused by ‘ instrumentalised migration ’ and ‘ hybrid warfare ’. At the same time, a broad scientific consensus documenting the human rights violations caused by many contemporary migration policies is either strategically ignored or instrumentalised to legitimise existing practices. In this blog, I argue that the combined crisis of law and rationality cannot be explained without focusing on the emotional logic behind refugee law and state refugee policies and conceptualising refugees not only as legal but also as affective subjects.",
+    "Despite the centrality of emotions to international law-making and their importance for the development of human rights and humanitarian projects, including refugee law, emotions remain comparatively understudied in international law in general and in refugee law in particular, especially when compared to international relations scholarship. To be sure, although the scholarship on the history and interpretation of refugee law is extensive, one of the less developed aspects of refugee protection concerns the relationship between refugee law and emotions such as compassion, guilt, shame, and fear, which, as I argue, are deeply embedded in the development of refugee protection in its modern understanding and practice. This relationship is two-fold. First, the emotions have been crucial to the emergence and development of the international system of refugee protection, as well as to limitations of its application. The changing relationship between emotions of compassion, fear and shame has been particularly telling of state priorities and societal sentiments towards protection seekers. Second, refugee status determination procedure is guided by ‘feeling rules’ that specify who is required or allowed to feel which emotions when applying for protection, in particular in the process of credibility assessment.",
+    "In my view, three emotions are central to understanding the development of refugee protection: compassion, fear, and shame. Historically, compassion and humanitarianism played a central role in the emergence of international refugee protection. As the modern refugee protection system emerged, humanitarian principles accompanied legal developments as early as the interwar period. This is evident, for instance, in the work of the first High Commissioner for Refugees, Fridtjof Nansen, and in the development of protection mechanisms within the League of Nations. The humanitarian dimension of refugee protection was later institutionalised through the adoption of the 1951 Refugee Convention, which describes refugee protection as a social and humanitarian undertaking. Humanitarianism therefore became embedded in the very architecture of the international refugee protection system. German American political scientist Louise Holborn observed already in the 1930s that refugee protection was often treated as a humanitarian rather than a political problem. While humanitarian responses alleviated suffering, they often failed to address the political causes of displacement or impose meaningful protection obligations on states. Refugee protection consequently developed through a persistent tension between humanitarian impulses and legal commitments."
+   ],
+   "lede": "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute."
+  },
+  {
+   "url": "https://www.justiceinfo.net/en/169615-duterte-at-the-icc-the-last-hope-for-accountability.html",
+   "title": "Duterte at the ICC: “The last hope for accountability”",
+   "source": "Justice Info",
+   "desk": "courts",
+   "published": "2026-12-04T08:54:03+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "ICC",
+    "crime against humanity",
+    "Rodrigo Duterte"
+   ],
+   "description": "As the most critical Assembly of States Parties in the court’s history got underway in The Hague, the highest-level trial at the International Criminal Court (ICC) began this week with the case against former Philippines president Rodrigo Duterte.",
+   "image": "https://www.justiceinfo.net/wp-content/uploads/Philippines_Rodrigo-Duterte-trial-ICC_@Patrick-Post-Pool-AFP.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "President judge Joanna Korner reminded the very full public gallery, packed with opposing pro and anti-Duterte supporters on Monday November 30, 2026, that the trial beginning opening statements “are not evidence”. “Evidence” she continued, “is what you will hear from witnesses”.",
+    "Former Philippines president Rodrigo Duterte, 81, who appeared with a black zipped jacket and white shirt, stood without difficulty to plead not guilty to the charges of crimes against humanity.",
+    "Deputy prosecutor Nazhat Shameem Khan told the court they comprise of “56 separate incidents of murder and attempted murder of at least 86 victims, including women and children” carried out by “law enforcement personnel working together with non-police assets and hitmen” between 2011-2019. They are “part of a widespread and systematic attack that, overall, resulted in the killing of thousands of civilians across the Philippines,” she said, adding that these incidents “are representative and reflect merely a fraction of the overall criminality that resulted from Mr. Duterte’s so-called war on drugs”.",
+    "The prosecution presentations were peppered with video evidence - including a several minute montage of clips - showing Duterte boasting about his operation codenamed ‘Operation Double Barrel’ in which as many as 27,000 people were killed, according to the Philippines Human Rights Commission. “You will hear evidence of how Mr. Duterte publicly proclaimed, and I quote ‘if you do your duty, do not worry about cases. I will protect you. Believe me. If there is somebody who will go to jail, it is me. I will assume full legal responsibility’”, announced Khan to the court.",
+    "Julian Nicholls, trial lawyer for prosecution said the video evidence showed how the former president “repeatedly admitted he committed the crimes we are here for”. “As president, as he had as mayor, Mr. Duterte did not keep any of this secret. He boasted about the killings that resulted in thousands of deaths across the country. He also promised that he would take responsibility for the killings, if need be. And that time has come”, said Nicholls.",
+    "Duterte was elected mayor of Davao City in January 1998 before he became president. Khan outlined how “Mr. Duterte, as mayor of Davao, created the infamous Davao Death Squad, otherwise known as DDS”. The “instruction” to kill drug pushers and users “was faithfully carried out by the DDS”, she said.",
+    "“During his presidential campaign, Mr. Duterte vowed to implement this Davao model nationwide if elected,” continued Khan. Duterte became president on June 30, 2016, and launched the national anti-illegal drugs campaign known as the “War on drugs”.",
+    "The opening session was preceded by a brief video from the Public Affairs Unit explaining there could be upsetting testimony and advising those in the public gallery they could leave if overwhelmed. Tissues were also handed out. At least one person left in tears during defence opening. Victims’ representatives Paolina Massida emphasis to the court that “they come before this court with rights […] that must be recognised”."
+   ],
+   "lede": "As the most critical Assembly of States Parties in the court’s history got underway in The Hague, the highest-level trial at the International Criminal Court (ICC) began this week with the case against former…",
+   "tags": [
+    "icc"
+   ]
+  },
+  {
+   "url": "https://www.ejiltalk.org/afghanistans-new-accountability-mechanism-must-be-comprehensive-in-its-approach/",
+   "title": "Afghanistan’s New Accountability Mechanism Must be Comprehensive in its Approach",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-04T08:00:31+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "cats": [
+    "Afghanistan",
+    "Armed Conflict",
+    "Human Rights",
+    "International Criminal Law",
+    "International Tribunals",
+    "accountability",
+    "Independent Investigation"
+   ],
+   "description": "The Independent Investigative Mechanism for Afghanistan (IIM-A) offers a historic opportunity to confront decades of impunity. Its credibility will depend on whether it advances comprehensive accou…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.ejiltalk.org/wp-content/uploads/2021/08/istockphoto-479206726-612x612-1.jpg",
+   "paragraphs": [
+    "The Independent Investigative Mechanism for Afghanistan (IIM-A) offers a historic opportunity to confront decades of impunity. Its credibility will depend on whether it advances comprehensive accountability or allows political interests to determine whose suffering receives recognition.",
+    "Zia Gul worked for years as a labourer and porter, enduring hardship to give her eight children the opportunity for a better future. With her husband visually impaired, she carried much of the burden of supporting the family. Only four of her children, however, survived the violence that has devastated Afghanistan for decades. Two of her sons were killed in clashes with the Taliban while serving in the Afghan armed forces; two others were killed in attacks in Kabul.",
+    "Her losses reflect the profound, multi-layered, and lasting consequences of conflict for families: bereavement, psychological trauma, economic hardship, and the destruction of hopes for future generations. For many Afghans, the consequences of conflict have accumulated across generations and political eras, often resulting in multiple victimization.",
+    "Zia Gul’ story, like countless other Afghans’ stories, raises a fundamental question for accountability efforts: whose suffering is recognised, and whose is overlooked? As the Independent Investigative Mechanism for Afghanistan (IIM-A) begins its work, it offers an opportunity to address decades of impunity. Its credibility will depend on whether it supports comprehensive and impartial accountability for serious crimes committed across Afghanistan’s successive periods of conflict. Afghan human rights advocates will look to the IIM-A to ensure political interests do not determine which victims deserve recognition or which perpetrators are convenient to investigate. The risks of continued impunity are all the more near following the ICC’s Pre-Trial Chamber II’s decision to halt investigation of crimes committed before the Taliban’s 2021 takeover.",
+    "The IIM-A was established following years of advocacy by Afghan and international civil society groups seeking accountability for grave crimes committed by all sides throughout decades of war and invasion. Calls for an international investigative mechanism date back to 2003. They gained renewed momentum following the May 2021 IED bombing of Sayed al-Shuhada Girls’ High School in Kabul, an attack many attributed to ISIS-K, and which killed and injured more than 250 people, mostly schoolgirls. Led by the former Afghanistan Independent Human Rights Commission (AIHRC), Afghan civil society and international human rights organisations renewed efforts to establish such a mechanism.",
+    "As an independent, non-judicial investigative body, the IIM-A is mandated to collect, preserve, consolidate, and analyse evidence for potential use in national, regional, and international courts. The mechanism can address crimes across time, investigate alleged violations by state and non-state actors, including the US and NATO countries, and support accountability processes beyond Afghanistan’s borders. A broad mandate was a key demand of Afghan civil society organisations advocating for the establishment of such a mechanism, and received strong political support from influential members of the Human Rights Council, including South Africa and Iceland. But a broad mandate alone cannot guarantee impartial justice. Its implementation and its ability to navigate political pressures will be decisive."
+   ],
+   "lede": "The Independent Investigative Mechanism for Afghanistan (IIM-A) offers a historic opportunity to confront decades of impunity."
+  },
   {
    "url": "https://opiniojuris.org/2026/12/04/the-presence-and-absence-of-citizenship-in-the-gambia-v-myanmar-decision/",
    "title": "The Presence and Absence of Citizenship in The Gambia v Myanmar Decision",
@@ -712,6 +1286,54 @@
    "lede": "The SPO has today conducted a brief operation in Kosovo. More information will be made available in due course."
   },
   {
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+   "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+   "source": "UN News",
+   "desk": "rights",
+   "published": "2026-12-03T12:00:00+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "description": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026_UNNews_Gaza_flood_08.jpg/image560x340cropped.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "In Gaza, latest storms – with heavy rains, strong winds and flooding – have damaged or flooded more than 2,800 shelters, leaving many exposed to the cold and rain.",
+    "With some two-thirds of Gaza’s population living in tents or makeshift shelters, the risks posed by further rainfall and flooding are immense, the Secretary-General’s Spokesperson stressed.",
+    "The UN and its humanitarian partners are distributing emergency supplies, draining floodwater and protecting shelters against further flooding.",
+    "However, despite months of preparation, restrictions on the entry of essential supplies and equipment continue to severely hamper relief efforts.",
+    "The Secretary-General urged Israeli authorities to comply with their obligations under international law by removing all obstacles to humanitarian relief and opening additional crossings without delay. He also called on donors to scale up funding.",
+    "Mr. Guterres stressed that it was unacceptable for Palestinians in Gaza to face a fourth winter without adequate shelter or basic necessities.",
+    "Meanwhile, the UN Human Rights Office ( OHCHR) raised concerns over a possible extrajudicial execution following the killing of 62-year-old grandfather Hikmat Qot on Saturday in Madama, in the northern West Bank.",
+    "According to his family, Israeli soldiers raided his home, held family members at gunpoint and beat and wounded Mr. Qot before fatally shooting him in the chest at point-blank range.",
+    "His wife, son, daughter, daughter-in-law and three grandchildren, aged six months to three years, witnessed the incident."
+   ],
+   "lede": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being…"
+  },
+  {
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+   "title": "New plan centres persons with disabilities at heart of aid response",
+   "source": "UN News",
+   "desk": "rights",
+   "published": "2026-12-03T12:00:00+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "description": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/07/31-07-2026_UNICEF_Gaza.jpg/image560x340cropped.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "OCHA has appointed the First Lady of Finland, Suzanne Innes-Stubb, as Champion for Inclusion of Persons with Disabilities in Humanitarian Action.",
+    "She will help amplify their voices and leadership, raise awareness of the barriers they face during crises and mobilise greater commitment to disability-inclusive humanitarian action.",
+    "The champion initiative was announced to mark the International Day of Persons with Disabilities and the 20th anniversary of a landmark treaty that advances their rights worldwide.",
+    "Some 1.3 billion people, roughly 16 per cent of the global population, experience disability. OCHA estimates that over 38 million worldwide need humanitarian support.",
+    "“Persons with disabilities are disproportionately affected by crises, and disability inclusion must be a core priority for humanitarian action,” said Ms. Innes-Stubb.",
+    "Festori, a young man in northern Kenya who uses a wheelchair, receives support through an OCHA humanitarian fund for the country.",
+    "“We can purchase a new tube, a pump to inflate the wheels,” said his mother, Eliza Lelengeju. “It helps us to take him to the hospital.”",
+    "UN Emergency Relief Coordinator Tom Fletcher insisted that persons with disabilities must have a real say in the decisions that affect them, noting that for too long they have been overlooked in humanitarian crises.",
+    "“That must change,” he said. “Even as brutal funding cuts force impossible choices, we cannot turn our backs on people who already face enormous barriers to getting the help and protection they need.”"
+   ],
+   "lede": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten…"
+  },
+  {
    "url": "https://corbeaunews-centrafrique.org/crepin-mboli-goumba-alerte-menaces/",
    "title": "« Si je suis arrêté et empoisonné en prison, ce sera d’abord le discours du 21 octobre de Touadéra »: l’avertissement de Crépin Mboli-Goumba",
    "source": "Corbeau News Centrafrique",
@@ -1162,6 +1784,17 @@
    "fetched": true,
    "image": "https://scp-ks.org/themes/custom/ksc_spo/images/default-images/default-in-focus.jpg",
    "lede": "Pre-registration is required to attend each briefing. To pre-register, please send an email with name and affiliation to: mediaKSC@scp-ks.org."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPelBhWGtsMHlDWUNTV1pqZGQ3WlI3cnpQQzY1SU5JS1BtRV9Eek1SeGNpZmF4ZHF4V3pGNkhaWG52TGJSUHRoSFMtbkRNaG5lQWpwdHVMdnU1V0w1MGVJR2Z0SVZuX3JRY3lGMnp1NA?oc=5",
+   "title": "Editorial: Justice Without Consequences?",
+   "source": "Washington Jewish Week",
+   "desk": "courts",
+   "published": "2026-12-02T14:51:37+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WOGh2VGtEZDhaMDIyMmlmS2t6WEs5d0Zwb2d1bzlZamZEZ3Zfd3lLQ2FNY1VpUFlUNVhOcWRLZ3ZKeWxvX3piQWQyb21aYkZLT29Gb1ZxNTF5NkpvOG9pNEZPSQ?oc=5",
@@ -4588,6 +5221,17 @@
    "lede": "On 30 November 2026 at 10:00 (The Hague local time), the trial in the case The Prosecutor v. Rodrigo Roa Duterte will open before Trial Chamber III of the International Criminal Court (ICC)."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2WjB2eDRmWTlUWmJ3WDF5Qy13WXRMTlFJNlhjNU9YMUxBdkdiYm5rbEN0clp3X3YzQTcycUxtM3dacVF5UjhkVk9kWnRDYkNDeHVYMGlNa2M?oc=5",
+   "title": "The Jerusalem Post",
+   "source": "The Jerusalem Post",
+   "desk": "courts",
+   "published": "2026-11-27T10:48:15+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lNC1FcDdoalRzMmR4RER2dTMwZEdlT2dnV2w2dk9vdDFYTUNoV3RYZVNaaFJSTHBXa1hfLTRsY3BWZFlreGpHWFhNQTY5M3NsaVJsUTA3TQ?oc=5",
    "title": "The world overlooks Rohingya while weaponizing their suffering against Israel",
    "source": "The Jerusalem Post",
@@ -5076,6 +5720,17 @@
     "However, when bringing this international definition into domestic legislation—especially in countries with a Roman-Germanic tradition, known in the English-speaking world as civil law —it requires a process of adaptation. This must, moreover, be done in harmony and consonance with the international definition to maintain coherence and unity of meaning."
    ],
    "lede": "The 20th century left us with the painful lesson that humanity’s greatest horrors were committed when power, blinded by dogmas and ideologies of one kind or another, stripped individuals of their intrinsic dignity."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTzkwaGVXbkhiZkZJa2FLWTJIcy1udWVXby1WcjlnU1o0LW4yeVV5ckFtZ0tva2F6SzI3QkNsOEZOa1BxNG9tcGtnd1F6ZUk2TGFPTVBaLW4xSWdFOUhFdUhkMzlnZUtqdVVBWUIwNXVwa3VpME9weU03R0dXVnlrTWlpaTFrZ1FyQ3dxMWRVMlRwTkczV0RUVGFpLTVRRmY4THdWSmM5MUNxY0RvRllmdFc0R0dPZjhFZ3BLM1VtZmZCdThZaWZMR3hGV2NyWEw2NFl1YS1zTVY?oc=5",
+   "title": "Myanmar's leader says country will refuse to fully comply with ICJ requirements",
+   "source": "The Washington Post",
+   "desk": "courts",
+   "published": "2026-11-26T19:06:48+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.ejiltalk.org/in-this-issue-book-reviews/",
@@ -5626,6 +6281,17 @@
    "desk": "courts",
    "published": "2026-11-26T05:47:00+00:00",
    "seen": "2026-11-27T08:22:25+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQURnUERWQjVRQXFhNXR0amZhcnFuZGtWcjRDUEtXTXdXMzJZWF83bkI3T3FqazN4TVF5dEZxcmVWRXF1V1pub3ZlaWV2OU4xRmdGaUdLc3VEYmdLUVY1S08tYWoyVEdxWm9tVVRLSXpoOVRva1FDR1JtSGtHTldud0pKY0Y1dm8xNGdmdERJVQ?oc=5",
+   "title": "Myanmar genocide ruling a stark moral dilemma for China",
+   "source": "Asia Times",
+   "desk": "courts",
+   "published": "2026-11-26T05:31:27+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8774,6 +9440,17 @@
    "lede": "The latest issue of the European Journal of International Law will be published shortly. We will share a number of posts outlining the contents of this issue and the editorials over the coming week."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1BGUzBDa19FTktUU2lvemFaemprZTlFd3hnal9lNktTY0FxRU8zeWJlek5IOFg3MkdkencxUnBOd3Z6V2gxX2xOcnVUam03UUY4SVAtc2dySUFhZEpCc0hKUmlObWpfbC1lSWdwcXJPRkhqUkxVMTYyTUkxRk94VjVOaHhHTTZmeVZESVpDd3RicV9Sd1d3WWY3eHBMa29hU1E2OEh5ZHoxU2d0bjNZR1J2Ui1ESFQ2NEVrVmx6a21sNGFCWUE?oc=5",
+   "title": "Words are not enough after the Myanmar genocide ruling. The world can do better",
+   "source": "The Guardian",
+   "desk": "courts",
+   "published": "2026-11-23T08:00:00+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://corbeaunews-centrafrique.org/deces-detenu-ngaragba-centrafrique/",
    "title": "Centrafrique: un cinquième détenu vient de mourir à Ngaragba dans une circonstance grave",
    "source": "Corbeau News Centrafrique",
@@ -9247,6 +9924,17 @@
    "desk": "courts",
    "published": "2026-11-22T08:43:00+00:00",
    "seen": "2026-11-22T18:32:46+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1c1LWlUdmhGT3pYUlp1ampYc0dSOUFYeUR0SkFQVWQ0Wk0xQ1VIYVRyRkp1OEVHU0Q1LUVWdGQ0MEVfbU1aUXdnMW1nVm1yVVpXZmhKMVV2R0diMVdybXI5SkoyQk81QTdDYnhRcmVDaldGMG5jMDZ6UkJFT21NMk1IMG5mbk0tZWYtZkRkNGJSMTdZWjVSU2VSLTN5TEZzOVZYTV9hazV4WHZob2RFbUNWbGJXSEEwenlTVThveWxNemZvRS1vejdfdHRrYzY1NFRIZ1hn?oc=5",
+   "title": "ANC–International: Justice for the Rohingya Is a Step Toward Justice for All Victims of Genocide",
+   "source": "Lemkin Institute for Genocide Prevention",
+   "desk": "courts",
+   "published": "2026-11-22T08:00:00+00:00",
+   "seen": "2026-12-04T16:57:20+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -9845,555 +10533,6 @@
     "El 8 de julio de 2024, un tribunal de Quetzaltenango condenó a Virginia Laparra a cinco años de prisión conmutables, una multa de 50.000 quetzales (aproximadamente 5,977 Euros) y la inhabilitación para ejercer cargos públicos durante diez años por el delito de revelación de información confidencial o reservada. Según Virginia Laparra, la acusación tuvo su origen en una solicitud de reprogramación de una audiencia que presentó en el ejercicio de sus funciones como fiscal. Su defensa recurrió la condena."
    ],
    "lede": "La Federación Internacional por los Derechos Humanos (FIDH) y la Organización Mundial Contra la Tortura (OMCT), en el marco del Observatorio para (…)"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdkRKOTdnT1pMU1d1eTZVbEVQYVd1WnVBVjVuS0pkWnRYRkFjYWdHTDlyN0p5NkJlcWdUc0ZRdFBLVFJIR0FTcnpaOHp1dzZGMmNpSUFzMWJpQl9sTUw1aU1IalB4NHhpQXdOZFNadUVLR09VS0ZfWko3T2o5bE5BZW11RG84cDBBOUlYSThCTGFWbFQ5Mk85ajJlTnJMWkhMdGpqSDQyaFRLemJR?oc=5",
-   "title": "A historic Myanmar genocide ruling, a hollow trilateral summit, and a big COP flop: The Cheat Sheet",
-   "source": "The New Humanitarian",
-   "desk": "courts",
-   "published": "2026-11-20T16:18:21+00:00",
-   "seen": "2026-11-22T03:07:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOV9NRExId2Y3RVhaR3ZDLVhQUnRmY1JGQllxRURYWVhqSjJFTjFtOW9CbTU1T25idkNBRHF5N29QLXdaWENzeVJMYTlSR1dVUFlnVWRqZlNhaEdoZWo5OW1UcmUzTERIWEZUTlNGbllOZS1qR2pkNVhKVHB0ZkZTZnlueDhSdXBzN29MZ2xKVjBVMWtBaWVCNjl0OU4yV2RJb0hsNjdGS1RhcHdOVjBvdG1jSmF1SjlNczB6ZDNBY09MYkJZZHlLOWprNNIB0AFBVV95cUxPVDMxeWlhUnU2ZXhteTBaMWlRODlsd2xvaW1rU2ZHTjE5NWJ6LW5saFQ2V1EtZF9HUUJrcUlVMlZzUlV5d2lpSE9ldkFxMXRqNjJuQVpYbTFXVkpXbTVZT1RvRXVIQ1prVGd0b08waDdzZFh2QVJ5SnZydGhEZF91WUNVNEoxcU5jOGpRWHNVbnRWbmVlaGNmSDZZQ0l2VHNTVkZqMHNFMzFlMzBCLU1sYUhBUm1mYXJhVHMxbnhuYzl1V3ZBLWx0aDFLNTc3bG9X?oc=5",
-   "title": "Myanmar is the first state found responsible for genocide. Here's how the ICJ ruled in other cases",
-   "source": "PBS",
-   "desk": "courts",
-   "published": "2026-11-20T16:03:40+00:00",
-   "seen": "2026-11-21T17:28:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VM0NTVXJKeFo0ekJNTDBTWURLMkx6OGNNMGI3VXg5cXEzN2RETjZXeGJEa3RlM0piYTlBeHFrcktjU2dPblhkNEFERUZ5VkVXSlNvS1B4N2NjeUFDOHZsNkFQY0JjMXk4TjRVUENn?oc=5",
-   "title": "What an international court's historic genocide ruling could mean for future cases",
-   "source": "CBC",
-   "desk": "courts",
-   "published": "2026-11-20T15:30:44+00:00",
-   "seen": "2026-11-22T03:07:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVXpvX3JTUmpQTWxpbnp3ZFFxaVFmd3ZEUjhSbmFlNDBwbG4tcWNmTzNnSkZXVks3YzlsSUNqOXk3QThrZXRONnBaSlh6RXp1YndKOFhKcEhQeHJGdjFzYlhKdnBnLXR6clpkQkl2ejh4UzJmaVhNbXc3My1ucEpqS0UzNTFmYzhNY2F6UV9sTHJ3RWlsdUFrWUxtQ2pPRHJUYWV3RlI2eVB3Q2N3bnVhMkUtenBUcXlq?oc=5",
-   "title": "Myanmar genocide judgment may bolster Gaza case against Israel",
-   "source": "Reuters",
-   "desk": "courts",
-   "published": "2026-11-20T15:29:00+00:00",
-   "seen": "2026-11-21T09:45:14+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.justsecurity.org/159985/legality-economic-suffering-regime-change-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=legality-economic-suffering-regime-change-cuba",
-   "title": "Making Cubans Pay for Regime Change",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-11-20T14:29:04+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "cats": [
-    "Executive Branch",
-    "Human Rights",
-    "Humanitarian",
-    "International and Foreign",
-    "International Criminal Law",
-    "International Human Rights Law",
-    "International Law",
-    "Rule of Law"
-   ],
-   "description": "The U.S. blockade of Cuba has caused shortages of food, water and medical care, undermining a broad range of human rights.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/10/GettyImages-2298476439.jpg",
-   "paragraphs": [
-    "The severe humanitarian crisis in Cuba caused by the United States’ oil blockade has compounded the devastating humanitarian consequences of six decades of unilateral coercive measures by the United States on the Cuban people. Beginning with the Eisenhower administration’s partial embargo in 1960 and the Kennedy administration’s comprehensive trade embargo in 1962, Cuba has been subjected to an ever-tightening and comprehensive system of sanctions.",
-    "There was a brief thawing of bilateral relations and partial reprieve from coercive economic measures towards the end of the Obama administration. But Cubans were placed under even tighter restrictions when the first Trump administration inaugurated a new swath of sanctions under its maximum-pressure campaign in 2019. That campaign of fuel-shipping sanctions, tanker designations, and remittance restrictions has worsened Cuba’s humanitarian crisis. These recent measures have placed even more barriers to trade, as well as access to essential goods and services to Cuba and Cubans. In particular, the fuel blockade, put in place by the United States in January 2026 stopping or deterring third countries from supplying oil and fuel to Cuba, exacerbated social and economic hardships for ordinary Cubans. The blockade has effectively cut off essential goods and put enormous constraints on the provision of public services. Power blackouts have been prolonged because electricity generation has been disrupted. Similarly, diesel shortages have made it impossible for farmers to operate tractors and other agricultural machinery. Fuel scarcity has also disrupted cold-storage facilities, food processing and refrigeration, resulting in food spoilage and shortages. Transportation disruptions have impaired access to water and food supplies from rural to urban areas, leaving many communities with diminished access to basic necessities. In addition, interruptions in electricity have interfered with hospital operations, including the treatment of patients under general anesthesia, those on ventilators, and others requiring life-sustaining care.",
-    "The United States has defended these extreme measures as instruments of regime change designed to force Cuba onto a path toward democratic transition. The fuel blockade therefore raises a fundamental question: whether economic coercion has become the preferred mechanism through which powerful states seek to accomplish indirectly what international law prohibits them from pursuing through more direct forms of intervention. The evidence shows that the fuel restrictions against the government of Cuba have effectively functioned as collective punishment if the United States and Cuba were in a state of armed conflict, because their burdens disproportionately fall on the civilian population. [1] There is no doubt, however, that the shortages affecting hospitals, transportation, food distribution, water, education, and electricity, rather than targeting only government officials, undermine the human rights of millions of ordinary Cubans. U.N. special rapporteurs have observed that the measures are inconsistent with international human rights norms, including those that protect rights to food, health, water, and education for ordinary Cubans."
-   ],
-   "lede": "The U.S. blockade of Cuba has caused shortages of food, water and medical care, undermining a broad range of human rights."
-  },
-  {
-   "url": "https://www.justsecurity.org/165089/congress-constrain-emergency-powers/?utm_source=rss&utm_medium=rss&utm_campaign=congress-constrain-emergency-powers",
-   "title": "How Congress Should Constrain Emergency Powers",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-11-20T14:04:05+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "cats": [
-    "Civil Liberties",
-    "Congress",
-    "Courts & Litigation",
-    "Democracy & Rule of Law",
-    "Elections",
-    "Executive Branch",
-    "Military",
-    "Rule of Law"
-   ],
-   "description": "Congress should capitalize on its opportunity to begin enacting much-needed constraints on executive emergency powers.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/11/GettyImages-2303029316.jpg",
-   "paragraphs": [
-    "Emergency powers are special authorities that are supposed to be reserved for extraordinary, unexpected crises. But all too often, U.S. presidents have sought to turn them into blank checks they can use whenever they want. As conservative Supreme Court Justice Neil Gorsuch recently put it, “Everything is an emergency” now. “Through delegations of authority, through emergency legislation of all stripes,” he warned, power has increasingly moved “over to the executive branch”—a development he described as “not a recipe for a healthy democracy over the long term.” A recent report by the progressive Brennan Center for Justice similarly warns that “presidents of both parties have stretched the meaning of ‘emergency’ far beyond reason, enabling them to draw from a growing stockpile of statutory authorities with few real safeguards.” Both Gorsuch and the Brennan Center are right.",
-    "In his second term, President Donald Trump has engaged in especially grave abuse of emergency powers. But the problem predates his return to power, and is likely to outlast his departure from the political scene. The Democrats’ massive victory in the 2026 midterm election gives Congress an opportunity to begin enacting much-needed constraints on executive emergency powers. Some of those authorities should be abolished completely. Others need tighter constraints to ensure they are limited in duration, confined to genuine emergency situations, and subject to strong, nondeferential judicial review enforcing these restrictions.",
-    "Some of the powers in question arise from the National Emergencies Act of 1976, which has been particularly prone to abuse. But others involve different legislation, such as the International Emergency Economic Powers Act (IEEPA), the Alien Enemies Act, laws governing domestic use of the military, and various statutes delegating tariff authority to the executive.",
-    "While Trump’s abuses of power can provide an initial impetus for reform, there is room for potential cross-ideological cooperation here. Some of the necessary reforms have previously been advocated by conservative Republicans. Given the significant likelihood that a Democratic president might be elected in 2028, conservatives might want to take the opportunity to constrain a future administration’s use of these authorities.",
-    "The National Emergencies Act of 1976 is probably the most significant emergency powers law on the books. It grants the executive a vast array of powers whenever he proclaims a “national emergency,” including, as the Brennan Center notes, “powers to shut down or take over communications infrastructure, freeze Americans’ bank accounts, and control domestic transportation.” Originally, the NEA included a “legislative veto,” enabling Congress to terminate the emergency by a concurrent resolution, which was not subject to presidential veto. But that constraint was essentially eliminated when the Supreme Court declared the legislative veto unconstitutional in 1983. As a result, presidents of both parties have abused the NEA, and there is potential for much greater abuse. There are now 51 active emergencies, including one concerning Iran that has lasted 47 years."
-   ],
-   "lede": "Congress should capitalize on its opportunity to begin enacting much-needed constraints on executive emergency powers."
-  },
-  {
-   "url": "https://www.justsecurity.org/165342/iran-war-case-study-likely-strategic-defeat/?utm_source=rss&utm_medium=rss&utm_campaign=iran-war-case-study-likely-strategic-defeat",
-   "title": "The Iran War: A Case Study in (Likely) Strategic Defeat",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-11-20T13:49:32+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "cats": [
-    "Armed Conflict",
-    "Diplomacy",
-    "Executive Branch",
-    "Featured Articles",
-    "International Law",
-    "Iran",
-    "Law of Armed Conflict/IHL",
-    "Middle East Wars"
-   ],
-   "description": "Though the United States has prevailed in nearly every military engagement with Iran, it is losing the war.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/11/HWtGY6uWYAAuY35.jpg",
-   "paragraphs": [
-    "On Nov. 9, Secretary of Defense Pete Hegseth announced a major overhaul of the nation’s senior service colleges in an address at the United States Naval War College. He made clear that the metric of success for those institutions is their contribution to “victory,” emphasizing,",
-    "To truly teach victory, our institutions must also possess the intellectual courage to confront defeat. One of the most alarming findings of our comprehensive review was that our war colleges actively avoid the rigorous study of recent American strategic failures. Faculty dismissed them as sore subjects or politically sensitive topics.",
-    "As a professor emeritus of the College, I would note that the Naval War College has studied victory and defeat at least since I graduated over three decades ago. But I could not agree more with the Secretary’s premise that case studies of both must lie at the heart of a war college curriculum. Officers destined for leadership at the highest echelons of our armed forces cannot be expected to achieve victory unless they can recognize strategic defeat, including their own nation’s. This is especially true when the forces involved have performed well, for battlefield success can conceal strategic failure.",
-    "Victory is not a matter of the number of targets struck or the scale of the destruction inflicted on the enemy. Likewise, it is seldom the product of simple attrition of the enemy forces. To illustrate the point, Colonel Harry Summers, in his classic 1982 work, On Strategy: A Critical Analysis of the Vietnam War, recounted a 1975 conversation he had in Hanoi.",
-    "“You know you never defeated us on the battlefield,” said the American colonel. The North Vietnamese colonel pondered this remark a moment. “That may be so,” he replied, “but it is also irrelevant” (p. 1).",
-    "The exchange bears directly on the war with Iran, for there is no denying that U.S. forces have achieved tactical success in much of the campaign. Despite some failures from the inception of the conflict (most notably, the tragic errant strike on the primary school in Minab), the opening strikes succeeded in killing Supreme Leader Ali Khamenei, together with other senior officials and military commanders (see my analysis with Marko Milanovic); U.S. and Israeli aircraft enjoy air supremacy in Iranian skies; and the Iranian armed forces have taken a severe beating. And while many more than 860 American service members have been wounded by enemy fire, roughly two dozen have died in total throughout the war, a tragic but mercifully low figure for a campaign of this scale. These achievements reflect exceptional professional skill.",
-    "What the North Vietnamese Colonel understood is that such achievements do not answer who won (or is winning) and who lost (or is losing). The answer depends on whether the objectives for which the war is fought have been attained and which side ends up in the better position when the fighting stops.",
-    "The first question draws on Clausewitz, who emphasized that “[t]he political object – the original motive for the war – will thus determine both the military objective to be reached and the amount of effort it requires” (p. 81). In other words, the starting point in assessing a war is whether the use of force achieved the purposes for which it was undertaken."
-   ],
-   "lede": "Though the United States has prevailed in nearly every military engagement with Iran, it is losing the war."
-  },
-  {
-   "url": "https://www.coalitionfortheicc.org/document/coalition-icc-asp25-background-document",
-   "title": "Coalition for the ICC ASP25 Background Document",
-   "source": "Coalition for the ICC",
-   "desk": "courts",
-   "published": "2026-11-20T13:44:56+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Date: 20 November 2026 Author: Anonymous Document type: Official Document File: ASP25 Backgrounder Document. Coalition for ICC - 20 November 2026.pdf Short Teaser: The ASP25 Background Document, published by the Coalition for the International Criminal Court, seeks to provide relevant information for civil society’s participation at the 25th session of the Assembly of States Parties to the Rome Statute (ASP24). It also provides background information for both civil society organisations and State Parties to the Rome Statute on the most pressing issues: US sanctions and withdrawals, the Court’s",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Date: 20 November 2026 Author: Anonymous Document type: Official Document File: ASP25 Backgrounder Document."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeENlaU1DN09CTGx6VEJSSDhBaFJtaG5xUEE2VnhFX0VtMldQWnRWS1NQdTJ4LUJjS2trenNSYkNnZ1YwRUZRS3FDNlNWcGZ3SmMwVG9aakhFamh6Vk9VYWZMN1M4elBQNXJTWkVSeEZmT0lwWWdDcTRUQXRLcFo4SHVVR1MyY0Q1RWhhMW5yY0ZhNV9vNmNEU2szV0RxUmFD0gGgAUFVX3lxTE0tZTZLRUNCQ3hCUUFZR01yNlk3bElCTVRBREkySWRzNjlXS1pfaG5EYVI3WEVNaWFzemk4Uk1pMFRRU1ZHb2RmQVQ1NWhuRjR4bG5rRjlxbTNxVTFUU0NRa3J5bk9wYXN5VElXRW1YeEl5RVRIWnlsZ091Sy1BV3VScUJ3MUJ2aTdXWi1nNGtPTld4bFQ3bnZ6TTFTanZaMVg?oc=5",
-   "title": "Rohingya say struggle for justice still not over after the ICJ holds Myanmar responsible for genocide",
-   "source": "DW.com",
-   "desk": "courts",
-   "published": "2026-11-20T13:44:50+00:00",
-   "seen": "2026-11-22T03:07:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWDJrci1rRDFzaGY2R3IzOFp6TENkVF9NbUlsU2dhRlpfbHV2bEZIWDk3V2R4YXluR2VtUlB5QXJncVkzTlJ4OUdlSWxad0psU2tFbEozQ3RlTGFZTGRWd1BuTGVOU1NJRElGYXFTejZpZ0JhMVFoOXpSdEhodENxdVlEbzF0ODNsOEpXekFSTXYzcU0yRXoxMEZtazBBNFBNdkFKakhuTkpZdmEtNng4?oc=5",
-   "title": "Israeli experts warn Myanmar genocide ruling could strengthen Gaza case at ICJ",
-   "source": "Middle East Eye",
-   "desk": "courts",
-   "published": "2026-11-20T13:42:00+00:00",
-   "seen": "2026-11-22T18:32:46+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54RlVJRV9qTzAxNHV4dlQxMklRaGlEQlBzWGxsVHJBRTRnZTFtaUZrYS03SHR4SVdUQ2hRcUZWS29mejBSa05xeUVvRXJzWGVIa3FFVXhVS1JEYnJONDRwTGZrMUV4VlVZU1Z4MHByaFAtUS13d0d2NUJMZm4?oc=5",
-   "title": "ICJ gives judgment under the Genocide Convention",
-   "source": "Essex Court Chambers",
-   "desk": "courts",
-   "published": "2026-11-20T13:06:53+00:00",
-   "seen": "2026-11-26T15:08:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUWwxOGNIOVJmckhhVFc4QllPQkN4dDV6cGtLdzFDWjlSUEJvbndIb0xMUC03Mm4xSjVGMTRPSnJVazFhVkpzeXM2a2czQmZFTUhJcVVaaGFWNm83Y0hVeVZBUlpUaUw2UHBGejJfcUtJdzRtWEs5TEs5UldoY0dnazlhMWhIc2JQZ3dHOThnS2dlZk51dHBucVF3LUhRWnBpZ3M3ZmhEVnh2OXV2bTdrdFdvZVNCcEZBOVM5SXFwd2QtRDV3VVgyUFhn?oc=5",
-   "title": "Reparation Without Recognition? Denmark, the “Spiral Case,” and the Limits of a Compensation Scheme",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-11-20T13:04:48+00:00",
-   "seen": "2026-11-24T17:37:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://opiniojuris.org/2026/11/20/reparation-without-recognition-denmark-the-spiral-case-and-the-limits-of-a-compensation-scheme/",
-   "title": "Reparation Without Recognition? Denmark, the “Spiral Case,” and the Limits of a Compensation Scheme",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-11-20T13:00:00+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "cats": [
-    "Europe",
-    "Featured",
-    "General",
-    "International Human Rights Law",
-    "Public International Law",
-    "contraception",
-    "Denmark",
-    "forced sterilisation"
-   ],
-   "description": "[Francesco Seatzu is Full Professor of International Law at University of Cagliari, Italy.] On 27 August 2026, the Danish Parliament approved, by a large cross-party majority, a tax-free lump-sum p…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/pawel-czerwinski-T5VUBvCYqKk-unsplash.jpg?fit=1200%2C800&ssl=1",
-   "paragraphs": [
-    "[ Francesco Seatzu is Full Professor of International Law at University of Cagliari, Italy.]",
-    "On 27 August 2026, the Danish Parliament approved, by a large cross-party majority, a tax-free lump-sum payment of 300,000 Danish kroner (around €40,200) to every Greenlandic woman or girl who can plausibly attest to having been fitted with a non-consensual intrauterine device, or otherwise given contraception without her knowledge, between 1960 and 1991. Some 4,500 women and girls, several as young as twelve, are thought to have been affected by what is known in Denmark and Greenland as spiralsagen, the “spiral case”. In the first month, 171 women filed claims before the scheme had formally entered into force.",
-    "The following day, 28 August 2026, Greenland published two expert reports, commissioned separately from the 2025 historical inquiry, on whether Denmark’s conduct could meet the legal definition of genocide. It was the first official examination of that question. The experts split: one report found no genocide, the other found that intent could not be established from the contraception cases alone. What interests me is the question that risks getting lost in that debate. Whatever one makes of the genocide question, does the compensation scheme meet what international law already requires of Denmark?",
-    "This campaign can only be comprehended against the backdrop of the colonial background within which it took place. Until 1953, Greenland continued to be a Danish colony and its status was changed by a constitutional amendment that made it into a county of Denmark. The following years were marked by “ Danization” policy: Greenlandic politics was made in Copenhagen and carried out by Danes who pursued the goal of modernization of Greenland. Healthcare continued to be in Danish hands until 1992. The spiral campaign is comparable with other cases that took place during this period; they include the kidnapping of twenty-two Greenlandic children to Denmark in 1951 for social experiment and the displacement of Inughuit from Thule in 1953, for which Denmark has already apologized. In each case, decisions about the body, family, and territory of Greenlanders were taken by Danes for the sake of welfare or modernization without their consent. There is also a legal dimension to this situation. The victims make up a people entitled to self-determination according to the 2009 Self-Government Act (international law), and the communal character of the policy clarifies why reparation cannot be limited to compensation.",
-    "Some points are not legally contested. A state health system that inserts a contraceptive device into a woman’s body without her informed consent, in many cases without telling her that anything has been done, violates Articles 3 and 8 ECHR. The European Court of Human Rights has said as much three times, in V.C., N.B., and I.G. and Others v. Slovakia, on the non-consensual sterilization of Roma women in Slovak hospitals. The Court’s reasoning in that line of cases rests on two grounds. The first is the incompatibility of non-consensual reproductive intervention with the respect owed to autonomy and dignity under Article 8. The second applies where the intervention causes lasting physical or psychological harm and is compounded by institutional indifference: the treatment then reaches the level of severity required by Article 3. The parallel with the Slovak cases is close, and in one respect Greenland’s case is graver. In both, a State health system intervened in the reproductive lives of women from a minority historically subject to demographic policy, under the label of family planning. The Slovak women knew, at least afterward, what had been done to them. Many Greenlandic women did not, and some were children. If secrecy and age aggravate a violation, as I believe they do, the Slovak judgments set the minimum that Denmark must meet."
-   ],
-   "lede": "On 27 August 2026, the Danish Parliament approved, by a large cross-party majority, a tax-free lump-sum payment of 300,000 Danish kroner (around €40,200) to every Greenlandic woman or girl who can plausibly attest to…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMllCcXdNWVhYaHBZWFdLMThYUTV6UFdueWRDZUhnNUlrQWYzTE9xdGFKOTctZC1wczVjSy1qa0hMSl93YWNjYlVKbHVBaUFHdnNaX3ZEVWdZdzNhLUhyQksxT1dUQWdhYlluMWFMY0RhZFEtR015VmJFeUxmUnJqc2dSM0NHejczakwwV2Nia2xVbDBfWTRIT2M4a3M5SU1ocUVlWXFDdWF0YmxtNzVKaEN0NA?oc=5",
-   "title": "Myanmar says International Court of Justice's genocide ruling 'not fair'",
-   "source": "CNA",
-   "desk": "courts",
-   "published": "2026-11-20T12:48:57+00:00",
-   "seen": "2026-11-29T00:34:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPM2pMbGZFUmo0WnpJRlFOb3N5WHdZc3ZYcmJVeWhlMzl3V3lnR0Vad2hBTG1ld3VPZnhSWjJjWmxGUHl5STdvT3ozbUxGZTY3Y3lVakNuV1VNX1plYlNqMERoZHdNYm8zZUF3bHB2RGhfVUt6LU5nVU5Ld2U3eTc1Z09XbzR1OFhCVE5OVmZCSFhhOHl5M01mNllSckVRdGpkRkgtSE5uOVowaWI1Q2pqelJoM3F6ZFR4cS1lM2JJX01sN3hQTGdOeF9hdnNpVXM1RjVNbkRBek9WM0thOTY4MG1IZkwwTTZVc3h3WDJ4aHhleGN1TVFSNlM2RV9Ga01PT0tnOHI0cjQ5WmNOV1h6WWcxRzdBaC1NdXdxQ3pIX21nNldVV2hFMXZ3?oc=5",
-   "title": "Analysis • Myanmar's genocide conviction should terrify Israel",
-   "source": "Haaretz",
-   "desk": "courts",
-   "published": "2026-11-20T12:44:00+00:00",
-   "seen": "2026-11-22T11:16:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkh4SVYzTWpFakpiOEtPTktzU2NMNll4RGdJYW9BRXpzRjUyd2o4MldUWTVXZXJjcFpaTEZGT21JU1lXak9ibl9ydWdjdENmMWFJMGc1bW91cTFQWjBiQkQ5NUJVU1VMMVZsWXBjUG02ek9aTFU3Q2FqLVVjQUhiMGV5bWR5TzRHaE9ZYUhxZ2dDUEQyY2NjRkxtaHB6dkRY0gGmAUFVX3lxTE9LckZtb1FJbkhUZ3ItX043ZDJ6QWVxblBWS2NsOUxsS1JibEJxYU05bDlIWGZVaTNuODZwbF9aS1dpZnY5WU1sbFlDU2g5VFZZQ2pzc0hOS21nOUR6X2wwWERCSWRCLWpLVW1ob3R0YlpJXzNiSzZvNXdwbXB0OXRGRklxSHBNZjIxM1gwZ0ttX3cwVXRfTERQc252NW5fNkh3MzR2ZVE?oc=5",
-   "title": "What does the ICJ’s Rohingya genocide ruling mean for Gaza?",
-   "source": "Al Jazeera",
-   "desk": "courts",
-   "published": "2026-11-20T12:26:09+00:00",
-   "seen": "2026-11-21T17:28:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUVQV1dzd3g4aTVLYlhZZlpQYTRZM2gtVzdJVU10Y0FCaEljWTh5SUJtUDIwb3pnMHd2Z2RCM1VNMVdLM0dHaGNCUXpfNExSVURvaDlDaTdFTTEtQXRZdWVrWGdLWnVPTHI3aHM2RTh4TGI4ZWZLakZ0OGF0V2dmX1lVNzU5Tk5nMFdFWEw0LVJMck9tMVdEUGxkSDZ4SUtJcWF5VWk0ckk5YU1wNzVtQk9rc1VudzQ4SGVtcVJB?oc=5",
-   "title": "Myanmar genocide ruling beginning of 'the road for justice' for Rohingya, say experts",
-   "source": "Anadolu Ajansı",
-   "desk": "courts",
-   "published": "2026-11-20T12:24:34+00:00",
-   "seen": "2026-11-23T08:58:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://oubanguimedias.com/2026/11/20/bangui-36-femmes-et-jeunes-filles-formees-au-leadership-aux-droits-humains-et-a-lentrepreneuriat/",
-   "title": "Bangui: 36 femmes et jeunes filles formées au leadership, aux droits humains et à l’entrepreneuriat",
-   "source": "Oubangui Médias",
-   "desk": "car",
-   "published": "2026-11-20T12:12:07+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "cats": [
-    "Afrique",
-    "Société",
-    "Bangui",
-    "Centrafrique",
-    "RCA",
-    "UAF-Africa"
-   ],
-   "lang": "fr",
-   "description": "Plus de 36 femmes et jeunes filles venues des 3e, 4e et 9e arrondissements de Bangui ont apprises pendant une journée, comment s’affirmer, connaître ses droits et à transformer leurs idées en projets économiques. Un atelier organisé par l’Association I Londo Awé (AILA), avec l’appui du Fonds d’action urgente – Afrique (UAF-Africa). À Bangui, dans…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://oubanguimedias.com/wp-content/uploads/2026/11/Formation-de-36-femmes-au-leadership-aux-droits-humains-et-a-lentrepreneuriat.-Photo-BVIII-Pappus-.jpg",
-   "lede": "Plus de 36 femmes et jeunes filles venues des 3e, 4e et 9e arrondissements de Bangui ont apprises pendant une journée, comment s’affirmer, connaître ses droits et à transformer leurs idées en projets économiques.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.fidh.org/en/region/asia/india/india-khurram-parvez-subject-to-ongoing-prosecution-five-years-after",
-   "title": "India: Khurram Parvez subject to ongoing prosecution five years after his arrest",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-11-20T12:11:59+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "description": "On the fifth anniversary of Khurram Parvez’s arrest, the International Federation for Human Rights (FIDH) and the World Organisation Against (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/khurram_parvez_-2-8ac77.jpg?1795176740",
-   "paragraphs": [
-    "On the fifth anniversary of Khurram Parvez’s arrest, the International Federation for Human Rights (FIDH) and the World Organisation Against Torture (OMCT), within the framework of the Observatory for the Protection of Human Rights Defenders, together with the undersigned organisations, stand in solidarity with Khurram and his co-defendant Irfan Mehraj and demand that Indian authorities unconditionally drop all charges against them. We further demand that Indian authorities cease their repression and intimidation of Kashmiri civil society and allow international civil society free, unfettered access to Indian-administered Kashmir.",
-    "On the fifth anniversary of Khurram Parvez’s arrest, we stand in solidarity with Khurram and his co-defendant Irfan Mehraj and demand that Indian authorities unconditionally drop all charges against them. We further demand that Indian authorities cease their repression and intimidation of Kashmiri civil society and allow international civil society free, unfettered access to Indian-administered Kashmir.",
-    "Khurram is a widely respected and decorated human rights defender and the Program Coordinator of Jammu Kashmir Coalition of Civil Society (JKCCS). He has extensively documented human rights violations in Indian-administered Kashmir and elsewhere, and cooperated with international human rights mechanisms, including the United Nations (UN).",
-    "Indian authorities arrested him on 22 November 2021 on terrorism and other charges that construe human rights work as terrorist acts. Indian authorities also charged Khurram in a second case focused on the work of JKCCS and which seeks to criminalise human rights work in Indian-administered Kashmir. Irfan Mehraj, a journalist and former JKCCS researcher, was also arrested in this second case.",
-    "Khurram and Irfan were released on bail on 22 July 2026, after, respectively, almost five years (1,703 days) and over three years (1,219 days) of illegal, pre-trial imprisonment. Both face continued terrorism prosecutions for their human rights work; both are subject to extreme bail conditions which include the following: a requirement to remain in Delhi (800 km from their homes and families); a requirement to meet with the prosecutorial body, India’s National Investigation Agency, at their headquarters twice a week for an hour; a prohibition on activities “similar to the activities” alleged against them; a prohibition on communicating with anyone involved “directly or indirectly” in activities similar to those alleged against them; and a prohibition on “associating with” JKCCS.",
-    "Khurram and Irfan are being forced to support themselves far away from their families and community while facing ongoing harassment and prosecutions and being denied the right to pursue their careers.",
-    "We recognise that this continued repression is happening in the context of longstanding, ongoing grave violations of human rights and fundamental freedoms in Indian-administered Kashmir, where independent civil society has been incapacitated through repression. Kashmiri civil society remains cut off from the international community and international civil society continues to be denied access to Indian-administered Kashmir. We strongly condemn the Indian authorities’ widespread and normalised use of repressive administrative measures, such as preventive detention, and counter-terrorism laws, such as the Unlawful Activities (Prevention) Act, to punish and silence human rights defenders and dissidents."
-   ],
-   "lede": "On the fifth anniversary of Khurram Parvez’s arrest, the International Federation for Human Rights (FIDH) and the World Organisation Against (…)"
-  },
-  {
-   "url": "https://www.justsecurity.org/114556/collection-israel-iran-conflict/?utm_source=rss&utm_medium=rss&utm_campaign=collection-israel-iran-conflict",
-   "title": "Collection: The Iran War",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-11-20T12:00:03+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "cats": [
-    "Armed Conflict",
-    "Collections",
-    "Congress",
-    "Diplomacy",
-    "Executive Branch",
-    "International and Foreign",
-    "International Law",
-    "Iran"
-   ],
-   "description": "Collection of articles analyzing the critical dimensions of Israel’s strikes and responses from Iran and other actors.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2025/06/BeFunky-collage-2.jpg",
-   "paragraphs": [
-    "The United States and Israel launched a series of strikes against Iran on Feb. 28, 2026, bombing numerous sites in the cities of Tehran and across the country. Strikes killed Iran’s Supreme Leader Ayatollah Ali Khamenei and several other members of Iran’s leadership, including the commander of the Iranian Revolutionary Guard Corps (IRGC), and the country’s defense minister. I ran responded by launching missiles and drones at Israel and at U.S. military bases and other locations in Bahrain, Kuwait, Qatar, the United Arab Emirates, and Saudi Arabia, including oil and gas facilities and a residential high-rise building.",
-    "Previously, Israel’s military had launched a series of strikes on Iran beginning on June 13, 2025, targeting Iranian nuclear facilities and scientists, military sites, and leadership, marking a major escalation in ongoing tensions between the two countries. On June 21, the United States conducted airstrikes on three nuclear sites in Iran – Fordow, Natanz, and Esfahan – joining the armed conflict and marking the first direct U.S. military attack on Iran’s nuclear program.",
-    "In this collection, experts analyze critical dimensions of the U.S. and Israeli strikes on Iran and responses from Iran and other actors. Analysis covers topics including nuclear diplomacy; strategic, security, and regional implications; and the legality of the strikes and responses under both domestic and international law.",
-    "This collection will be updated as events continue to unfold, in reverse chronological order. We invite you to check back regularly for the latest. Readers may also be interested in the Just Security “In Focus” Syllabus Supplement on the Iran–Israel–United States Armed Conflict (2025–2026).",
-    "Just Security ( Bluesky - Facebook - LinkedIn - Threads) is a forum on law, rights, and U.S. national security."
-   ],
-   "lede": "Collection of articles analyzing the critical dimensions of Israel’s strikes and responses from Iran and other actors."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc0Z5X3B3cWdkWmJmVGNDeEx0UDZpMnhTYXB4S0V6VVBlYlpZcmt0RjN0RHZ0Ul9hMG1vbXNRS25Hdm81cEVGbDB0cGdiLWtZalVVRnV6eE1vMjdaUU00QmpSNHJVMDdIN2RSMnpTZEh3bVhpdXJMWHJaMi1kSkpFX0k5SUtDLTE2aDFaVG01c0hKU3ppVjVVVXozUy1rQ1BOZkRMX1ZtSENmaGRSR3ZKajFHaFJkLVhsbXMtdjhaZzA2dURlWXRlZE1zMHRGQQ?oc=5",
-   "title": "Message on the International Court of Justice ruling on the Rohingya genocide",
-   "source": "UN Women Asia and the Pacific",
-   "desk": "courts",
-   "published": "2026-11-20T12:00:00+00:00",
-   "seen": "2026-11-23T21:16:44+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.un.org/feed/view/en/story/2026/11/1168853",
-   "title": "‘You will not be alone’: General Assembly President tells Rohingya refugees after genocide ruling",
-   "source": "UN News",
-   "desk": "rights",
-   "published": "2026-11-20T12:00:00+00:00",
-   "seen": "2026-11-21T23:11:36+00:00",
-   "description": "A day after the UN’s highest court found that Myanmar had committed genocide against the Rohingya, the President of the General Assembly visited the refugee camps in Cox’s Bazar, Bangladesh, urging the world to turn the landmark judgement into action.",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/20-11-2026_Rahman_Rohingya_visit.jpg/image560x340cropped.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "“Yesterday in The Hague, the highest court of the United Nations spoke. It spoke your name: Rohingya. Yes, Rohingya. Its decision was clear. What was done to you in 2017 was genocide,” Khalilur Rahman told refugees and reporters.",
-    "He called for justice for the victims, reparations for the survivors and guarantees that refugees can return home safely and with dignity.",
-    "Before becoming Bangladesh’s Foreign Minister and then Assembly President, Mr. Rahman served as his country’s top envoy on the Rohingya and visited the camps many times.",
-    "“ I did not wish to speak to you from New York. I wish to come here to the camps and stand with you at this historic moment ,” he said.",
-    "On Thursday, the International Court of Justice ( ICJ) ruled in the case brought by The Gambia. It found that Myanmar’s security forces and other State bodies had committed acts of genocide against the Rohingya, a mainly Muslim minority, in Rakhine state.",
-    "The court found that the 2017 military operations involved mass killings, widespread sexual violence and the destruction of entire villages. At least 10,000 Rohingya were killed. Some 750,000 people fled to Bangladesh, according to the UN refugee agency, UNHCR.",
-    "“ For years you have asked the world to hear you. Now they have heard you ,” Mr. Rahman said.",
-    "The Assembly President set out four priorities to make sure the ruling leads to real change.",
-    "The first is justice. Myanmar must investigate and, where the evidence supports it, prosecute those suspected of genocide, and reform its laws."
-   ],
-   "lede": "A day after the UN’s highest court found that Myanmar had committed genocide against the Rohingya, the President of the General Assembly visited the refugee camps in Cox’s Bazar, Bangladesh, urging the world to turn the…",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/nicolas-tiangaye-mort-subite-bangui/",
-   "title": "Enquête exclusive: que s’est-il réellement passé dans les dernières heures de Maître Nicolas Tiangaye, mort moins d’une heure après son malaise? Le flou persiste",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-11-20T12:00:00+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "cats": [
-    "Opposition",
-    "Twitter",
-    "CRPS",
-    "politique",
-    "Tiangaye"
-   ],
-   "lang": "fr",
-   "description": "Nicolas Tiangaye succombe à un malaise foudroyant à Bangui, quelques heures après son retour au bureau suite à un accident domestique.",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/Matre-Nicolas-Tiangaye-Prsident-de-la-Convention-rpublicaine-pour-le-progrs-social-CRPS-et-porte-parole-de-la-COD-2020.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Le 16 novembre 2026, Maître Nicolas Tiangaye retourne à son bureau après douze jours de convalescence. Vers 14 heures, un malaise inattendu le frappe. Moins d’une heure plus tard, l’ancien Premier ministre est déclaré mort à l’hôpital.",
-    "La mort de Maître Nicolas Tiangaye, ancien Premier ministre, ancien bâtonnier de l’Ordre des avocats centrafricains et président de la Convention républicaine pour le progrès social (CRPS), présente plusieurs circonstances qui retiennent l’attention de la rédaction du CNC. Nos investigations portent sur ses derniers déplacements, le malaise survenu dans son cabinet professionnel et les deux précédents cambriolages dont ses locaux ont été victimes.",
-    "Maître Nicolas Tiangaye, président de la Convention républicaine pour le progrès social (CRPS)",
-    "En effet, pendant près de deux semaines, Maître Nicolas Tiangaye n’avait participé à aucune activité publique. Son absence avait particulièrement retenu l’attention lors de la marche organisée le 13 novembre 2026 à Bangui par le Bloc républicain pour la défense de la Constitution (BRDC).",
-    "À lire aussi: Centrafrique: douze jeunes arrêtés par les mercenaires russes près de Zémio, trois portés disparus",
-    "Cette absence avait alimenté plusieurs spéculations sur les réseaux sociaux. Certains internautes évoquaient une démission du BRDC, tandis que d’autres parlaient d’un désaccord avec les responsables de cette coalition de l’opposition. La réalité était différente. L’ancien Premier ministre se trouvait à son domicile, immobilisé par une grave blessure au pied.",
-    "À lire aussi: Les professeurs de droit du MCU: entre amnésie juridique et contorsions verbales",
-    "Près de deux semaines avant sa mort, Maître Nicolas Tiangaye a été victime d’un accident domestique. Alors qu’une lourde table devait être déplacée à son domicile, celle-ci est tombée sur son pied, provoquant une importante blessure à un orteil.",
-    "La gravité de cette blessure a nécessité une intervention médicale. Les médecins ont procédé à une opération de son pied, suivie de la pose d’un pansement. L’ancien Premier ministre a ensuite été contraint de rester chez lui pendant douze jours.",
-    "Durant cette période, il n’a effectué aucun déplacement professionnel. Il ne se rendait plus à son cabinet et ne participait plus physiquement aux réunions politiques."
-   ],
-   "lede": "Nicolas Tiangaye succombe à un malaise foudroyant à Bangui, quelques heures après son retour au bureau suite à un accident domestique.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQWd2a0trYm8yTVRjREQzb1cyZ1pXRWZMcVJ6V3duazJ1ZGxkRzN5MjdfZEc0NldScmhEcUFJc01PNDNRanBBQjFfYjA0Qi1XNWJyaVRXeWFZSFhjSksxd2tMSFcwcEFFZ3BWY1ZRQzIyQVRFZWFmeEFadnlMTllWNk5wbzA2bHRUNXdsdFE0LWlwcTFieDdZRkRkWjIwX2IxakhmU2ttenNvSDFQeWJaUHlR?oc=5",
-   "title": "World Court Rules Myanmar Committed Genocide Against Rohingya",
-   "source": "Bloomberg.com",
-   "desk": "courts",
-   "published": "2026-11-20T11:29:42+00:00",
-   "seen": "2026-11-28T10:20:58+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3ZkaFZkVXFiVEZEWDhXQWIwWkZfUzc1QnZJWlpFUzF4UVVUVVpOZWk3V192bGlBVmFRUEc2NGFiLVpqN3ZQd241R3ZFRHR1eTVuUS1qZmhTX3Vwdkk4V1czNTl6ZGVMZTJpVmlWYXZscGZGX2VUVC1pX2pwVzcza1E2Q0FzV1J5Rmp6OE5NS1EtYjZuQzEzVm1FU25FcWZNZ3JCWXJkN2RWWHdhR0duY0dMbGxvTWhLWHY3Yg?oc=5",
-   "title": "ICJ shows its courage with Rohingya genocide ruling",
-   "source": "Le Monde.fr",
-   "desk": "courts",
-   "published": "2026-11-20T11:08:59+00:00",
-   "seen": "2026-11-21T23:11:36+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/11/tunisia-authorities-escalate-assault-on-human-rights-with-five-year-prison-sentence-for-sihem-ben-sedrine/",
-   "title": "Tunisia: Authorities escalate assault on human rights with five-year prison sentence for Sihem Ben Sedrine",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-11-20T11:06:28+00:00",
-   "seen": "2026-11-20T11:30:22+00:00",
-   "description": "Responding to the sentencing of prominent human rights defender and former Truth and Dignity Commission (IVD) president Sihem Ben Sedrine to five years in prison, Heba Morayef, Regional Director for the Middle East and North Africa at Amnesty International, said today: “This new sentence compounds the outrageous injustice against Sihem Ben Sedrine, who is being…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/11/320108-scaled.jpg",
-   "paragraphs": [
-    "“This new sentence compounds the outrageous injustice against Sihem Ben Sedrine, who is being punished for her historic work as head of the transitional justice commission to expose decades of state abuses and for her years of steadfast human rights work.",
-    "“Sihem Ben Sedrine has already been sentenced to 25 years in prison following an unfair trial on bogus charges in two cases linked to her leadership of the Truth and Dignity Commission. While she has so far remained free pending her appeal, she faces an imminent risk of imprisonment.",
-    "“Sihem Ben Sedrine has already been sentenced to 25 years in prison following an unfair trial on bogus charges in two cases linked to her leadership of the Truth and Dignity Commission.",
-    "“The targeting of Sihem Bensedrine is a blatant attempt to discredit the Truth and Dignitiy Commission’s findings on state abuses and corruption, erase its legacy and shield those alleged to be responsible from accountability. The Tunisian authorities must quash all these unjust convictions and drop all outstanding criminal cases against her stemming from her human rights work.”",
-    "The Truth and Dignity Commission (IVD) had been set up in the aftermath of the 2011 uprising to investigate gross human rights violations and state corruption as a means to deliver justice and reparations to victims. The latest verdict concerns an arbitration and reconciliation decision adopted by the IVD through its transitional justice mechanism, involving businessman Lazhar Sta.",
-    "Sihem Ben Sedrine faces seven criminal cases linked to her work as the commission’s president. On 26 June 2026, the Tunis Court of First Instance sentenced her to a combined 25 years in prison in two separate cases: five years in one case and 20 years in the other. The charges, which include “fraud”, “use of forged documents” and “abuse of official capacity to harm the administration” all relate to the contents of the IVD’s final report, particularly its findings relating to corruption in the banking sector, which are protected by freedom of expression.",
-    "The proceedings were marred by serious fair-trial violations. Sihem Bensedrine and her lawyers had not received the indictment decision or had the chance to review the grounds for the charges against her when the trial began, violating her right to defence. Hearings took place during a nationwide lawyers’ strike, while relatives, journalists, civil society representatives and Amnesty International observers were barred from attending without adequate justification.",
-    "Sihem Ben Sedrine spent more than six months in arbitrary pre-trial detention, from 1 August 2024, when a Tunis investigative judge ordered her detention, until her provisional release on 19 February 2025."
-   ],
-   "lede": "“This new sentence compounds the outrageous injustice against Sihem Ben Sedrine, who is being punished for her historic work as head of the transitional justice commission to expose decades of state abuses and for her…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTk0QU1KZFd5SHFtcndhVEx2RV81V3l0RC1pWFU4NmpHcFBvM0pqX1pNNW1ITW1JeG5pcWpPM1RsNW1tMUNKcm90bzlCMndBZ1VsUVpwWk1CTVF5NV9obkFBb2tTSHR5Qnd5RTc5ZUdNUi1wU29FckdVcGgtMFdmVXZDeGpaV1dB?oc=5",
-   "title": "What Comes Next After Historic Myanmar Genocide Ruling",
-   "source": "Time Magazine",
-   "desk": "courts",
-   "published": "2026-11-20T10:30:00+00:00",
-   "seen": "2026-11-21T17:28:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.justiceinfo.net/en/168754-another-sentence-for-kosovo-former-president.html",
-   "title": "Another sentence for Kosovo former president",
-   "source": "Justice Info",
-   "desk": "courts",
-   "published": "2026-11-20T10:17:19+00:00",
-   "seen": "2026-11-20T11:30:22+00:00",
-   "cats": [
-    "Mixed tribunals",
-    "Hashim Thaçi",
-    "Kosovo Specialist Chambers"
-   ],
-   "description": "On November 17, Hashim Thaçi was found guilty of different attempts to obstruct justice. He got 17 months’ jail time on top of his 25-year sentence for war crimes. Though it doesn’t change the controversy over the Kosovo Specialist Chambers.",
-   "image": "https://www.justiceinfo.net/wp-content/uploads/Kosovo_Hashim-Thaci_@Armend-Nimani-AFP.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "On November 17, the Hague-based Kosovo Specialist Chambers (KSC) handed down a second sentence to former Kosovo President Hashim Thaçi. He was found guilty of attempting to obstruct justice, disclosing confidential information about witnesses and trying to interfere with their testimonies in his war crimes trial, in which he was sentenced to 25 years' imprisonment just two months ago. Now, Thaci received another 17 months' jail time, to be served separately.",
-    "In front of an almost full public gallery, with family members of the accused attentively listening and leaning forward, single judge Christopher Gosnell spoke of the gravity of the crimes. “Obstruction of official duties relating to ongoing trial proceedings are an attack on the integrity of the judicial system, which is an essential foundation for the rule of law.”",
-    "On September 16, Thaçi and three other high-ranking figures of the Kosovo Liberation Army (KLA) were convicted of war crimes committed during the 1998-1999 Kosovo war to gain independence from Serbia, in a trial that started in the spring of 2023. Between July and October that year, the judge now found that Thaçi instructed two visitors to the detention centre to pass on instructions to prosecution witnesses Rrustem Mustafa and Bislim Zyrapi, both former KLA top figures, on how to testify, presenting a narrative that favoured him. He was also found to have revealed information about them, including in the case of a protected witness. None of the other co-defendants were found guilty of participating in the disclosure.",
-    "An indictment for this case of administration of justice arrived in late 2024, and alongside Thaçi, it included four other co-accused who visited him in detention: former Kosovo Intelligence Agency chief Bashkim Smakaj, former Malisheva mayor Isni Kilaj, former KLA member Fadil Fazliu and former minister of justice Hajredin Kuçi, who was working on the defence team of another man in the war crimes trial. They all shook hands and shared a few words with Thaci as he entered the courtroom for the trial verdict. All four were discharged by the judge. Fazliu and Smakaj received a 12-month sentence but had already served that time; Kuçi received a one-month conditional sentence, and Kilaj was found not guilty. Judge Gosnell said that Kosovo's former president and prime minister’s attempted obstruction “targeted prosecutors and judges” involved in the war crimes case. Thaci was also found guilty of leading and organising Fazliu and Smakaj, together with others, who collaborated in trying to influence witnesses.",
-    "The prosecution had asked for a six-year sentence for Thaci, to be added to his war crimes one, mentioning in their final brief the “deterrence” value this could have in other cases of obstruction in the Balkan country.",
-    "All parties will now have 30 days to say whether they want to appeal, while Thaçi, who pleaded not guilty, is expected to appeal his war crimes sentence by November 27.",
-    "The main evidence in the case was the audio recordings of the visits that the accused men paid to Thaçi in detention, and their transcripts, which the judge found “an accurate record of what was said during those visits,” dismissing the defence’s challenges to their credibility."
-   ],
-   "lede": "On November 17, Hashim Thaçi was found guilty of different attempts to obstruct justice. He got 17 months’ jail time on top of his 25-year sentence for war crimes.",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSXlIMHF3MkxOTEZ0NzN0Vzh6RHI2cVBlZ0FTM1RBcVlJWGV0NjFFazgxcDdQRmdJTFRkQWtTWjJDcFdvRTBIQ2R4WWlrZ2RWc0VSRU5TZXFSZHVsMHZ3Si1VWnhsUkZuVWQyQ2N0NE1UT2xycC1yck5aWXNTNFpWdzhYX21yQnh3?oc=5",
-   "title": "Myanmar verdict brings Gaza genocide case into sharper focus",
-   "source": "The Arab Weekly",
-   "desk": "courts",
-   "published": "2026-11-20T10:10:44+00:00",
-   "seen": "2026-11-23T00:17:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/crise-lycee-martyrs-daniel-kolikanga/",
-   "title": "Crise au lycée des martyrs, Daniel Kolikanga alias Daniel Nzéwé affirme que le proviseur a péché en appelant la police »",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-11-20T10:00:00+00:00",
-   "seen": "2026-11-20T11:30:22+00:00",
-   "cats": [
-    "Éducation",
-    "Twitter"
-   ],
-   "lang": "fr",
-   "description": "Découvrez pourquoi le lycée des martyrs à Bangui sombre dans la violence après l'intervention controversée de la police dans l'établissement.",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/11/vincent-gueret-houkoto-cadet-du-ministre-zingas-proviseur-du-lycee-des-martyrs-tabasse-sorti-sous-escorte-policiere-du-lycee.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Daniel Nzéwé, de son vrai nom Daniel Kolikanga, chargé de mission à la jeunesse au ministère de la Jeunesse et des Sports, condamne l’intervention policière au lycée des Martyrs.",
-    "La décision du proviseur du lycée des Martyrs de Bangui de faire intervenir les éléments de la Compagnie nationale de sécurité (CNS) pour régler un différend entre élèves a provoqué une vive réaction de Daniel Nzéwé, de son vrai nom Daniel Kolikanga. Invité de l’émission Patara sur Radio Ndeke Luka, le 7 novembre 2026, le chargé de mission à la jeunesse au ministère de la Jeunesse et des Sports a dénoncé une grave erreur de gestion qui a transformé un simple incident scolaire en affrontements violents entre policiers et lycéens.",
-    "Ancien dirigeant de l’Union scolaire centrafricaine (USCA) et de l’Association nationale des étudiants centrafricains (ANECA), Daniel Kolikanga estime que les événements survenus au lycée des Martyrs auraient pu être évités. Pour lui, le proviseur disposait de tous les moyens administratifs et disciplinaires nécessaires pour régler le problème sans recourir aux forces de l’ordre.",
-    "« Le proviseur a péché. Le fait d’appeler la police », a-t-il déclaré devant les autres invités de l’émission.",
-    "À lire aussi: Flash Info: des explosions minières font trembler Bossemptélé et provoquent des malaises dans une école privée",
-    "À l’origine des violences, une dispute entre deux élèves concernant un téléphone portable déclaré volé. Le différend, qui relevait initialement de la discipline scolaire, a pris une autre dimension lorsque le proviseur a sollicité l’intervention de la CNS. Des policiers sont entrés dans l’établissement et ont procédé à l’interpellation d’élèves.",
-    "À lire aussi: Centrafrique: le général Arda Hakouma échappe de justesse à une embuscade des mercenaires russes du groupe Wagner près de Sarajevo",
-    "Cette intervention a immédiatement provoqué la colère de leurs camarades. Des dizaines de lycéens ont protesté pour réclamer leur libération. Les affrontements se sont ensuite étendus aux abords du monument des Martyrs, où les policiers ont utilisé des gaz lacrymogènes et procédé à des tirs en l’air.",
-    "Plusieurs élèves ont perdu connaissance au cours des événements. Des parents, alertés par les violences, se sont précipités vers l’établissement pour récupérer leurs enfants. Des bureaux administratifs et le logement du proviseur ont également subi des dégradations.",
-    "Pour Daniel Kolikanga, la première responsabilité incombe au chef d’établissement, qui n’a pas utilisé les mécanismes internes de gestion des conflits."
-   ],
-   "lede": "Découvrez pourquoi le lycée des martyrs à Bangui sombre dans la violence après l'intervention controversée de la police dans l'établissement.",
-   "tags": [
-    "car"
-   ]
   }
  ],
  "dropped": [
