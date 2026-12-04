@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:57:20+00:00",
+ "updated": "2026-12-04T23:53:07+00:00",
  "briefing": {
   "headline": "The ICC, Myanmar and Ukraine",
   "period": "Nov 28–Dec 4",
@@ -44,6 +44,68 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.hrw.org/news/2026/12/04/81-percent-of-new-jersey-voters-support-giving-judges-final-say-on-prosecuting",
+   "title": "81 Percent of New Jersey Voters Support Giving Judges Final Say on Prosecuting Children as Adults",
+   "source": "Human Rights Watch",
+   "desk": "rights",
+   "published": "2026-12-04T20:39:02+00:00",
+   "seen": "2026-12-04T23:53:07+00:00",
+   "description": "Who should decide whether a child is prosecuted as an adult: a judge or a prosecutor? According to a previously unpublished statewide poll, more than 8 in 10 New Jersey registered voters support legislation requiring a judge to make this decision.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612usp_us_court_judge.jpg?h=c9720776&itok=HRdfYlR_",
+   "paragraphs": [
+    "The survey, commissioned by the Second Look Alliance and conducted by Actionable Intel among 960 registered voters in April, found broad support across ideological lines, with 85 percent of self-identified conservatives backing such legislation.",
+    "In its 2025 report, “Kids You Throw Away:” New Jersey's Indiscriminate Prosecution of Children as Adults, Human Rights Watch documented how prosecutors have near-total control over whether children are prosecuted in adult court. Under current law, judges can intervene only if they find that a prosecutor abused their discretion.",
+    "The consequences for children can be devastating. Those prosecuted as adults can face decades in prison, fewer opportunities for rehabilitation, and higher risks of violence, depression, and suicide. An adult criminal conviction can also create lasting barriers to employment, education, and housing.",
+    "The poll shows that many New Jersey voters want a different approach—one in which judges have the final say. A change along these lines would allow judges to hear from both sides, weigh the evidence, and consider public safety in addition to a child's individual circumstances and potential for rehabilitation. It would also strengthen safeguards around a decision the US Supreme Court has called “critically important” because of its profound consequences for children’s rights.",
+    "The solution is straightforward: Prosecutors should prosecute. Judges should judge. Lawmakers should act."
+   ],
+   "lede": "Who should decide whether a child is prosecuted as an adult: a judge or a prosecutor?"
+  },
+  {
+   "url": "https://lieber.westpoint.edu/private-space-companies-self-defense-weapons-part-i-law-regulation-policy/",
+   "title": "Private Space Companies, Self-Defense, and Weapons, Part I: Law, Regulation, and Policy",
+   "source": "Articles of War",
+   "desk": "analysis",
+   "published": "2026-12-04T18:35:13+00:00",
+   "seen": "2026-12-04T23:53:07+00:00",
+   "cats": [
+    "AoW Posts",
+    "Blog",
+    "Space Law",
+    "AI",
+    "Ares Shield",
+    "artificial intelligence",
+    "commercial satellite",
+    "data center"
+   ],
+   "byline": "Lieber Institute",
+   "description": "Part I examines self-defense in space, looking at the threat and then the law, before turning to State responsibility.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://lieber.westpoint.edu/wp-content/uploads/2026/12/CRS-20_Dragon–Enhanced.jpg",
+   "paragraphs": [
+    "On August 25, 2026, Lonestar Data Holdings, an American company seeking to develop space data centers, announced a deal with Ares Shield, a Polish Company, to provide its network of space objects with private security in the form of defensive modules capable of detecting, classifying, and neutralizing threats. The defensive modules are “equipped with a suite of advanced sensors and passive antennas capable of detecting and identifying potential threats, such as ‘Inspector’ satellites or proximity sabotage systems.” Using advanced artificial intelligence for instantaneous and fully autonomous responses, the modules will react to threats with bursts of “directional high-power microwave radiation (up to 10 MW) that directly strikes the aggressor’s electronics.” The modules work together to neutralize threats up to 30 km away with synchronized microwave pulses from multiple units.",
+    "Directed microwave beam weapons are intended to create currents in electronics, causing temporary faults, overloads, or complete burn-outs of systems. The effects can be permanent and destructive. But rather than leaving a large, scattered debris cloud in orbit, the microwave attack would leave a single non-functioning satellite in orbit. That satellite would nonetheless become space debris.",
+    "The use of artificial intelligence for the microwave weapon’s instantaneous and fully autonomous responses raises questions. What is the role of a human operator and judgement in the system? Is it possible to understand the AI’s engagement algorithm and thereby trust and rely upon it? Is the system always active or does it need to be turned on? Are the modules akin to modern air defense systems with different modes, including a fully autonomous mode as one of several options? Can the engagement distance be modified? These are all critical questions to be answered if Ares Shield modules are ever to be employed.",
+    "Moreover, Lonestar’s announcement highlights the technical ability and desire of the private sector to develop and employ space weapons and raises important questions of law. First, can a private space company invoke the right to self-defense in space? Second, what is the State responsibility for these capabilities? Third, what would be the rules for the U.S. military hypothetically contracting for Lonestar’s services with accompanying Ares Shield capabilities?",
+    "This two-part post explores these questions and recent U.S. legislation. Part I examines self-defense in space, looking at the threat and then the law. It then then looks at how State responsibility in the space domain may cause States to restrict their private sector operators from employing weapon modules. Finally, Part I looks at contracting for commercial sector capabilities that use Ares Shield-type defensive capabilities and how that could be viewed as being an inherently governmental function. Part II of the post will look at how recent and proposed legislation might impact the Department of War’s approach to commercial partnering in space."
+   ],
+   "lede": "Part I examines self-defense in space, looking at the threat and then the law, before turning to State responsibility."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFRpb0hZNHJLUzE0LTAxb1NRb2M2bERaUlhVNFRlamNmSk0weEJ5ZHViY0luMmVlOUZSQmJHdVl0YXZTdURJajRIenVEZ1QxSmVtWXJxcGhNRXFiN1JoeGs5RU1TUEI1SWs3WUtyUldyUFdhYTh4eGJ5azJHQmVXTmFrak5xRnp4OXZJOWdaRGoyUQ?oc=5",
+   "title": "Parsing the ICJ’s Judgment in The Gambia v. Myanmar",
+   "source": "Lawfare",
+   "desk": "courts",
+   "published": "2026-12-04T17:03:55+00:00",
+   "seen": "2026-12-04T23:53:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN0gzdHhUTkZqdi1Ncnc0dFExQW5JV1V1R28tS3dCTzhxMG1qcEpzOVpfR0pNeXNwVW4xWmxmODBKYTFwZ2hXRHVrUGtNQlJBakw5b2RHdjM3dXYxYkVUckt1dm9LZEZNdWxRSGZCS0VSWk8yazgtZ1pHaGt5a1hyYw?oc=5",
    "title": "Genocide by Preventing Births: A Legal First in the ICJ’s Myanmar Judgment",
@@ -350,6 +412,17 @@
     "Despite the evident relevance of love in legal questions around human relationships under the broad umbrella of human rights, and even with a rare explicit mention of love, I have yet to discover a legal scholar attempting to define love. I should be clear here that it is not the lack of the definition of love that I am concerned with, but rather the lack of any effort to engage with what love means and what it does in particular legal contexts. As part of a wider turn to emotions across disciplines, scholars of international relations have begun to explore the role of love in the normative ordering of power. Some questions that are relevant for the legal discipline include: Which love and whose love is recognized in law? Who gets to marry one another? Who is considered to have family ties based on ‘real love’? Which love and whose love is worth fighting for? What real consequences do dominant – and mostly implicit – understandings of love have on real people’s lives?"
    ],
    "lede": "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmVkZ0ZJR3d5R3ZTZFN0ajA1eGFwN0NtWnBJY2JrLTBLTFpuQzNwdXpKdWNoRlV5Si1kVVRMZTN1N2JDelUzczdLVzhHc0ZRRzI0eHJKYjY3akwwVFVSNmFtQWNfbGh2ODI3X3Q1WGFWSGxVeFJCbmhMb0RSVzhpYmthVzN4dVJvTXpTcnB3TFlOZmNkaWYyUG1MZExQa3NDamJSWnZ5X0JVdXdCVVdCa2E2Qi1yMlkyMDB5WdIBvAFBVV95cUxPQkItUWhxaVNRTnF1R2pxUUdFU09OQkpqaWU4R21Ed3JnNkp5NDV6cGd3S0lZN0N1YzFsUmNoM21YeW1wMHdJN0pyQ2xKR21qYjl5TjZPUFgwVUg1c3hkbUNQOU1kaU93cUw4Tzc2QWJGckJ2d3U5bnBMcmxVc09OSTdQOXdNd0x2aEtqTUpzemx5QzF0alc3S2Z4N1dmTHN1TEs5RHZYYUpuMTZqekZ2bDRUWFdVcDcyMG5BMg?oc=5",
+   "title": "Thousands in Myanmar protest against Rohingya genocide ruling",
+   "source": "South China Morning Post",
+   "desk": "courts",
+   "published": "2026-12-04T11:15:07+00:00",
+   "seen": "2026-12-04T23:53:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://opiniojuris.org/2026/12/04/infectious-disease-related-stigma-and-the-international-health-regulations/",
@@ -697,6 +770,17 @@
    "lede": "Cuban authorities have intensified their crackdown on independent journalists, using arbitrary detention, threats of prosecution, and restrictions on movement to suppress reporting."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSFQtOEtjMnNpdWk0dkUyUV83bER3am95dDdna2xQMFlLUXpQM1Rfbkt6TTIyVENTY1dRcmFFblNZQ0Vtc1VQNzZQWVVmLU9rSDMtbWsxZ2ZSbUljZUQ2Zk1VdUF4d2ZuTHpkSUctMENnY0o5NC1jRFBVTzU2c0ZtbnBlNmJyZlNTcjlDckhfRHZyR1BLYURZejJB?oc=5",
+   "title": "What the ICJ’s Rohingya Genocide Judgment Means for Bangladesh - The Diplomat – Asia-Pacific Current Affairs Magazine",
+   "source": "Google News",
+   "desk": "courts",
+   "published": "2026-12-04T04:14:06+00:00",
+   "seen": "2026-12-04T23:53:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.hrw.org/news/2026/12/03/japan-should-resist-myanmar-juntas-transnational-repression",
    "title": "Japan Should Resist Myanmar Junta’s Transnational Repression",
    "source": "Human Rights Watch",
@@ -853,6 +937,20 @@
     "Bashar Al-Assad, Maher Al-Assad, Ghassan Abbas and Talal Makhlouf are also subject to arrest warrants in this case. In total, the French judicial authorities have issued 23 arrest warrants against 18 senior officials of the former Syrian regime, including three against Bashar Al-Assad."
    ],
    "lede": "On 3 December 2026, Brigadier General Bassam al-Hassan, former adviser to Bashar Al-Assad on strategic affairs, was formally charged by the French (…)"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRVE5eklmRDR4X04xNzVfNVpBcmV4MkRuV3FmbHhsMWxFMVpBcUcyeGlvQWN0UWpXMUNWWXVOWm5ZZUx2WW5HbVJ6M2pUZzdhM01sTlYzUEFfUl9jN0lHcGQxTVJtMk9fNndyUW02U1FSblh3RTQtZm01dXFiV0RzV3BraDJwa3Z2VDVwMU9iUE51dFRzWVpWeGhwaEhrX3hiLXRERlpmMDBRay1ENm1jVEJFSFJpWWJZcnlGWHlxUXFBNm90?oc=5",
+   "title": "The Duty to Punish in Gambia v Myanmar and the Principle of Complementarity before the ICC",
+   "source": "Opinio Juris",
+   "desk": "courts",
+   "published": "2026-12-03T16:46:33+00:00",
+   "seen": "2026-12-04T23:53:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "icc"
+   ]
   },
   {
    "url": "https://www.fidh.org/en/region/north-africa-middle-east/tunisia/tunisia-one-year-anniversary-of-the-arbitrary-detention-of-lawyer-and",
@@ -1023,6 +1121,17 @@
    "fetched": true,
    "image": "https://oubanguimedias.com/wp-content/uploads/2026/12/425b9656-7742-4184-8d25-89bb0d88b92e.jpeg",
    "lede": "La ville de Rabat a pris la tête du classement 2026 des métropoles africaines les plus attractives, portée par la qualité de vie offerte à ses habitants et son attractivité économique, selon la 3e édition du palmarès…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOHA2c053aGhQMWFIc21TM0pHR0x6ZTRLRWFBNmF2dlpWMkxXLWZDLU5zX0oxNmczaVhSa0hMZnhKUTJLYmRHWlBlQTNUNngxbW1YTGhNT1Q4MkVVeEZ2c0RxR3ZpVnZRNVExTzMtcmRpaU1jQ20wUE5CbWJFcTBSRA?oc=5",
+   "title": "Diplomacy & Law Newsletter",
+   "source": "Diplomacy and Law",
+   "desk": "courts",
+   "published": "2026-12-03T14:22:22+00:00",
+   "seen": "2026-12-04T23:53:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51REx2YnNEZzRLbXpUNENMZ1piTlFGR1pxb3dPUkxXb1ZwUHFXYjg5RzgzdkkyNVVnVU41U1dXbXNMd0sxZ2V0ZS16a3ktZHU5YjZGX2dIVjBGcElTWjg5UTZjdVZIcVBzWUlWVTM2U3hJRjFlTWZB?oc=5",
@@ -3365,6 +3474,17 @@
     "One of the most significant contributions the CAAC agenda has offered is the translation of international obligations into concrete mechanisms for changing the behaviour of parties to conflict. Through successive Security Council resolutions, most notably resolution 1612 (2005), the agenda established a system for monitoring and reporting six grave violations against children’s rights: recruitment and use, killing and maiming, sexual violence, abduction, attacks on schools and hospitals, and denial of humanitarian access. The Secretary-General’s list of parties to conflict responsible for said violations (which has also been called the “List of Shame”), the Security Council Working Group on CAAC and action plans with parties have provided avenues for engagement and practical measures to prevent further violations. Yet, beyond these efforts to obtain compliance with international law, the CAAC agenda also reflects broader protection concerns. Although the six grave violations draw on international humanitarian law (IHL) and international human rights law (IHRL), its tools also address incidents that cause harm to children without necessarily constituting IHL violations."
    ],
    "lede": "In 1996, following Mozambican children’s rights advocate Graça Machel’s landmark study on the impact of armed conflict on children, the UN General Assembly established the mandate of the Special Representative of the…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93b0YyTzlJNHg5bzducm9VM0RreDMzTE15N01XbTJGRS01T2ZJRUFFdlRMMlhaRHhtZW1KQ3hWMXBFMlFiN3FaVFJtd3BOVzRxck9nVk1uUGhsSTBCVUFnak5zSlc?oc=5",
+   "title": "Beyond the ICJ Genocide Ruling, Myanmar’s Revolution Must Include Rohingya",
+   "source": "Fortify Rights",
+   "desk": "courts",
+   "published": "2026-12-01T08:00:00+00:00",
+   "seen": "2026-12-04T23:53:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.hrw.org/news/2026/12/01/zambia-fear-of-growing-repression",
@@ -8230,6 +8350,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFVEeC05anpEdmpnaFNZQTNXVDVNZnctTnl6S1ZWNmRXWTByU3VPM1laQlA5SVQyUHN2REJMckRFVHUtQ00yZkZlTENvRE1FODkyS09mYmRfNmsxakw0QWFVdU9XeGRhQkR5eVRXRFg4MDZTMXloZ2VFd1Q0QWhiR01NQkxqUFphMlpQSEFFNW5zZnpQWlBuNE1XLWdJd21jM2w5TWRFdw?oc=5",
+   "title": "Why the genocide verdict against Myanmar has big implications for Israel",
+   "source": "The Guardian",
+   "desk": "courts",
+   "published": "2026-11-24T08:00:00+00:00",
+   "seen": "2026-12-04T23:53:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHh3eUtncTlpRVRfTnhiTlRIczVHZVdocWQxMFJ2aXVDT0gwRTdGREVLaGgxUkpHbktVbDlIQ053SGVhVGdiRWJaS3FlT3FSTEFoazBxOV9KNDF1MEVNR3V2S2E3RGE5SDhBWF96UFh1dnNtd21CZENndEp6WkQ1M0NjbXBVREROM2lTN2FsSVZjbmdOOXFndkFQZFhoOWxt?oc=5",
    "title": "EU Myanmar trade: calls for withdrawal of benefits",
    "source": "IndustriALL Global Union",
@@ -9440,6 +9571,17 @@
    "lede": "The latest issue of the European Journal of International Law will be published shortly. We will share a number of posts outlining the contents of this issue and the editorials over the coming week."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcndYR1Q1OGVpYTZnSjBKWFdVQ3FibDVvYXJqVzBoVGVSVDFkeGR0aU9STnRLNjlNN1RzT29vY3ZLZllDZElPLUx4eWhxNUlzMGtRVi0wUTlscERFbnhqRGx5c0pzTlJCVkU1LWNsTUZQWFhrMEJUOWJ1OUk5R21Kd0ZJRnJGWmRoYk9CdkVyQU4tTkFsWVNxblJLQlc4c2diRnBxRVhCYjNBQQ?oc=5",
+   "title": "UN Top Court Rules Myanmar Committed Genocide Against Rohingya in Historic First",
+   "source": "Politics Today",
+   "desk": "courts",
+   "published": "2026-11-23T08:00:00+00:00",
+   "seen": "2026-12-04T23:53:07+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1BGUzBDa19FTktUU2lvemFaemprZTlFd3hnal9lNktTY0FxRU8zeWJlek5IOFg3MkdkencxUnBOd3Z6V2gxX2xOcnVUam03UUY4SVAtc2dySUFhZEpCc0hKUmlObWpfbC1lSWdwcXJPRkhqUkxVMTYyTUkxRk94VjVOaHhHTTZmeVZESVpDd3RicV9Sd1d3WWY3eHBMa29hU1E2OEh5ZHoxU2d0bjNZR1J2Ui1ESFQ2NEVrVmx6a21sNGFCWUE?oc=5",
    "title": "Words are not enough after the Myanmar genocide ruling. The world can do better",
    "source": "The Guardian",
@@ -10356,183 +10498,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://www.ejiltalk.org/did-the-court-change-its-approach-to-defining-or-proving-genocidal-intent-in-gambia-v-myanmar-and-did-it-get-it-right-part-i/",
-   "title": "Did the Court Change its Approach to Defining or Proving Genocidal Intent in Gambia v. Myanmar and Did it Get it Right? Part I",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-11-20T18:45:58+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "cats": [
-    "EJIL Analysis",
-    "Genocide",
-    "International Court of Justice",
-    "State Responsibility",
-    "duty to prevent",
-    "genocidal intent",
-    "genocide",
-    "Genocide Convention"
-   ],
-   "description": "As I explained in my quick-reaction post, the principal disagreement among the judges of the ICJ in Gambia v. Myanmar (GvM) – on which the Court split 9 to 6 – related to proving the existence of …",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.ejiltalk.org/wp-content/uploads/2024/07/ICJ-2-scaled.jpeg",
-   "paragraphs": [
-    "As I explained in my quick-reaction post, the principal disagreement among the judges of the ICJ in Gambia v. Myanmar (GvM) – on which the Court split 9 to 6 – related to proving the existence of genocidal intent. Some of that disagreement was on matters of principle; some of it was on the application of principles that all judges agreed on to the facts. This is not unusual in any judicial context. Some of that disagreement also related to prior definitional questions of what genocidal intent actually is, especially in the context of state responsibility.",
-    "The GvM judgment therefore poses two key questions, one descriptive and one normative: did the Court change its approach to defining or proving genocidal intent compared to its prior judgments in the Bosnian and Croatian genocide cases? And, if it did so, was this change justified?",
-    "These are, I think, the two most important questions in GvM, questions which largely determined the outcome of the case. These are also the questions that have the greatest implications for any future cases. There are, of course, many others, at various levels of specificity. Here, however, I will only deal with the two questions set out above.",
-    "The ‘change’ framing of my first, descriptive question obviously presupposes an understanding of what change means in this context. By ‘change’ here I will mean a genuine and substantial departure from a position that the Court has taken previously; that departure can be explicit or implicit. The key point, though, is that the change is one capable of affecting outcomes, rather than simply being a matter of terminology, precision or tinkering around the edges. The change must also relate to a matter on which a prior position was taken. By contrast to change so defined, we would have the gradual, normal clarification of outstanding issues that were either left open previously or arose here for the first time.",
-    "Bearing this definition of what ‘change’ is in mind, and having now digested the judgment and the separate opinions, my own assessment is as follows:",
-    "That said, it is important to understand why (a degree of) change in approach was inevitable in this case. First, GvM raised some questions that simply required clarification. There are other pending or possible cases as well, and no one is oblivious to that.",
-    "Second, the Court’s changing composition, the importance of which simply cannot be understated. Of the 15 judges (including judges ad hoc) on the GvM bench, only four sat on the 2015 Croatia v. Serbia merits bench (Tomka (as President), Sebutinde, Xue and Abraham), while only two also sat on the 2007 Bosnia v. Serbia merits bench (Tomka and Abraham). It is precisely these four judges who, together with Judge Nolte and Judge ad hoc Kress, dissented in GvM – circumstantial evidence (!) that the GvM majority departed at least to some extent from the majority of the past. Obviously, the lesser the overlap in the composition of the bench, the lesser the imperative to maintain consistency of outcomes."
-   ],
-   "lede": "As I explained in my quick-reaction post, the principal disagreement among the judges of the ICJ in Gambia v. Myanmar (GvM) – on which the Court split 9 to 6 – related to proving the existence of genocidal intent."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaVVQRFdBaFg0MWRraV9uZFlYOVNNdkkzaThJY0hyVjMyd25pVk02ZU11bXo3djl4Q2JTTkVfNkJtWWNxX2hJUlMzRkc5cjE4RGZZNlhReGlJdHVOZDVXMEd3OU1zaGphQ2lZUWtYUWdmRUFGTWdHY1NwV3hPYllwNFFkVWp5MUFfT2w3Z01JcDA4TTlSMnI4TW9OWWRPLUg1QktOanRkZXJPc01EUlVYa252VHBndHdqZldIRTh6MkxBUEZhQ1FubmhsWjVtTEdsbF8zaURENGg0QWc?oc=5",
-   "title": "Landmark ICJ Judgment on Rohingya Genocide Must Mark a Turning Point for Atrocity Prevention in Myanmar",
-   "source": "Global Centre for the Responsibility to Protect",
-   "desk": "courts",
-   "published": "2026-11-20T18:32:51+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://lieber.westpoint.edu/coding-war-lieber-code-prototype-modern-technological-governance/",
-   "title": "Coding War: The Lieber Code as a Prototype of Modern Technological Governance",
-   "source": "Articles of War",
-   "desk": "analysis",
-   "published": "2026-11-20T18:27:23+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "cats": [
-    "AoW Posts",
-    "Blog",
-    "Cyber",
-    "Law of Armed Conflict",
-    "Yelena Biberman"
-   ],
-   "byline": "Lieber Institute",
-   "description": "Lieber’s legacy is a method of legal innovation for technological developments, not a complete answer to contemporary dilemmas.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://lieber.westpoint.edu/wp-content/uploads/2026/11/1901_Eastern_Telegraph_cables.png",
-   "paragraphs": [
-    "In 1863, under President Abraham Lincoln’s direction, the Union Army issued what is widely regarded as the first comprehensive codification of the laws of war by a State’s military, setting out rules for how armies should conduct themselves amid rapid social and technological change. Francis Lieber, a Prussian immigrant who taught at Columbia College and advised Alexis de Tocqueville, drafted the document, which was then revised by a board of Union Army officers. The War Department approved the final version and issued it as General Orders No. 100, a set of 157 articles for “the government of armies of the United States in the field” that came to be known as the Lieber Code.",
-    "Behind the Lieber Code lies a political drama that has captivated the academic literature but is largely overlooked outside scholarly circles. It is a story of wartime State-building and legal innovation that forged the foundations of modern international humanitarian law (IHL). It is a story of the repudiation of slavery and recognizing enslaved people as persons entitled to protection and emancipation under the laws of war. The Code’s core principles, most notably its systematization of military necessity, the distinction between private individuals and the hostile State, and the prohibition of unnecessary suffering, went on to form the basis [p. 349] of the Hague Conventions, the Geneva Conventions, and customary international law on armed conflict. Its formulation “ determined the practice of armies not only in the United States but in many other countries for years to come.”",
-    "The Lieber Code can also be understood as an early model of technological governance. Amid changes ranging from communication to transportation, new technologies transformed the speed, supply systems, and ultimately the ground realities of war. President Lincoln’s authorization of the Lieber Code was an effort to likewise reshape the legal and moral boundaries of warfare. The Lieber Code translated broad principles into instructions for armies operating amid changing military capabilities. Its contemporary value lies in that approach, rather than in treating its nineteenth-century rules as sufficient for today’s battlefield.",
-    "What can this effort teach us about governing today’s artificial intelligence, cyber capabilities, and autonomous weapons? This post explores a model of proactive lawmaking that takes changing military technologies seriously and translates concern about their consequences into practical limits on their use. This means applying existing humanitarian protections while developing new rules to address uncertainty and gaps in protection before harmful practices become entrenched.",
-    "In the decades before the Civil War, the United States rapidly expanded its railroad and telegraph systems. By 1860, the railroad network reached about 30,000 miles of track linking major cities in the North and the expanding Midwest. Telegraph lines grew to over 50,000 miles following the introduction of Morse’s system in the 1840s. By the late 1850s, Western Union consolidated regional telegraph lines into a national network, with railroad stations serving as key communication hubs. So thoroughly did the telegraph transform the speed of communication that, when President Lincoln was assassinated on the evening of April 14, 1865, news of the event was carried across telegraph wires and reached much of the nation within just a few hours."
-   ],
-   "lede": "Lieber’s legacy is a method of legal innovation for technological developments, not a complete answer to contemporary dilemmas."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KSTc1cVRwdXhXckx3Yk9td1hROWFxT0RCcVcxYnloRmFsMjdwQ0tJV3JrYmxoRFVMVnQyNnJVbkNOTkVldXh1cnRheVI3Z0JfRjFvUXdkbWFjeG1zYmlNRE1R?oc=5",
-   "title": "“The Court Has Now Opened the Door”: Five Questions to Michael A. Becker",
-   "source": "Verfassungsblog",
-   "desk": "courts",
-   "published": "2026-11-20T18:19:28+00:00",
-   "seen": "2026-11-22T03:07:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSkV2N1NrS0NMRzBCVVBGbDVxbXk4ZjZLUXZVZmVRRWlLN0llZlk2ZUJhcU1jU1lVdVFXbFBjVHcwRDJGdVZBbGV6QzBEeFB4UGtIbEUwTk1WanlMWEVzU3ZjRXBtTjNmX1JLT3gzakFMOWMtUkY4R0M0VGlLRkpIQUl6bk5nYmRVWmZxVlBQNTZUYnFYMmduaFFuR2JzRFhNUnRVZ3hhbE56QVFVMDhsbnd0RWxTRzhDYTZpLUt5am8tMzRjb3RRNlhxb1ZrTmc?oc=5",
-   "title": "Switzerland calls ICJ ruling against Myanmar 'important step forward' toward justice for Rohingya",
-   "source": "Anadolu Ajansı",
-   "desk": "courts",
-   "published": "2026-11-20T17:32:24+00:00",
-   "seen": "2026-11-23T08:58:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTkt2QS0xejNud1VXdERaczRlMTliUjF5end0V2tLdk5Na0dSTzh2MjFSSmtlQXI0bWdFZVlMaGpzd3JzTWpseDhuQUQzeXBzUlNVbHJnMGNXV0hPdkFwbVVGYXQxZ1MzM1o3UW1iTXpUM0lSUU1zVWcxMURrZl93M2Nja0JNcTJLcDBIcHpJaW9IRXlzOEZqZ1llRXFNZXlIaFFNaWx6THYyUDVlcTBQVUNpWmFlM0pNOENvaFViVGw?oc=5",
-   "title": "Change for Rohingya after genocide ruling hinges on international action: UN investigator",
-   "source": "Anadolu Ajansı",
-   "desk": "courts",
-   "published": "2026-11-20T17:30:32+00:00",
-   "seen": "2026-11-22T11:16:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/11/20/us-tries-but-fails-to-dilute-un-human-rights-resolutions",
-   "title": "US Tries but Fails to Dilute UN Human Rights Resolutions",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-11-20T17:00:01+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "description": "The United States has recently made a concerted effort to water down draft resolutions at the United Nations that reference the rights of women and girls, sexual orientation and gender identity, and the ICC.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/11/202611un_us_un_headquarterss.jpg?h=af5f8cab&itok=AdP3MJT7",
-   "paragraphs": [
-    "The United States has recently made a concerted effort to water down draft resolutions at the United Nations that reference the rights of women and girls, sexual orientation and gender identity, and the International Criminal Court (ICC).",
-    "The US efforts at the General Assembly’s Third Committee, which focuses on human rights, highlight the Trump administration’s positioning as an outlier among established democracies as it picks and chooses among universal human rights.",
-    "Unlike in the UN Security Council, where the US and the other four permanent members have a veto and the US has successfully struck out language on the ICC, gender, and other topics — no single country can block General Assembly resolutions.",
-    "At the Third Committee, the US targeted language in draft resolutions referencing sexual and reproductive rights for women and girls. For resolutions on violence against women and girls and trafficking in women and girls, the US proposed adding “in accordance with national laws” after such references. The proposed amendments reflect the Trump administration’s efforts to dismantle internationally protected reproductive rights.",
-    "The US has not been acting alone. Russia proposed deleting an ICC reference from the resolution on trafficking in women and girls. Egypt submitted similar amendments to the resolution on violence against women and girls and sought to remove a reference to “sexual orientation and gender identity” from a resolution on extrajudicial executions.",
-    "The US also voted against a resolution supporting human rights defenders because it included references to gender and reproductive rights. It abstained on human rights resolutions it traditionally supports on North Korea, Myanmar, and Ukrainian territories occupied by Russia because of ICC references. Those resolutions also passed.",
-    "The Trump administration’s assault on the international human rights system has not been limited to UN resolutions. It has imposed sanctions on ICC judges, prosecutors, nongovernmental groups, a UN human rights expert, and the court itself. It has vowed to dismantle the ICC “brick by brick” to prevent investigations of US and Israeli officials.",
-    "It’s heartening that these attempts by the US and others to undermine human rights and international accountability have failed so far. But UN member countries need to work together to resist future efforts to weaken human rights norms and international justice."
-   ],
-   "lede": "The United States has recently made a concerted effort to water down draft resolutions at the United Nations that reference the rights of women and girls, sexual orientation and gender identity, and the ICC.",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlaXRDYTVpZll4Q3diVmZNUllRU3FydENENkdNcW1tRjFuNk0tVnRvTE1HRmtodkhucTllNTJFZDIxWnkzLS1OZG5MMkJXcTJ2a19iMW5McThVZEt3UXJsTg?oc=5",
-   "title": "How the Campaign Against Israel Rewrote the Law of Genocide",
-   "source": "The Free Press",
-   "desk": "courts",
-   "published": "2026-11-20T16:56:49+00:00",
-   "seen": "2026-11-22T11:16:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOazVmQWNON0pUR1lkMG9ESFlrYjhtOUtQRGNJREZ0cWpPNWIxYTNYaWxjQUN4cUxHU3BVX05BTUc0SlBsblFmQmJ5YjJiOUhHV1RuQTk0OGNLWTFoaWhudm9XS193THFlcU9xbHZqS2w0TGlyOEpRU2Y2dXhDcmFLZXhncDNHa1ctVGFoRFhRcXZROVpYdzZrTWdYbw?oc=5",
-   "title": "Myanmar calls UN court's Rohingya genocide ruling a 'great disappointment'",
-   "source": "Reuters",
-   "desk": "courts",
-   "published": "2026-11-20T16:36:55+00:00",
-   "seen": "2026-11-20T20:10:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.fidh.org/es/region/americas/guatemala/guatemala-preocupacion-por-las-persistentes-restricciones-y-demoras",
-   "title": "Guatemala: Preocupación por las persistentes restricciones y demoras en el acceso a la justicia de Virginia Laparra",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-11-20T16:35:00+00:00",
-   "seen": "2026-11-24T17:37:56+00:00",
-   "description": "La Federación Internacional por los Derechos Humanos (FIDH) y la Organización Mundial Contra la Tortura (OMCT), en el marco del Observatorio para (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/guatemala_virginia_laparra_c_virginia_laparrasitefidh-2-58eaa.jpg?1795538280",
-   "paragraphs": [
-    "La Federación Internacional por los Derechos Humanos (FIDH) y la Organización Mundial Contra la Tortura (OMCT), en el marco del Observatorio para la Protección de las Personas Defensoras de Derechos Humanos, junto con más de sesenta organizaciones de la sociedad civil e instituciones nacionales e internacionales comprometidas con la defensa y promoción de los derechos humanos, expresamos nuestra profunda preocupación por los obstáculos y las demoras judiciales que siguen impidiendo a Virginia Laparra, abogada y exfiscal de la Fiscalía Especial contra la Impunidad (FECI) del Ministerio Público (MP) en Quetzaltenango y actualmente en el exilio, obtener una respuesta judicial efectiva frente a la criminalización que enfrenta.",
-    "París-Ginebra, el 20 de noviembre de 2026. En el primer proceso abierto en su contra, el recurso de casación presentado sigue sin resolverse más de cinco meses después de la audiencia, pese a que la ley establece un plazo de quince días. La revisión de su segunda condena sigue paralizada porque se exige su comparecencia personal para examinar los cuestionamientos sobre las medidas adoptadas en su contra, pese al riesgo de detención que enfrentaría al regresar. A ello se suma un amparo relacionado con su libertad personal que, en noviembre de 2026, concluyó sin examen de fondo.",
-    "1. La Corte Suprema de Justicia aún no resuelve el recurso de casación sobre la primera condena",
-    "En diciembre de 2022, Virginia Laparra fue condenada por abuso continuado de autoridad, en relación con denuncias administrativas que había presentado contra el entonces juez Lesther Castellanos. La sentencia fue confirmada en apelación en 2023. Posteriormente, su defensa interpuso un recurso de casación ante la Cámara Penal de la Corte Suprema de Justicia, solicitando la anulación de la condena por motivos de fondo. La audiencia pública se celebró el 22 de mayo de 2026.",
-    "El artículo 446 del Código Procesal Penal de Guatemala establece que la Cámara Penal debe resolver el recurso de casación en un plazo de quince días posteriores a la audiencia. Más de cinco meses después, y según la información disponible, aún no se ha dictado resolución.",
-    "El Comité de Derechos Humanos de las Naciones Unidas ha señalado que los procedimientos judiciales deben desarrollarse sin dilaciones indebidas.",
-    "Condenamos firmemente las demoras judiciales y el trato desigual al que ha sido sometida Virginia Laparra, que en la práctica le han negado el acceso a la justicia y ponen en riesgo su libertad.",
-    "2. La Corte de Constitucionalidad no examinó el fondo de los cuestionamientos contra las medidas de detención",
-    "La revisión de la segunda condena contra Virginia Laparra sigue paralizada por una serie de decisiones judiciales que le impiden ejercer efectivamente su derecho a recurrir la condena.",
-    "El 8 de julio de 2024, un tribunal de Quetzaltenango condenó a Virginia Laparra a cinco años de prisión conmutables, una multa de 50.000 quetzales (aproximadamente 5,977 Euros) y la inhabilitación para ejercer cargos públicos durante diez años por el delito de revelación de información confidencial o reservada. Según Virginia Laparra, la acusación tuvo su origen en una solicitud de reprogramación de una audiencia que presentó en el ejercicio de sus funciones como fiscal. Su defensa recurrió la condena."
-   ],
-   "lede": "La Federación Internacional por los Derechos Humanos (FIDH) y la Organización Mundial Contra la Tortura (OMCT), en el marco del Observatorio para (…)"
   }
  ],
  "dropped": [
