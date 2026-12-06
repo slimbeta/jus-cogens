@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:14:07+00:00",
+ "updated": "2026-12-06T03:56:22+00:00",
  "briefing": {
   "headline": "The ICC, Myanmar and Ukraine",
   "period": "Nov 29–Dec 5",
@@ -44,6 +44,41 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions",
+   "title": "Timeline of Boat Strikes and Related Actions",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-05T12:00:50+00:00",
+   "seen": "2026-12-06T03:56:22+00:00",
+   "cats": [
+    "Armed Conflict",
+    "Congress",
+    "Democracy & Rule of Law",
+    "Diplomacy",
+    "Featured Articles",
+    "International Law",
+    "Law of Armed Conflict/IHL",
+    "Military"
+   ],
+   "description": "A timeline that chronicles major events in the Trump administration’s campaign of lethal strikes against suspected drug traffickers.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2025/09/GettyImages-2232787145.jpg",
+   "paragraphs": [
+    "This is part of Just Security’s Collection: U.S. Lethal Strikes on Suspected Drug Traffickers, Operation Southern Spear, Operation Absolute Resolve.",
+    "The following timeline chronicles major events in the Trump administration’s ongoing campaign of lethal strikes against suspected drug traffickers in the Caribbean and Eastern Pacific. The timeline, which focuses primarily on vessel strikes, relevant statements from administration officials, and congressional actions, will be updated on a regular basis to reflect new developments. For analysis and further information on these strikes, including their legality under domestic and international law, see Just Security’s Collection: U.S. Lethal Strikes on Suspected Drug Traffickers, Operation Southern Spear, Operation Absolute Resolve.",
+    "Overview as of December 5, 2026: 73 strikes; 249 killed (including 23 missing/presumed dead) and 3 known survivors",
+    "SEVENTY-THIRD STRIKE: November 30, 2026 – 73rd strike on a vessel in the Caribbean, killing six",
+    "INTERNATIONAL REACTION (Colombia): November 18, 2026 – Despite Colombian President Abelardo De La Espriella’s earlier indications of alignment with the Trump administration, he rejects a plan to allow the United States to conduct joint military operations",
+    "SEVENTY-SECOND STRIKE: October 27, 2026 – 72nd strike on a vessel in the eastern Pacific, killing five",
+    "SEVENTY-FIRST STRIKE: October 4, 2026 – 71st strike on a vessel in the Caribbean Sea, killing four",
+    "September 30, 2026 – Federal district court orders the administration to provide, for in camera review, the Office of Legal Counsel (OLC) memorandum purporting to provide the legal basis for the lethal boat strikes campaign and to identify every person who has had access to the memo in whole or in part.",
+    "SEVENTIETH STRIKE: September 19, 2026 – 70th strike on a vessel in the Caribbean Sea, killing three",
+    "SIXTY-NINTH STRIKE: September 9, 2026 – 69th strike on a vessel in the Caribbean Sea, killing three"
+   ],
+   "lede": "A timeline that chronicles major events in the Trump administration’s campaign of lethal strikes against suspected drug traffickers."
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZm5nTGxJbVBBZ2pXdDRtZlphSzhxLXF0cXdIajFDY0lfUVN5VjB6dW1SaHpNOFdCQUlCbEpMZHhobTU5Z1BuUGhZcGpfRTBZTnBBLUZlRUZuQS1xY0tISERzU19qSmdvT29vS2tLSzZGRDVKQmF4UzNHVUQ5MW9wLXZoZG5ldm8zdHRhYnN5ZEkzZw?oc=5",
    "title": "The Rest of the World Is Reclaiming International Law",
@@ -10332,30 +10367,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://www.ejiltalk.org/announcement-call-for-expressions-of-interest-for-a-new-co-editor-in-chief-of-ejil-2/",
-   "title": "Announcement: Call for Expressions of Interest for a new Co-Editor-in-Chief of EJIL",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-11-22T10:00:22+00:00",
-   "seen": "2026-11-22T11:16:29+00:00",
-   "cats": [
-    "Announcements and Events",
-    "EJIL",
-    "announcements"
-   ],
-   "description": "The European Journal of International Law welcomes expressions of interest in fulfilling the role of Co-Editor-in-Chief. The role involves, among others:",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.ejiltalk.org/wp-content/uploads/2025/09/EJIL-Cover-scaled.png",
-   "paragraphs": [
-    "The time commitment is, at present, approximately two days per week. There is no financial compensation for the role.",
-    "The new Co-Editor-in-Chief will serve for a term of five years, renewable once. The new Co-Editor-in-Chief will work with incumbent EiC Michael Waibel, who started his five-year term in January 2026.",
-    "A committee will evaluate the applications. This committee will draw up a shortlist, which will then be taken to the Management Board for the final decision.",
-    "To express your interest, please send a letter of motivation and CV to Urmila Dé, EJIL Managing Editor, at EJIL {at} eui(.)eu by 10 December 2026. The new co-EiC is expected to start in March 2027."
-   ],
-   "lede": "The time commitment is, at present, approximately two days per week. There is no financial compensation for the role."
   }
  ],
  "dropped": [
