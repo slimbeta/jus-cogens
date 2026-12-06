@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T03:56:22+00:00",
+ "updated": "2026-12-06T13:24:41+00:00",
  "briefing": {
   "headline": "The ICC, Myanmar and Ukraine",
-  "period": "Nov 29–Dec 5",
-  "made": "2026-12-05T17:10:22+00:00",
+  "period": "Nov 30–Dec 6",
+  "made": "2026-12-06T13:24:41+00:00",
   "bullets": [
    {
     "text": "The Republic of San Marino, a State Party to the Rome Statute of the International Criminal Court (ICC) since 2002, has pledged a voluntary contribution of EUR 20.000 to the Trust Fund for Victims (TFV).",
@@ -18,32 +18,136 @@
     "theme": "Myanmar"
    },
    {
-    "text": "Almost five years into its war against Ukraine, Russia's demands are not only unlikely to be achieved, but are structurally unachievable.",
-    "source": "Just Security",
-    "url": "https://www.justsecurity.org/166829/russia-war-on-ukraine-already-failed/?utm_source=rss&utm_medium=rss&utm_campaign=russia-war-on-ukraine-already-failed",
+    "text": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in…",
+    "source": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
     "theme": "Ukraine"
    },
    {
-    "text": "Cette mission fait suite à un cas de justice populaire enregistré en septembre dernier.",
+    "text": "Le Mag-Justice de cette semaine est consacré aux mécanismes de la justice transitionnelle en République centrafricaine.",
     "source": "Radio Ndeke Luka",
-    "url": "https://www.radiondekeluka.org/109305-centrafrique-des-autorites-locales-du-fertit-sensibilisent-contre-la-justice-populaire",
+    "url": "https://www.radiondekeluka.org/109370-mag-justice-comprendre-les-mecanismes-de-la-justice-transitionnelle",
     "theme": "the Central African Republic"
    },
    {
-    "text": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being…",
-    "source": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+    "text": "I’ve been a fan of the Eurovision Song Contest since the 1980s but in 2010, it could be said I became a superfan.",
+    "source": "Amnesty International",
+    "url": "https://www.amnesty.org/en/latest/news/2026/12/you-cant-allow-israel-to-use-the-eurovision-to-music-wash-its-crimes/",
     "theme": "Israel and Palestine"
    },
    {
-    "text": "“These sickening attacks, coming just over a week after the International Court of Justice (ICJ) found that Myanmar committed genocide against the Rohingya people in 2017 clearance operations, should serve as an urgent…",
-    "source": "Amnesty International",
-    "url": "https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/",
-    "theme": "genocide"
+    "text": "On the occasion of the Assembly of States Parties (ASP) to the Rome Statute, the International Criminal Court (ICC) faces the imminent prospect of (…)",
+    "source": "FIDH",
+    "url": "https://www.fidh.org/en/issues/international-justice/international-criminal-court-icc/eu-protect-the-icc-from-financial-strangulation-under-us-sanctions",
+    "theme": "sanctions"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2pWeW93Y1BES0NMazJiY3Q0ZUhHNFVXSUlmS3ZPdnBRaHpLQ3k2WmNyZHBrTGNiNTBCcmtCRm5uM3piM1hNYVNxUGYxSU0yQzJzZFdUUWhjdVQ0OU5pdFdLdzE1SWQyRTg5V0pacjVrdEF1bExPSktaRmRNUngxM1hWSHZqcFRMQlV3ZWd2ZllkdTlPUVFBMlZWN0FnUk82TW5RQQ?oc=5",
+   "title": "ICJ's ruling on Rohingya genocide sparks concern in Israel",
+   "source": "NPR",
+   "desk": "courts",
+   "published": "2026-12-06T13:12:29+00:00",
+   "seen": "2026-12-06T13:24:41+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVjAzWUd3Tk5xdmpkVVY3aWJZMmZSTVUwRDFkTi1WbFlza2N6WERDX20zRi1qeHMtcDR6TnlZLU5ybG9TWklObFp0UkVkclNZdVZuYzdYZHpYNUhONldPaUo5Ny1sNkZyenhJOVd4em5Eanp1OENFZDdZWFM4UGhTeDVsY3FIck9jbzBpVnh6T25RcE5HR2NRR2puMm5XbnV0QjYtSndZR1VrYVF6VktZdjUtSjY4SUZUQW94d2hhZzVyTVAzVU9Rbk9oWXVseGcxUnV2Y2NPRGlaclBHT2JyajZrNFk2X3M1RVMzeFIzMU1FaGU2Z1E?oc=5",
+   "title": "I covered a massacre in Myanmar in 2017. The genocide ruling is a reminder of the importance of witness testimony",
+   "source": "The Guardian",
+   "desk": "courts",
+   "published": "2026-12-06T11:02:00+00:00",
+   "seen": "2026-12-06T13:24:41+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://opiniojuris.org/2026/12/06/who-is-served-by-an-historic-decision-the-gambia-v-myanmar-case/",
+   "title": "Who is Served by an “Historic” Decision? The Gambia v. Myanmar Case",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-12-06T11:00:00+00:00",
+   "seen": "2026-12-06T13:24:41+00:00",
+   "cats": [
+    "Featured",
+    "General",
+    "International Criminal Law",
+    "International Humanitarian Law",
+    "Public International Law",
+    "Genocide Convention",
+    "Rohingya",
+    "The Gambia v Myanmar"
+   ],
+   "description": "[Kim Christian Priemel is professor of contemporary history at the University of Oslo.] The plaudits came fast and a little predictable too. Shortly after the ICJ had handed down its decision in Th…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/201909asia_myanmar_rohingya.jpg?fit=946%2C534&ssl=1",
+   "paragraphs": [
+    "The plaudits came fast and a little predictable too. Shortly after the ICJ had handed down its decision in The Gambia v Myanmar, David Scheffer (who knows a thing or two about international criminal justice) called the decision “historic” and a “landmark,” plaudits echoed by many other observers. Philippe Sands, one of the foremost proponents – or should we say defenders? – of a robust international law (and indeed part of Gambia’s legal delegation at The Hague), opined that the decision “gives the [UN Genocide] convention practical, real meaning.” And my fellow historian Iva Vukušić was quoted declaring “a good day for international law. We needed it.” But did we? And who is that “we”?",
+    "For historians of law, it was indeed a good day, and not only for those who share Sands’ normative vision of wanting the Genocide Convention to be more than a scrap of paper. The decision is evidently ripe with historical significance: not only is it the first time the ICJ has found a state directly responsible for committing genocide, but the case is also a paradigmatic example of historical research’s role in such proceedings. On individual points, lawyers might indeed have saved their breath, e.g. when the question is broached whether or not the determination to win the war is compatible with genocidal intent: Holocaust historians have been arguing for decades that mass extermination of Jewish, Roma, and Slavic civilians was both the means and the objective of the German war (and to take this point one step further, see the reflections on IHL- compliant actions with genocidal intentions and consequences in a recent JCIL piece by Kevin Jon Heller).",
+    "As has been noticed, the Court’s assessment of the evidence presented by the parties appears to have been markedly more flexible than in past decisions on the matter of the Genocide Convention, including Bosnia v Serbia (2007) and Croatia v Serbia (2015). Evidence, especially of the circumstantial type, takes us immediately into the historian’s realm. It is less hyperbolic than it may sound that, at the end of the day, genocide proceedings are not really decided by legal argument but by the access to and the quality of available proof (which is why ICTR and Nuremberg/Tokyo were outliers rather than typical instances of international criminal justice). This reflects the fact that the Convention’s definition (as well as its copy-pasted versions in other statutes) is fairly simple. Room for legal interpretation and dogmatic creativity is rather limited, and cases revolve around questions of evidence and the expectations it will have to meet: when is genocidal action proven beyond doubt? How sure can we be that the victims were targeted in their capacity as members of a distinct group? And, notoriously, when does the will to destroy amount to genocidal intent?",
+    "Phrases such as the ICJ’s “only reasonable inference” render in legalese what actually is a matter of historical methodology: do we have convincing sources (and what makes them so?) to support the finding that there was deliberate, purposeful action by protagonists invested with, enabled by, or tolerated by state authority to “destroy, in whole or in part, a national, ethnical, racial or religious group”? And while the assembling of these sources is the researcher’s initial job, interpreting them meaningfully, i.e. in light of their historically contingent situation and multiple contexts, is just as important. Where exactly intent is located in any state, society, or both, is hardly ever straightforward. Neither are the ways in which intent can be communicated or, indeed, hidden. The same words or deeds may not necessarily mean the same thing in different circumstances. To historians (and other genocide scholars), circumstantial evidence therefore is not proof of a lower calibre; it is our empirical default position."
+   ],
+   "lede": "The plaudits came fast and a little predictable too.",
+   "tags": [
+    "icc"
+   ]
+  },
+  {
+   "url": "https://opiniojuris.org/2026/12/06/events-and-announcements-6-december-2026/",
+   "title": "Events and Announcements: 6 December 2026",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-12-06T08:00:10+00:00",
+   "seen": "2026-12-06T13:24:41+00:00",
+   "cats": [
+    "Announcements",
+    "Calls for Papers",
+    "Events",
+    "General"
+   ],
+   "description": "To have your event or announcement featured in next week’s post, please send a link and a brief description (1-2 paragraphs) to ojeventsandannouncements@gmail.com. Call for Applications Nuremberg S…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/cropped-OJ_Favicon_400px.jpg?fit=512%2C512&ssl=1",
+   "paragraphs": [
+    "Nuremberg Summer Academy for Young Professionals 2027: Are you a young professional from a conflict or post-conflict State? Do you work in the field of human rights, criminal justice or international law? Are you interested in learning about international criminal law with leading experts, and aim to apply or disseminate your knowledge on the matter during your career? Are you fluent in English or French?",
+    "Then the Nuremberg Summer Academy for Young Professionals is made for you! Every year, the International Nuremberg Principles Academy holds an annual intensive course on substantive and procedural aspects of international criminal law for young magistrates, lawyers, legal practitioners and academics from conflict and post-conflict States working in the field of human rights, criminal law, international law and international humanitarian law. The Nuremberg Summer Academy will be held in a hybrid format, comprising an online course from April – July 2027 and an in-person programme in August 2027. Both in-person anglophone and francophone editions will take place in-parallel from 09 to 13 August 2027 in Nuremberg, Germany. Interested? Please check our call for applications and apply before 23 December 2026, midnight CET. Any questions? Reach out to summeracademy@nurembergacademy.org.",
+    "The Future of Human Rights, Racial Justice Within and Among Countries, and Redressing the Lasting Consequences of Enslavement and Colonialism: The Global Network for the Study of Africans and People of African Descent (G-SAP), together with the UN Permanent Forum on People of African Descent (PFPAD) and the UN Working Group of Experts on People of African Descent (WGEPAD), and with the support of UNESCO, invites abstracts for a research project on the drafting of the UN Declaration on the Respect, Protection and Fulfilment of the Human Rights of People of African Descent. Selected papers will be presented at a symposium at UNESCO in Paris on 10–11 May 2027, with travel and accommodation covered, and will inform a report to the Intergovernmental Working Group drafting the Declaration as well as an edited volume or special journal issue. Abstracts (max. 600 words) are due by 24 January 2027. Read the full call here and register here.",
+    "What Is the Relationship between Regional Integration Spaces and Emerging Technologies? – Revista Temas de Integração (Issue 47): Revista Temas de Integração, an open-access academic journal associated with the University of Coimbra, invites submissions for its 47th issue, devoted to the relationship between regional integration spaces and emerging technologies. Scheduled for publication in the second half of 2027, this issue welcomes critical, legal, and interdisciplinary contributions examining how technological developments are reshaping regional integration, sovereignty, democracy, and fundamental rights. Abstracts of 200–250 words should include the article title, research objective, methodology, main results, conclusions, and avenues for future research, together with four to six keywords and a brief biographical note of no more than 500 characters per author. Submissions may be written in English, French, Spanish, or Portuguese and should identify the relevant thematic strand. Proposals must be submitted to temasdeintegracao@fd.uc.pt by 15 January 2027. Authors will be notified of abstract acceptance by 25 January 2027, and full articles must be submitted by 15 March 2027. All articles will undergo peer review before final acceptance."
+   ],
+   "lede": "Nuremberg Summer Academy for Young Professionals 2027: Are you a young professional from a conflict or post-conflict State? Do you work in the field of human rights, criminal justice or international law?"
+  },
+  {
+   "url": "https://www.radiondekeluka.org/109370-mag-justice-comprendre-les-mecanismes-de-la-justice-transitionnelle",
+   "title": "Mag-Justice: comprendre les mécanismes de la justice transitionnelle",
+   "source": "Radio Ndeke Luka",
+   "desk": "car",
+   "published": "2026-12-06T07:25:57+00:00",
+   "seen": "2026-12-06T13:24:41+00:00",
+   "cats": [
+    "Justice",
+    "Magazine justice",
+    "L'Émission du jour"
+   ],
+   "lang": "fr",
+   "description": "Fr : Sa : Le Mag-Justice de cette semaine est consacré aux mécanismes de la justice transitionnelle en République centrafricaine. Quels sont les principaux mécanismes mis en place pour lutter contre l’impunité et établir la vérité sur les violations des droits humains ? Quel rôle jouent les juridictions nationales et la Cour pénale spéciale dans…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.radiondekeluka.org/wp-content/uploads/from-joomla/39d71e24bd005c9e86ae41a7436e7ddf.jpg",
+   "paragraphs": [
+    "Le Mag-Justice de cette semaine est consacré aux mécanismes de la justice transitionnelle en République centrafricaine. Quels sont les principaux mécanismes mis en place pour lutter contre l’impunité et établir la vérité sur les violations des droits humains? Quel rôle jouent les juridictions nationales et la Cour pénale spéciale dans ce processus? Et quels sont les défis qui restent à relever pour garantir justice aux victimes et favoriser la réconciliation nationale?"
+   ],
+   "lede": "Le Mag-Justice de cette semaine est consacré aux mécanismes de la justice transitionnelle en République centrafricaine.",
+   "tags": [
+    "car"
+   ]
+  },
   {
    "url": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions",
    "title": "Timeline of Boat Strikes and Related Actions",
@@ -78,6 +182,30 @@
     "SIXTY-NINTH STRIKE: September 9, 2026 – 69th strike on a vessel in the Caribbean Sea, killing three"
    ],
    "lede": "A timeline that chronicles major events in the Trump administration’s campaign of lethal strikes against suspected drug traffickers."
+  },
+  {
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+   "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+   "source": "UN News",
+   "desk": "rights",
+   "published": "2026-12-05T12:00:00+00:00",
+   "seen": "2026-12-06T13:24:41+00:00",
+   "description": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in international support.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/04-12-2026_UNICEF_Burundi_Refugees_Busuma_Children.jpg/image560x340cropped.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "“The resurgence of violence in South Kivu province and new migration movements into Burundi threaten to increase pressure on a humanitarian response that is already facing significant challenges,” the agency said in a statement issued on Friday.",
+    "A spate of violence in December 2025 forced more than 100,000 people to cross the border into Burundi seeking refuge.",
+    "Although most have since returned home, more than 54,000 refugees from DRC still live in the Busuma and Musenyi refugee camps, with children accounting for nearly 60 per cent of the population in the Busuma area.",
+    "A year later, fighting in South Kivu province is once again forcing families to flee their homes.",
+    "UNICEF says that in collaboration with Burundian authorities and UN partners, the organization is closely monitoring the situation and stands ready to help affected children and families.",
+    "“Children fled the war. They should not face a second tragedy,” said Christine Jaulmes, UNICEF acting representative in Burundi.",
+    "“The progress made over the past year shows what sustainable humanitarian action can achieve. We must protect the gains made in the past year, while ensuring that the children and families who continue to arrive get the support they need.”",
+    "The UN denounced on Friday a new intensification of Russian strikes against major Ukrainian cities, including Kyiv, where drone attacks have caused numerous civilian casualties and damaged residential buildings, commercial and cultural buildings as well as essential infrastructure.",
+    "Ongoing fighting and attacks across Ukraine overnight into Friday have killed and injured more than 110 civilians, including children, and damaged homes, schools and energy infrastructure, the UN Office for the Coordination of Humanitarian Affairs ( OCHA) said."
+   ],
+   "lede": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in…"
   },
   {
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZm5nTGxJbVBBZ2pXdDRtZlphSzhxLXF0cXdIajFDY0lfUVN5VjB6dW1SaHpNOFdCQUlCbEpMZHhobTU5Z1BuUGhZcGpfRTBZTnBBLUZlRUZuQS1xY0tISERzU19qSmdvT29vS2tLSzZGRDVKQmF4UzNHVUQ5MW9wLXZoZG5ldm8zdHRhYnN5ZEkzZw?oc=5",
@@ -181,6 +309,17 @@
    "desk": "courts",
    "published": "2026-12-04T18:10:20+00:00",
    "seen": "2026-12-05T17:10:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZG9uRlVoVEhGWl9xM29lODlPbWVxam5ZWmszZ0R4dkRQR3RZX0xQQV81V2tfWUpOS2kxcW55VzJlQ1FLZkdCODBmdWN2azBKblVqQ2dtREwtNzYweEdTTkg1Yks1MXRwR0JxZzE3X00ydWZIVUhkY09QWllFd201S0Z4TE8zR0ZsNU5JRnFPMkotXzU0NElUTDZmRjNIZGRob28yYkNfYlRvY0trMjlJU0FDbjJaeXI0a2d5Y1FHbE0?oc=5",
+   "title": "Human Rights Council to Hold Special Session on the Rights of Rohingya Muslims in Myanmar on 7 December 2026",
+   "source": "ohchr",
+   "desk": "courts",
+   "published": "2026-12-04T18:02:06+00:00",
+   "seen": "2026-12-06T13:24:41+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -591,6 +730,17 @@
    "lede": "Georgian authorities are misusing financial control measures, including freezing bank accounts, to cripple independent civil society organizations, Human Rights Watch said today, following its submission of a…"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV0lFbXA4WGdqODR5cmdqNndFWThDaUd4UkVHZHdPSk9oVDZtVVVZRDdzd2xUSlI1d1VIc01tOFhhdHBlSGpCeF8tZzctUXBBSDdxeU1QX294SXlyYzkzSTd3SkVtN1JTWmpjMFlYWEdGUFlDdTljdDhXN0pIdkhwVWZfUG1UU09jNWN1Y0RQRGhYT2JieEp1MFZ4ZHBETjdaQ1pFNy05bjlPNDBkQTJmSnRKdl9kSU3SAbwBQVVfeXFMTXNSVG5pQ01CdG5LOHNiQkhhb1hSUGM3NXJSeHVxYkkwb2R4X081YUlqR21BU1hpcHY4NXFIYUl0Xy1aUDRleDhUM1BKR0xKU0pUdlYyR2ZFRUQxSGRYdzVYQXIxSmhIWG4yTDJNV0VHZW9BMFdIM29NYWtaUU5lX096bzJjVUF5alVlNkthelE4MjVBN202dXJBQ0JUSHVNVzRSQm1VLXJZMlQ5dU9TWUJZSWZVWDJiSUpwQms?oc=5",
+   "title": "Thousands protest in Myanmar against Rohingya genocide ruling",
+   "source": "Malay Mail",
+   "desk": "courts",
+   "published": "2026-12-04T10:18:25+00:00",
+   "seen": "2026-12-06T13:24:41+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://oubanguimedias.com/2026/12/04/la-minusca-presente-les-nouvelles-orientations-de-son-mandat/",
    "title": "La MINUSCA présente les nouvelles orientations de son mandat",
    "source": "Oubangui Médias",
@@ -986,6 +1136,17 @@
    "fetched": true,
    "image": "https://scp-ks.org/themes/custom/ksc_spo/images/default-images/default-in-focus.jpg",
    "lede": "Haradinaj - First appearance 16:00 04/12/2026, 16:00 KSC Thu, 12/03/2026 - 19:19"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSkc5T3IwREF5VHNpLXl0eGxRN1hneDdsQm5WWjRMeXpTUEtzZzNpblFfVkRVam5wSkpibWJtOTZNUkV0d3AxRHVndW85VGUxWWFwcnByYWdfOVFCdTVFcFNSSTI4YTA1ZFNMRk9rSVFuWGlQazhZamVNMU9MZkpkR1BMXzdfN3NsQXNVYWZwTl9DT28xQzNLdFpZeWJmeXBXNVNPeDRRM1l6ZWdYYWs0MUlOLTJKSGtUOW9sX1NrMzdVc2x6ekV5R1lXZnQ3LTY1U1dfcW5RRGplUDZ2b2VVUw?oc=5",
+   "title": "Human Rights Watch Urges Japan to Pressure Myanmar to Implement ICJ Ruling on Rohingya Genocide",
+   "source": "ShiaWaves",
+   "desk": "courts",
+   "published": "2026-12-03T17:22:52+00:00",
+   "seen": "2026-12-06T13:24:41+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://opiniojuris.org/2026/12/03/one-word-doing-the-work-of-four-suppression-and-punishment-in-the-gambia-v-myanmar/",
@@ -2424,6 +2585,17 @@
    "tags": [
     "icc"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckFKV0QwWW9nb3VBNXlrOHlBU1VzUzNUWFluS1UzRjFUemZId08xaHp1ZEwxc1hUbDZEdUZLV1VzNGdUOEt6WGRoblAzMVhuWmJ2WkN3Y0RScUlpSmlvZTZ3aEJQSnJKTW8yXzBkTFFwd1JLTzFrY2pzN28wRGsxQm9aMEw2cmdKUWtVcDNPZ0w0dkJnSFNxRzhNRjV2ZXVpd28yNGpKTjBOSFJBdTJqdEtheDJJQQ?oc=5",
+   "title": "ICJ ruling against Myanmar raises hopes for Rohingya justice: Experts - www.daily-sun.com",
+   "source": "Google News",
+   "desk": "courts",
+   "published": "2026-12-02T11:12:02+00:00",
+   "seen": "2026-12-06T13:24:41+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://opiniojuris.org/2026/12/02/law-pine-ceilings-and-symbolic-thresholds-in-swedens-video-mediated-trials/",
@@ -3991,6 +4163,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3M4a2FiVFdubzRBeGEwZkF3UVVDbHM2TFlGd252d2NCdGIzMXFfVFZDcGlvOXZZU1BwT0plMkI2aDJHcnBOQllsZDZaREdNUTNZdmdDUUt2UXB6SWV4T0ZjeXg5clg1bXJRQ3hHLXFYRmNSZzhNVFhoNXc1ZEVLMjV3SFpYRWx5ajI5R1hGLWQ1djM1SE1mZUtUUjViRi1CZUxTRFBLY0luOEFEakxKVmh3?oc=5",
+   "title": "UN 'appalled' by unabated Myanmar violence after genocide ruling",
+   "source": "RFI",
+   "desk": "courts",
+   "published": "2026-11-30T17:53:39+00:00",
+   "seen": "2026-12-06T13:24:41+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83anhiUDE0T1ZMRDRjUTFXeFFlRUFfQzUxWFJ1OHVvbE5BaG1HRll6WFB2a2pDWmt6ZnYyaEhQZTE5YTNNTm5qeTFFa3JpeFBIQUZlMmMtYmU2LXdobjRPSTVTaHY1VTl5V2I3QldEV3JSaHo1bWpsQl9JNTg?oc=5",
    "title": "The ICJ Gambia v. Myanmar Judgment on IHL and Genocide",
    "source": "Lieber Institute West Point",
@@ -4021,6 +4204,17 @@
     "– Recognition of repression across borders, expressing grave concern at repressive activities conducted abroad by States to silence, intimidate and harm human rights defenders, and calling for effective measures to prevent and address such violations, protect those affected and ensure accountability and access to remedies. – Strengthened protection against online attacks and technology-facilitated violence, including gender-based violence, doxxing, deepfakes, cyberstalking and other forms of digital harassment and abuse, which disproportionately affect women human rights defenders. – Greater attention to unlawful or arbitrary surveillance and emerging technologies, including spyware, biometric surveillance and artificial intelligence, and the need for human rights safeguards, accountability and effective remedies. – Recognition of the responsibilities of technology companie s, including those operating in the private surveillance industry, to conduct human rights due diligence and prevent adverse impacts on human rights defenders. – Call for action against strategic lawsuits against public participation, which are increasingly used to judicially harass, intimidate and silence human rights defenders."
    ],
    "lede": "On 17 November 2026, the Third Committee of the UN General Assembly is scheduled to consider draft resolution A/C.3/81/L.36/Rev.1, formally (…)"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdmNYOHBaSEZvUFprS1pncDZkTjJFNjVJSklRN1haRmJFYi1tNFF0cDRtMF8wYWJIcHl3Q1lHT1Y2MkptV0UwTkgtcGRkcU1oeUFnLTFsc0phR19FS3dQVU43WXV0V3A1YS1oTlcwRC1oUjdhdUE1S1lqdFZZWWNLNG9uQ0p1NFBLQmhPSjVKSmZ2cHgxc2pPU2daNDJTaWV3enRaR1FBZ2ZnQTVlRU9IdHQ0eFNVY0x3bllfMEtzaVpOOWkxQXZucnB3cHRrQkFfd29iWktpa3BKUHRVS0V30gHmAUFVX3lxTE9fa1Z1NWxaa0hMRHVqRjkxbEtoR0NPbldabXNhLXlqS3lfZThiQkJCV042RFlpQ0ZkMURnc0FQQWt0cFNnV1JHcFBsVm5XRkFGOTZDbkQ1MFQ2M1ctc05JMlpVQXFtTjJWOUtiaF9MNS1Oel9wTFdlb1p2cm5jb2VkdnUzRHd6OWRRcFlYcjFiVGFadUJyRzVBTzdMZmV2aGJKcF9icWxPX0NaNzAwX3c5QWo3SnN4dXJKT0x1aG0wVGZ2MEZaS1FJTVUyODdrSWZ5YlVEa0czZF9fU3llOE5EY0duYk9B?oc=5",
+   "title": "ICJ Myanmar Judgment: the question of genocidal intent and what it means for Israel",
+   "source": "The Hindu",
+   "desk": "courts",
+   "published": "2026-11-30T17:31:27+00:00",
+   "seen": "2026-12-06T13:24:41+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.hrw.org/news/2026/11/30/lebanon-israeli-militarys-school-visit-endangered-childrens-right-to-education",
@@ -10098,275 +10292,6 @@
    "tags": [
     "car"
    ]
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/11/23/west-bank-israeli-authorities-harass-arrest-activists-protecting-palestinian",
-   "title": "West Bank: Israeli Authorities Harass, Arrest Activists Protecting Palestinian Farmers",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-11-23T05:00:00+00:00",
-   "seen": "2026-11-23T21:16:44+00:00",
-   "description": "Israeli authorities are detaining activists and community organizers attempting to protect Palestinian farmers during what the United Nations Office for the Coordination of Humanitarian Affairs (OCHA) has recorded as the most violent West Bank olive harvest season in its 20 years of records.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/06/202606mena_palestine_Israel_blocking_farmland.jpg?h=f6961ee5&itok=MU_45apT",
-   "paragraphs": [
-    "(Beirut) – Israeli authorities are detaining activists and community organizers attempting to protect Palestinian farmers during what the United Nations Office for the Coordination of Humanitarian Affairs (OCHA) has recorded as the most violent West Bank olive harvest season in its 20 years of records, Human Rights Watch said today.",
-    "Between October 1 and 26, 2026, OCHA recorded 397 settler attacks resulting in casualties or property damage, the highest monthly figure it has recorded since its documentation began in 2006. Israeli soldiers were present in 26.5 percent of such incidents documented by the Israeli human rights organization Yesh Din between September 27 and October 14. The Israeli military has detained hundreds of people trying to protect Palestinian farmers during their harvest, according to local media reports.",
-    "“The olive harvest season should be a period of joy, strengthened community, and income for thousands of Palestinian families, but rising settler violence and harsh restrictions by the Israeli military have turned it into a period of anxiety and fear,” said Sarah Sanbar, acting Israel and Palestine director at Human Rights Watch. “Rather than stopping settler violence, the Israeli military is detaining the people trying to ensure that Palestinian farmers can safely harvest their olives.”",
-    "Human Rights Watch interviewed four activists organizing groups or volunteers protecting Palestinians harvesting their olives, two of whom had been detained and released since 2025. Human Rights Watch wrote to the Israeli military on November 16; its responses are reflected below.",
-    "Settler violence in the West Bank has been steadily rising since the current Netanyahu government took office in December 2022. Settlers responsible for attacks operate with the financial, material, and legal backing of the Israeli state. Attacks by armed settlers often occur alongside Israeli army units or with soldiers standing by.",
-    "Absent state protection, Palestinian communities and activists have organized to protect themselves using a tactic called protective presence. This is a form of nonviolent activism and human rights monitoring where international, Israeli, and Palestinian volunteers physically accompany vulnerable communities.",
-    "“[Their presence helps] to deter settlers, or have less violent attacks, and speed up the harvest so people do not have to stay for long exposed in the areas,” Rabie Abu Naim, a Palestinian farmer and activist from Al-Mughayyir village, northeast of Ramallah, told Human Rights Watch.",
-    "However, the international presence is no longer able to deter settler attacks, or the military’s obstruction of the harvest. “I have been doing this for more than ten years,” an organizer said. “What we used to think could protect farmers no longer works. Since 2023, all red lines have been crossed.”",
-    "Abu Naim described recent attacks by settlers in Al-Mughayyir, including beatings, burning cars, use of tear gas, and stopping cars on the road: “Anyone who takes the road to Abu-Falah on the western side of the village, which is now the only entry to Al-Mughayyir, says their shahada [the Islamic declaration of faith, said as final words before dying]. They are entering an ambush … they either survive or they don’t.”"
-   ],
-   "lede": "Israeli authorities are detaining activists and community organizers attempting to protect Palestinian farmers during what the United Nations Office for the Coordination of Humanitarian Affairs (OCHA) has recorded as…"
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/faustin-zameto-interpelle-minusca/",
-   "title": "Centrafrique: Faustin Zaméto interpelle le nouveau chef de la MINUSCA sur les attentes de la population",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-11-23T05:00:00+00:00",
-   "seen": "2026-11-23T08:58:38+00:00",
-   "cats": [
-    "Sécurité en Centrafrique",
-    "MINUSCA",
-    "politique"
-   ],
-   "lang": "fr",
-   "description": "Faustin Zaméto interpelle le nouveau chef de la MINUSCA en Centrafrique pour exiger un changement radical et un retrait progressif.",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/06/faustin-zameto-sociologue-et-ecrivain.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Quelques jours après la nomination de Mohamed Ag Ayoya à la tête de la MINUSCA, les premières interpellations commencent à lui parvenir. Dans une lettre ouverte datée du 16 novembre 2026, le sociologue et analyste politique centrafricain Faustin Zaméto lui demande de regagner la confiance de la population, de soutenir le dialogue national et de préparer progressivement le retrait de la mission onusienne.",
-    "Dans cette lettre adressée au nouveau Représentant spécial du secrétaire général des Nations unies en Centrafrique, Faustin Zaméto dresse un bilan contrasté des douze années de présence de la MINUSCA.",
-    "Il reconnaît les actions menées par la mission, notamment la protection de certaines populations, la sécurisation des camps de déplacés et l’organisation des élections. Il rappelle aussi les déceptions provoquées par son intervention lors de plusieurs épisodes de violences.Le sociologue cite notamment les massacres d’Alindao, de Bambari et de Bria, survenus parfois à proximité des bases des Casques bleus. Il estime que ces événements ont progressivement installé une méfiance au sein de la population, qui attend désormais des actes concrets du nouveau responsable de la mission.Pour Faustin Zaméto, le premier défi de Mohamed Ag Ayoya consiste donc à restaurer cette confiance.",
-    "Il l’invite à ne pas limiter ses activités au quartier général de la MINUSCA à Bangui, mais à se rendre dans les villes et les localités touchées par les conflits.Alindao, Bambari, Bria, Paoua et Bouar figurent parmi les étapes qu’il lui recommande. Il souhaite également que le nouveau chef de la mission rencontre directement les familles des victimes, les femmes des marchés et les personnes vivant dans les camps de déplacés, sans se limiter aux échanges protocolaires et aux rapports administratifs.Le dialogue national au cœur de ses recommandationsDans sa lettre, Faustin Zaméto demande également à Mohamed Ag Ayoya de faire du dialogue national une priorité de son mandat.",
-    "À lire aussi: Centrafrique: Journée internationale des droits de l’enfant, l’Association Action Solidaire dénonce les promesses sans lendemain et réclame une véritable protection des enfants",
-    "Selon lui, la MINUSCA ne doit pas se limiter à ses opérations militaires et à ses missions de protection. Elle doit aussi contribuer à rapprocher les communautés et à faciliter les discussions entre les Centrafricains.Il propose notamment que la mission accompagne les initiatives de dialogue sans imposer son propre agenda, sécurise les déplacements des participants venus des provinces et accorde une place aux victimes des violences dans les discussions nationales.Le sociologue recommande aussi le financement de dialogues locaux entre agriculteurs et éleveurs, entre communautés ainsi qu’entre jeunes de quartiers rivaux.",
-    "À lire aussi: FLASH INFO: Débandade générale à Baboua, panique dans les écoles, les quartiers et les marchés se vident",
-    "Il considère que ces initiatives de proximité peuvent contribuer à construire une paix durable.Il demande un retrait progressif de la MINUSCAAutre point important de cette lettre ouverte: la nécessité de préparer le départ de la mission onusienne. Faustin Zaméto affirme que les Centrafricains ne souhaitent pas voir la MINUSCA rester encore vingt ans dans le pays.Il plaide pour le renforcement des institutions nationales, notamment les Forces armées centrafricaines ( FACA ), la police, la gendarmerie, la justice et l’administration publique."
-   ],
-   "lede": "Faustin Zaméto interpelle le nouveau chef de la MINUSCA en Centrafrique pour exiger un changement radical et un retrait progressif.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/11/23/armed-groups-abuses-continue-in-border-areas",
-   "title": "Armed Groups' Abuses Continue in Border Areas",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-11-23T05:00:00+00:00",
-   "seen": "2026-11-23T08:58:38+00:00",
-   "description": "Since early November, many rural communities in the Catatumbo region, near the Colombia-Venezuela border, have suffered violent abuses and forced displacement.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/11/202611ame_colombia_Catatumbo%20.jpg?h=aab60194&itok=1fHQZYsf",
-   "paragraphs": [
-    "Since early November, many rural communities in the Catatumbo region, near the Colombia-Venezuela border, have suffered violent abuses and forced displacement as the 33rd Front, a dissident group of the former Revolutionary Armed Forces of Colombia (FARC), has clashed with the National Liberation Army (ELN) over control of the territory.",
-    "During a field visit from November 9 to 12, Human Rights Watch interviewed community members, representatives of civil society organizations, humanitarian workers, and local authorities, who said these groups have continued to kill civilians, recruit children, plant antipersonnel mines, carry out drone attacks, and impose strict social control over communities.",
-    "People told us that on November 8 in Caño Salado, a rural community in Tibú, members of the 33rd Front threatened residents and accused them of collaborating with the ELN. Two community leaders were killed. “They told people to leave, or they would kill anyone who was involved with the ELN,” a civil society member told Human Rights Watch.",
-    "Dozens of families have also been displaced from Bocas de San Miguel and El Diamante, according to the UN Office for the Coordination of Humanitarian Affairs.",
-    "According to media reports, armed groups have also carried out six attacks using drones armed with explosives in Catatumbo in the first half of November, killing at least five people, including one civilian, and injuring 14 civilians.",
-    "The situation in Catatumbo has been critical since early 2025, when Human Rights Watch documented that armed groups killed, assaulted, kidnapped, disappeared civilians and caused the displacement of more than 100,000 people.",
-    "According to official announcements, since President De la Espriella took office in August, the government has carried out three airstrikes in Catatumbo, resulting in 10 deaths. The strikes were followed by Colombian army ground operations that resulted in six arrests, and the recovery of two children who had been recruited by armed groups. Community members told us these actions have done little to reduce armed groups’ violence and control over communities.",
-    "The government should urgently protect civilians, by ensuring that its security strategy goes beyond military operations. It should include effective law enforcement and criminal prosecutions, a stronger humanitarian response, support for affected communities, and targeted social and economic policies to reduce the high levels of poverty that fuel the strength of armed groups in the region."
-   ],
-   "lede": "Since early November, many rural communities in the Catatumbo region, near the Colombia-Venezuela border, have suffered violent abuses and forced displacement."
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/haut-oubangui-declaration-etonnante-et-spectaculaire-du-gouverneur-victor-bissekoin-qui-dit-ne-pas-comprendre-les-causes-de-linsecurite-dans-sa-region-administrative/",
-   "title": "Haut-Oubangui: déclaration étonnante et spectaculaire du gouverneur Victor Bissekoin, qui dit ne pas comprendre les causes de l’insécurité dans sa région administrative",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-11-23T04:00:07+00:00",
-   "seen": "2026-11-23T08:58:38+00:00",
-   "cats": [
-    "Actualités en Centrafrique",
-    "Twitter"
-   ],
-   "lang": "fr",
-   "description": "Écouter l'articleTélécharger rs que l’UPC s’enfonce dans le banditisme et que les Azandé exigent le départ des mercenaires russes, le gouverneur",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/Victor-Bissekoin-.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "rs que l’UPC s’enfonce dans le banditisme et que les Azandé exigent le départ des mercenaires russes, le gouverneur Bissekoin livre une analyse spectaculaire en faisant semblant de ne pas comprendre la crise régionale. Ce discours officiel, totalement déconnecté de la réalité, cache mal la fuite des responsabilités face à une situation dont tout le monde connaît pourtant les causes exactes.",
-    "Contrairement à ce que prétend le gouverneur Victor Bissekoin lors de son interview, les motivations des miliciens d’autodéfense Azandé (les AKG) ne sont un secret pour personne. Leurs exigences sont publiques et directes.",
-    "D’abord, ils réclament le départ immédiat des mercenaires russes de la région du Haut-Oubangui. Ensuite, ils demandent la libération de leurs camarades arrêtés par les forces de sécurité, ainsi que des clarifications sur le sort de leurs chefs capturés en janvier 2025, autour desquels le pouvoir maintient un silence total.",
-    "Pour faire entendre leur voix face au refus de dialoguer des autorités, ces miliciens sont passés à l’action. Depuis le 28 décembre 2025, ils retiennent en otage la sous-préfète de Bambuti, le commandant de brigade de la ville ainsi que des agents de l’Autorité Nationale des Élections (ANE). Prétendre ignorer ce que veulent ces groupes relève donc d’une totale malhonnêteté politique.",
-    "Le gouverneur s’étonne également de voir les éléments de l’UPC continuer leurs exactions malgré la signature des accords de paix. Là encore, l’analyse officielle préfère fermer les yeux sur une réalité évidente: ces ex-rebelles ont choisi la voie du banditisme pur et simple. Ils violent les accords signés avec l’État pour maintenir leur contrôle sur les ressources locales et piller les populations du Mbomou et de la Basse-Kotto. Ce n’est pas un « jeu de cache-cache » innocent, c’est une entreprise criminelle que l’État ne parvient pas à stopper.",
-    "Pendant que l’insécurité paralyse la région, l’administration publique s’effondre. Le gouverneur affirme fièrement que les fonctionnaires sont à leur poste, tout en avouant qu’ils n’ont aucun moyen de déplacement pour travailler.",
-    "Le secteur de l’éducation est l’exemple même de cette faillite administrative. Pour faire tourner les écoles, la région dépend d’enseignants contractuels. Or, ces derniers travaillent sans toucher leur salaire depuis plusieurs mois. En refusant de payer ceux qui instruisent les enfants du Haut-Oubangui, le gouvernement détruit lui-même le fonctionnement de ses services de base.",
-    "Le sommet de ce décalage apparaît lorsque le gouverneur évoque les attentes de la population. Alors que les habitants manquent cruellement d’hôpitaux, d’écoles fonctionnelles, de routes et de sécurité au quotidien, Victor Bissekoin affirme sans trembler que la principale attente des citoyens est déjà satisfaite grâce à la réélection contestée du président Faustin-Archange Touadéra. En plaçant la propagande politique au-dessus des besoins vitaux et des droits des paysans, les autorités provinciales signent un abandon spectaculaire de leurs propres administrés."
-   ],
-   "lede": "rs que l’UPC s’enfonce dans le banditisme et que les Azandé exigent le départ des mercenaires russes, le gouverneur Bissekoin livre une analyse spectaculaire en faisant semblant de ne pas comprendre la crise régionale.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/lunion-africaine-demande-au-conseil-de-securite-de-renflouer-la-minusca-alors-que-70-des-fonds-servent-a-payer-son-personnel-et-non-a-securiser-les-centrafricains/",
-   "title": "L’Union africaine demande au Conseil de sécurité de renflouer la MINUSCA alors que 70 % des fonds servent à payer son personnel et non à sécuriser les Centrafricains",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-11-23T03:00:04+00:00",
-   "seen": "2026-11-23T08:58:38+00:00",
-   "cats": [
-    "Actualités en Centrafrique",
-    "Twitter"
-   ],
-   "lang": "fr",
-   "description": "Écouter l'articleTélécharger Le 9 avril 2026, le Conseil de Paix et de Sécurité de l’Union africaine a exprimé sa profonde inquiétude devant les",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/Le-coordonnateur-de-lOCHA-en-Republique-centrafricaine-Mohamed-AG-Ayoya.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Le 9 avril 2026, le Conseil de Paix et de Sécurité de l’Union africaine a exprimé sa profonde inquiétude devant les difficultés financières de la MINUSCA et supplié le Conseil de sécurité de l’ONU de renouveler son mandat pour éviter tout vide sécuritaire en RCA.",
-    "Dans son communiqué, l’Union africaine met en garde contre la réduction des effectifs civils et militaires de la MINUSCA, les patrouilles limitées et les bases fermées à cause de problèmes d’argent. Elle demande donc à l’ONU de continuer à injecter des milliards pour maintenir cette mission sur place.",
-    "Pourtant, tout le monde sait que 70 % de ces fonds colossaux servent uniquement à payer les salaires du personnel international et à entretenir ses équipements luxueux pendant que seulement une petite partie sert à bricoler des ponts provisoires, quelques écoles rafistolées, ou des hôpitaux de campagne.",
-    "Eh oui! Le régime Touadéra a totalement abandonné ses responsabilités depuis dix ans, et a laissé la MINUSCA devenir une vraie machine à cash, une mafia qui gère des milliards sans rien changer sur le terrain.",
-    "La MINUSCA fait semblant de sécuriser le pays mais elle laisse Wagner Africa Corps massacrer en toute liberté sans jamais lever le petit doigt contre les exactions russes. Les Centrafricains continuent de crever pendant que les officiers de la mission touchent leurs gros cachets et que les généraux ferment les yeux sur les massacres répétés.",
-    "L’Union africaine qui finance une bonne partie de cette opération via ses États membres ose maintenant supplier l’ONU de renflouer la caisse comme si la MINUSCA était la seule chose qui empêchait le pays de s’effondrer complètement.",
-    "En réalité, sans cette mission, le pays ressemblerait encore plus à un gros village du Sud de la RDC, géré par les mercenaires russes parce que le régime n’a jamais construit quoi que ce soit de sérieux. La MINUSCA a pris le relais pour les petits travaux que Bangui refuse de faire depuis 2016 pendant que 80 % de l’argent part en salaires et en logistique au lieu de protéger vraiment les civils.",
-    "Ce communiqué est l’aveu pur et simple que l’Union africaine protège sa propre créature, une mission qui coûte une fortune et qui ne sert qu’à donner bonne conscience aux puissances internationales tout en laissant le pouvoir centrafricain vivre tranquillement sous la protection russe.",
-    "Les milliards qui coulent à flots dans la MINUSCA ne servent pas à construire le pays ils servent à payer une énorme bureaucratie internationale qui regarde ailleurs quand Africa Corps vide les villages et quand le régime empoche sa part des mines.",
-    "L’UA demande donc au Conseil de sécurité de continuer à arroser cette mafia au lieu d’exiger un vrai changement de stratégie, parce que sans la MINUSCA, le système entier qu’elle soutient depuis des années risquerait de s’écrouler en quelques mois."
-   ],
-   "lede": "Le 9 avril 2026, le Conseil de Paix et de Sécurité de l’Union africaine a exprimé sa profonde inquiétude devant les difficultés financières de la MINUSCA et supplié le Conseil de sécurité de l’ONU de renouveler son…",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGRUc2dxVGg0MXVZVUc2SWRId1JZNWFRQkNjc2JTLUtXVzBIZ2U0MmhCcVBkdmRGZXhWSmtkNlUwVFJNZmdvWS1fNURsZk0wY3p1cDllYjlMWDY3UExIcTNLU2VDbEtkS2NUcE81Y2dOb1NNemk0OWw5X0QwV0xGNzhyanpaQTA?oc=5",
-   "title": "Refugee Council of Australia welcomes ICJ ruling and calls for justice for the Rohingya",
-   "source": "Refugee Council of Australia",
-   "desk": "courts",
-   "published": "2026-11-23T02:03:03+00:00",
-   "seen": "2026-11-27T18:55:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/11/mali-campaign-rokiatou-doumbia/",
-   "title": "Mali: Write for Rights global campaign supporting arbitrarily detained trader and influencer Rokiatou ‘Rose Vie Chère’ Doumbia",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-11-23T01:01:00+00:00",
-   "seen": "2026-11-23T08:58:38+00:00",
-   "description": "Thousands of people throughout the world are joining forces to support Malian trader and TikTok influencer Rokiatou Doumbia",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/11/Rose-Poivron.jpg",
-   "paragraphs": [
-    "Thousands of people throughout the world are joining forces to support Malian business owner and TikTok influencer Rokiatou Doumbia, arbitrarily detained amid increasing authoritarian practices in the central Sahel region, Amnesty International said ahead of the launch of its ‘Write for Rights’ campaign.",
-    "Featured in the 25th edition of Amnesty’s global letter-writing campaign, Rokiatou Doumbia is also an activist who used TikTok to create a space where her 175,000 followers could speak openly about daily hardships and rising food prices in Mali, earning her the nicknames ‘Rose Poivron’ (“Bell Pepper Rose”) or ‘Rose Vie Chère’ (“High cost of living Rose”).",
-    "On 17 August 2026, she was convicted and sentenced to ten years’ imprisonment for “discrediting the state” and “criminal conspiracy”.",
-    "“In addition to publicly addressing the issues that affect many people in Mali, Rokiatou has long supported families in her community, creating an association to help women start small businesses and organizing food distributions. Rokiatou used social media to help her community. Now she is in detention for speaking out about the cost of living,” said Khadidiatou Diaw, Senior Campaigner at Amnesty International.",
-    "“During our Write for Rights campaign, thousands of people will send Rokiatou messages of support and solidarity to remind her she is not alone and that her courage and engagement inspire many people.”",
-    "Rokiatou was arrested by police in Bamako, Mali’s capital, on 13 March 2023, following her denunciation of the high cost of living in Mali in a video posted on her TikTok page and in a radio broadcast. In her TikTok video, she had also described the political transition in place as a “failure”. She was initially charged with “incitement to revolt,” and “disturbing the peace.” On 29 March 2023, new charges of “discrediting the state” and “criminal conspiracy” were filed against her.",
-    "On 2 August 2023, she was sentenced to one year imprisonment and a fine of one million francs CFA (1,500 euro) for “incitement to revolt and disturbing public order through the use of information and communication technologies”.",
-    "In January 2024, the Bamako Appeals Court dismissed the initial charges against her, but she was kept in detention for the two additional charges.",
-    "On 17 August 2026 Rokiatou was sentenced to 10 years’ imprisonment, including seven years to be served in prison and three years suspended, for “discrediting the state” and “criminal conspiracy”.",
-    "Rokiatou Doumbia has been convicted and sentenced to a lengthy prison sentence all because she expressed her opinion."
-   ],
-   "lede": "Thousands of people throughout the world are joining forces to support Malian business owner and TikTok influencer Rokiatou Doumbia, arbitrarily detained amid increasing authoritarian practices in the central Sahel…"
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/11/23/australias-sanctions-on-west-bank-settlers-increase-pressure",
-   "title": "Australia’s Sanctions on West Bank Settlers Increase Pressure",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-11-22T23:00:00+00:00",
-   "seen": "2026-11-23T00:17:18+00:00",
-   "description": "Australia announced on November 18 further targeted sanctions on three individuals and four entities involved in illegal settlement expansion and human rights abuses against Palestinians in the West Bank. Although these sanctions are a welcome step, they are long overdue and don’t go far enough.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/07/202607mena_palestine_tal_village.jpg?h=87702c52&itok=pFL9jPrv",
-   "paragraphs": [
-    "The situation in the West Bank is dire. State-backed settler violence has risen to all-time highs. Tens of thousands of Palestinians have been displaced and 1,394 killed by settlers or soldiers in the West Bank since the start of 2023. The number of illegal Israeli settlements has nearly doubled, including the E1 settlement project, which even Israel’s allies have called a “red line,” and which Israeli ministers openly boast is intended to erase any possibility of a future Palestinian state.",
-    "On the same day as Australia’s announcement, the United Kingdom announced sanctions against eight construction companies and property development firms that have not, until now, been sanctioned by any government. The individuals and companies sanctioned by Australia, however, have previously been sanctioned by the United Kingdom and other states.",
-    "When the United Kingdom, France, and Canada announced a ban on Israel’s illegal settlements in September, Australia did not join. Instead, at the time, Foreign Minister Wong promised further sanctions to deter illegal settlement, which are the ones just announced.",
-    "Israel’s settlements are illegal. In its 2024 advisory opinion, the International Court of Justice found that all states have an obligation to “take steps to prevent trade or investment relations that assist in the maintenance of the illegal situation created by Israel in the Occupied Palestinian Territory.” Banning trade with illegal settlements isn’t optional. It’s required by international law.",
-    "Australia says it is genuinely committed to upholding international law while continuing to trade with unlawful settlements that rob Palestinians of their land and livelihoods. Recent reporting suggested that the majority of agricultural shipments coming to Australia marked as “products of Israel” are from illegal settlements.",
-    "It’s past time for Australia to do everything in its power to stop the expansion of settlements, both through a trade ban and targeted sanctions on construction companies engaged in illegal settlement expansion."
-   ],
-   "lede": "Australia announced on November 18 further targeted sanctions on three individuals and four entities involved in illegal settlement expansion and human rights abuses against Palestinians in the West Bank."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZXFfUm12TTdxR3FzcXRwLWppcmRpRFlJaWIwd2oxekh5bUhoUFd5ZU9EYko4Wms0UGJweWdPblJQT0RKS001RENZNGxfUGFmVUk2ajdqeG5ZZEU4YkxsMVZIbldsY2o3NTBFbXlqZUNXZDlsRFg5ZnVKNU9MTmZ3OVQ1SkNBdw?oc=5",
-   "title": "A Landmark Genocide Ruling",
-   "source": "The New York Times",
-   "desk": "courts",
-   "published": "2026-11-22T20:35:19+00:00",
-   "seen": "2026-11-23T00:17:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/11/cop31-resistance-stops-polluters-charter-as-summit-fails-people-and-planet/",
-   "title": "COP31: Resistance stops ‘polluters’ charter’ as summit fails people and planet",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-11-22T14:12:03+00:00",
-   "seen": "2026-11-22T18:32:46+00:00",
-   "description": "COP31 was a colossal failure. Rejecting the dangerous 'cover decision' text was an important act of resistance.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/11/GettyImages-2305522663.jpg",
-   "paragraphs": [
-    "Responding to the conclusion of COP31 in Antalya, Türkiye, without the adoption of a cover decision, Ann Harrison, Climate Justice Policy Advisor at Amnesty International, said:",
-    "“Countries from across regions were right to reject the colossal betrayal that the COP31 co-presidencies tried to pass off as climate action. They resisted a polluters’ charter designed to protect corporate profits while sacrificing people and the planet. They refused to accept a deeply unjust text that failed even to name fossil fuels while opening the door to risky technologies that could prolong their use.",
-    "“Rejecting the dangerous ‘cover decision’ text was an important act of resistance. It prevented a predatory world order imposing a terrible outcome while hiding under the mask of consensus. But COP31 itself was a colossal failure. After two weeks of obstruction by high-income, historically high emitting states, COP31 failed to deliver progress towards the fossil fuel phase out, finance for adaptation and loss and damage and just transition measures urgently needed to protect people’s rights and survival.",
-    "“Responsibility lies with the high-income, historically high-emitting states that blocked climate justice and the co-presidencies that tried to force through an outcome serving corporate interests. The rejection of a bad deal must not obscure the political failure that produced it.",
-    "“Communities already facing deadly floods, wildfires, droughts, displacement and hunger have been abandoned yet again. From the devastation in Nepal to deadly extreme weather across the world, the climate crisis is not waiting for governments to overcome their divisions.",
-    "“Governments must now deliver what COP31 failed to provide. The route from Antalya must lead to the Pacific in July 2027, where Tuvalu and Ireland will co-host the Second International Conference on the Just Transition Away from Fossil Fuels, and then to COP32 in Addis Ababa, Ethiopia. These meetings must move beyond red lines and obstruction to deliver a full, fast, fair and funded phase-out of fossil fuels, backed by massively scaled up grant-based and non-debt-creating climate finance to meet the actual level of need.",
-    "“People facing deadly floods, wildfires, droughts, hunger and displacement cannot wait through another cycle of broken promises. COP32 must not repeat this betrayal. It must put the rights, demands and leadership of the people most affected by climate change ahead of the interests of polluters.”",
-    "At COP31, countries from across regions resisted a ‘polluters’ charter’ designed to protect corporate profits while sacrificing people and the planet.",
-    "COP31 concluded without adopting a ‘ cover decision’ after countries rejected a proposed text that failed to deliver climate justice. The text failed to name fossil fuels, the primary driver of climate change or refer to the International Court of Justice’s 2025 Advisory Opinion, which clarified states’ legal obligations for their commitments and climate action, and which the overwhelming majority of the world welcomed through a UN resolution this May. Risky and unproven technologies that could prolong the use of fossil fuels and which were heavily promoted by industry lobbyists were dressed up as climate solutions."
-   ],
-   "lede": "COP31 was a colossal failure. Rejecting the dangerous 'cover decision' text was an important act of resistance."
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/11/22/australia-use-vietnam-dialogue-to-press-for-rights-reforms",
-   "title": "Australia: Use Vietnam Dialogue to Press for Rights Reforms",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-11-22T13:00:00+00:00",
-   "seen": "2026-11-22T18:32:46+00:00",
-   "description": "Australian officials should press the Vietnamese government to release political prisoners and reverse its intensifying repression of human rights during the upcoming 21st Australia-Vietnam Human Rights Dialogue.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/08/202608asia_vietnam_to_lam.jpg?h=2ebcd42a&itok=m3hspNOZ",
-   "paragraphs": [
-    "(Sydney) – Australian officials should press the Vietnamese government to release political prisoners and reverse its intensifying repression of human rights during the upcoming 21st Australia-Vietnam Human Rights Dialogue, Human Rights Watch said today. The case of an Australian national Tran Hiep, a democracy and human rights activist, is of particular concern. He has been detained in Vietnam since he was reported missing in Cambodia in September 2026.",
-    "Human Rights Watch urged Australia, in a submission to the Department of Foreign Affairs and Trade, to seek clear, concrete, and measurable progress from Vietnam on issues including political prisoners, labor rights, transnational repression, and freedom of religion and belief.",
-    "“Since Australia’s last dialogue, Vietnam has sharply intensified human rights abuses both inside and outside the country,” said Daniela Gavshon, Australia director at Human Rights Watch. “Australia needs to make it clear to Vietnam that merely holding another meeting is not itself a measure of progress.”",
-    "Vietnamese authorities have stepped up transnational repression, reaching beyond the country’s borders to suppress dissent by targeting human rights activists, government critics, and others in violation of their human rights. In late September, the overseas political organization Viet Tan alleged that Vietnamese police had detained three of its members in Cambodia, including Tran Hiep, and transferred them to Vietnam.",
-    "The Vietnamese government currently holds more than 160 political prisoners for exercising their rights to free expression or for peacefully advocating human rights and democracy. Dozens more are detained and awaiting trial. During the first nine months of 2026, Vietnamese courts convicted and sentenced at least 31 activists to lengthy prison terms, including the prominent bloggers Hoang Thi Hong Thai and Huynh Ngoc Tuan. During this period, the police arrested at least 46 other people for criticizing the government.",
-    "The upcoming dialogue should also focus on Vietnam’s suppression of independent labor organizing. Both Australia and Vietnam are parties to the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, which contains provisions obligating Vietnam to carry out reforms and to allow the creation of independent trade unions. However, as Human Rights Watch recently documented, the Vietnamese government has not actually reformed its policies and practices, and prevents workers from forming and operating genuinely independent unions.",
-    "The Australian government should communicate concerns about these violations. It should also outline how Vietnam’s failures to reform will affect Australia-Vietnam relations and implementation of trade and tariff provisions in the partnership.",
-    "“The Australia-Vietnam human rights dialogue will accomplish little so long as concrete outcomes aren’t formalized,” Gavshon said. “A human rights dialogue shouldn’t be a box-ticking exercise but instead a diplomatic exchange with real-world implications.”"
-   ],
-   "lede": "Australian officials should press the Vietnamese government to release political prisoners and reverse its intensifying repression of human rights during the upcoming 21st Australia-Vietnam Human Rights Dialogue."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVpJUDVqbGhsQi1xbUxFeXh6QW51Vlh0bHBwekF4LVk1VFdMWkRzanhZdk03UVQwS09weEdyMGdEX21BTUlzRzRkRW9ldV9VWV9mX1ItZnpxREtJUi1uR3RKWGREQ2Y3YXlRdUNmWXVBTWpfVWZtUU9PZ1M5LWRySUlac2x0OXVrcEZXeHJiTzR3Z1VLOWNJeS1xUWxkZF9EeFFYRTdMcjlvcGVIOFVJ?oc=5",
-   "title": "Announcement: Call for Expressions of Interest for a new Co-Editor-in-Chief of EJIL",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-11-22T10:05:42+00:00",
-   "seen": "2026-11-28T01:56:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [
