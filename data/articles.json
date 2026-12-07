@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:49:54+00:00",
+ "updated": "2026-12-07T03:26:52+00:00",
  "briefing": {
   "headline": "The ICC, Myanmar and Ukraine",
   "period": "Nov 30–Dec 6",
@@ -44,6 +44,37 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://corbeaunews-centrafrique.org/insecurite-ouham-pende-prefelete-limites/",
+   "title": "Ouham-Pendé: sous Geneviève Chour-Gbadin, une autorité préfectorale qui reconnaît ses limites face à l’insécurité dans l’Ouham-Pendé, à l’orpaillage et à la dépendance à la MINUSCA",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-07T03:00:00+00:00",
+   "seen": "2026-12-07T03:26:52+00:00",
+   "cats": [
+    "Sécurité en Centrafrique",
+    "Twitter",
+    "Mines",
+    "MINUSCA"
+   ],
+   "lang": "fr",
+   "description": "Face à l'insécurité dans l'Ouham-Pendé, la préfète Geneviève Chour-Gbadin admet les défaillances de l'administration et réclame l'aide de la MINUSCA.",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/12/genevieve-chour-gbadin-la-prefete-de-l-ouham-pende.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Interrogée par la radio Guira FM sur la situation liée à l’insécurité dans l’Ouham-Pendé, la préfète Geneviève Chour-Gbadin a livré un diagnostic qui, sous des apparences rassurantes, présente les fragilités d’une administration préfectorale aux prises avec des défis qu’elle peine à maîtriser. Entre minimisation de la situation, aveux de zones hors contrôle, dépendance à la MINUSCA et silence sur les dérives de l’orpaillage, la gestion de la préfète interroge.",
+    "« La sécurité, ça va », a d’emblée déclaré Geneviève Chour-Gbadin, avant d’admettre dans la même respiration qu ’ « il y a beaucoup de jeunes qui cherchent aussi à voler ou à braquer ». Cette dualité discursive rassurer tout en reconnaissant les faits caractérise l’ensemble de l’entretien. La préfète reconnaît ainsi que « de temps en temps, il y a des pistes » qui « généralement, ça nous échappe », avant de se raviser: « pour que des zones nous échappent, ça m’étonnerait ». Un aveu de faiblesse aussitôt tempéré par une dénégation, qui laisse entière la question du contrôle réel de l’autorité préfectorale sur l’ensemble du territoire.",
+    "Interrogée sur les opérations de désarmement, démobilisation et réinsertion (DDR), Geneviève Chour-Gbadin confirme leur existence dans la préfecture, mais reconnaît qu’ « on n’a pas encore fait à Bouzoum ». Se référant à des opérations répétées à Cuy « trois ou quatre fois » –, elle suggère un traitement inégal des territoires, laissant Bouzoum, chef-lieu stratégique, en marge d’un processus pourtant central pour la stabilisation. Cette asymétrie interroge la cohérence de l’action de l’État dans une zone où l’orpaillage attire des populations vulnérables.",
+    "La préfète identifie sans détour les priorités de son administration: « Vraiment, c’est les routes. Vous savez, on n’a pas assez de routes. Et puis, les ponts. » Elle reconnaît que les liaisons entre Paoua, Bouzoum et les localités environnantes « c’est pas trop ça », avant de conclure, fataliste: « Mais néanmoins, ça va aller. » Cette résignation contraste avec l’urgence des besoins, et renvoie à une gestion préfectorale qui énonce les problèmes sans esquisser de solutions endogènes.",
+    "Sur l’orpaillage, qui « occupe une frange importante de la population », notamment à Bouzoum, la préfète est invitée à s’adresser aux jeunes et aux femmes qui abandonnent les études pour les chantiers miniers, ainsi qu’aux victimes d’éboulements. Sa réponse reste évasive: « Nous avons déjà commencé à faire le travail sur ça. Donc, l’éducation, d’autres machins miniers. Donc, on a beaucoup parlé sur ça. » Aucune mesure concrète n’est citée, aucune campagne de prévention, aucune régulation du secteur n’est évoquée. Le drame humain de l’orpaillage artisanal accidents, déscolarisation, précarité est traité comme un dossier en cours, sans ambition affichée.",
+    "Le moment le plus révélateur de l’entretien survient lorsque la préfète évoque la MINUSCA. « Mais vous savez, nous sommes là en train de pleurer encore », lance-t-elle, avant de regretter que la présence onusienne ne soit « pas trop ça » ces derniers temps. Elle confie avoir « demandé aussi à la chef du bureau si on peut au moins nous envoyer un peu des MINUSCA ». Cette dépendance assumée à la force internationale jusqu’à solliciter explicitement son déploiement témoigne d’une autorité préfectorale qui ne conçoit sa propre sécurité que par procuration. « La population s’est levée, même pour vous applaudir, ça veut dire que la population a besoin de MINUSCA », ajoute-t-elle, dans un aveu que l’on peut lire comme le constat de l’insuffisance de l’État central."
+   ],
+   "lede": "Face à l'insécurité dans l'Ouham-Pendé, la préfète Geneviève Chour-Gbadin admet les défaillances de l'administration et réclame l'aide de la MINUSCA.",
+   "tags": [
+    "car"
+   ]
+  },
   {
    "url": "https://www.amnesty.org/en/latest/news/2026/12/why-calls-to-ban-police-use-of-stun-grenades-in-protests-must-be-heeded/",
    "title": "Why calls to ban police use of stun grenades in protests must be heeded",
@@ -375,6 +406,17 @@
     "Ongoing fighting and attacks across Ukraine overnight into Friday have killed and injured more than 110 civilians, including children, and damaged homes, schools and energy infrastructure, the UN Office for the Coordination of Humanitarian Affairs ( OCHA) said."
    ],
    "lede": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb2I4SUExcFlJenc0czBWT3BHRFItblpHMWxEaFdBaEZvdGxvRDlwZjNSVFBFUXlvOUxUcXBydTBPQTRqMF84elBhMkk4dXQ2MnVUTHFGaDkxNW44dU9hVVNWekgtNTJXZzB1RTkwNFl1cU83Z3pMV0FCVEtoUGV1YUtyTEZrVTF1MEo5czdKVTVYUG1aU0N2R3VpQQ?oc=5",
+   "title": "UN Human Rights Council to hold Rohingya special session",
+   "source": "Yeni Şafak English",
+   "desk": "courts",
+   "published": "2026-12-05T05:42:38+00:00",
+   "seen": "2026-12-07T03:26:52+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZm5nTGxJbVBBZ2pXdDRtZlphSzhxLXF0cXdIajFDY0lfUVN5VjB6dW1SaHpNOFdCQUlCbEpMZHhobTU5Z1BuUGhZcGpfRTBZTnBBLUZlRUZuQS1xY0tISERzU19qSmdvT29vS2tLSzZGRDVKQmF4UzNHVUQ5MW9wLXZoZG5ldm8zdHRhYnN5ZEkzZw?oc=5",
@@ -3183,6 +3225,17 @@
    "lede": "La peine d’Ousman Sonko a été alourdie par la justice."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSHVPcUxjQ1I0VUpneTY5aVl6UzlvRzdKeVRvN0J3anh2VFJoX1dFN1RIakt3M256MEc1TEJjSnJSQjBObEdfdmJCOVVHZ1VkeXJTa0lQbExnbU9pWlpoT3JTN2dKUHp2TGZwbHNzY2FGQUdNV2NzeHpIdXEtVkNka2FOdWdMVnowX2NlbEc4N1dFcmlmMFRwTtIBngFBVV95cUxPUGVTeDlXZGp1eGI5b1Z4QU5RaDZ0VGpFV3M0dVNMZkVnbFhGZEhHV3huQkpaRmpVVk05SFd0SVZvbEQ3a1RLSEZaMzlVd3BFSV9DOHFLeEU1MHFvSWRIel90SmVrS3NuVzNMaVJ3YU1PY3B4TlpDWFU0VUIwUVV6V3lmSHhWb0s3R3BNc2YweDczd2R2djVib0FESEZSdw?oc=5",
+   "title": "World Court slams Myanmar with genocide verdict",
+   "source": "The Korea Times",
+   "desk": "courts",
+   "published": "2026-12-02T03:15:03+00:00",
+   "seen": "2026-12-07T03:26:52+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.rfi.fr/fr/france/20261202-le-lanceur-d-alerte-centrafricain-ephrem-yalike-obtient-finalement-l-asile-en-france",
    "title": "Le lanceur d’alerte centrafricain Ephrem Yalike obtient finalement l'asile en France",
    "source": "RFI Afrique",
@@ -4276,6 +4329,17 @@
    "tags": [
     "car"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSbU93Qk4wSWJiWEcwTUNieG1PeHVIU1pJMHJpd25qbFdoR04xekxvcGRXemJmcHpWWTZ0WFhiM2Z4R2R1VGNxel9hNXRCckx1SzBBRlBnVmh4NjRpbm1BbFNOY2cyWEdlM0JIbFd6R3FLdmQ4VkFnYXpvTWk?oc=5",
+   "title": "Ireland made a major contribution to the ICJ's Myanmar judgment",
+   "source": "Irish Examiner",
+   "desk": "courts",
+   "published": "2026-12-01T01:00:00+00:00",
+   "seen": "2026-12-07T03:26:52+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSTZLb09LcEVHSWhBZGE0Q0NNUlAwMUYwTnkxUXI0bDFiTXBFSTRsb1JRanNIQi0xa2lzdllQLV9reF9VZlFsYWhKcjdFaU1pVTNkRHk3ZjdkNlJPc2Y5dHdtOVNuQl9yVU9vQm1JNGRiMXNxZ0ViUDJnempjdGZtalFUWFJETkJ1eDVnTXJ3?oc=5",
@@ -6559,6 +6623,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUHQwXzF0U0NVcnpzckRJcjMzOXR2S2pIMlZma1lLS1E3RWdxMFdCWWwxMDFGall3TEJEZTF3ZWk1dDE2b1JvSzNCYmEzVEhCZ0drenJrNl9OU2ttNW1TVVQ4Y01BRXpFYjlXR2V0ZXpoaG5PS1Z5bVc2R2x0bXFjdkZ5Q1ZTVjQ5a3dWQlE2N09mb0dPMEJJLUVHR0hSR244TlBxWGN5TFFLTG5ZYUxz0gG0AUFVX3lxTE5FNE45N2RQYWFJVHJnckpMMEZVdjktaVNLbTZFRzBrSWNOV0x4RFB3YmVMV3ZUaDRRNHdXOURWVWlSUjBoR25hLTRvMzdVNUtfdGtLRUFGZGFiUTU3cXNYM0sxdWpvN0NaN2hkZllEN056cmJReVVUaEt2WG8zd2tkT01YaG9QVUwwbWVwWkticm1idGFpeVg3THlZTzkxTG83aXRsRzk5WmFaUTIxZzNQV3c3Nw?oc=5",
+   "title": "'Myanmar won’t comply with parts of ICJ ruling'",
+   "source": "The Manila Times",
+   "desk": "courts",
+   "published": "2026-11-26T16:10:00+00:00",
+   "seen": "2026-12-07T03:26:52+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.ejiltalk.org/in-this-issue-book-reviews/",
    "title": "In This Issue",
    "source": "EJIL:Talk!",
@@ -7031,6 +7106,17 @@
     "In considering Croatia’s claim in the part of dolus specialis, the Court held that “of the 17 factors suggested by Croatia to establish the existence of a pattern of conduct revealing a genocidal intent”, one of the most important factors is “the fact that those attacks are said to have caused casualties and damage far in excess of what was justified by military necessity”."
    ],
    "lede": "On 19 November, the International Court of Justice delivered its much-anticipated judgment in The Gambia v."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU2MzQ25jRHVDQUFFbkJpREV6RTNJbjAtR24yM295NXNjTlp2Ul9BdjhpSUdQaUp1NW9HYzZUd2VjaUNsMERPS0NyYy1HeXo4LTB2M29KN3NVQ3F5QVNCeXZEU0l3M215Q2xnaFY2dXQwSFllYjlMaGNKVzgyS2s5dG9JckVjRDFPTlFCODJhcw?oc=5",
+   "title": "Myanmar refuses to comply with ICJ genocide ruling",
+   "source": "AOL.com",
+   "desk": "courts",
+   "published": "2026-11-26T08:00:00+00:00",
+   "seen": "2026-12-07T03:26:52+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZnRPWE5ia0NTeEgzZWVzcVBHNkhqcmxmcmM0cGN4VDEyZEdxVTFNQkxZSHMyWUFQY3BLOWRLc2ltYnBsakZHYmJYMHVCN01iQzJLbDNaYUtiYkNFZkJEYzU2bzc5YWV5STNsSzJhdkZPQ2RJNVNoSEVRcnJzS0VpZEYxTy1wS1lKbVJZa0g1NmlpckZwWHpKN01neUFEMzc5?oc=5",
@@ -10229,88 +10315,6 @@
    "tags": [
     "car"
    ]
-  },
-  {
-   "url": "https://www.justiceinfo.net/en/168873-the-many-meanings-of-the-icj-genocide-ruling.html",
-   "title": "The many meanings of the ICJ genocide ruling",
-   "source": "Justice Info",
-   "desk": "courts",
-   "published": "2026-11-23T09:50:04+00:00",
-   "seen": "2026-11-23T21:16:44+00:00",
-   "cats": [
-    "International Court of Justice",
-    "genocide",
-    "judgment",
-    "Rohingya"
-   ],
-   "description": "By deciding that Myanmar has committed genocide against the Rohingya, the International Court of Justice has vindicated the victims, reminded the states of their obligation to prevent and punish genocide, and opened the door to further cases.",
-   "image": "https://www.justiceinfo.net/wp-content/uploads/Myanmar-Gambia_International-court-of-Justice-president-Yuji-Iwasawa_@ICJ-CIJ.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Seven years after Gambia’s application to the International Court of Justice (ICJ) for Myanmar to be held accountable under the Genocide Convention for genocide, the world’s highest court has ruled: by a majority of 9 to 6, judges said that Myanmar’s ‘clearance operations’ against the Rohingya population in 2017 – in which an estimated 10,000 Rohingya were killed and some 700,000 fled northern Rakhine state across the border to Bangladesh – violated several parts of the Genocide Convention.",
-    "“Landmark” and “historic” were terms being used by many commentators, because this is the first time that a state has been found to be responsible for genocide. The evening before the ruling ICJ judge Hilary Charlesworth advised an audience of students and justice observers to “bring snacks”; at three hours, this was the longest judgment read out in the court’s wood panelled Great Hall of Justice in The Hague.",
-    "“We are technicians,” the judge also said in response to a question on the role of the judges posed by your correspondent at that event. The judges went through the evidence presented by Gambia and the counter arguments by Myanmar’s team in relation to each aspect of the Convention, clarifying exactly what is needed to prove genocide.",
-    "During the hearings, the court heard from witnesses and detailed evidence from the UN’s own Fact-Finding Mission and Independent Investigative Mechanism for Myanmar (IIMM), that nearly 400 villages – approximately 40 per cent of the almost 1,000 villages in the three townships of northern Rakhine state – were partially or totally destroyed during and after the 2017 clearance operations. “Bulldozing and large-scale terrain clearance often followed the destruction…in turn, rapid construction took place on the cleared sites, including security installations, new villages and houses, and other civilian infrastructure,” said ICJ presiding judge Yuji Iwasawa from Japan.",
-    "Judges established that Myanmar’s own security forces along with “other State organs” intentionally committed three of the specifically prohibited acts which are covered in Article II of the Genocide Convention: killing members of a group; causing seriously bodily or mental harm to members of the group; and imposing measures intended to prevent births within the group. The mammoth ruling will draw “a plethora of commentary” over the coming weeks and months, says Kate Vigneswaran of the International Commission of Jurists.",
-    "The aspect drawing most commentary during the weeks preceding the judgment looked back to the narrow ruling the court had made in a case brought by Croatia against Serbia in 1997, where the judges had set out criteria for how genocidal intent could be inferred. They had said the evidence would have to show it could be the ‘only reasonable inference’. US ambassador to the UN had explicitly warned the court not to go beyond that interpretation, singling out recent Nobel prize winner Navanethem Pillay, as ad hoc judge for Gambia, as likely to try to ‘change’ how the court sees genocide."
-   ],
-   "lede": "By deciding that Myanmar has committed genocide against the Rohingya, the International Court of Justice has vindicated the victims, reminded the states of their obligation to prevent and punish genocide, and opened the…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQam5Kc0ZQVEpGbDhuaXdnOV9BTXpTQ1Faa09ZNlU3UkdrdFZBUHRRQllHRmFiTEZ5enZRV0pKSklubkY2YXlGbGZsR01xSWJ1VHRFNmFNSXNtQlByakZNQkU3NEh4U0JmTEg5SllYMXBSakpfZDZhZE1waTRmTEpHc1Q1R1hoU0thRlhEajNTVXU?oc=5",
-   "title": "The many meanings of the ICJ genocide ruling",
-   "source": "Justice Info",
-   "desk": "courts",
-   "published": "2026-11-23T09:50:04+00:00",
-   "seen": "2026-11-23T21:16:44+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUUpMMk5jSXl3el9ZSVhPVXE3R2UxcVc4YS1xa2FMRUoyT0NuWmRSOEgzVWo5MkU5bnBTbnk0NmlyUzVKQjNUMnkwZk1PUDhRbmFoWm9MMk5oSktVbXREYjVmblZlLUNEeUE3SUIxYk91V05TR0o2cFI4RWZZWjhmM3NwcDFCVV9hem94cGJ2dlRSQXBtYmJZdzFsV3Q1aVN5MnZYcS1IY0tOUHE2b3p3?oc=5",
-   "title": "Miliband accuses shadow foreign secretary of undermining ICJ’s genocide ruling",
-   "source": "The Guardian",
-   "desk": "courts",
-   "published": "2026-11-23T09:42:00+00:00",
-   "seen": "2026-11-23T21:16:44+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00T3V3bnp3N3YwUEVsdm9nTURIakRfRnFFQnBsUk03MnZWT2pPRDhWUTUwd3NGTC1FSDNhNmRlZjBaRk92MlVELUR4YWY4cmx4cjlYeUZTNVJfWFRrU0JKMGQ5OXc?oc=5",
-   "title": "The ICJ Has Told the Truth",
-   "source": "Fortify Rights",
-   "desk": "courts",
-   "published": "2026-11-23T08:49:40+00:00",
-   "seen": "2026-11-26T23:49:04+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFQyMmdLWFZXX0kzT1hLNm9OV1V0UUtQSWozZDYwbllLVzVSclpRS0J4YVNMZTk3N00yLTA2eVdENVZpMjlpUTJDWkNTYno4X3NGb3dOOGlwalpfZ2RsZDA2NU4xdXFsby1uSEd6OGZCeXNJMnBUZzJVdnNVbEU2NEtsYU4tVVlOdi1nejhlOUUzbDJxMnRqdFktZHRtcERkb0VDTGdxbkpvcFFMOFNDeFB6Q1c?oc=5",
-   "title": "How will China’s ties with Myanmar change with the ICJ’s genocide ruling?",
-   "source": "South China Morning Post",
-   "desk": "courts",
-   "published": "2026-11-23T08:26:05+00:00",
-   "seen": "2026-11-30T21:23:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFQyMmdLWFZXX0kzT1hLNm9OV1V0UUtQSWozZDYwbllLVzVSclpRS0J4YVNMZTk3N00yLTA2eVdENVZpMjlpUTJDWkNTYno4X3NGb3dOOGlwalpfZ2RsZDA2NU4xdXFsby1uSEd6OGZCeXNJMnBUZzJVdnNVbEU2NEtsYU4tVVlOdi1nejhlOUUzbDJxMnRqdFktZHRtcERkb0VDTGdxbkpvcFFMOFNDeFB6Q1fSAbQBQVVfeXFMT2tJcl9GR1Z1ajZVemlkT0lUWHNSMDQxc2R4UUpvbmVvQ0pyQWUyYnhXWjQxdF9SWWVSM3JRRmN2MWhyYjloci03N0lMY3NwMW5qN3c0eWFqUU9FRmJkOVVXVE1OdlhGY3hEU1dTV1FMMDFhT3EyRGp6c2NPZGcxTldzUWphdVM1SzRqTHN2dHNTQ012NWY2NHNRUWRtSm5wNXFiMzdROEUwMENTNFBiUFdCOXZz?oc=5",
-   "title": "How will China’s ties with Myanmar change with the ICJ’s genocide ruling?",
-   "source": "South China Morning Post",
-   "desk": "courts",
-   "published": "2026-11-23T08:26:05+00:00",
-   "seen": "2026-11-23T08:58:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [
