@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T00:02:31+00:00",
+ "updated": "2026-12-13T13:22:04+00:00",
  "briefing": {
   "headline": "The ICC, migrants and refugees and victims and reparations",
   "period": "Dec 7–13",
-  "made": "2026-12-13T00:02:31+00:00",
+  "made": "2026-12-13T13:22:04+00:00",
   "bullets": [
    {
     "text": "Today, the International Criminal Court (ICC) joins the international community in marking Human Rights Day, commemorating the adoption of the Universal Declaration of Human Rights on 10 December 1948 and reaffirming…",
@@ -30,9 +30,9 @@
     "theme": "press freedom"
    },
    {
-    "text": "Deux jeunes Centrafricains ont été abattus mardi 8 décembre 2026 par les mercenaires russes du groupe Wagner sur le site minier de Yidéré, dans la préfecture de la Nana-Mambéré.",
-    "source": "Corbeau News Centrafrique",
-    "url": "https://corbeaunews-centrafrique.org/centrafrique-deux-jeunes-ouvriers-miniers-abattus-par-les-mercenaires-russes-de-wagner-sur-le-site-minier-de-yidere/",
+    "text": "En Centrafrique, les violations des droits humains demeurent une source de préoccupation pour les organisations de défense des libertés fondamentales.",
+    "source": "RFI Afrique",
+    "url": "https://www.rfi.fr/fr/afrique/20261213-centrafrique-une-ong-alerte-sur-le-mauvais-%C3%A9tat-des-droits-humains-dans-le-pays",
     "theme": "the Central African Republic"
    },
    {
@@ -44,6 +44,123 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.rfi.fr/fr/afrique/20261213-centrafrique-une-ong-alerte-sur-le-mauvais-%C3%A9tat-des-droits-humains-dans-le-pays",
+   "title": "Centrafrique: une ONG alerte sur le mauvais état des droits humains dans le pays",
+   "source": "RFI Afrique",
+   "desk": "car",
+   "published": "2026-12-13T11:30:21+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "cats": [
+    "Afrique"
+   ],
+   "lang": "fr",
+   "description": "En Centrafrique, les violations des droits humains demeurent une source de préoccupation pour les organisations de défense des libertés fondamentales. Exécutions sommaires, prises d’otages, conditions…",
+   "image": "https://s.rfi.fr/media/display/47b1d4f0-dc1d-11f0-b11d-005056a90284/w:1024/p:16x9/000-36ZF2Y4.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "En Centrafrique, les violations des droits humains demeurent une source de préoccupation pour les organisations de défense des libertés fondamentales. Exécutions sommaires, prises d’otages, conditions de détention difficiles, arrestations jugées arbitraires et intimidations contre les journalistes: le tableau dressé par la Ligue centrafricaine des droits de l’homme est particulièrement préoccupant. À l’occasion de la Journée internationale des droits de l’homme, célébrée le 10 décembre, son président, Joseph Bindoumi, a présenté un état des lieux de la situation dans le pays. Un bilan qui met en lumière les nombreux défis auxquels la Centrafrique reste confrontée.",
+    "Parmi les faits dénoncés par le président de la Ligue centrafricaine des droits de l'homme (LCDH), il y a tout d'abord les assassinats de citoyens centrafricains. La Ligue cite notamment le cas de l’abbé Crépin Martial Monga, prêtre de Bangassou, tué par balles en juin dernier. Elle déplore l’absence de sanctions contre les auteurs présumés de ces crimes, qu’ils soient membres de groupes armés ou des forces loyalistes.",
+    "Autre drame soulevé par l’organisation: l’éboulement survenu à Zamboï en août dernier, qui a fait officiellement 49 morts.",
+    "À lire aussi Centrafrique: une journée sans information pour dénoncer les menaces contre les journalistes",
+    "Pour la LCDH, ce type de catastrophe pourrait être évité grâce à de meilleures mesures de sécurité dans les sites miniers. La liberté de circulation est également mise à mal. Dans le Haut-Mbomou, les prises d’otages et les enlèvements, y compris d’agents de l’État, inquiètent la Ligue. Conditions de détentions dans les prisons, interpellations d'acteurs de la société civile, intimidations de journalistes... La liste de faits dénoncés par la LCDH est encore longue.",
+    "Mais l'organisation relève toutefois un point positif. Elle salue l’autorisation accordée par les autorités à la marche pacifique de l’opposition, le 13 novembre dernier. Le signe d'une ouverture en faveur de la démocratie et de l’État de droit estime la ligue, pour qui les engagements des autorités doivent désormais se traduire par des actes.",
+    "À lire aussi Centrafrique: manifestation à Bangui contre la vie chère et pour la libération d’activistes"
+   ],
+   "lede": "En Centrafrique, les violations des droits humains demeurent une source de préoccupation pour les organisations de défense des libertés fondamentales.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOC1qYjctTHNhbldtaEJTRkxvVTNzdnNRTTBONnNIWkZxS0M2Z296TXkxb2tJZVpIUEdUUHRoRjJKWXp5N0RuRGsyV1FBT2ZTUXZSbEU5S0h1bC1kdUpoN2JaRFFPaG9QWlpVY2F0V25LQnV2QjlGV2RrU1EyMDBfbFNOV3RNTGloUEN6N2JSSnhObDdGVGRlY3NPb2xWc3Z5UEdZMQ?oc=5",
+   "title": "First ever genocide by preventing birth ruling could open door for others, say experts",
+   "source": "The Independent",
+   "desk": "courts",
+   "published": "2026-12-13T11:28:00+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://opiniojuris.org/2026/12/13/events-and-announcements-13-december-2026/",
+   "title": "Events and Announcements: 13 December 2026",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-12-13T08:00:23+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "cats": [
+    "Announcements",
+    "Calls for Papers",
+    "Events",
+    "General"
+   ],
+   "description": "To have your event or announcement featured in next week’s post, please send a link and a brief description (1-2 paragraphs) to ojeventsandannouncements@gmail.com. Calls for Papers Workshop on Gene…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/cropped-OJ_Favicon_400px.jpg?fit=512%2C512&ssl=1",
+   "paragraphs": [
+    "Workshop on General Principles of Law: Following the International Law Commission’s adoption on second reading of its twelve draft conclusions on general principles of law in 2026, the Chinese Journal of International Law, the Chinese Institute of International Law at China Foreign Affairs University and the University of Bristol Law School are organizing a workshop to critically assess the Commission’s work and its implications for future practice. The workshop will take place at China Foreign Affairs University in Beijing on 31 May 2027. Interested scholars are invited to submit a working title, an abstract of no more than 500 words and a CV to sienho@chinesejil.org, copying xuan.shao@bristol.ac.uk, headlined ‘General Principles Workshop’, by 1 February 2027. Selected participants will submit essays of 3,000–5,000 words by 1 May 2027. Two nights’ accommodation will be provided for participants from outside Beijing. Selected essays may be considered for publication in the Chinese Journal of International Law. Read the full call here.",
+    "Conference – Silence and International Law: The Association of Young International Law Scholars (AjV) and the German Society of International Law (DGIR), together with the University of Cologne, invite early career researchers to submit abstracts for their joint 2027 conference to take place on 30 September and 1 October 2027 at the University of Cologne. The conference – themed “Unspoken, Unwritten, Unheard: Silence and International Law” – intends to explore different perspectives on the relationship between silence and international law as they relate to the making, interpretation, application and enforcement of international law, as well as its academic treatment. It aims to examine the causes of different forms of silence, be they accidental, structural or intentional, as well as their risks or potential for international law. The conference is open to all theoretical and methodological approaches and to all fields of international law. The Call for Papers is available here. We invite PhD candidates, postdoctoral researchers and other early career scholars to submit an anonymised abstract in English (max. 500 words) by 1 February 2027 via this form.",
+    "Canadian Yearbook of International Law: The Canadian Yearbook of International Law, Canada’s leading peer-reviewed international legal journal published by CUP, invites submissions of articles, notes and comments, in English or in French, that advance critical thinking in all areas of public or private international law. Submissions for each annual volume are encouraged by 31 January, though manuscripts are considered on a rolling basis. All submissions are subject to double-blind peer review and must be submitted electronically via ScholarOne. The full call for papers is available here. Queries may be directed to the Editorial Office at CYIL-editor@uottawa.ca."
+   ],
+   "lede": "Workshop on General Principles of Law: Following the International Law Commission’s adoption on second reading of its twelve draft conclusions on general principles of law in 2026, the Chinese Journal of International…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1lTSHctRDkyVk51RXdJaXYtR19Zd0xHQ09LRTB2TWo3SkJ1ZVkxVGEzMlNjWGlNNkgyeC1fZnVGa1JzM0tmQzI0M1BNYXRMWUNQc3N1aEZiLXV2d2NyWWJBYTNaUmJFc1JKOGl3azg0al9SdzNkck1GV09UQmZWd2pKRjlKTmMyb3M3d00xNHRVYkZ0Nkwwdm5CZ0NZWkZrN184LWN5RdIBpwFBVV95cUxOR1lTSHctRDkyVk51RXdJaXYtR19Zd0xHQ09LRTB2TWo3SkJ1ZVkxVGEzMlNjWGlNNkgyeC1fZnVGa1JzM0tmQzI0M1BNYXRMWUNQc3N1aEZiLXV2d2NyWWJBYTNaUmJFc1JKOGl3azg0al9SdzNkck1GV09UQmZWd2pKRjlKTmMyb3M3d00xNHRVYkZ0Nkwwdm5CZ0NZWkZrN184LWN5RQ?oc=5",
+   "title": "Myanmar genocide ruling exposes limits of international law",
+   "source": "Inquirer.net",
+   "desk": "courts",
+   "published": "2026-12-13T07:02:45+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/centrafrique-un-minibus-de-la-compagnie-pacifique-accidente-a-zawa-un-autre-accident-frappe-le-vehicule-transportant-les-passagers-blesses/",
+   "title": "Centrafrique: un minibus de la compagnie Pacifique accidenté à Zawa, un autre accident frappe le véhicule transportant les passagers blessés",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-13T05:03:00+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "cats": [
+    "Actualités en Centrafrique"
+   ],
+   "lang": "fr",
+   "description": "Écouter l'articleTélécharger Un minibus Toyota Hiace de la compagnie de transport terrestre Pacifique a fait un accident ce samedi 12 décembre",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/12/accident-de-circulation-autobus-de-la-compagnie-pacifique-2-pres-de-la-ville-de-boali.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Un minibus Toyota Hiace de la compagnie de transport terrestre Pacifique a fait un accident ce samedi 12 décembre 2026 au village Zawa, à une vingtaine de kilomètres de Yaloké, sur le corridor Bangui-Béloko. Le véhicule venu récupérer les passagers accidentés a lui aussi été victime d’un second accident à quelques kilomètres de Boali.",
+    "L’accident s’est produit sur la route nationale 1, dans la préfecture de l’Ombella-Mpoko. Le minibus de la compagnie Pacifique, qui assurait le transport des voyageurs sur l’axe Bangui-Béloko, a été accidenté au niveau du village Zawa, situé entre Bossembélé et Yaloké.",
+    "Après ce premier accident, un autre véhicule est venu récupérer les passagers ainsi que les personnes blessées pour les transporter en direction de Boali. Mais le trajet a pris une nouvelle tournure. Le véhicule chargé de leur évacuation a lui aussi fait un accident à quelques kilomètres de Boali.",
+    "À lire aussi: Kevin Yabada admet l’existence d’un réseau mafieux solidement enraciné dans l’appareil d’État rendant complexe la fin de l’extorsion sur les voies de transport",
+    "Ce double accident intervient dans un contexte de dégradation avancée de la route nationale 1. Sur le tronçon reliant Bossembélé à Boali, les conditions de circulation sont particulièrement difficiles. La chaussée est remplie de nids-de-poule, de trous profonds et de nombreux dos-d’âne qui compliquent considérablement les déplacements.",
+    "Pourtant, cette route constitue le principal corridor terrestre reliant Bangui à Béloko, à la frontière camerounaise, et permettant les échanges commerciaux avec Douala. Elle supporte une grande partie du trafic des marchandises et du transport des voyageurs entre la République centrafricaine et le Cameroun.",
+    "Sur plusieurs portions, les automobilistes doivent désormais composer avec une chaussée fortement dégradée, où la circulation devient difficile, notamment pour les véhicules de transport en commun et les camions.",
+    "Le double accident enregistré ce samedi sur la route nationale 1 rappelle les difficultés auxquelles sont confrontés quotidiennement les transporteurs et les voyageurs qui empruntent cette principale voie d’approvisionnement du pays.",
+    "Note: les deux premiers groupes sont réservés uniquement aux publications officielles du CNC"
+   ],
+   "lede": "Un minibus Toyota Hiace de la compagnie de transport terrestre Pacifique a fait un accident ce samedi 12 décembre 2026 au village Zawa, à une vingtaine de kilomètres de Yaloké, sur le corridor Bangui-Béloko.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlFyaS0tOXliaEpUa3daT1ZldFcwU0diS1kxTktZRDk5TVd6eVFXT3BLQjF2bEFWQk53WDFBM29jZU9naUQwdXBuRzg1ZXdpNE91VFNCLTdNQzUyOVpKUGRyenh0c2Y4RTN3TDFHaUtjTVRqMWdaVGNBMzNXS2hKTUlQNGlXcmpNZjJUclYyUGUwSjV6Y0dFRzBsN2xqSnpuVmNr?oc=5",
+   "title": "Myanmar forms panel to review ICJ's Rohingya genocide ruling",
+   "source": "Bangkok Post",
+   "desk": "courts",
+   "published": "2026-12-13T02:21:00+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://www.radiondekeluka.org/109705-corruption-le-gouvernement-est-il-impuissant-face-aux-reseaux",
    "title": "Corruption: le gouvernement est-il impuissant face aux réseaux?",
@@ -218,6 +335,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc1RsY2FsMEJRVmVPaDVGcjA3YjVQRklJR0JLMG0xVmpwRmVNQk5zSjlNaG8zQUNFM0lES3VxbE13N1RwY2RxRGtLNkh5dkZBaFlpRTZfT3BJLUo1OEZBaGtYbGJRYUN4NWs4THIwV0xDdE1rUE5HSE5TM0dZX25aRXRfZEVDWG5LaWNKbTh0ZWI1M3hyX3RWSS1sdjhkd9IBVkFVX3lxTE83cTFhSUY5M2xoOE1FWjU5TFFzQ1BOZlFkaVRtZ1BNalNQNlBLX1RnMWlLb1hhOU0zMW1RREdrS1VJdjMtbFcyYUhGZWdISUMzMlhUMy1B?oc=5",
+   "title": "How Foley Hoag Won A Landmark International Genocide Suit",
+   "source": "Law360",
+   "desk": "courts",
+   "published": "2026-12-11T21:08:35+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnFQRHBVQkN4UjhlVGJNaGNRN1pMTFFYZWZ4Q0l0MG9GRUZYVU84TXJWYlVMbEJnMVhVN014RnV5emhmRktTa2d1dUlhNWRRaVlyWXowWmpjLW9LUU9jQkF3SGhOdXE1RDQ3RVgzcmlrYjNXdEdLYkg3WkFVbG5NQ1VhSFVmaVo0VmF0enRlSHEtTUkyb081dExEOTJfNHRnZXNSeFZVZ1o2ZU0yVGx5U2ZwQWVQTTA3UEVWU0V30gFWQVVfeXFMTzdxMWFJRjkzbGg4TUVaNTlMUXNDUE5mUWRpVG1nUE1qU1A2UEtfVGcxaUtvWGE5TTMxbVFER2tLVUl2My1sVzJhSEZlZ0hJQzMyWFQzLUE?oc=5",
    "title": "How Foley Hoag Won A Landmark International Genocide Suit",
    "source": "Law360",
@@ -271,6 +399,17 @@
    "lede": "The Ukraine case study raises questions about adequacy of legal frameworks applicable to coercive and hostile space activities."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUlNaZWx2eVBRZUZrQzVzSDY3ckhtT3hLdElCNTY2V1lsODRHSmZnVnMzMFZsUS1HcGVtT2VTcG1xMHY1b3Frd3NkVzdicF94TTdFYV9MT1BTR3FpSURKUlJsa1hvWjBqQ3kxclduZnF1Sl94YWlnei1ONlRaaXJTSkZBRE5mV3VrOG4xZ0RhVFgyNWZHRXY4eEtvbFI0bGtxWlBjNXBXclFmTVJXTGZ6MkMxcEZMSE15QmtXN05ldERXUk9hZ0pRX0x0b0lTdm8?oc=5",
+   "title": "Bi-Weekly News Review – Issue 210 “Junta Airstrikes Make a Mockery of the ICJ Judgment”",
+   "source": "Myanmar Peace Monitor",
+   "desk": "courts",
+   "published": "2026-12-11T18:13:31+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.amnesty.org/en/latest/news/2026/12/greecepredator-spyware-investigation-must-be-reopened-in-the-wake-of-explosive-allegations/",
    "title": "Greece:Predator spyware investigation must be reopened in the wake of explosive allegations",
    "source": "Amnesty International",
@@ -292,6 +431,17 @@
     "In April 2026, the Athens Bar Association, political parties and victims of surveillance criticized the decision by Konstantinos Tzavellas, the then Supreme Court Prosecutor, not to reopen aspects of the Predator spyware investigation and argued that it created an institutional conflict. In August and November, the current Supreme Court Prosecutor rejected calls to reopen the investigation. Following the Dilian’s testimony today, the Supreme Court Prosecutor reportedly ordered that a Deputy Supreme Court Prosecutor examine the possibility of reviewing investigations into Predator use that have been archived."
    ],
    "lede": "“These serious allegations highlight the urgent need for the role of the Greek government to be investigated."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUkl5MlNJWjE3M2FrZmQxWEs0Q25nZVNOeV8wVlFWQjVUVkNUamhPZVQ3QUtaUkotYVN6bjY5Z0hTOWVCOXpmWGZaWFpTZmF2QWU4V3ctS3VYWjhsdjdkRzNDY1p6MnR0Wk1vVHlkV1FhMDhUQmZ1SmFEREVfWGJ6NWRHT3ZGdTJZVmVpQlNCYmtzSFNyU1ZyTzY5bnIwMVBmS0VOQk01TQ?oc=5",
+   "title": "President Ali urges respect of outcome as ICJ ruling on border case nears",
+   "source": "News Source Guyana",
+   "desk": "courts",
+   "published": "2026-12-11T16:37:18+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.justsecurity.org/160761/guantanamo-dispatches/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches",
@@ -697,6 +847,17 @@
    "tags": [
     "car"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOei1LaF9BZkkyNVRnZDJ3aHZVWVBrTzBlM2xoTUxrUFBneDJxNElGRXNSVG9leUxleVRja09ZV1UyWVRMNW1CWmJWNDJPbFZ6bFloRnJjMjVzS0JVdkFZa1p5ZnloX2Z1UTZ1NTZYTmhQbHdhZWFiVFpLSXdvV0ZybjBSUXNmOEZURUJhTEJJRWt2Q3Z4dFZ0Nzg5bFZDSUF1QU1Z?oc=5",
+   "title": "Myanmar rejects UN push to enforce ICJ ruling as ‘Propaganda’",
+   "source": "New Age BD",
+   "desk": "courts",
+   "published": "2026-12-11T09:03:00+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://opiniojuris.org/2026/12/11/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-the-gender-of-genocidal-intent/",
@@ -1710,6 +1871,17 @@
    "lede": "What can be targeted in war? The line between military necessity and civilian protection has never mattered more."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmZ2aDVNOTRFZnRJWW9BRHdQMkhYLVdwWW51a01sbGJDTU1KS05fLS1TU3FlRUdSWThyZG5qdWQ3TjJKazNtUXBTSDVPT2NIX0ZzUGxuY29ING91RGk4bGtxMDZpeUp1REhGdHdQOFp2R3VJNUYyYUt2V3hjZnBIZGUtbUtaU052VkxWWFZ6TE5ldFl0YVV5Q1VsQ09pRURXay14LQ?oc=5",
+   "title": "Recognizes, Underscores, and then Disappears: Health in the Failed Antalya Pact",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-10T08:06:39+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://corbeaunews-centrafrique.org/centrafrique-deux-caporaux-des-faca-de-retour-douganda-pris-en-flagrant-delit-de-vol-de-moto-et-violemment-lynches-a-bangui/",
    "title": "Centrafrique: deux caporaux des FACA de retour d’Ouganda pris en flagrant délit de vol de moto et violemment lynchés à Bangui",
    "source": "Corbeau News Centrafrique",
@@ -1808,6 +1980,17 @@
     "Finance was missing too. Tedros wanted health to be ‘an explicit eligibility area for climate finance’, yet paragraph 23 said nothing about money, and the gap is wide. A 2023 WHO review collected earlier estimates indicating that projects with an explicit health objective received about 0.5% of multilateral climate finance overall and 2% of its adaptation component."
    ],
    "lede": "On 9 November 2026, Health Day at COP31, WHO Director-General Tedros Adhanom Ghebreyesus told ministers in Antalya that ‘Health is the human face of climate change. It belongs in the negotiated text.’"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzZ1hvN1R3VEFLNWN3N2FVUDctdDNVMTlfRVBNU3JBYktDakFOQ1QxSEV2cHJDVm5uOENqalhVMnVObkRUbUZ1VUIzZzE5Q083b1ZoVFVGYmw2ZGFv?oc=5",
+   "title": "Global Health",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-10T08:00:00+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.radiondekeluka.org/109546-droits-de-lhomme-les-libertes-fondamentales-et-les-droits-des-detenus-restent-des-defis-majeurs-en-centrafrique",
@@ -3190,6 +3373,17 @@
     "Human Rights Watch has interviewed people transferred from the United States to Cameroon, the Central African Republic, Costa Rica, the Democratic Republic of Congo, Equatorial Guinea, Eswatini, Mexico, Panama, and South Sudan. Those deported are often left with no formal status and little support for integrating in these countries, several of which are already experiencing humanitarian crises and protracted conflicts."
    ],
    "lede": "The US Supreme Court should weigh the human rights violations caused by the Trump administration’s third-country deportation policy as it hears arguments on December 9, 2026, in a case challenging the policy."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcmdnbERaSlVFTUxNb1RWcEJIZFRON3NybDdVRnlXRWJOdWRZbXl1WDBOWEE2bnBFV3V1NmxvRWV2cm5SZHdxRmpaMFR5QnJKQkE5WEkycHNtNkZWYzRveHJIM3NDdnZlVHFEZEJtQldoZ1J0VlFpeHdadHlJTng4d2RTRXpTQmNUakQ4RnY4dFRLRmxXRkxXaDRJajdiRVkybDdreTRqZF8zY1NySjlfYjdDdm03Sml1VE9jaDhDYUtvVDBDeFhyU1ZrSGJaa1pmWmZORXk5QQ?oc=5",
+   "title": "Republic of the Union of Myanmar National Unity Government www.nugmyanmar.org Statement on the United Nations Security Council Meeting and the 40th Special Session of the United Nations Human Rights Council on Myanmar 8 December 2026 The National Unity Government (NUG) of the Republic of the Union of Myanmar takes note of the convening on 7 December 2026 in New York and Geneva of both the United Nations Security Council open briefing and the 40th Special Session of the United Nations Human Rights Council (HRC). Holding these meetings on the same day makes clear to the world the urgency of the crisis in Myanmar, and the pressing need to translate the landmark November 19, 2026, judgment of the International Court of Justice (ICJ) in The Gambia v. Myanmar into concrete multilateral follow-up, monitoring, and accountability. This historic ruling of the Court is binding, final, and without appeal. Paying tribute to the courage of Rohingya victims and survivors whose testimony made this jud",
+   "source": "Facebook",
+   "desk": "courts",
+   "published": "2026-12-08T15:43:25+00:00",
+   "seen": "2026-12-13T13:22:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.amnesty.org/en/latest/news/2026/12/nigeria-plateau-killings/",
@@ -10184,341 +10378,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://opiniojuris.org/2026/11/30/emotions-and-conflict-management/",
-   "title": "Symposium on Emotions and International Law: Emotions and Conflict Management",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-11-30T11:00:00+00:00",
-   "seen": "2026-11-30T21:23:35+00:00",
-   "cats": [
-    "Featured",
-    "General",
-    "Symposia",
-    "Themes",
-    "emotions"
-   ],
-   "description": "[Roland Bleiker is Professor of International Relations at the University of Queensland in Australia and currently the Olof Palme Professor at the Swedish Defence University. He is the author of se…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/anking_abstract_watercolour_shapes_6a9b4d1b-ecd6-4d02-8b71-b74b66964563.png?fit=1024%2C1024&ssl=1",
-   "paragraphs": [
-    "[ Roland Bleiker is Professor of International Relations at the University of Queensland in Australia and currently the Olof Palme Professor at the Swedish Defence University. He is the author of several books, including Visual Global Politics (Routledge 2018). bleiker@uq.edu.au",
-    "Emma Hutchison (1980-2024) was Associate Professor of International Relations and an ARC DECRA Research Fellow at the University of Queensland, Australia. She is the author of the award-winning book Affective Communities in World Politics: Collective Emotions After Trauma (CUP 2016).]",
-    "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute.",
-    "The primacy of reason – and its separation from the messy, arbitrary and unpredictable world of emotions – has been central to the establishment of modern Western legal principles and political institutions. The law is meant to be based on fair, detached and impartial principles that rational human beings can agree upon in the overall interest of a society and its members. Political decision making, likewise, is meant to be free of emotional impulses that derail reasoned judgment and argumentation. Emotions, in short, have for long been considered private, ephemeral and capricious phenomena best kept at bay in the world of law and politics and, indeed, in everyday life. “Don’t be so emotional. Think rationally” is one of the most common ways of dismissing a position or a person holding that position.",
-    "The aim of this short commentary is to make a simple – but we argue important – point that has significant psychological, legal and political consequences: that emotions are central to understanding how conflict occur and, by consequences, how they can be managed and possibly solved. The pervasiveness of emotions, we aim to show, ranges from interpersonal disputes all the way to major international conflicts and myriads of political and legal ways through which states seek to manage them.",
-    "Practices of mediation and conflict management have traditionally revolved around deeply entrenched practices of separation reason and emotion. Much of Western thinking – and the political and legal practices associated with them – has demonised emotions as capricious and dangerous forces that are best kept in control and out of the decision-making process. Illustrative here is one of the most influential books about conflict management: Roger Fischer and William Ury’s Getting to Yes: Negotiating an Agreement Without Giving In. First published in 1981 but reissued in multiple editions since and continually discussed up to today, the book encapsulates efforts to establish rational conflict resolution methods void of emotional interference. Problems can only be solved, the argument goes, once the “burden of unexpressed emotions” are removed through a number of rational and pre-determined mediation principles, including separating people from problems and learning how to manage emotions."
-   ],
-   "lede": "Emma Hutchison (1980-2024) was Associate Professor of International Relations and an ARC DECRA Research Fellow at the University of Queensland, Australia."
-  },
-  {
-   "url": "https://www.radiondekeluka.org/109108-hausse-des-prix-nous-avons-sanctionne-beaucoup-doperateurs-maxime-balalou",
-   "title": "Hausse des prix: « Nous avons sanctionné beaucoup d’opérateurs », Maxime Balalou",
-   "source": "Radio Ndeke Luka",
-   "desk": "car",
-   "published": "2026-11-30T10:32:43+00:00",
-   "seen": "2026-11-30T21:23:35+00:00",
-   "cats": [
-    "Économie",
-    "Politique",
-    "Société",
-    "centrafrique",
-    "L'Invité"
-   ],
-   "lang": "fr",
-   "description": "Fr : Sa : Ministre du Commerce de l’Industrie, Maxime Balalou parle des mesures envisagées par son département dans le but d’apporter une réponse à la hausse des prix de produits de première nécessité sur les marchés.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.radiondekeluka.org/wp-content/uploads/2025/07/Balalou-ok.jpg",
-   "lede": "Fr: Sa: Ministre du Commerce de l’Industrie, Maxime Balalou parle des mesures envisagées par son département dans le but d’apporter une réponse à la hausse des prix de produits de première nécessité sur les marchés.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://opiniojuris.org/2026/11/30/the-shenzhen-declaration-and-international-criminal-jurisdiction-a-legal-reading/",
-   "title": "The Shenzhen Declaration and International Criminal Jurisdiction: A Legal Reading",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-11-30T10:27:16+00:00",
-   "seen": "2026-11-30T21:23:35+00:00",
-   "cats": [
-    "General",
-    "International Criminal Law",
-    "United Nations Reform",
-    "China",
-    "ICC jurisdiction",
-    "rome statute",
-    "Russia",
-    "state immunity"
-   ],
-   "description": "[Sergey Sayapin is Visiting Principal Research Fellow at the Centre for International Law, National University of Singapore, and Professor of Law at KIMEP University (on leave). The views expressed…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/261120-Putin-Xi-Trump-APEC-reception.jpg?fit=1200%2C741&ssl=1",
-   "paragraphs": [
-    "[ Sergey Sayapin is Visiting Principal Research Fellow at the Centre for International Law, National University of Singapore, and Professor of Law at KIMEP University (on leave). The views expressed are his own and do not represent those of any institution with which he is affiliated.]",
-    "On 19 November 2026, two documents bearing on international accountability were released within hours of each other. In The Hague, the International Court of Justice found, by nine votes to six, that Myanmar had committed genocide against the Rohingya, the first time in the Court’s history that it has held a state responsible for perpetrating genocide. In Shenzhen, at the end of the first trilateral summit of the leaders of China, Russia and the United States, Xi Jinping, Vladimir Putin and Donald Trump issued the China-Russia-U.S. Heads of State Declaration toward Peace. In its third paragraph, the Declaration states that “the principle of state consent and respect for immunities of State officials are of paramount importance” and that “the International Criminal Court and other similar bodies must not abuse their jurisdiction”.",
-    "The Shenzhen Declaration is a short text of four numbered paragraphs, and much of it deserves to be welcomed, above all its commitment to dialogue on nuclear risk. Its paragraph on international courts, however, is a notable collective statement by three permanent members of the Security Council on international criminal jurisdiction, and it merits a careful legal reading. This post offers one. It suggests that the paragraph brings together two legal doctrines that are best kept distinct; that it does not engage with the mechanism the Rome Statute itself provides for the concerns it expresses; and that, for small and middle states, including many in Asia, it raises questions about the relationship between the management of global risks by the major powers and the rules that apply to all states equally.",
-    "The text has four operative points. First, as permanent members of the Security Council, the three states “committed to reform the U.N.” so that it can respond more effectively to global challenges and “conform to its fundamental mission of international peace and security”. Second, they plan to increase the production and supply of refined petroleum products “for the benefit of all nations” and reaffirmed the importance of stable energy flows. Third comes the paragraph on consent, immunity and the ICC. Fourth, they reaffirmed that “a nuclear war cannot be won and must never be fought” and undertook to “conduct a dialogue on reducing nuclear risks and preventing the proliferation of nuclear weapons”.",
-    "Press reports noted that the text does not address the war in Ukraine or the situation involving Iran, and Vladimir Putin described its aims as modest, adding that no country would be compelled to comply. The Declaration is not a treaty and creates no binding obligations. It is nonetheless legally relevant. Joint statements of heads of state are recognised evidence of the legal positions of the states concerned, and the positions of three permanent members of the Security Council inevitably influence the environment in which customary international law is formed and interpreted."
-   ],
-   "lede": "On 19 November 2026, two documents bearing on international accountability were released within hours of each other.",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://www.justiceinfo.net/en/169376-us-sanctions-how-will-the-states-parties-to-the-icc-respond.html",
-   "title": "US sanctions: how will the States Parties to the ICC respond?",
-   "source": "Justice Info",
-   "desk": "courts",
-   "published": "2026-11-30T09:42:13+00:00",
-   "seen": "2026-11-30T21:23:35+00:00",
-   "cats": [
-    "ICC",
-    "Assembly of States Parties"
-   ],
-   "description": "How will the state parties to the Rome Statute answer the full sanctions the United States imposed on October 9th on the International Criminal Court (ICC) as the Court is in survival mode?",
-   "image": "https://www.justiceinfo.net/wp-content/uploads/International-Criminal-Court_23rd-Assembly-of-the-States-Parties_@ICC-CPI.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "On Monday, states parties to the International Criminal Court (ICC) will meet for their 25 th annual session (ASP) since the court came into being in 2002. On their agenda, there are important elections to renew one third of the judges, and choose a new president of the Assembly, who is likely to be from Eastern Europe following agreed geographical rotation. But the states essentially face one main choice: what response should they make to the full sanctions imposed on October 9 th by the United States with a 180-day ticking clock.",
-    "The inability of the state members to have a concerted plan for how to tackle an external threat was identified in the Independent Expert Review in 2020. But nothing concrete has emerged since.",
-    "Earlier in November, ambassadors of the states parties to the Rome Statute gathered for a one-day retreat in the Netherlands to remedy this omission. But reports emerged, spreading alarm among civil society observers, that there was instead a proposal to gut the court’s jurisdiction and cave to US demands.",
-    "Four sources contacted by Justice Info agree on some of what happened during that day, but there are very different opinions on the tone. In the morning, the focus was resilience, with the Court explaining what it had done so far to protect itself from the looming sanctions. And in that context, the crucial but inconclusive issue to ensure the Court’s survival was banking. In the afternoon, the matter of how states would approach “dialogue” with the United States was raised with a focus on process. “Nobody says dialogue is more important than protection,” said one source, present at the meeting, who asked not to be named. But there was a clear split among states on the extent or willingness to push back. For many civil society observers, though, even the concept of “dialogue” sounds like a concession and a dizzying descent into the court’s potential destruction.",
-    "At least one state, Japan, the Court’s highest contributor and member of the G7 richest group of countries, has paid its annual contribution to the Court in advance. For others, that may not be legally possible, explained one diplomatic source. Japan’s aim is that for the first part of 2027, states will deliberately help keep the Court afloat. The ICC - like all multilateral organisations - is chronically cash poor, and exhorts all members each year over “the importance of endowing the Court with the necessary financial resources”. In this crisis, the ICC staff have received some of their 2026 salaries in advance.",
-    "But is there a banking solution here? The dollar controls the world’s economy, which means all banks, even with political backing from their governments, face the risk of being cut off from the international banking flow by supplying services to a sanctioned body. Could the European Central Bank (ECB) with the political backing of the European Council provide a budgetary mechanism? “The Dutch are very active,” says one diplomatic source speaking on background. The objective is to have a solution, by next month, to be implemented by mid-February."
-   ],
-   "lede": "How will the state parties to the Rome Statute answer the full sanctions the United States imposed on October 9th on the International Criminal Court (ICC) as the Court is in survival mode?",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/bangui-criminalite-enlevements-enfants-chaos/",
-   "title": "Centrafrique: assassinats, braquages, vols à l’arraché et enlèvements d’enfants, la RCA sombre dans le chaos et la criminalité avancée",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-11-30T09:00:00+00:00",
-   "seen": "2026-11-30T21:23:35+00:00",
-   "cats": [
-    "Faits de société",
-    "Twitter",
-    "Gouvernement",
-    "Touadéra",
-    "Wagner"
-   ],
-   "lang": "fr",
-   "description": "Face aux enlèvements d'enfants et à la criminalité galopante à Bangui, la Centrafrique sombre dans un chaos sécuritaire généralisé.",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/11/le-suspect-en-direct-d-enlevement-d-enfants-dans-une-ecole-a-bangui-filme-par-la-camera-de-l-ecole-1.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Bangui fait face à une multiplication des actes criminels. Assassinats, tortures, braquages, vols de motos, cambriolages et enlèvements d’enfants se succèdent. À ces violences s’ajoutent les activités de réseaux mafieux spécialisés dans les escroqueries à l’or et au diamant. La capitale centrafricaine connaît une dégradation inquiétante de la sécurité, alors que les populations ne savent plus comment protéger leurs familles et leurs biens.Bangui confrontée à plusieurs formes de criminalitéLa criminalité prend des formes multiples dans la capitale centrafricaine.",
-    "Les habitants font face à des assassinats, des actes de torture, des braquages et des vols commis en pleine rue. Dans certains quartiers, sortir avec un téléphone portable ou circuler à moto expose désormais les citoyens à des risques permanents.Les mercenaires russes du groupe Wagner sont régulièrement mis en cause dans des exécutions, des tortures et des décapitations rapportées dans le pays. À cette violence s’ajoutent les activités de réseaux criminels qui organisent des escroqueries et des trafics autour des métaux précieux.La multiplication de ces pratiques donne à Bangui le visage d’une capitale où différentes formes de criminalité coexistent.",
-    "Les citoyens doivent désormais composer avec des risques qui concernent aussi bien leurs déplacements que leurs domiciles et leurs enfants.Les mafias du faux or et du faux diamant multiplient les escroqueriesÀ côté des violences physiques, des réseaux mafieux se sont spécialisés dans les fausses transactions d’or et de diamant. Ces individus proposent de prétendues marchandises précieuses à des investisseurs et à des acheteurs, avant de leur soutirer d’importantes sommes d’argent.Le phénomène dépasse les frontières centrafricaines.",
-    "Certains réseaux organisent leurs opérations avec des interlocuteurs installés dans plusieurs pays. Ils utilisent de fausses présentations de marchandises, des promesses de transactions lucratives et différents procédés pour tromper leurs victimes.Une affaire évoquée ces dernières semaines concerne une escroquerie portant sur 400 millions de francs CFA. Selon les informations rapportées, Touadéra aurait lui-même été victime d’une opération impliquant du faux or et de faux diamants.Cette affaire illustre l’ampleur que peuvent prendre ces réseaux, qui ne se limitent plus aux petites escroqueries individuelles.",
-    "À lire aussi: Centrafrique: désormais à Gadzi, cinq maisons suffisent pour former un quartier, et le sous-préfet Lucien Yika impose de l’argent pour devenir le chef",
-    "Ils peuvent désormais viser des personnes disposant d’importantes ressources financières.Vols à l’arraché et braquages: les motos deviennent des outils de criminalitéDans les rues de Bangui, les vols à l’arraché se multiplient. Le procédé est souvent rapide. Un individu circulant à moto repère une personne qui utilise son téléphone portable. Il s’approche, arrache l’appareil et prend immédiatement la fuite.Ces opérations se produisent dans différents secteurs de la capitale."
-   ],
-   "lede": "Face aux enlèvements d'enfants et à la criminalité galopante à Bangui, la Centrafrique sombre dans un chaos sécuritaire généralisé.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://opiniojuris.org/2026/11/30/symposium-on-emotions-and-international-law-an-introduction/",
-   "title": "Symposium on Emotions and International Law: An Introduction",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-11-30T09:00:00+00:00",
-   "seen": "2026-11-30T21:23:35+00:00",
-   "cats": [
-    "Featured",
-    "General",
-    "Symposia",
-    "Themes",
-    "emotions"
-   ],
-   "description": "[Anne Saab is Associate Professor of International Law at the Geneva Graduate Institute and Principal Investigator on a project titled ‘Emotions and International Law’ funded by the Swiss National …",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/anking_abstract_watercolour_shapes_3dbf746a-d256-40d1-97dd-8bf7bc4d960f.png?fit=1024%2C1024&ssl=1",
-   "paragraphs": [
-    "[ Anne Saab is Associate Professor of International Law at the Geneva Graduate Institute and Principal Investigator on a project titled ‘Emotions and International Law’ funded by the Swiss National Science Foundation (2023-2027).]",
-    "This symposium is based on a workshop convened at the Geneva Graduate Institute on 4 and 5 June 2026. The workshop was part of a research project likewise titled ‘Emotions and International Law’ funded by the Swiss National Science Foundation (SNSF) and running between September 2023 and August 2027. The workshop and this symposium were convened by the team members of the SNSF-funded project, namely Anne Saab (principal investigator), Aliki Semertzi (postdoctoral researcher), and Portia Karegeya (doctoral researcher).",
-    "A central objective of the research project has been to open space for acknowledging and considering the role of emotions in the making, interpretation, and reimagining of international law. The project is situated explicitly within the many ‘turns’ to emotions across disciplines. Attention for and interest in the study of emotion has grown particularly since the 1990s and early 2000s when important insights from neuroscience and social psychology convincingly challenged the idea that reason and emotion are separable. The project takes inspiration especially from law and emotions scholarship principally in domestic legal contexts and from international relations scholarship on emotions.",
-    "The project – as well as the workshop and this symposium as part of the project – is grounded on two important premises emanating from broader law and emotions scholarship. The first is that emotions are part of cognition and of legal reasoning and decision-making, and that therefore emotions are part of law as a matter of fact. The second is that emotions remain poorly understood, understudied, and undertheorized, and this is particularly so in the field of international law. This paucity of engagement with emotion is the result of a prevailing rationalist tendency in the legal discipline that views emotion as ‘other-than-reason’ and by consequence irrelevant to legal reasoning and decision-making.",
-    "Work on law and emotion is inherently interdisciplinary. Throughout the research project we have had the enormous pleasure to engage with and learn from emotions researchers across various disciplines, including sociology, international relations, philosophy, and psychology. The workshop brought together scholars from some of these different disciplines, with the explicit intention to bring international law scholars into conversation with various ways of studying emotion. In addition to diverse disciplinary backgrounds, there are many different perspectives on emotions and ways of studying emotion both within and across disciplines. The workshop sought to bring together and showcase some of the diverse ways of studying emotions.",
-    "While this project is the first in the field of international law to name ‘emotions’ explicitly, it is resolutely not a gap critique. There is substantial existing scholarship in international law that engages with emotions without naming emotions as such. This is perhaps most evident in feminist legal scholarship, critical legal scholarship more broadly, Third World Approaches to International Law (TWAIL), and engagements with art and literature in international law. Bringing international lawyers into conversation with emotions scholars from various disciplines opens space for conversations and for more explicitly acknowledging and examining the role and function of emotion for law."
-   ],
-   "lede": "This symposium is based on a workshop convened at the Geneva Graduate Institute on 4 and 5 June 2026."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96dUREbnp3dXNHb19OaXhZaVVZd19ONGJMbjBfZS1NUGpwNkY4c0Q1S211ZEpNeEF3a0s4TURQYjJJZW9xMk5BZUwtamFtVS05MTRrU21RZ3VVQWJGTEZpbVZTLXFtUUZIR0gw?oc=5",
-   "title": "Changes in EJIL Associate Editors",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-11-30T08:08:16+00:00",
-   "seen": "2026-12-05T23:14:07+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/commercants-zemio-enleves-mercenaires-russes/",
-   "title": "Centrafrique: deux commerçants de Zémio enlevés par les mercenaires russes portés disparus depuis le 20 novembre",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-11-30T08:03:00+00:00",
-   "seen": "2026-11-30T08:10:58+00:00",
-   "cats": [
-    "Groupes armés et Rebelles",
-    "Twitter",
-    "GroupesArmés",
-    "Wagner"
-   ],
-   "lang": "fr",
-   "description": "Deux commerçants de Zémio enlevés par les mercenaires russes restent introuvables en Centrafrique. Leurs familles exigent la vérité sur leur sort.",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/11/monsieur-mboliguikpere-daniel-l-un-des-commercants-enleves-par-les-mercenaires-russes-a-zemio-et-portes-disparus-16x9-1.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Arrêtés le 18 novembre près de Zémio, puis emmenés cagoulés dans un hélicoptère des mercenaires russes le 20 novembre, deux commerçants restent introuvables. Leurs familles ignorent s’ils sont en vie.",
-    "L’inquiétude grandit chez leurs proches. Depuis ce transfert, personne ne leur a dit où les deux hommes sont détenus, ni dans quel état ils se trouvent.",
-    "Leur arrestation a eu lieu au cours d’une opération des mercenaires russes dans les environs de Zémio, dans la préfecture du Haut-Mbomou. Elle intervient dans un climat de fortes tensions entre ces mercenaires et les miliciens Azandé.",
-    "Tout commence avec un jeune milicien Azandé qui veut rendre son arme à Zémio, dans le cadre du processus de désarmement. Il marche vers la ville, une grenade lacrymogène à la main.",
-    "À lire aussi: Larmes de crocodile sur le cercueil de maitre Nicolas Tiangaye: quand le pouvoir pleure un homme qu’il n’a cessé de combattre",
-    "En chemin, il croise un commerçant à moto. Cet homme fait souvent le trajet vers Zémio pour acheter et revendre des marchandises. Le jeune lui demande de l’emmener en ville, et le commerçant accepte.",
-    "À lire aussi: Dette Publique: comment l’État s’endette massivement et pourquoi vous devez vous en inquiéter",
-    "À moins de vingt kilomètres de Zémio, les deux hommes tombent sur une patrouille des mercenaires russes. Ces derniers les fouillent et trouvent la grenade. Interrogé, le jeune Azandé explique qu’il va à Zémio pour participer au désarmement. Son explication ne convainc pas les mercenaires, qui arrêtent les deux hommes et les conduisent à Zemio.",
-    "Les mercenaires russes poursuivent ensuite leurs opérations dans les villages voisins. À Tabane, à une vingtaine de kilomètres de Zémio, ils arrêtent plusieurs jeunes. Tous sont conduits à Zémio, puis répartis entre différents lieux de détention.",
-    "Nous avons déjà consacré un article à ces arrestations. Il faisait état de cinq jeunes interpellés dans deux villages proches de Zémio. Trois avaient été remis à la gendarmerie, et deux autres conduits dans une base des mercenaires russes."
-   ],
-   "lede": "Deux commerçants de Zémio enlevés par les mercenaires russes restent introuvables en Centrafrique. Leurs familles exigent la vérité sur leur sort.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.fidh.org/es/temas/empresas-derechos-humanos-y-medio-ambiente/informe-constructores-automoviles-compiten-por-litio-latinoamericano-derechos-pueblos-indigenas-estan-en-juego",
-   "title": "Mientras los constructores de automóviles compiten por el litio latinoamericano, los derechos de los pueblos indígenas están en juego",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-11-30T08:02:20+00:00",
-   "seen": "2026-11-30T08:10:58+00:00",
-   "description": "• Un nuevo informe advierte de que la carrera por el litio en Argentina, Bolivia y Chile está provocando violaciones sistemáticas de los derechos (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/gaston_brito_miserocchi___getty_images_south_america___getty_images_via_afp-2-2-82240.jpg?1795796940",
-   "paragraphs": [
-    "• Un nuevo informe advierte de que la carrera por el litio en Argentina, Bolivia y Chile está provocando violaciones sistemáticas de los derechos de los pueblos indígenas, el agotamiento de los escasos recursos hídricos y la degradación medioambiental. • Las frágiles salinas de los Andes se han convertido en el objetivo de casi 80 proyectos de litio nuevos o en expansión. En medio de una gran incertidumbre científica, los riesgos para los derechos humanos son considerables. Las empresas y los Estados deben adoptar medidas mucho más decisivas para proteger los derechos y los ecosistemas. • Los gobiernos de derecha recientemente elegidos están impulsando la desregulación para atraer inversión extranjera en la extracción de litio, lo que pone en peligro protecciones cruciales para los derechos de los pueblos indígenas y el medio ambiente. Las principales marcas de automóviles se abastecen de litio de la región.",
-    "París, Santiago de Chile, La Paz y Buenos Aires, 30 de noviembre de 2026. La carrera mundial por hacerse con el litio para los vehículos eléctricos está poniendo en peligro los derechos, los medios de vida y los territorios de los pueblos indígenas de Argentina, Bolivia y Chile, según revela un nuevo informe.",
-    "El documento ha sido elaborado por la Federación Internacional por los Derechos Humanos (FIDH), sus organizaciones miembros Observatorio Ciudadano (Chile) y Centro de Estudios Legales y Sociales (Argentina), y el Programa CIDES de la Universidad Mayor de San Andrés (Bolivia). Se basa en documentación recopilada con la participación directa de las comunidades indígenas afectadas.",
-    "Se ha ejercido una enorme presión, tanto por parte de empresas estatales como privadas, para acelerar la explotación minera en uno de los ecosistemas más áridos y frágiles del mundo, lo que supone una violación sistemática del derecho al consentimiento libre, previo e informado de los pueblos indígenas que viven en la región. El uso a gran escala de agua que conlleva la extracción de litio, agravado por una importante incertidumbre científica sobre las cuencas hidrográficas y las técnicas de extracción, suscita gran preocupación por los derechos a un medio ambiente saludable y al agua, así como el peligro que supone para los medios de vida locales.",
-    "Los gobiernos de derecha recientemente elegidos en los tres países están acelerando un modelo de desregulación que pone aún más en peligro estos derechos. Tesla, BYD, Hyundai, Kia, Toyota, Volvo y Ford se encuentran entre los principales compradores del sector automovilístico de litio procedente de las zonas analizadas en el estudio, mientras que BMW, Mercedes-Benz, Stellantis y Volkswagen se abastecen de litio de la región. Los gigantes tecnológicos Apple, LG y Samsung, pertenecientes a las grandes empresas tecnológicas, también tienen vínculos comerciales con partes de estas cadenas de suministro.",
-    "“Los Estados, pero también las empresas extractivas y automovilísticas que son históricamente responsables de las emisiones que agravan el cambio climático, están utilizando el discurso de la ‘transición energética’ para justificar una expansión masiva de proyectos extractivos que se ven empañados por abusos de derechos. Mientras tanto, aún no han adoptado políticas que cumplan los objetivos urgentes de acción climática mediante la reducción de las emisiones absolutas y de los patrones de consumo y producción insostenibles. Para que una transición justa pueda definirse como tal, es necesario que se garantice la plena protección de los derechos humanos”, afirmó José Aylwin, vicepresidente de la FIDH y coordinador del Programa de Globalización y Derechos Humanos del Observatorio Ciudadano."
-   ],
-   "lede": "• Un nuevo informe advierte de que la carrera por el litio en Argentina, Bolivia y Chile está provocando violaciones sistemáticas de los derechos (…)"
-  },
-  {
-   "url": "https://www.fidh.org/fr/themes/entreprises-droits-humains-et-environnement/rapport-constructeurs-automobiles-jouent-coudes-pour-lithium-amerique-latine-droits-peuples-autochtones-en-danger",
-   "title": "Tandis que les constructeurs automobiles jouent des coudes pour accéder au lithium de l'Amérique latine, les droits des Peuples Autochtones sont en danger",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-11-30T08:01:56+00:00",
-   "seen": "2026-11-30T08:10:58+00:00",
-   "description": "• Un nouveau rapport met en garde contre les violations systématiques des droits des Peuples Autochtones, l’épuisement des faibles ressources en (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/gaston_brito_miserocchi___getty_images_south_america___getty_images_via_afp-2-728f3.jpg?1795795804",
-   "paragraphs": [
-    "• Un nouveau rapport met en garde contre les violations systématiques des droits des Peuples Autochtones, l’épuisement des faibles ressources en eau et la dégradation environnementale provoqués par la course à l’exploitation du lithium en Argentine, en Bolivie et au Chili. • Les fragiles plaines salées des Andes sont le théâtre de près de 80 nouveaux projets ou expansions de sites déjà exploités. Dans un contexte d’incertitude scientifique majeure sur les impacts de ces activités, les risques en matière de droits humains sont considérables. Entreprises et États doivent prendre des mesures urgentes en faveur de la protection des droits et des écosystèmes. • Des gouvernements conservateurs récemment élus font assaut de dérégulation pour attirer les investissements étrangers dans le lithium, mettant en danger des protections cruciales pour les droits des Peuples Autochtones et l’environnement. De grandes marques automobiles s’approvisionnent en lithium dans cette région.",
-    "Paris, Santiago du Chili, La Paz et Buenos Aires, 30 novembre 2026. La course mondiale pour sécuriser l’approvisionnement en lithium pour les véhicules électriques menace les droits, les conditions de subsistance et les territoires des Peuples Autochtones d’Argentine, de Bolivie et du Chili, montre un nouveau rapport.",
-    "Le rapport est le fruit du travail de la Fédération Internationale pour les Droits Humains (FIDH), ses organisations membres Observatorio Ciudadano (Chili) et Centro de Estudios Legales y Sociales (Argentine), ainsi que du programme CIDES de l’Universidad Mayor de San Andrés (Bolivie). Il s’appuie sur un travail de documentation réalisé avec la participation directe des communautés autochtones affectées.",
-    "Les entreprises publiques et privées ont accentué la pression pour étendre les activités minières dans l’un des écosystèmes parmi les plus arides et les plus fragiles au monde, en violation systématique du droit au consentement libre, préalable et éclairé des Peuples Autochtones vivant dans la région. L’utilisation massive de l’eau pour l’extraction du lithium soulève des inquiétudes importantes pour le respect du droit à un environnement sain et du droit à l’eau et menace les vies des communautés locales. Ces préoccupations sont renforcées par l’importante incertitude scientifique entourant le fonctionnement de ces bassins aquifères et l’impact des techniques d’extraction.",
-    "Les gouvernements conservateurs récemment élus dans les trois pays ont accéléré un mouvement de dérégulation qui menace encore davantage les droits. Les constructeurs automobiles Tesla, BYD, Hyundai, Kia, Toyota, Volvo et Ford comptent parmi les principaux acheteurs du lithium issu des sites examinés dans le rapport, tandis que BMW, Mercedes-Benz, Stellantis et Volkswagen s’approvisionnent également en lithium dans la région. Les géants de la tech Apple, LG et Samsung ont également des liens commerciaux avec certains maillons de ces circuits d’approvisionnement.",
-    "« Les États, mais aussi les entreprises extractives et automobiles responsables d’émissions historiques qui ont alimenté le changement climatique, utilisent le prétexte de la “transition énergétique” pour justifier une expansion massive de projets miniers entachés par des violations des droits humains. En parallèle, ces acteurs refusent toujours d’adopter des politiques à la mesure de l’urgence climatique, qui fixeraient des objectifs de réduction absolue des émissions et élimineraient les systèmes de consommation et de production non soutenables. Une transition véritablement juste exige une protection pleine et entière des droits humains », a déclaré José Aylwin, vice-président de la FIDH et coordinateur du programme Mondialisation et Droits Humains à l’Observatorio Ciudadano."
-   ],
-   "lede": "• Un nouveau rapport met en garde contre les violations systématiques des droits des Peuples Autochtones, l’épuisement des faibles ressources en (…)"
-  },
-  {
-   "url": "https://www.fidh.org/en/issues/business-human-rights-environment/as-carmakers-compete-for-latin-american-lithium-indigenous-peoples-rights-are-on-the-line-report",
-   "title": "As carmakers compete for Latin American lithium, Indigenous Peoples' rights are on the line",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-11-30T08:01:24+00:00",
-   "seen": "2026-11-30T08:10:58+00:00",
-   "description": "• A new report warns that the race for lithium in Argentina, Bolivia, and Chile is leading to systematic violations of Indigenous Peoples’ rights, (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/gaston_brito_miserocchi___getty_images_south_america___getty_images_via_afp-f022c.jpg?1795794920",
-   "paragraphs": [
-    "• A new report warns that the race for lithium in Argentina, Bolivia, and Chile is leading to systematic violations of Indigenous Peoples’ rights, depletion of scarce water resources, and environmental degradation. • The fragile salt flats of the Andes have been targeted by nearly 80 new or expanding lithium projects. Amid major scientific uncertainty, the human rights risks are considerable. Companies and States must take much more decisive action to protect rights and ecosystems. • Recently elected right-wing governments are pursuing deregulation to attract foreign investment in lithium mining, jeopardising crucial protections for Indigenous Peoples’ rights and the environment. Major car brands are sourcing lithium from the region.",
-    "Paris, Santiago de Chile, La Paz, and Buenos Aires, 30 November 2026. The global race to secure lithium for electric vehicles is endangering the rights, livelihoods, and territories of Indigenous Peoples in Argentina, Bolivia, and Chile, a new report shows.",
-    "The report is authored by the International Federation for Human Rights (FIDH), its member organisations Observatorio Ciudadano (Chile) and Centro de Estudios Legales y Sociales (Argentina), and the CIDES Programme of the Universidad Mayor de San Andrés (Bolivia). It draws on documentation conducted with the direct participation of affected Indigenous communities.",
-    "There has been enormous pressure by both state-owned and private companies to accelerate mining in one of the world’s most arid and fragile ecosystems, in systematic violation of the right to free, prior, and informed Consent of Indigenous Peoples living in the region. The large-scale water use of lithium extraction, compounded by significant scientific uncertainty about water basins and extraction techniques, raises major concerns about the rights to a healthy environment and to water and jeopardises local livelihoods.",
-    "Recently elected right-wing governments in the three countries are accelerating a deregulation model that puts rights further in jeopardy. Tesla, BYD, Hyundai, Kia, Toyota, Volvo, and Ford are among the major automotive buyers of lithium originating from the study’s sites, while BMW, Mercedes-Benz, Stellantis, and Volkswagen source lithium from the region. Tech giants Apple, LG, and Samsung also have business connections to parts of these supply chains.",
-    "“States, but also extractive and car companies that are historically responsible for climate-breaking emissions, are using the ‘energy transition’ discourse to justify a massive expansion of extractive projects that are marred with rights abuses. Meanwhile, they have yet to adopt policies that meet urgent climate action goals by reducing absolute emissions and unsustainable consumption and production patterns. A just transition requires the full protection of human rights to be defined as such,” said José Aylwin, FIDH’s Vice-President and Coordinator of the Globalisation and Human Rights Programme of Observatorio Ciudadano.",
-    "The report exposes serious shortcomings by the three States and mining companies in the protection of Indigenous Peoples. These include inadequate laws to guarantee their rights; insufficient benefit-sharing, with compensation often offered only to selected communities to secure pockets of support; and failures to meaningfully consult them and respect their free, prior, and informed consent."
-   ],
-   "lede": "• A new report warns that the race for lithium in Argentina, Bolivia, and Chile is leading to systematic violations of Indigenous Peoples’ rights, (…)",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.ejiltalk.org/changes-in-ejil-associate-editors/",
-   "title": "Changes in EJIL Associate Editors",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-11-30T08:00:42+00:00",
-   "seen": "2026-11-30T08:10:58+00:00",
-   "cats": [
-    "Announcements and Events",
-    "Editorials",
-    "EJIL",
-    "announcements",
-    "editorial"
-   ],
-   "description": "In the third quarter of 2026, the EJIL editorial team changes significantly: Ana Luísa Bernardino and Francisco Quintana say farewell, while Kerttuli Lingenfelter and Andrijana Mišović join as new …",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.ejiltalk.org/wp-content/uploads/2025/09/EJIL-Cover-scaled.png",
-   "paragraphs": [
-    "We are grateful to Ana Luísa and Francisco for their many years of indispensable work for EJIL (Ana Luísa since 2022; Francisco since 2023). As many of the authors and peer reviewers know, they have been the point of contact for hundreds of EJIL articles. They ensured the articles were discussed in editorial meetings, communicated with peer reviewers, and kept authors informed of the process. Meanwhile, their insightful editorial comments shaped EJIL’s contents and policies. They will be greatly missed. We celebrate that while at EJIL, Francisco started a lectureship at the University of Edinburgh and Ana Luísa a post-doctoral position at the University of Helsinki.",
-    "We welcome Kerttuli Lingenfelter and Andrijana Mišović as the new associate editors. Kerttuli is a post-doc at Helsinki University; Andrijana is a post-doc at the University of Vienna.",
-    "Meanwhile, we are grateful to associate editor Abhimanyu George Jain for ensuring the team’s continuity."
-   ],
-   "lede": "We are grateful to Ana Luísa and Francisco for their many years of indispensable work for EJIL (Ana Luísa since 2022; Francisco since 2023)."
-  },
-  {
-   "url": "https://www.fidh.org/en/issues/international-justice/international-criminal-court-icc/asp25-states-parties-must-move-from-solidarity-to-action-in-defence",
-   "title": "ASP25: States Parties must move from solidarity to action in defence of the International Criminal Court",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-11-30T07:52:13+00:00",
-   "seen": "2026-11-30T08:10:58+00:00",
-   "description": "As the United States (US) escalates its attacks on the International Criminal Court (ICC), including by sanctioning the Court itself, the (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/mouneb_taim___anadolu___anadolu_via_afp-097e6.jpg?1796025135",
-   "paragraphs": [
-    "The Hague, Paris, 30 November 2026. ASP25 opens on Monday, 30 November in The Hague, at a moment when the ICC faces unprecedented threats to its very existence. On 9 October, the US sanctioned the Court itself, escalating a campaign that has already targeted ICC judges and prosecutors, as well as three Palestinian human rights organisations - all members of FIDH. States Parties have responded with expressions of support, but statements alone will not protect the Court. They must now take coordinated action to ensure that it can continue to carry out its mandate.",
-    "The urgency is clear. US General License No. 13, which temporarily authorises transactions necessary to maintain or wind down the Court’s operations, including States Parties’ contributions and payments for staff and essential services, expires on 7 April 2027. Without effective safeguards, the Court risks losing access to the financial and operational infrastructure it needs to function. ASP25 is the last regular session before that deadline. States Parties must use it to agree on practical measures that protect the Court’s independence, preserve its full mandate and ensure that its work does not depend on decisions taken by the US administration.",
-    "“ This is the ultimate test for the ICC’s States Parties. They cannot establish a court to hold the powerful accountable and then stand by while it is being dismantled. They must act collectively to protect the Court, civil society, and the victims and survivors who depend on them,” said Alexis Deswaef, President of FIDH.",
-    "The consequences of the sanctions extend well beyond the Court’s officials. They threaten the wider ecosystem of civil society organisations, human rights defenders, lawyers, victims’ representatives and survivor advocates whose work is essential to international justice. These organisations document crimes, support victims and witnesses, facilitate participation in proceedings and reparations, and help secure cooperation with the Court. The sanctions have already had a chilling effect on this work, with partners withdrawing from collaborations and organisations diverting scarce resources towards legal advice and risk assessments.",
-    "At ASP25, States Parties must take concrete measures to support and protect not only the Court, but also the people and organisations that make its work possible. FIDH calls for coordinated legal, financial and operational safeguards, including the use of the EU Blocking Statute and equivalent national measures, alternative financial and payment arrangements, and practical solutions to prevent the withdrawal of essential services. States Parties must pay their contributions in full and on time, and early wherever possible. They must also demand that the US lift the sanctions and, in the meantime, extend General License No. 13. Dialogue with the US cannot substitute for these measures, nor can it come at the price of concessions on the Court’s investigations, jurisdiction or judicial independence.",
-    "FIDH’s position paper, Beyond Dialogue: States Parties Must Take Urgent Coordinated Action to Protect the ICC, sets out four areas in which States Parties must demonstrate their commitment to the Rome Statute through concrete action: 1. Turn words of solidarity into concrete protection for the Court and its partners 2. Match commitments to victims with adequate funding 3. Strengthen the Court’s resilience through accountability, workplace reform and merit-based elections 4. Defend the Rome Statute system through cooperation and domestic accountability"
-   ],
-   "lede": "As the United States (US) escalates its attacks on the International Criminal Court (ICC), including by sanctioning the Court itself, the (…)",
-   "tags": [
-    "icc"
-   ]
   }
  ],
  "dropped": [
