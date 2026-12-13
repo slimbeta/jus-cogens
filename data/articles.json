@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T07:41:33+00:00",
+ "updated": "2026-12-13T00:02:31+00:00",
  "briefing": {
-  "headline": "The ICC, victims and reparations and the Central African Republic",
-  "period": "Dec 5–11",
-  "made": "2026-12-11T14:58:30+00:00",
+  "headline": "The ICC, migrants and refugees and victims and reparations",
+  "period": "Dec 7–13",
+  "made": "2026-12-13T00:02:31+00:00",
   "bullets": [
    {
     "text": "Today, the International Criminal Court (ICC) joins the international community in marking Human Rights Day, commemorating the adoption of the Universal Declaration of Human Rights on 10 December 1948 and reaffirming…",
@@ -12,10 +12,22 @@
     "theme": "the ICC"
    },
    {
+    "text": "“The four years since the World Cup should have granted the Qatari authorities ample time and opportunity to address the gaps that continue to leave migrant workers vulnerable to exploitation and abuse.",
+    "source": "Amnesty International",
+    "url": "https://www.amnesty.org/en/latest/news/2026/12/qatar-four-years-after-the-world-cup-labour-reforms-still-deny-migrant-workers-justice/",
+    "theme": "migrants and refugees"
+   },
+   {
     "text": "La table ronde organisée par l’EUAM RCA et Radio Ndeke Luka vise à faire le point sur les mécanismes de lutte contre les violences basées sur le genre, le rôle des forces de sécurité dans la protection des victimes et…",
     "source": "Radio Ndeke Luka",
     "url": "https://www.radiondekeluka.org/109628-table-ronde-la-lutte-contre-les-violences-basees-sur-le-genre-et-la-protection-des-victimes-au-centre-des-echanges",
     "theme": "victims and reparations"
+   },
+   {
+    "text": "Veteran journalist Carol Rosenberg reports from on the ground in Guantanamo Bay, Cuba to cover the USS Cole and 9/11 military trials.",
+    "source": "Just Security",
+    "url": "https://www.justsecurity.org/160761/guantanamo-dispatches/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches",
+    "theme": "press freedom"
    },
    {
     "text": "Deux jeunes Centrafricains ont été abattus mardi 8 décembre 2026 par les mercenaires russes du groupe Wagner sur le site minier de Yidéré, dans la préfecture de la Nana-Mambéré.",
@@ -24,26 +36,126 @@
     "theme": "the Central African Republic"
    },
    {
-    "text": "The International Court of Justice’s judgment in The Gambia v.",
+    "text": "There was never any question that UN fact-finding reports would feature prominently in The Gambia v Myanmar.",
     "source": "Opinio Juris",
-    "url": "https://opiniojuris.org/2026/12/11/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-beyond-state-responsibility-what-the-icj-myanmar-judgment-means-for-business-and-human-rights/",
+    "url": "https://opiniojuris.org/2026/12/12/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-third-party-fact-finding-reports-in-the-gambia-v-myanmar-a-missed-opportunity/",
     "theme": "Myanmar"
-   },
-   {
-    "text": "“The four years since the World Cup should have granted the Qatari authorities ample time and opportunity to address the gaps that continue to leave migrant workers vulnerable to exploitation and abuse.",
-    "source": "Amnesty International",
-    "url": "https://www.amnesty.org/en/latest/news/2026/12/qatar-four-years-after-the-world-cup-labour-reforms-still-deny-migrant-workers-justice/",
-    "theme": "migrants and refugees"
-   },
-   {
-    "text": "The Alliance for Journalists’ Freedom (AJF), supported by Human Rights Watch, the Foreign Correspondents Club of Thailand (FCCT), and Mosaic Media Innovation Network marked World Human Rights Day today by announcing…",
-    "source": "Human Rights Watch",
-    "url": "https://www.hrw.org/news/2026/12/10/relaunching-human-rights-press-awards-in-asia",
-    "theme": "press freedom"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.radiondekeluka.org/109705-corruption-le-gouvernement-est-il-impuissant-face-aux-reseaux",
+   "title": "Corruption: le gouvernement est-il impuissant face aux réseaux?",
+   "source": "Radio Ndeke Luka",
+   "desk": "car",
+   "published": "2026-12-12T15:55:00+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "cats": [
+    "Économie",
+    "Justice",
+    "Patara",
+    "Politique",
+    "Santé",
+    "Société",
+    "centrafrique",
+    "Le Débat"
+   ],
+   "lang": "fr",
+   "description": "Fr : Sa : Ce débat parle de la lutte contre la corruption en République centrafricaine. Invités : Roland Achille Bangué-Bétangaï, de la Haute autorité chargée de la bonne gouvernance ; Raymond Adouma, membre du Bloc républicain pour la défense de la Constitution et Joseph Bindoumi, président de la Ligue centrafricaine des droits de l’homme.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.radiondekeluka.org/wp-content/uploads/2026/12/Patara-du-jour-1-scaled.jpg",
+   "lede": "Fr: Sa: Ce débat parle de la lutte contre la corruption en République centrafricaine.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://opiniojuris.org/2026/12/12/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-beyond-the-judgement-how-member-states-must-hold-myanmar-to-account/",
+   "title": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Beyond the Judgement – How Member States Must Hold Myanmar to Account",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-12-12T13:00:00+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "cats": [
+    "Featured",
+    "General",
+    "International Criminal Law",
+    "International Humanitarian Law",
+    "Public International Law",
+    "Symposia",
+    "Themes",
+    "genocide"
+   ],
+   "description": "[Debbie Stothard is the founder and coordinator of ALTSEAN-Burma.]",
+   "ftries": 1,
+   "fetched": true,
+   "image": "http://img.youtube.com/vi/-X3GOOwNWDo/0.jpg"
+  },
+  {
+   "url": "https://www.radiondekeluka.org/109698-elections-residuelles-lane-et-la-minusca-optimistes-quant-a-la-bonne-tenue-du-scrutin",
+   "title": "Élections résiduelles: l’ANE et la Minusca optimistes quant à la bonne tenue du scrutin",
+   "source": "Radio Ndeke Luka",
+   "desk": "car",
+   "published": "2026-12-12T12:45:56+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "cats": [
+    "Politique",
+    "centrafrique",
+    "Le Reste de l'Actu"
+   ],
+   "lang": "fr",
+   "description": "Fr : Sa : L’Autorité nationale des élections et la Minusca s’activent pour la réussite des élections résiduelles du 20 décembre prochain. Au cours d’une conférence de presse conjointe, mercredi dernier à Bangui, les deux institutions ont exposé en détail les mesures déjà instaurées en vue d’assurer le succès optimal de ce scrutin. Précisions avec Christ-Roi…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.radiondekeluka.org/wp-content/uploads/2026/12/ANE.jpg",
+   "lede": "Fr: Sa: L’Autorité nationale des élections et la Minusca s’activent pour la réussite des élections résiduelles du 20 décembre prochain.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3phNmZhcl8tRjdFOGkxUkJleDlKNUg2YlZDcmZTemhRRURoZ0dxejZYWGY3MW1namxPTDJNM3d5VWpEVV9pVmFfRFkyOXZpdVpheW9SQjZpSEl4NGpIUVMzWWVKanB5Y25RQTE5SWF0U0pJeG5SdFdMSDRjMzY1NUIwSm9SeVRJUk5fczcxU0NLZjBLUXhMcXptOW9ZWXk5NDlQNS1kQ2h3bnR2bmlESkdDR2otMm1QWEZhdjRKWEJDdi0tYWJtSUQ5Yw?oc=5",
+   "title": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Implementation of the Judgment",
+   "source": "Opinio Juris",
+   "desk": "courts",
+   "published": "2026-12-12T11:00:33+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://opiniojuris.org/2026/12/12/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-third-party-fact-finding-reports-in-the-gambia-v-myanmar-a-missed-opportunity/",
+   "title": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Third-Party Fact-Finding Reports in The Gambia v Myanmar",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-12-12T09:00:00+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "cats": [
+    "Featured",
+    "General",
+    "International Criminal Law",
+    "International Humanitarian Law",
+    "Public International Law",
+    "Symposia",
+    "Themes",
+    "fact finding"
+   ],
+   "description": "[Michael A Becker is Assistant Professor of International Human Rights Law at Trinity College Dublin.] There was never any question that UN fact-finding reports would feature prominently in The Gam…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/ICJ-PM-Hearings-1.jpg?fit=1200%2C900&ssl=1",
+   "paragraphs": [
+    "[ Michael A Becker is Assistant Professor of International Human Rights Law at Trinity College Dublin.]",
+    "There was never any question that UN fact-finding reports would feature prominently in The Gambia v Myanmar. The Gambia, a state not directly affected by the events in northern Rakhine State, sought to enforce the collective obligations contained in the 1948 Genocide Convention, and it built its case on the reports published in 2018 and 2019 by the Independent International Fact-Finding Mission on Myanmar (the ‘FFM’), established by the UN Human Rights Council in 2017. It also relied on thematic reports by the Independent Investigative Mechanism for Myanmar (the ‘IIMM’), a separate body established by the Council in 2018. At the provisional measures phase, the FFM reports provided the basis for the ICJ to find that the Rohingya remained ‘extremely vulnerable’ and faced ‘a real and imminent risk of irreparable prejudice’ to the rights at issue (see Order of 23 January 2020, [71]–[75]).",
+    "There was also never any question that The Gambia’s extensive reliance on the FFM and IIMM reports would pose substantial challenges for the Court. Unlike the previous Genocide Convention cases at the ICJ relating to the former Yugoslavia, the Court would not have the benefit of findings by an international criminal tribunal to assist its work. This intensified the focus in the proceedings on the credibility and probative value of the FFM and IIMM reports, as well as materials from non-governmental organisations.",
+    "In the judgment, the Court concluded that the FFM reports were in general ‘a reliable source of factual information’ [109]. Applying indicia of reliability identified in earlier cases, the ICJ pointed to: (1) the ‘rigorous methodology’ used to compile the reports; (2) their preparation at the request of a UN organ in the exercise of its functions, and (3) the existence of corroborating evidence for many of their findings [109]. It also found that Myanmar had not produced evidence or identified inconsistencies that cast doubt on the reliability of the FFM reports. The fact that the FFM had applied a ‘reasonable grounds’ standard of proof—not the Court’s ‘fully conclusive’ standard [80]—required due caution [109]. But the Court also found that the FFM reports displayed a level of detail and coverage that compared favourably with similar reports credited in past cases [112]. Viewed against its case law, the Court’s willingness to give evidential weight to the contents of the FFM reports was not a departure from past practice (despite the Court’s oft-stated preference for findings obtained through a court-like process) (see Judgment [98]-[99]; see also Becker (2025), at pp 619-622).",
+    "As for the IIMM, which has an express mandate to collect evidence ‘in accordance with international criminal law standards’ [115], the Court considered its materials to have ‘considerable evidential weight because of the demanding standard of proof and methodology applied by the Mechanism’ [119]. The Court explained that NGO reports would also be taken into account but given ‘lower evidential weight’ [124]."
+   ],
+   "lede": "There was never any question that UN fact-finding reports would feature prominently in The Gambia v Myanmar."
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlVlaFlPdEZXMUNmN1o1VVZ2b29GSngwMWhoaHU2RE5GWjRwdnpTOGNHSlpLQzhUQTdKYkhaNXZGVkRfWUFhRmI1X25NZll2UDNvTlg0cGN6c09fckdRZDU2Q0JHVmJZT3JVTjI3c2hodEtDQl9jVWZoWm9CV09xVzZJendNM1o2MUtMay13?oc=5",
    "title": "Min Aung Hlaing’s two faces on Myanmar’s genocide ruling",
@@ -415,6 +527,30 @@
    "lede": "ECU 002 / 1226 / OBS 063 Criminalización / asesinato Ecuador 11 de diciembre de 2026 El Observatorio para la Protección de los Defensores de (…)"
   },
   {
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+   "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+   "source": "UN News",
+   "desk": "rights",
+   "published": "2026-12-11T12:00:00+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "description": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/03-11-2026-UNOCHA-Haiti-02.jpg/image560x340cropped.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Since 30 November, some 2,600 people have been displaced, according to the International Organization for Migration ( IOM ), with three in four now staying with host families.",
+    "Meanwhile, thousands of residents in Carrefour remain trapped inside their homes, unable to access safe water, food or healthcare. Schools, shops and public transport have ground to a halt, according to local sources.",
+    "Armed groups are reportedly restricting people’s movement, extorting residents and destroying homes. Reports of forced child recruitment have also emerged, while the risk of gender-based violence is rising.",
+    "The UN and its humanitarian partners are prepositioning food, essential household supplies and medical teams, but extreme insecurity has forced several aid organizations to temporarily suspend operations.",
+    "Conditions for safe and sustained humanitarian access in Carrefour are currently not in place, OCHA warned, calling for the protection of civilians and essential infrastructure, and for residents to be allowed to move freely to seek safety.",
+    "The UN and its partners are working alongside the Haitian Government and stand ready to scale up lifesaving assistance, while urging that safe, rapid and unimpeded humanitarian access is ensured.",
+    "Despite increasingly difficult circumstances, the UN and its partners are still reaching people across Yemen with emergency medical care, food and other support, UN Spokesperson Stéphane Dujarric said on Friday.",
+    "Since fighting escalated in August, the Yemen Red Crescent Society, supported by the International Committee of the Red Cross (ICRC), has deployed more than 60 ambulances. Medical crews have taken more than 3,600 wounded people to clinics and hospitals and helped families recover the remains of more than 400 people across front lines that span several governorates.",
+    "The Society has also reached some 20,000 families with food, cash and essential household items."
+   ],
+   "lede": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN…"
+  },
+  {
    "url": "https://corbeaunews-centrafrique.org/centrafrique-deux-jeunes-ouvriers-miniers-abattus-par-les-mercenaires-russes-de-wagner-sur-le-site-minier-de-yidere/",
    "title": "Centrafrique: deux jeunes ouvriers miniers abattus par les mercenaires russes de Wagner sur le site minier de Yidéré",
    "source": "Corbeau News Centrafrique",
@@ -591,6 +727,17 @@
     "However, in its prior cases under the Genocide Convention, the ICJ had not fully embraced the analysis developed by international criminal tribunals on how gendered violence can undermine a group’s procreative capacity and, ultimately, its continued existence. Further, while the Court recognized gender as relevant to specific genocidal acts and their consequences, it did not carry that significance into its analysis of intent. The proceedings in The Gambia v. Myanmar thus offered an important opportunity to address this gap."
    ],
    "lede": "Grant Shubin is an international human rights lawyer working as a Consulting Legal Advisor for the Global Justice Center and a Senior Legal Advisor for DIGNITY.]"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQNGFLTTJSVWxlTG9WQVNJcTZRd01iczJ0NEhweEZ4NVFhWjIwWFJNcUNPdFlFb0cxSmh4S3hvLUN5cy1yQ3VHZEJCNk9Xd2p3UlpQQUtqc2RqYUoxRlE1MlVpdkRKVkpHUFdycG5kQ3p2VmJIcVk0M21ONWViR3Z2NHJKb2tsZFRKaGxhem01MkMtRmdNbkZDa3FVUGFFQzRGbzBFMGxoSkZ2MmQ0aTNMNUNqQ0FGdG5qMkdOdm14eXdOM1BYUDFzcnVBeHVtcTU1d3RsMUQ1eUdfM3VQZ01Fb3V6ajhrUGVISkJjYlZxZFZXQnlaMEpSV0RKQ09SSEJQVGdPUHIzTFQ0WjFSR2FVdV9LemYybE9nVV9vZmNhTWxWXy1VNmVvTkpPQ1UzMVJkdkkxNUVpaUVhZVBCREZPRUplem0?oc=5",
+   "title": "Every Silver Lining Comes With a Dark Cloud: Reflections on the ECtHR Grand Chamber rulings of 24 November 2026 in respect of conduct by Latvia, Lithuania and Poland at their borders against Belarus",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-11T08:18:47+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.ejiltalk.org/every-silver-lining-comes-with-a-dark-cloud-reflections-on-the-ecthr-grand-chamber-rulings-of-24-november-2026-in-respect-of-conduct-by-latvia-lithuania-and-poland-at-their-borders-against-belarus/",
@@ -2847,6 +2994,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnNXUnNhV2RxbzdkRXUzalZhY1FhOVBjaU9zVEktQWM0UndMSmN5YlpBLXNSWVVHaVg0c05NYWJIa1ZidkdOa1pBRm1idmQxdmQ3VmdDbE91SFd5VGZhMlhVMm1QVGppY1dNaXpyMlc3aHJoTzRRMzZGMGc3eld1b0NGeVFtN2VNRGxibWFUbk81MmVNY25VLV9aeF9XcUFGNUVZVU5n?oc=5",
+   "title": "UN rights council demands Myanmar comply with Rohingya genocide ruling",
+   "source": "Tamil Guardian",
+   "desk": "courts",
+   "published": "2026-12-08T23:19:18+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTUyX1hxTExtam1vMWdjU3JpVmFfZjJ5UVBSS1FHT293RUZSbVc4Tm11OWhIdW1UOVFpd1o1NHNOenRtLU9LZlZTcW9YTkU0MXN4YnJHblk0UGk2eTBFWnZleENwbXQ4WENZemVHMVRIQkhLQ3dmRVROTzBFVWVGZjdKOEJObk54cnB1ZVRHSVJ3TjZkbU5TQjcxOUtMYmg4Ty01aUhwWFc0TjROMzhkODZxSVZhZWJqVllJbjk3X3lZcGdwVVJTc1dzc1pxX0tMWHc?oc=5",
    "title": "Internet Blackouts, Starlink and the Problem of Self-Created Infeasibility under International Humanitarian Law",
    "source": "EJIL:Talk!",
@@ -3750,6 +3908,17 @@
    "lede": "Immigration and Customs Enforcement (ICE) officers have repeatedly used excessive and unjustifiable force against immigrants, activists, and others since Markwayne Mullin assumed leadership of the Department of Homeland…"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0R3dVZrSGZpYnY0c09zaWJ2MnNFcU9LQXBJSFJTeWQxVkJMbXBObVItTjlObjdzWUwtcWp6czBtOHJZRnk4Z3JmcGNtaXpXM3dOMTJlNlVFU2xQVFJQZmpCa2szXzhEdXpfY1ZZanQ0Ti1qcGxnc20xalMxcXB0QTJaZDNtMHRwbUdOYm5Jc2c4TWhSTk1INV9mVERjU3g5X0VWQlgyZ1Njbm1feHNVRUhqTTVBWEpz0gG4AUFVX3lxTE1zRHd1VmtIZmlidjRzT3NpYnYyc0VxT0tBcElIUlN5ZDFWQkxtcE5tUi1OOU5uN3NZTC1xanpzMG04cllGeThncmZwY21pelczd04xMmU2VUVTbFBUUlBmakJrazNfOER1el9jVllqdDROLWpwbGdzbTFqUzFxcHRBMlpkM20wdHBtR05ibklzZzhNaFJOTUg1X2ZURGNTeDlfRVZCWDJnU2NubV94c1VFSGpNNUFYSnM?oc=5",
+   "title": "UN rights council urges Myanmar to comply with Rohingya genocide ruling",
+   "source": "Free Press Kashmir",
+   "desk": "courts",
+   "published": "2026-12-08T07:48:57+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://corbeaunews-centrafrique.org/steeve-bendo-ndeni-hospitalise-urgence/",
    "title": "Centrafrique: grave crise de santé de Steeve Bendo-Ndeni, leader de la société civile détenu à la prison du camp de Roux, transféré en urgence à l’hôpital général",
    "source": "Corbeau News Centrafrique",
@@ -3808,6 +3977,17 @@
    "tags": [
     "car"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNN0d4QU85dXdBQ3RnWXR4ZHBEOGtQN2dqRTEtc3B1VzE4LTgtbmY1SWt0VHMyN1I1VWotRmFDYTZrUmpSTk1HWUdpZ2w0c1cwQmhUbGpsOXA2T3lJUGVPQ1YzeVRBaVZ6WFE3N19pUGFxWjlqMjBOLVZzUmU4WW42MFl1VC0wWnpaaVhQUXJiR1dUZTlVTV9JVU80UGpVZEl6MjZvQVVxeWswVjNQamhCRURZNU5xa0k4NTFfNnlNekdobkpVZ21OWHdvYTRLUVdLWnc?oc=5",
+   "title": "Myanmar Must Break ‘Cycle of Impunity’ After Genocide Ruling: UN Rights Chief",
+   "source": "The Irrawaddy",
+   "desk": "courts",
+   "published": "2026-12-08T06:00:26+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://corbeaunews-centrafrique.org/petit-sido-deux-centrafricains-decapites/",
@@ -3932,6 +4112,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT3pVcFlfN0VES0I3WVgzRHdHVG44dW9Fa2hGOGZDUGRlaHBrWUFiMU1ocmpUemxaUklGMl9GaWgtUTl1QndzalpBSjZtOUVqdXJyeVJadTBYeUNlTzZGN2g0N0dVNEdYYTNONVAzNmFScDQ2V1V4X2k3empJV01xYV9oVmFUSjhFeE0tTW5FWGxydFNyQ0g3TnVxb3pFSzRuYnZMSkhQU083dFQtMzd6N2gxWW9sNGhrQmxXN25Kc2FELTdVXzJKM2xoMUxjcFXSAdQBQVVfeXFMTTItN25KLUxJWG9Iamp2enJxRC1fNm1jcG5URngxdjRRQnFvNmp0b1psVFk3cC1qOGZhZ29SRnpydnJxTWJ6MjRJdWdQc1lGYlpaek9acGk1a3daRGFSaU82R0EwY0NkejR4bU5GY0ZfSzFfVTlLTVN3MU9oWkc5X2Y5eDlMOTlOVEhmcGF6b1lyMjZHQjhIUktRUU5KZHNKZzUzVE5aNWZlYm1OMS1JN2ZaODFyYjZTdEY5RVZDem1rM2dTTC1Vam0wZFlxNXdqa3lxa0Y?oc=5",
+   "title": "Myanmar must break ‘cycle of impunity’ after genocide ruling, UN rights chief says",
+   "source": "Malay Mail",
+   "desk": "courts",
+   "published": "2026-12-08T02:16:17+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZcTlqanVDeDJMY0d2anF3clRKWGE2bVZPeDE0Tmoyek8zcHc0b1Zxdms3TlMxbzY4MW83TlVkTU5UdzlnLUNoUHFYZl9POUFpUEtMLUNqRWdHQU5NSG5GcUtiOA?oc=5",
    "title": "UN Human Council calls on Myanmar to abide by ICJ ruling",
    "source": "NHKニュース",
@@ -4024,6 +4215,17 @@
    "desk": "courts",
    "published": "2026-12-07T19:43:45+00:00",
    "seen": "2026-12-08T16:38:44+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX056RVMwYjl1WUlhcVZ2Nkl3bnQydEZWWWZFeG5DclkxcmprUmpGT3hReXItbjlSamx1LXpHQ1JNQVl2YzNfRHZkOWl2TXF6YllfdXg2RVVsOXF2ZUVmcUlZQ3FnY242azlsVVY0eUZLZEVleDFfUmhmcXJxOWtHUHdsWHlEWjZnSE82Qkk1SHZPSlBqcWc5UVZMUEhKUzBpNE5wMnh2SDlZRWx1aUFmMHdYd01Jdy1CZHRyYkpOTkJyb0FQQmg2OXExbzNGei1lSnNERS11MDR1Ql9FdDdTbldB0gHiAUFVX3lxTE1fTnpFUzBiOXVZSWFxVnY2SXdudDJ0RlZZZkV4bkNyWTFyamtSakZPeFF5ci1uOVJqbHUtekdDUk1BWXZjM19EdmQ5aXZNcXpiWV91eDZFVWw5cXZlRWZxSVlDcWdjbjZrOWxVVjR5RktkRWV4MV9SaGZxcnE5a0dQd2xYeURaNmdITzZCSTVIdk9KUGpxZzlRVkxQSEpTMGk0TnAyeHZIOVlFbHVpQWYwd1h3TUl3LUJkdHJiSk5OQnJvQVBCaDY5cTFvM0Z6LWVKc0RFLXUwNHVCX0V0N1NuV0E?oc=5",
+   "title": "UN Human Rights Council adopts call for Myanmar to comply with court’s Rohingya genocide ruling",
+   "source": "WJBF",
+   "desk": "courts",
+   "published": "2026-12-07T19:37:32+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -4300,6 +4502,17 @@
    "desk": "courts",
    "published": "2026-12-07T14:46:16+00:00",
    "seen": "2026-12-08T04:20:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ25Tby1vVTM4ejN5T3d1REl1cl9rcXNPSGNJbnM5MFJDZmhSamRNS29xdFZCNm9RclppdHpWdFNVR3ljeUNJTUlONXFUTzNMQ0ZUbzlFd2R1VFlvSF9MLWFjOHktUVhPbTdDQlJMY0UxcGFuYkxDd3VGdXp6dDF4aTFFd1JkRE5NYnF5N3ZPQ0o4MWxaYkJsN0MyOXhrZkJUVkRhMmdyaFlVWFdJdWhONnB2RFBnNzRMRVY4WFlsempVUQ?oc=5",
+   "title": "Myanmar must break 'cycle of impunity' after genocide ruling: UN rights chief",
+   "source": "The Daily Star",
+   "desk": "courts",
+   "published": "2026-12-07T14:43:53+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -4947,6 +5160,17 @@
    "lede": "Eighteen years ago, 15-year-old student Alexandros (Alexis) Grigoropoulos was fatally shot by a Greek police officer in central Athens. His murder triggered widespread anger and mass demonstrations erupted across Greece."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHZiR2lNVFRrMGlqTnR0QldIV0hHYXNvWkxzcjNfbERtUXlHQjN2WGVwU3RxRjRNNnVKbC1tNXNaNVFGYUEtRy1TcFYyMG5mRTdsNEdwR0N1czZxRnJCdkJ3T294SDB3ckRmQTY2UEgzNk1SWVZTbW5hS2NnZG8tVU9ISlEzbk1KeDF2cWdMTGlJWFVIc3hJZlhwZ0k4aU8xX1pOZEtjWWROc3BYTk1JRjIxY0tSQ2RZWUlsdmF3?oc=5",
+   "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+   "source": "The Guardian",
+   "desk": "courts",
+   "published": "2026-12-06T19:48:00+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRDdrZFN2d3RaUUc4RDdIWUNGOWNuekJfamdyMGgwck4tSTlnQlgwNlFZWDNnTGZhZ19LbTBGNEE1NjU1Y0hJaGViN2NGa0lkWW9TSzNVYXRXTm9kM2szZ2R0SEtYRFM3Tmcyc3lEMjRCUHFhRWdEUXVoY2VPVDFCX3NZRFNJQjRkN3VYbUdqZHJmYVRzeWF2elFreng0UENid0xuSjJlelRFYUFzRU5OTFRVSkkxekxMZm1vUWlR?oc=5",
    "title": "ASEAN’s Legal Obligations After The Gambia v. Myanmar: Why the Manila Review Must Change",
    "source": "Opinio Juris",
@@ -5136,6 +5360,17 @@
     "What Is the Relationship between Regional Integration Spaces and Emerging Technologies? – Revista Temas de Integração (Issue 47): Revista Temas de Integração, an open-access academic journal associated with the University of Coimbra, invites submissions for its 47th issue, devoted to the relationship between regional integration spaces and emerging technologies. Scheduled for publication in the second half of 2027, this issue welcomes critical, legal, and interdisciplinary contributions examining how technological developments are reshaping regional integration, sovereignty, democracy, and fundamental rights. Abstracts of 200–250 words should include the article title, research objective, methodology, main results, conclusions, and avenues for future research, together with four to six keywords and a brief biographical note of no more than 500 characters per author. Submissions may be written in English, French, Spanish, or Portuguese and should identify the relevant thematic strand. Proposals must be submitted to temasdeintegracao@fd.uc.pt by 15 January 2027. Authors will be notified of abstract acceptance by 25 January 2027, and full articles must be submitted by 15 March 2027. All articles will undergo peer review before final acceptance."
    ],
    "lede": "Nuremberg Summer Academy for Young Professionals 2027: Are you a young professional from a conflict or post-conflict State? Do you work in the field of human rights, criminal justice or international law?"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpXzBSRVRETTYtSUFXVFFyTlFhYWVxV1FPd2M5SDFCcXFaMVkxX0t1UEs2U3J3NGc4V3pzYzVhakNnMm5kNTd6RDB1Y2YyUGl3aUQ5N2Z4RlpYd1lwX0JBeXlPalJkUVA2VUJr?oc=5",
+   "title": "Announcements and Events",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-06T08:00:00+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.radiondekeluka.org/109370-mag-justice-comprendre-les-mecanismes-de-la-justice-transitionnelle",
@@ -9062,6 +9297,17 @@
    "lede": "In 1996, following Mozambican children’s rights advocate Graça Machel’s landmark study on the impact of armed conflict on children, the UN General Assembly established the mandate of the Special Representative of the…"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSC1xRVNyRWxQRHRzbUxwdFliU2RCemZfWXFZV1Jkd3Bwa05pS2pEMWZwSHk1TF9aYkFaUTQ4NC04RU9wdXkzbFVtSElFQ2tpTXprX0hKNlVvbkpYbUluNEFzTng2azIxeGRXTnd2V2VDTjhBaXdZbTctX0VpZU9qUklJZE5OUQ?oc=5",
+   "title": "Security Council",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-01T08:00:00+00:00",
+   "seen": "2026-12-13T00:02:31+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93b0YyTzlJNHg5bzducm9VM0RreDMzTE15N01XbTJGRS01T2ZJRUFFdlRMMlhaRHhtZW1KQ3hWMXBFMlFiN3FaVFJtd3BOVzRxck9nVk1uUGhsSTBCVUFnak5zSlc?oc=5",
    "title": "Beyond the ICJ Genocide Ruling, Myanmar’s Revolution Must Include Rohingya",
    "source": "Fortify Rights",
@@ -10272,324 +10518,6 @@
    "lede": "As the United States (US) escalates its attacks on the International Criminal Court (ICC), including by sanctioning the Court itself, the (…)",
    "tags": [
     "icc"
-   ]
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/11/30/eu-act-now-on-gig-worker-protections",
-   "title": "EU: Act Now on Gig Worker Protections",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-11-30T05:00:01+00:00",
-   "seen": "2026-11-30T21:23:35+00:00",
-   "description": "European Union member states should urgently adopt national laws to transpose the EU Platform Work Directive, the first EU law to protect gig workers from exploitation.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/11/202611eca_netherlands_gig_worker.jpg?h=17458d02&itok=8x2kl3xW",
-   "paragraphs": [
-    "(Brussels) – European Union member states should urgently adopt national laws to transpose the EU Platform Work Directive, the first EU law to protect gig workers from exploitation, Human Rights Watch said today.",
-    "Most governments are set to miss the December 2, 2026, deadline, risking infringement proceedings and potential fines for leaving most of the EU’s estimated 43 million gig workers without labor protections such as minimum wage, sick pay, and safeguards against arbitrary dismissal. As of late November, only three member states, Italy, Slovakia, and Estonia, had transposed or incorporated the directive into their domestic law. Eight, including Germany, had not even published draft legislation, and France’s labor minister has acknowledged that it will miss the deadline.",
-    "“Two years ago, EU governments agreed to provide gig workers with the same rights as other workers,” said Lena Simet, senior economic justice adviser at Human Rights Watch. “Missing this deadline means more months of low pay, arbitrary deactivations, and unfair limitations on accessing social security for millions of workers across Europe.”",
-    "The directive, adopted by the European Parliament in 2024, covers work organized through apps by companies like Uber and Deliveroo. Platform work under the directive extends beyond food delivery and ride-hailing to cleaning, health and care work, and translation. It creates a legal presumption that platform, or gig, workers are employees when the company directs and controls their work.",
-    "It bans firing by algorithm and requires platforms to explain how automated systems monitor and evaluate workers. It also limits them from using workers’ personal data, including by banning them from monitoring their private conversations, tracking them when they are off duty, or predicting whether they will join a union. The companies must also inform and consult workers’ representatives before introducing or substantially changing these systems.",
-    "The European Commission estimated that about one in five platform workers in the EU are wrongly classified as self-employed. The protections under the new directive help secure rights guaranteed under international human rights law, including to just and favorable conditions of work, social security, privacy, and freedom of association.",
-    "Human Rights Watch research globally, including in the United States and a dozen other countries, shows the harm to workers when these protections are missing. Workers described waiting for orders for 30 to 50 percent of their working hours without pay. Those injured on the job said they had no workers’ compensation, sick pay, or income while they recovered. Some said bonuses, incentives, ratings, and other algorithmic pressures pushed them to accept orders for unsafe work.",
-    "Gig workers in the EU reported similar conditions. A survey of more than 1,000 food delivery workers in Paris and Bordeaux, published in March 2026 by French public research institutes and Médecins du Monde, found they worked an average of 63 hours a week while earning less than €4 an hour after expenses. In Germany, a 2026 study by the Technical University of Dresden found that delivery riders had nearly one traffic accident a year on average, and about five a year in their first year on the job. Of seven major platforms assessed in Germany by the Fairwork project, only one could show that its workers earn the minimum wage after expenses."
-   ],
-   "lede": "European Union member states should urgently adopt national laws to transpose the EU Platform Work Directive, the first EU law to protect gig workers from exploitation."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzbjlNUUl5akdwTnFQWEFwV3dzaFM5ZWNCdXZmODZEZ3E2emI3SWJBUTdGTE5lUnB5bVlqTWRpQXEyNjEtZHdQTEVnS1hoOUdaUlJVd3JXSVpKZDBYaG5iSl9CTFRrMkNQYVlZaWlHMFltSE5N?oc=5",
-   "title": "The Rewind: The historic genocide ruling against Myanmar",
-   "source": "All Rise News",
-   "desk": "courts",
-   "published": "2026-11-30T02:41:01+00:00",
-   "seen": "2026-12-02T08:57:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLVRXM1FqS2twT0lienJVM3I4WG5MSTZaZXk3WnI3OHN4eGI3VGR1ekxfbDhyWmdBSG45bDZnTU5TZ1Z3S0E0Z1dRT0NON1EzUHNNSzV5aWNGQW5mam5hYllITWFMWmhtd3VCM2JxZTlISUI0ZTNiVWRaNU5ONk9ONk5faUFkSnJHQ01NUkpMYk1WTmUx?oc=5",
-   "title": "Myanmar’s rejection of the ICJ verdict: What next for the Rohingya?",
-   "source": "Asia News Network",
-   "desk": "courts",
-   "published": "2026-11-30T02:21:06+00:00",
-   "seen": "2026-12-05T17:10:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTF0OVlMcnVsakRfOC1UbzRvUUtGbTAxTklhT3AyUUVzRjVkQnlnSUJ1SG9lN1ZJaHEzS0ppelgzejZfY1pMMmM4YWczVVJTOWh2b3VXLTRBazg5b0JjVTV3TkIwbEY4amFmcU5pZmZReFJmdUJDLXhqN1FmVkxTeFMxX29VdFpxM2ZHUG5fT1kweTBSX3NnQVJueFhfcW0wQXc?oc=5",
-   "title": "Myanmar nationalists protest U.N. court’s genocide ruling",
-   "source": "The Japan Times",
-   "desk": "courts",
-   "published": "2026-11-30T02:08:00+00:00",
-   "seen": "2026-11-30T21:23:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMWlseW85MHFfMDFkNVdTY0pOcHhiLXMxNjEwcnRrUjd0VmFxQ1FHbzJUbm51Nk1Ob0ZNOFBtQ0IyLWJ3WFNCQ0p0RFdycU1DUVdISE9NM0lrRUdPdjIxRXJkMl9QQW12MnhzMXhOanNWZDcxTldfSE5vaTdLZFNpUzdZTml6MFI3TE5UZU9Gb1VGZTlTX1RHM2M0UjJJUGYtSVdmR0g5dDRiNlEt0gGyAUFVX3lxTE9uWGVYajhYUUoyT1IxOFRtWERiajYzUU5vMjlNTnptQVY2TWFBZ2xNaWxJa3lEMUlfVU9hRDlUZ2VQcWFHcHlQOUV0RXl4aTRPX0RXVGlFenZkM3VKcF9RX25jUGJ4VXhqbHAyZWUzMWY1UTR3RGdvYzBsbldWV3pMVXMxNEM3Ukl4dmFMUXk5SlZleEt1OGw2cFIwalcxdlpIX2MxaUsxNHNLZnZYaFRnLWc?oc=5",
-   "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
-   "source": "Al Jazeera",
-   "desk": "courts",
-   "published": "2026-11-30T00:50:49+00:00",
-   "seen": "2026-11-30T08:10:58+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXZaODRyYVZIOF9fVlJYVzNGTldUOXJRaWpWNWxNd3RPcHVrUWU4QUpzNmF1cXlyS3BOMDhaRGpWdnVScE13a29BckYwcGlOOUN4eWlJcUJnckJhWTlFMFZScVhLalhEVTBHbkFGU3lyM2lOZHVjSnBkOGVzc0lVZVFuMGdBbWF2NVhndkxpYnlQcTFqVVMwUHB6NXRIWXNPZmIxdF8wS1Z3cDhMX3NWd1RvODU0dw?oc=5",
-   "title": "Israel should be concerned by the ICJ’s genocide ruling on Myanmar, experts say",
-   "source": "Jewish Telegraphic Agency",
-   "desk": "courts",
-   "published": "2026-11-29T18:48:59+00:00",
-   "seen": "2026-11-30T08:10:58+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkd6amU1eG9UNzdlSHYyN1J6cFlNU3diQVhmbGRvYXdEQTlaV1VhUHJlYzRBWGptY0s2TVVjQlZKRF9zaWg2aHJSOUszSkVoQkM2MkxYTkthQzcxMzdXRm5IZkpUMUNYNHdsUXlSbW9saXRCVHJfSVhhTmczM1pTeWIwT08yLXRxR1NraU00TGdKS3I5Q1Q5Mw?oc=5",
-   "title": "ICJ ruling validates genocide claims against Myanmar",
-   "source": "The Financial Express",
-   "desk": "courts",
-   "published": "2026-11-29T17:50:20+00:00",
-   "seen": "2026-12-06T21:49:54+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.ejiltalk.org/two-weeks-in-review-16-27-november-2026/",
-   "title": "Two Weeks in Review: 16—27 November 2026",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-11-29T12:00:17+00:00",
-   "seen": "2026-11-29T17:46:15+00:00",
-   "cats": [
-    "Two Weeks in Review",
-    "BBNJ COP",
-    "election of ICC prosecutor",
-    "ICC Afghanistan",
-    "INTERPOL data management",
-    "Karim Khan",
-    "Security Council deadlock",
-    "The Gambia v. Myanmar"
-   ],
-   "description": "The last fortnight has seen commentators turn their attention squarely on the classic institutions of international law, prompted by recent significant developments—some highly publicised, others l…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.ejiltalk.org/wp-content/uploads/2020/03/EUI-salvati3.jpg",
-   "paragraphs": [
-    "In a historic judgment on the merits in The Gambia v. Myanmar, the ICJ found by nine votes to six that Myanmar had committed genocide against the Rohingya. Commentators have taken a first measure of the issues raised.",
-    "Lizaveta Tarasevich examines the relationship between international humanitarian law and the Genocide Convention in the ICJ’s judgment, comparing its reasoning with that in Croatia v. Serbia. While the Court clarified that conduct lawful under IHL can constitute the underlying acts of genocide, it reaffirmed the potential relevance of IHL compliance to establishing both general and specific intent. The Court’s stance regarding the possible relevance of IHL compliance to determining genocidal intent is appropriately cautious. Compliance may have strong probative value, but it does not necessarily rule out a State’s genocidal intent. The Court’s rejection of IHL compliance as a categorical defence against genocide allegations is to be welcomed: but unresolved questions concerning its evidentiary weight in establishing genocidal intent remain, particularly with a view to South Africa v. Israel.",
-    "Across three posts, Marko Milanovic examines whether the ICJ departs from its earlier genocide jurisprudence. The principal departure: responsibility for failing to prevent genocide is no longer contingent upon genocide actually occurring—a reasonable development, but one the Court fails to acknowledge and justify. The interpretation of the definition of genocide has loosened, especially concerning what constitutes the physical or biological destruction of a group and the acceptance of dolus eventualis as sufficient for the general intent for several underlying acts. The clarification that genocidal intent can coexist with other compatible intentions is to be welcomed: while the Court’s finding that IHL-compliance will normally preclude genocidal intent must likewise by right (disagreeing here with Tarasevich).",
-    "The chief criticism concerns the assessment of evidence. While formally adhering to its previous ‘only reasonable inference’ test, the judgment substantially relaxes its application in practice. The majority’s rejection of forcible displacement as an alternative explanation for Myanmar’s conduct is not persuasive: while the evidence reasonably supports an inference of genocidal intent, it also reasonably supports an inference of an intention to ethnically cleanse the Rohingya. An equivalent evidentiary approach is unlikely to have produced the same outcomes in the Bosnian genocide litigation. But overall, the Court’s approach is legitimate, considering the institutional constraints on the ICJ’s fact-finding capacities in the absence of prior international criminal judgments. The deeper issue is the exceptional moral and political status accorded to genocide: its elevation above crimes against humanity and war crimes encourages competitive victimhood, distorts litigation strategies, and generates pressure on international courts to accommodate increasingly expansive understandings of genocide."
-   ],
-   "lede": "In a historic judgment on the merits in The Gambia v. Myanmar, the ICJ found by nine votes to six that Myanmar had committed genocide against the Rohingya.",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQYWQ2RXFPXzBGQVREUURRRWdSZUNCZzA0YWc0SzN5aTZYQ19HZHl3QWVLMTJKaW1yNWJwb1Z1QXpNN2E1eWktR1lhMkVoMlkxREpfQWpaQkxpOW1yNU91MUg4WVBrQWVEMjZseDdMc3BUa2pHRjZpS0wyMG1lYXZFNko4amlkVzBqWVlEVUlfOWxnb1EtUkN5VEZBQ1hHcHZmakV5OUlGbEJSWTdydlNqbU04TFVmcXgtOXF4ZkR6ZlUyRE96eWRwZlNrM0xGb05pejdDc29ZQ3pzOTdiZ3VrTmpQUGlGSDQyRHpmcnBYSDEyMHp0aHYzczVhbnFBNTdfM0NKTll4UGNlYnp6djVaTlpvNE1SNFdJcVBTZDk1RDZQaFgwRW90NmNYVVhMSXdGaXZ0Y2IxUDdndHFSV2U3dA?oc=5",
-   "title": "Announcements: Interplays of Integration Workshop; CfS Revue libre de Droit; The Remedy Finder; Economic Security and Competitive Markets Conference; Emile Noël Fellowship Program; NYU Global Fellows Program; NYU Visiting Doctoral Researcher Pr",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-11-29T10:06:16+00:00",
-   "seen": "2026-12-07T15:11:55+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://opiniojuris.org/2026/11/29/events-and-announcements-29-november-2026/",
-   "title": "Events and Announcements: 29 November 2026",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-11-29T08:00:37+00:00",
-   "seen": "2026-11-29T17:46:15+00:00",
-   "cats": [
-    "General"
-   ],
-   "description": "To have your event or announcement featured in next week’s post, please send a link and a brief description (1-2 paragraphs) to ojeventsandannouncements@gmail.com. Announcement The Remedy Finder: J…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/cropped-OJ_Favicon_400px.jpg?fit=512%2C512&ssl=1",
-   "paragraphs": [
-    "The Remedy Finder: Just Access e.V. has published the Remedy Finder, a free online tool mapping which international human rights complaint mechanisms are open to people in each country. Covering 196 countries and 21 mechanisms, including the UN treaty bodies, the regional human rights systems, the ECOWAS Court and the ICC Prosecutor, it offers an interactive map, a route finder and a comparison function, in five languages.",
-    "Annual Conference Cambridge International Law Journal – Between Sovereignty and Solidarity: The Cambridge International Law Journal (‘CILJ’) is pleased to invite submissions of abstracts for papers to be considered for presentation at the 16th Annual Conference of the CILJ. The Conference will take place at the Faculty of Law of the University of Cambridge on 22–23 April 2027, under the theme ‘Between Sovereignty and Solidarity: The Pursuit of Humanity’s Common Interests through International Law’. The deadline for submissions is 31 December 2026. More information here.",
-    "American Law in Transformation (Revue libre de Droit, Volume 14, 2027): The Revue libre de Droit, a peer-reviewed, open-access law review founded in Paris in 2014, invites articles, essays, case comments and book reviews on American law, in English or French, from the Supreme Court and presidential power, the administrative state after Loper Bright and the regulation of artificial intelligence, to sanctions, export controls, extraterritoriality, taxation and comparative perspectives. Manuscripts undergo double-blind peer review, with a decision usually within one week to one month, and are published in open access (CC BY 4.0). Optional abstracts are welcome by 31 January 2027; the deadline for full manuscripts is 31 March 2027. More information here.",
-    "European Yearbook of International Economic Law 2027 – Security in International and European Economic Law: The editors of the European Yearbook of International Economic Law (EYIEL) invite abstracts from scholars and practitioners at all career stages for the 2027 Focus Section, Security in International and European Economic Law. As geopolitical rivalry, economic dependencies and armed conflict bring security to the forefront, the Focus Section asks how economic law is changing and how it is used to pursue security objectives. Possible topics include economic coercion and anti-coercion instruments, unilateral sanctions, protecting property in armed conflict, how private (international) law responds to sanctions and export controls, and geoeconomics and the securitisation of the rules-based order. The General Section welcomes contributions on current developments in the field, as well as reviews of case law, practice and international organisations. Abstracts of up to 500 words should say which section they’re meant for, come with a short bio, and be sent as a single document to eyiel@leuphana.de by 15 December 2026. Authors will be notified in January 2027, and full papers (analytical, peer-reviewed, max. 12,000 words) are due 30 April 2027. Informal enquiries are welcome at the same address."
-   ],
-   "lede": "The Remedy Finder: Just Access e.V. has published the Remedy Finder, a free online tool mapping which international human rights complaint mechanisms are open to people in each country.",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://www.radiondekeluka.org/109082-table-ronde-violences-basees-sur-le-genre-en-centrafrique-proteger-les-victimes-et-combattre-limpunite",
-   "title": "Table Ronde: violences basées sur le genre en Centrafrique, protéger les victimes et combattre l’impunité",
-   "source": "Radio Ndeke Luka",
-   "desk": "car",
-   "published": "2026-11-29T07:04:52+00:00",
-   "seen": "2026-11-29T08:42:15+00:00",
-   "cats": [
-    "E Le Songo",
-    "Société",
-    "Table ronde"
-   ],
-   "lang": "fr",
-   "description": "Chaque année, du 25 novembre au 10 décembre, les 16 jours d’activisme mobilisent contre les violences basées sur le genre. En Centrafrique, la protection des victimes et l’accès à la justice restent des défis. Avec l’EUAM RCA et Radio Ndeke Luka, cette table ronde aborde les mécanismes de protection, l’accompagnement des survivantes et la lutte…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.radiondekeluka.org/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-10.10.30.jpeg",
-   "lede": "Chaque année, du 25 novembre au 10 décembre, les 16 jours d’activisme mobilisent contre les violences basées sur le genre. En Centrafrique, la protection des victimes et l’accès à la justice restent des défis.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/les-wagner-noirs-sont-ils-des-elements-de-larmee-nationale-ou-des-simples-miliciens-du-regime-formees-par-des-mercenaires-russes/",
-   "title": "Les Wagner noirs sont-ils des éléments de l’armée nationale ou des simples miliciens du régime formées par des mercenaires russes?",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-11-29T07:00:00+00:00",
-   "seen": "2026-11-29T08:42:15+00:00",
-   "cats": [
-    "Groupes armés et Rebelles",
-    "Twitter",
-    "Gouvernement",
-    "GroupesArmés",
-    "Wagner"
-   ],
-   "lang": "fr",
-   "description": "Un citoyen interroge sur la véritable nature des Wagner noirs en Centrafrique. Sont-ils des miliciens ou des membres de l'armée nationale ?",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/07/un-camerounais-wagner-noir-presentant-sa-medaille-de-reconnaissance-de-la-boucherie-humaine.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Un citoyen centrafricain a choisi les réseaux sociaux pour poser tout haut une question que beaucoup n’osent formuler qu’en privé. Dans un live diffusé ces derniers jours sur les réseaux sociaux, il interpelle directement les soi-disant autorités du pays sur la nature réelle des combattants connus sous le nom de Wagner noirs.",
-    "Sa question est claire: ces hommes font-ils partie de l’armée nationale, ou s’agit-il de milices rattachées au régime, formées par des mercenaires russes? Il ne mâche pas ses mots. Depuis des années, rappelle-t-il, les bras cassés de la septième république répètent partout que l’armée nationale monte en puissance. C’est le discours officiel, martelé à chaque occasion. Mais sur le terrain, rien ne vient confirmer cette montée en puissance annoncée.",
-    "Ce n’est pas une rumeur de quartier qu’il relaie. C’est lui, en son nom, face caméra, qui demande des comptes. Pour ce citoyen, le flou qui entoure le statut de ces combattants n’a rien d’une simple question: c’est une question de fond sur qui contrôle réellement la sécurité du pays.",
-    "À lire aussi: Bambouti souffle enfin: Wagner commence à lever son dispositif de guerre mondiale",
-    "Le climat de doute ne date pas d’hier. La récente demande d’audience adressée directement à l’empereur Faustin-Archange Touadera par ce groupe des miliciens armés du régime, en dehors de toute hiérarchie militaire classique, a déjà nourri les soupçons. Une telle démarche ressemble davantage à une revendication corporatiste qu’à un geste de discipline militaire.",
-    "L’histoire récente du pays a montré ce que coûte la prolifération de groupes armés parallèles, mal encadrés, difficiles à maîtriser une fois qu’ils gagnent en autonomie. Les alliances nouées dans l’urgence finissent souvent, plus tard, par devenir un problème à part entière.",
-    "La question reste posée, et elle vient d’un citoyen qui refuse d’attendre une réponse polie. Qui sont réellement ces hommes? Tant que les soi-disant autorités n’y répondront pas, le doute continuera de grandir en ligne comme ailleurs.",
-    "Ce citoyens prend l’exemple des miliciens Azandé, formés et équipés par les mercenaires russes sous la bénédiction de ces bras cassés de la septième république. Aujourd’hui, ces mêmes miliciens se retournent contre leurs formateurs criminels de Wagner et demandent leur départ du Haut-Mbomou. Mais contre toute attente, ces soi-disant autorités accusent maintenant l’opposition d’être derrière ces miliciens Azandé, alors qu’ils tentent de nier leur propre responsabilité dans cette histoire.",
-    "Alors, pour ce courageux centrafricain, Touadéra doit lui obligatoirement répondre si ces Wagner noirs sont-ils des éléments de l’armée nationale ou non?",
-    "La présence des mercenaires russes soulève des questions sur la sécurité nationale et l’implication des miliciens Azandé dans cette dynamique complexe."
-   ],
-   "lede": "Un citoyen interroge sur la véritable nature des Wagner noirs en Centrafrique. Sont-ils des miliciens ou des membres de l'armée nationale?",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.radiondekeluka.org/109081-mag-justice-bilan-des-assises-criminelles-de-la-cour-dappel-de-bambari",
-   "title": "Mag-Justice: bilan des assises criminelles de la Cour d’appel de Bambari",
-   "source": "Radio Ndeke Luka",
-   "desk": "car",
-   "published": "2026-11-29T06:59:53+00:00",
-   "seen": "2026-11-29T08:42:15+00:00",
-   "cats": [
-    "Justice",
-    "Magazine justice",
-    "L'Émission du jour"
-   ],
-   "lang": "fr",
-   "description": "Fr : Sa : Le Magazine Justice de cette semaine revient sur la session criminelle de la Cour d’appel de Bambari, tenue du 26 octobre au 20 novembre 2026. Quel bilan tirer de ces audiences ? Éléments de réponse avec Enock Sanzé, avocat général près ladite cour.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.radiondekeluka.org/wp-content/uploads/from-joomla/39d71e24bd005c9e86ae41a7436e7ddf.jpg",
-   "lede": "Fr: Sa: Le Magazine Justice de cette semaine revient sur la session criminelle de la Cour d’appel de Bambari, tenue du 26 octobre au 20 novembre 2026. Quel bilan tirer de ces audiences?",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/territoire-centrafricain-abandonne-a-wagner-quand-letat-echoue-a-garantir-la-simple-securite-de-ses-citoyens-66-ans-apres-lindependance/",
-   "title": "66 ans après l’indépendance, le Territoire centrafricain abandonné à Wagner, et l’État centrafricain échoue à garantir la simple sécurité de ses citoyens",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-11-29T06:00:00+00:00",
-   "seen": "2026-11-29T08:42:15+00:00",
-   "cats": [
-    "Gouvernance",
-    "Twitter",
-    "Wagner"
-   ],
-   "lang": "fr",
-   "description": "La République centrafricaine subit l'emprise de Wagner, 66 ans après son indépendance. Comment l'État abandonne-t-il ses citoyens à cette menace ?",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/10/les-mercenaires-russes-du-groupe-wagner-en-operation-dans-l-ouham-pende-non-loin-de-bocaranga.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Soixante-six ans après son indépendance, la République centrafricaine subit une nouvelle forme de colonisation menée par les mercenaires du groupe Wagner. L’autorité de l’ État s’est totalement effacée devant ces forces privées russes qui imposent leur loi, commettent des exactions sur les populations civiles et pillent les richesses du pays en toute impunité, sous le regard complaisant des dirigeants de Bangui.",
-    "Sur le terrain, la réalité quotidienne des habitants montre le renoncement total du gouvernement à assurer la protection du peuple. Dans la préfecture du Haut-Mbomou, notamment à Obo, la présence oppressive et les exactions de ces mercenaires paralysent la vie économique. Les citoyens ne peuvent plus circuler librement ni accéder à leurs champs, ce qui prive les marchés locaux de nourriture et plonge la population dans une détresse profonde.",
-    "À lire aussi: Le Diplôme “Exceptionnel”, le Passeport “Optionnel”: Bienvenue dans la septième République des faussaires et des criminels",
-    "Cette emprise coloniale exercée par Wagner brise également les circuits commerciaux avec les pays voisins comme le Soudan ou l’Ouganda. Au lieu de bâtir une armée véritablement nationale et souveraine, le régime de Faustin-Archange Touadéra a choisi d’asservir le pays à une milice étrangère pour sécuriser son propre fauteuil présidentiel, abandonnant la souveraineté nationale et livrant les citoyens à la terreur.",
-    "À lire aussi: Centrafrique: Touadéra, le président incompétent qui mène le pays vers la faillite, selon madame Luka-Luka",
-    "Les analyses de l’économiste Christian Libangue Bora sur la radio des nations unies Guira FM rappellent pourtant que la sécurité et la liberté de produire restent les piliers de toute relance. En remplaçant l’ancienne tutelle coloniale par l’occupation mercenaire de Wagner, le pouvoir actuel scelle la ruine économique du pays et condamne les Centrafricains à vivre soumis sur leur propre sol.",
-    "La situation de la sécurité centrafricaine se dégrade alors que les exactions Wagner paralysent la vie économique et sociale des habitants.",
-    "Note: les deux premiers groupes sont réservés uniquement aux publications officielles du CNC"
-   ],
-   "lede": "La République centrafricaine subit l'emprise de Wagner, 66 ans après son indépendance. Comment l'État abandonne-t-il ses citoyens à cette menace?",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.rfi.fr/fr/afrique/20261129-c%C3%B4te-d-ivoire-charles-bl%C3%A9-goud%C3%A9-c%C3%A9l%C3%A8bre-les-quatre-ans-de-son-retour-au-pays-lors-d-un-meeting-%C3%A0-yopougon",
-   "title": "Côte d'Ivoire: Charles Blé Goudé célèbre les quatre ans de son retour au pays lors d'un meeting à Yopougon",
-   "source": "RFI Afrique",
-   "desk": "car",
-   "published": "2026-11-29T05:26:36+00:00",
-   "seen": "2026-11-29T08:42:15+00:00",
-   "cats": [
-    "Afrique"
-   ],
-   "lang": "fr",
-   "description": "En Côte d’Ivoire, Charles Blé Goudé célèbre les quatre ans de son retour au pays, après son acquittement définitif par la Cour pénale internationale, où il était poursuivi notamment pour crimes contre l’humanité. Le président du Cojep, le Congrès panafricain pour la justice et l’égalité des peuples, a marqué cet anniversaire samedi après-midi à Yopougon, à l’ouest d’Abidjan, lors d’un meeting baptisé « Fête de la dignité et de l’espérance ». Une rencontre au cours de laquelle l’ex-leader des Jeunes Patriotes a réitéré ses ambitions de « diriger un jour la Côte d’Ivoire. »",
-   "image": "https://s.rfi.fr/media/display/ea048b24-ebb4-11f1-9790-f9cf020caef6/w:1024/p:16x9/IMG-0425.jpg",
-   "ftries": 3,
-   "lede": "En Côte d’Ivoire, Charles Blé Goudé célèbre les quatre ans de son retour au pays, après son acquittement définitif par la Cour pénale internationale, où il était poursuivi notamment pour crimes contre l’humanité.",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/selon-lavocat-me-mboe-dede-vianney-la-justice-a-bangui-sert-darme-politique-cachee-pour-attaquer-les-partis-dopposition/",
-   "title": "Selon l’avocat Me MBOE Dédé-Vianney, la justice à Bangui sert d’arme politique cachée pour attaquer les partis d’opposition",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-11-29T04:00:00+00:00",
-   "seen": "2026-11-29T08:42:15+00:00",
-   "cats": [
-    "Actualités en Centrafrique",
-    "Twitter"
-   ],
-   "lang": "fr",
-   "description": "Écouter l'articleTélécharger La question de l’indépendance de la magistrature se pose avec une acuité particulière en République Centrafricaine après les",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/arnaud-djoubaye-abazene-ministre-d-etat-charge-de-la-justice-en-centrafrique.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "La question de l’indépendance de la magistrature se pose avec une acuité particulière en République Centrafricaine après les récentes initiatives du ministère public. À travers une tribune publiée dans la revue « Le Reflet », l’avocat Me MBOE Dédé-Vianney livre une analyse rigoureuse de la communication du parquet de Bangui datée du 17 juin 2026. Selon ce juriste, les méthodes employées par les autorités judiciaires s’éloignent des principes fondamentaux de l’État de droit pour se mettre au service d’objectifs partisans.",
-    "L’élément déclencheur de cette prise de parole est l’intervention médiatique du premier substitut spécialisé du procureur de la République près le Tribunal de Grande Instance de Bangui. L’avocat Me MBOE Dédé-Vianney note que la forme et le contenu de ce message, destiné à l’opinion publique, posent un problème de positionnement. Au lieu de s’en tenir à une réserve prudente, le magistrat a choisi de citer nommément plusieurs figures majeures de l’échiquier politique national, parmi lesquelles Messieurs Meckassoua, Nguendet, Danzoumi, ou encore Sabone.",
-    "Cette désignation publique intervient alors que le procureur lui-même admet que les vérifications policières ne sont pas terminées. Pour l’auteur de l’article, procéder de la sorte cherche uniquement à créer un effet accusatoire immédiat dans l’esprit de la population. Cette méthode de décrédibilisation par l’opprobre s’attaque directement au principe de la présomption d’innocence, un droit pourtant garanti à chaque citoyen par les textes constitutionnels.",
-    "Un autre aspect de l’analyse de l’avocat concerne l’origine des accusations. Le communiqué officiel du parquet indique s’appuyer sur des rumeurs qui circulent sur les réseaux sociaux pour annoncer l’ouverture d’une enquête relative à des projets de déstabilisation. Si Me MBOE Dédé-Vianney ne conteste pas le fait qu’une enquête puisse démarrer à la suite d’informations publiques, il juge anormal que le parquet utilise ces canaux numériques non vérifiés comme base d’une communication officielle.",
-    "En effectuant un tri sélectif parmi les rumeurs pour cibler uniquement des contradicteurs déclarés de la gouvernance actuelle, la justice s’expose à devenir la caution institutionnelle de fausses informations. L’avocat rappelle l’existence de précédents, notamment en février 2024 avec les attaques verbales du procureur général contre le Bâtonnier Tiangaye et Me Mboli-Goumba, prouvant une habitude de l’intimidation envers ceux qui exercent leur esprit critique.",
-    "L’analyse juridique met en évidence le maintien de textes obsolètes dans le code de procédure pénale centrafricain, qui accordent toujours au Ministre de la justice le pouvoir de donner des instructions dans des affaires individuelles. Cependant, l’avocat rappelle que l’éthique de la profession de magistrat offre des garanties de résistance face aux ordres illégitimes, notamment par le respect du principe selon lequel la parole reste libre à l’audience.",
-    "Pour Me MBOE Dédé-Vianney, une justice crédible doit convaincre par la force des preuves et non par des annonces spectaculaires à la radio ou à la télévision. Il exhorte les magistrats du parquet à utiliser le cadre de la Conférence des Magistrats du Ministère public pour s’approprier pleinement leur déontologie et s’affranchir des pressions politiques. La survie de la démocratie centrafricaine dépend de la capacité de son système judiciaire à parler uniquement le langage du droit."
-   ],
-   "lede": "La question de l’indépendance de la magistrature se pose avec une acuité particulière en République Centrafricaine après les récentes initiatives du ministère public.",
-   "tags": [
-    "car"
    ]
   }
  ],
