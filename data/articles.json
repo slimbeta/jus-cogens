@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:45:37+00:00",
+ "updated": "2026-12-16T08:01:37+00:00",
  "briefing": {
   "headline": "Ukraine, victims and reparations and the Central African Republic",
   "period": "Dec 9–15",
@@ -44,6 +44,266 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://corbeaunews-centrafrique.org/ligue-centrafricaine-droits-homme-prisons/",
+   "title": "Maintenant en Centrafrique, la prison n’est plus un endroit où les gens peuvent aller et puis être rééduqués pour devenir des citoyens de demain: Joseph Bindoumi, le régime de la septième République transforme ses geôles en mouroirs",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-16T07:00:00+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "cats": [
+    "Droits de l'homme",
+    "régime",
+    "Touadéra"
+   ],
+   "lang": "fr",
+   "description": "Joseph Bindoumi accuse le régime de transformer les prisons centrafricaines en lieux où l'on ne ressort pas vivant. Le bilan des droits humains de la",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/Joseph-Bindoumi-President-de-la-ligue-centrafricaine-de-droit-de-lhomme.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "À l’occasion de la Journée internationale des droits de l’homme, célébrée ce 10 décembre, la Ligue centrafricaine des droits de l’Homme dresse un bilan sombre de la situation des droits humains en République centrafricaine. Pour son président, Joseph Bindoumi, les libertés d’aller et venir, d’opinion et d’association, ainsi que le respect des droits des détenus à la maison d’arrêt de Bimbo, du camp de Roux et de Ngaragba, restent des défis majeurs auxquels le gouvernement doit faire face.",
+    "Interrogé sur les principales violations enregistrées cette année par la Ligue centrafricaine des droits de l’homme, Joseph Bindoumi pointe d’abord les conditions de détention des citoyens. « Nous avons remarqué que les conditions de vie des prisonniers dans nos prisons ne sont plus de nature à garantir qu’ils sortiront vivants », déclare-t-il. Il explique que de graves maladies, comme la tuberculose, peuvent évoluer dans les grandes prisons, comme Ngaragba et le camp du Roux. « Nous croyons que la prison ne soit plus un endroit où les gens peuvent aller et puis être rééduqués pour devenir des citoyens de demain. Donc voilà les graves violations que nous avons connues », ajoute le président de la LCDH.",
+    "Joseph Bindoumi dénonce également des gens aujourd’hui en prison parce qu’ils ont manifesté leur droit à exercer leur association, citant pêle-mêle la liberté d’association, la liberté de communiquer et la liberté d’aller et venir. Il reconnaît toutefois des efforts du gouvernement, qui a permis la marche de l’opposition ainsi que celle de la majorité, tout en estimant que les autres associations, comme la Ligue centrafricaine des droits de l’homme, doivent être libres dans leur manière d’exercer et de parler de la vie humaine.",
+    "Sur la liberté de la vie, le bilan est tout aussi sombre. Joseph Bindoumi cite le cas de l’abbé Crépin, exécuté sommairement dans l’Omboumou, celui d’un travailleur de mine exécuté dans le chantier d’Assima, ainsi que d’autres exécutions qui ont eu lieu. Il évoque aussi les éboulements des mines, notamment à Zamboy, où le gouvernement a reconnu 49 morts alors que des organisations comme la sienne en ont compté davantage, des personnes ayant perdu la vie parce que des précautions n’ont pas été prises. Sur la liberté d’aller et venir, il rappelle le cas, dans l’Omboumou, de quatre personnes privées de leur liberté par des groupes armés: le sous-professeur de Bambouti, le commandant de brigade de Bambouti et deux agents de l’autorité nationale des élections. Le commandant de brigade s’est échappé, les trois autres ont été libérées grâce à la participation de tout le monde, y compris particulièrement les députés de la région de l’Omboumou.",
+    "À lire aussi: Centrafrique: madame Maxime Balalou veut reformer le guichet unique des entreprises pour simplifier les formalités administratives",
+    "Concernant la liberté d’expression et la liberté de la presse, Joseph Bindoumi estime que « la liberté de la presse aujourd’hui pose un grand problème ». Il rappelle que les journalistes eux-mêmes ont déclaré une journée sans information, prenant ainsi en compte l’absence de protection au niveau de la communication. « Si nous voulons être un état de droit, nous devons protéger les systèmes de communication dans notre pays. Nous avons la liberté d’informer les citoyens. Mais en même temps que nous informons les citoyens, nous ne devons pas tolérer que les journalistes soient menacés ou bien que les organes de presse soient menacés à cause de leur activité d’informer, de communiquer », insiste-t-il."
+   ],
+   "lede": "À l’occasion de la Journée internationale des droits de l’homme, célébrée ce 10 décembre, la Ligue centrafricaine des droits de l’Homme dresse un bilan sombre de la situation des droits humains en République centrafricaine.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.hrw.org/news/2026/12/16/ethiopian-migrants-abused-at-every-border",
+   "title": "Ethiopian Migrants Abused at Every Border",
+   "source": "Human Rights Watch",
+   "desk": "rights",
+   "published": "2026-12-16T05:01:00+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "description": "Ethiopian migrants and asylum seekers traveling the “Eastern Route” to Saudi Arabia face killings, torture, trafficking, arbitrary detention, or unlawful expulsion in every country they pass through, Human Rights Watch said in a report released today.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612rmr_djibouti_easternroute_desert.jpg?h=428bb050&itok=kCc9fuJW",
+   "paragraphs": [
+    "(Beirut) – Ethiopian migrants and asylum seekers traveling the “Eastern Route” to Saudi Arabia face killings, torture, trafficking, arbitrary detention, or unlawful expulsion in every country they pass through, Human Rights Watch said in a report released today.",
+    "The 65-page report, “ ‘I Lost So Much’: Killings and Abuses of Ethiopian Migrants Across the Eastern Route ,” documents abuse by traffickers and authorities in Djibouti, Yemen, and Saudi Arabia. Human Rights Watch found that Saudi border guards have continued to fire on Ethiopians, including children, three years after Human Rights Watch documented mass killings, which may amount to crimes against humanity, at the same border.",
+    "“Ethiopians trying to reach Saudi Arabia are detained and beaten in Djibouti, tortured for ransom in Yemen, shot at the Saudi border, and pushed back across the Gulf of Aden, with governments along the route adding to the abuses instead of stopping them,” said Nadia Hardman, senior advisor on refugee and migrant rights at Human Rights Watch. “Three years after Human Rights Watch exposed mass killings at the Yemen-Saudi border, Saudi border guards are still shooting and killing migrants and asylum seekers.”",
+    "The Eastern Route runs from the Horn of Africa across Djibouti and Yemen into Saudi Arabia and is one of the world’s busiest and most dangerous migration corridors. An estimated 110,000 people crossed into Yemen in 2025, 97 percent of them Ethiopian, and nearly as many entered in the first six months of 2026. Poverty, conflict, and climate change drive people from Ethiopia toward the Saudi labor market. Because there are almost no safe and legal migration pathways between the two countries, migrants depend on smuggling and trafficking networks that profit from and abuse them at every stage.",
+    "Human Rights Watch interviewed 40 Ethiopian migrants and asylum seekers who traveled the route between 2024 and 2026. Ethiopian migrants described arbitrary arrest in Djibouti and forced return to Ethiopia, including of refugees registered with the United Nations High Commissioner for Refugees (UNHCR).",
+    "Saudi Arabia unlawfully pushes Ethiopian migrants back into Yemen, and Yemen collectively expels many of them to Djibouti. Djibouti’s subsequent expulsion of some of these same people to Ethiopia, where some say they were detained or tortured, constitutes refoulement—the unlawful return of a person to face risks of persecution or torture—and violates Djibouti’s obligations under the 1951 Refugee Convention and its 1967 Protocol. Authorities in all three countries detained migrants without review or legal process and held children with adults, contrary to international law.",
+    "Yemeni authorities then expelled him by sea toward Djibouti. Djiboutian authorities arrested him twice, beat him, and deported him to Ethiopia in May 2026. He made his way back to Djibouti, where he remained unhoused and begging for food when Human Rights Watch interviewed him in May 2026.",
+    "Eighteen people interviewed said that Yemeni and Ethiopian traffickers held them in areas under Yemeni government control. They beat, burned, and electrocuted captives, filming the abuse to extort ransoms from relatives, and held some for six or seven months."
+   ],
+   "lede": "Ethiopian migrants and asylum seekers traveling the “Eastern Route” to Saudi Arabia face killings, torture, trafficking, arbitrary detention, or unlawful expulsion in every country they pass through, Human Rights Watch…"
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/centrafrique-andre-bouchia-presente-marie-reine-hassen-comme-la-nouvelle-cheffe-de-lopposition-et-salue-ses-denonciations-contre-wagner/",
+   "title": "Centrafrique: André Bouchia présente Marie-Reine Hassen comme la nouvelle cheffe de l’opposition et salue ses dénonciations contre Wagner",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-16T05:00:00+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "cats": [
+    "Opposition"
+   ],
+   "lang": "fr",
+   "description": "Dans une tribune consacrée à la situation politique centrafricaine, André Bouchia présente Marie-Reine Hassen comme une figure désormais",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/12/l-ancienne-ministre-marie-reine-hassen.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Dans une tribune consacrée à la situation politique centrafricaine, André Bouchia présente Marie-Reine Hassen comme une figure désormais incontournable de l’opposition au régime de Faustin-Archange Touadéra. Il salue notamment ses prises de position contre la présence du groupe Wagner en République centrafricaine et ses dénonciations des crimes humains et économiques qu’il attribue aux alliés du pouvoir.",
+    "Pour André Bouchia, Marie-Reine Hassen a rompu avec le silence observé, selon lui, par une partie de la classe politique centrafricaine depuis l’arrivée de Wagner dans le pays en 2017. Il estime que ses interventions dans les médias et sur les réseaux sociaux lui permettent de porter un discours politique plus ferme sur les conséquences de cette présence.",
+    "Dans sa tribune, André Bouchia décrit une opposition qui, pendant plusieurs années, n’aurait pas suffisamment dénoncé les exactions et les pratiques économiques attribuées aux éléments russes et à leurs alliés. Il écrit: « Depuis l’arrivée de Wagner en Centrafrique (2017-2026), aucune déclaration n’avait dénoncé avec suffisamment de force, sur des tribunes de haut niveau, les crimes humains et économiques sans précédent dont souffre pathétiquement le peuple ».",
+    "À lire aussi: Centrafrique: « Les mercenaires russes du groupe Wagner occupent nos écoles pendant que nos autorités gardent le silence », dénonce Ibrahim Moussa Ibrahim dans une interview à CNC",
+    "L’auteur reproche également au pouvoir de Bangui de marginaliser une partie de la population et ses adversaires politiques, tout en laissant, selon ses accusations, les ressources naturelles du pays faire l’objet de pillages. Il évoque notamment les richesses minières et forestières de la République centrafricaine.",
+    "À lire aussi: Dialogue politique en Centrafrique: Arsène Élien et la PJLOD exigent la libération des cinq leaders de la société civile avant toute nouvelle promesse de Touadéra",
+    "L’un des passages les plus significatifs de la tribune concerne la place que Marie-Reine Hassen pourrait désormais occuper dans l’opposition centrafricaine. André Bouchia va jusqu’à lui attribuer un rôle de premier plan, malgré son éloignement du territoire national.",
+    "À lire aussi: Agriculture: le million d’hectares imaginaires de Touadéra promis lors de sa campagne en 2020, pathétique ou folie?",
+    "« En observant cette femme d’État qui a sonné la fin du silence devant un auditoire sobre et averti, j’affirme qu’elle est désormais la cheffe de l’opposition, même loin de sa terre natale », écrit-il.",
+    "André Bouchia fonde cette appréciation sur les interventions publiques de Marie-Reine Hassen, notamment lors de conférences consacrées à la gouvernance en Afrique francophone, aux relations diplomatiques et aux rapports entre États souverains."
+   ],
+   "lede": "Dans une tribune consacrée à la situation politique centrafricaine, André Bouchia présente Marie-Reine Hassen comme une figure désormais incontournable de l’opposition au régime de Faustin-Archange Touadéra.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.hrw.org/news/2026/12/16/armenia-strengthens-domestic-violence-protection",
+   "title": "Armenia Strengthens Domestic Violence Protection",
+   "source": "Human Rights Watch",
+   "desk": "rights",
+   "published": "2026-12-16T05:00:00+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "description": "When Armine and her husband divorced, she left their jointly owned apartment, moving back in when he moved out. However her former husband later returned, and his shouting brought back memories of humiliation and abuse.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612wrd_eca_armenia_woman_home.jpg?h=208f0ddd&itok=xSOdV-uF",
+   "paragraphs": [
+    "When Armine (not her real name) and her husband divorced, she left their jointly owned apartment, moving back in when he moved out. However her former husband later returned, and his shouting brought back memories of humiliation and abuse. Armine feared for herself and their 10-year-old daughter, who has autism and, research indicates, may face heightened risks from violence and abuse.",
+    "Following his return, Armine repeatedly called the police for help. When he broke a window, officers said he had a right to be there. When he put her belongings out on the street, officers told her to file a complaint. Eventually, Armine felt she had no choice but to move into her parents’ home. She has been seeking her share of her and her husband’s joint property in the courts since 2019.",
+    "On December 11, Armenia’s parliament adopted legislative amendments that could strengthen protections for survivors like Armine. But previous reform efforts underscore the importance of effective enforcement.",
+    "Armenia’s domestic violence law, adopted in 2017, was an important step in closing some protection gaps, but it prioritized family reconciliation over survivors’ safety. In 2024, parliament removed references to \"restoring family harmony” and strengthened protective measures.",
+    "Still, implementation has fallen short. In May 2026, the Council of Europe Commissioner for Human Rights raised concerns that authorities continued to encourage reconciliation, even in cases of repeated violence, and inconsistently issued and enforced protection orders.",
+    "The new amendments abolish ineffective police warnings, introduce preventive police monitoring of perpetrators, expand mandatory rehabilitation requirements and the grounds for emergency intervention orders, and prioritize removing perpetrators, rather than survivors, from shared homes.",
+    "The amendments also strengthen criminal penalties, eliminate exemptions from criminal liability on grounds of remorse, make prosecution independent of survivors’ complaints, and limit repeated questioning of survivors.",
+    "As her daughter’s sole caregiver, Armine has limited employment opportunities, compounded by Armenia’s personal assistance program for people with disabilities that excludes children under 15. The broken window at Armine’s home was not just an additional expense and a reminder of her former husband’s control; it also posed a safety risk to her daughter.",
+    "Effective law enforcement oversight, accountability for officials who fail to protect survivors, a survivor-sensitive justice system, and accessible support services are essential to making these reforms meaningful."
+   ],
+   "lede": "When Armine and her husband divorced, she left their jointly owned apartment, moving back in when he moved out. However her former husband later returned, and his shouting brought back memories of humiliation and abuse."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXdXTVZ6eEtZcF96Tl9KTG5IdVZpQ04wTWxLQ2V2eElYcjU3Uk5iQWpHc2wyMmItTGNvZlFWV3oyTF82UUxNNjJhQkNFRXE1ODJMakpad2hkQks0YmJOeVhZRUlrUTYwNVVzOFJlZXB0TXFpSk53aG43S1VFMTlYRFlHZzNDZlF0SkdQbVRidWdweWVQb0dV?oc=5",
+   "title": "Belize and Guatemala Set Washington Talks Ahead of ICJ Ruling",
+   "source": "Greater Belize Media",
+   "desk": "courts",
+   "published": "2026-12-16T03:02:05+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.hrw.org/news/2026/12/15/bangladesh-horrific-prison-conditions-leave-detainees-at-risk",
+   "title": "Bangladesh: Horrific Prison Conditions Leave Detainees at Risk",
+   "source": "Human Rights Watch",
+   "desk": "rights",
+   "published": "2026-12-16T01:00:00+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "description": "Bangladesh authorities are depriving prisoners of adequate health care and proper living conditions risking disease and death.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612asia_bangladesh_Dhaka%20Central%20Jail.JPG?h=278c4d67&itok=YZLK7IPh",
+   "paragraphs": [
+    "(London) – Bangladesh authorities are depriving prisoners of adequate health care and proper living conditions risking disease and death, Human Rights Watch said today. Most prisoners are awaiting trial, often not yet formally charged and routinely denied bail, contributing to severe overcrowding.",
+    "Prison officials confirmed that as of December 2026, Bangladesh’s 75 prisons held 119,000 people, which is nearly three times the official capacity of 45,186, and about 50 percent more than at the beginning of the year. Around 85,000 of those prisoners are awaiting trial. The authorities confirmed more than 400 deaths in prison in the first 11 months of 2026, over double the number from the previous year. On December 7 and 9 alone, 7 prisoners at Keraniganj prison in Dhaka were reported to have died.",
+    "“Bangladesh’s prisons appear to have become places where a minor health problem can quickly become serious, and a treatable illness can become a death sentence,” said Meenakshi Ganguly deputy Asia director at Human Rights Watch. “The authorities are locking up more people than ever while leaving them without doctors, nurses, or ambulances, and detainees tell us there is no way to get care except by paying bribes.”",
+    "Human Rights Watch interviewed over 20 people, including officials, former prisoners, and prisoners’ families, and reviewed court orders, media reports, and open-source data. Former prisoners and relatives of inmates cited problems including inadequate food; poor hygiene and sanitation; limited health care; and lack of recreation or education. They said that families are barred from sending medicine, and prisoners are not taken to hospital when needed. Former prisoners also said that almost everything, from a place to sleep to a course of antibiotics or a hospital referral, requires a bribe.",
+    "Many prisoners come from poor families with little access to legal counsel. Successive authorities, including the Awami League government deposed after protests in 2024, the subsequent interim government, and the current government of Prime Minister Tarique Rahman, have also jailed political opponents.",
+    "Colonial-era prison legislation from 1894 is still in force. A proposed bill, the Correction Service Act, could improve welfare and is reportedly under consideration by the government.",
+    "According to interviews and media reports, only 2 of 162 sanctioned posts for prison doctors are filled, and instead doctors at government health facilities visit part-time. Jail authorities stated that around half of 95 nursing posts, and half of 11 laboratory technician posts are filled. The prison service has only 20 ambulances, leaving at least 55 facilities with no medically equipped vehicle. The prison service says that all the 76 “pharmacist” posts are filled.",
+    "Former prisoners said that clinics are usually run by a pharmacist or a prisoner trained to administer simple medical tests. A former prisoner at Kashimpur Central Jail-2, said that in January 2025, after he fell unconscious, other prisoners carried him hundreds of meters to the clinic. The only staff there was an inmate who checked his blood pressure and sugar levels and then discharged him."
+   ],
+   "lede": "Bangladesh authorities are depriving prisoners of adequate health care and proper living conditions risking disease and death."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1JoSC0xZkVXMVBCRUpCWW9OVGE2eEVUWkk2ckcza3ZpQmNnUGdtSFFCNjQxQnlyNUg1WjlXSk9oOWtEQ1kxUzZjNDlQSjNTeklUOUpHOFE4V2J2akpPblc5NHZnbnJ0dXNTX1JrMnVmZ3JrLURNWDVrNFBaNzNXWENxQm9oMTZrcHY3WEFMWGx3bWh5SFVmaQ?oc=5",
+   "title": "ICJ: ‘Justice on paper must become protection on the ground’",
+   "source": "civicus lens",
+   "desk": "courts",
+   "published": "2026-12-15T21:57:20+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://lieber.westpoint.edu/behind-controller-what-drone-course-kyiv-taught-me-about-ihl-part-i/",
+   "title": "Behind the Controller: What a Drone Course in Kyiv Taught Me About IHL",
+   "source": "Articles of War",
+   "desk": "analysis",
+   "published": "2026-12-15T20:44:27+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "cats": [
+    "AoW Posts",
+    "Blog",
+    "Emerging Technologies",
+    "Law of Armed Conflict",
+    "AI",
+    "Chiara Redaelli",
+    "civilian",
+    "distinction"
+   ],
+   "byline": "Lieber Institute",
+   "description": "The post focuses on author's experience in completing an aerial reconnaissance operator course at the Global Drone Academy in Kyiv.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://lieber.westpoint.edu/wp-content/uploads/2026/12/Drone_97e726.jpg",
+   "paragraphs": [
+    "Editors’ note: This is the first in a two-part post on the author’s legal reflections from completing a reconnaissance drone operator’s course in Ukraine.",
+    "In September 2026 I completed an aerial reconnaissance operator course at the Global Drone Academy in Kyiv. I was the only civilian in the group, and the only participant who could not speak Ukrainian. To my surprise, I turned out not to be a bad pilot. I suspect I owe this to my brother, who got a PlayStation when we were children: the controls are not so different, and, as with riding a bicycle, the fingers remember. A Ukrainian officer who trains drone pilots has said that experience with Grand Theft Auto is “a definite plus.” As it happens, I qualify.",
+    "Drones are now part of warfare almost everywhere in the world, and I wanted to understand what it means to fly one, to look at drones from the pilot’s perspective, and to grasp what this implies for my work on international humanitarian law (IHL) and international criminal law (ICL) as both a scholar and a practitioner. In this post I share the perspective of someone who has undergone military training on drones and ask what that experience reveals about the real challenges drones pose for IHL.",
+    "During one of our training flights, the feed showed a mother taking a stroll with her baby in a pram. A little later, an ambulance passed along the road below. I could see both with complete clarity. I thought of the videos we so often see in the news, in which drones hit civilians just like them; a woman walking down a street, an ambulance on its way to the wounded. Sitting behind the controller, I realized how easy it would be to strike them if the pilot did not know IHL or did not care about it.",
+    "That moment captures a paradox. A reconnaissance quadcopter of the kind flown daily at the front carries a camera with 56x hybrid zoom and a 640×512 thermal sensor. We were taught to fly around objects from different angles to recognize and distinguish details better, and to switch on screen recording at every take off. Used as designed, a drone brings the attacker’s eye to within meters of the target, keeps it there until impact, and leaves a record. When a drone kills a mother with a pram or hits a marked ambulance, it is rarely because the operator could not see.",
+    "My argument is therefore that drones, as such, are not the problem. Used in compliance with IHL, they can be among the most distinction-friendly weapons ever fielded. The challenges are real, but they are of three different kinds: 1) features of certain types of drones that loosen or sever the link between human judgment and the moment of attack; 2) patterns of use that expose civilians to risk even where individual strikes might be defensible; and 3) plain violations, which drones make easier to commit and, increasingly, harder to deny.",
+    "This first part explains why drones can be IHL friendly and examines the first category of challenge. Part II turns to the other two.",
+    "The obligation to “do everything feasible to verify” that a target is a military objective (Additional Protocol I (AP I), art. 57(2)(a)(i)) is context dependent, and technology raises the bar of what is feasible. An operator watching a live feed can do far more than a gun crew firing on grid coordinates. The drone operator can also comply with the duty to cancel or suspend an attack when it becomes apparent that the target is not a military objective (AP I, art. 57(2)(b)) until the very last seconds of flight."
+   ],
+   "lede": "The post focuses on author's experience in completing an aerial reconnaissance operator course at the Global Drone Academy in Kyiv."
+  },
+  {
+   "url": "https://www.justsecurity.org/178936/chiaroscuro-ai-human-rights/?utm_source=rss&utm_medium=rss&utm_campaign=chiaroscuro-ai-human-rights",
+   "title": "What’s in a Word? The Chiaroscuro Approach to AI and Human Rights",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-15T19:21:04+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "cats": [
+    "AI & Emerging Technology",
+    "Artificial Intelligence (AI)",
+    "Human Rights",
+    "International Law",
+    "Rule of Law",
+    "United Nations",
+    "Anthropic",
+    "Big Tech"
+   ],
+   "description": "Advocates must continue pressing for governments, companies, and others to include human rights standards in discussions of AI.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/GettyImages-2305086063.jpg",
+   "paragraphs": [
+    "Cambridge Dictionary’s 2026 word of the year is “human” because of the renewed societal focus on what makes us human and why that’s important given the exponential growth of AI capabilities. In its announcement, Cambridge Dictionary highlights recent appeals from Bill Gates, Geoffrey Hinton, Pope Leo XIV, and creatives as examples of this phenomenon.",
+    "The concern for the future of humankind goes from disastrous risks of human extinction to a range of serious safety and other risks that would profoundly change how humans live. Anthropic’s S-1 for its initial public offering (IPO) warned investors several times that advanced AI systems could “ pose catastrophic or existential risks to humanity .” Microsoft AI CEO Mustafa Suleyman has flagged concerns about efforts to grant personhood and rights for AI as well AI agents’ funding their own compute, which could enable them to become self-sustaining without human intervention. In an interview with biographer Walter Isaacson, SpaceX CEO Elon Musk noted humans will eventually not be able to control very advanced AI, but it could allow us to exist the way we allow chimps to exist. The list of concerns goes on, including with respect to the future of work, freedom of expression, privacy, and discrimination.",
+    "But despite the revival of a societal spotlight on “humans” in 2026, the language of “human rights” is often excised from key AI discussions. It is certainly ironic that AI discussions about human-centered or humanist approaches, human values, or human safety often neglect to mention existing global standards on human rights. Whether the omission is purposeful or not, it is a path paved with peril. Governments have incentives to brush aside human rights from such discussions to increase their grip on power, including by improperly controlling the information environment and surveilling their populations on an unimaginable scale. Companies have an incentive to sweep human rights under the rug to, among other things, maximize profits.",
+    "The omission of human rights from AI discussions on humanity is a problem that needs to be fixed in 2027.",
+    "While there are numerous calls to address serious AI concerns under the banner of “AI safety” or to manage them in alignment with “human values” or with “human-centered” guardrails, often the concept of “human rights” is omitted from such initiatives. For example, this month the UK’s King Charles and AI tech titans launched the Dumfries House Principles, a five-page document to commemorate a “ human-centered” approach to AI and safety issues that omits reference of human rights (it comes closest in stating “AI must obey” the laws of war). When the Security Council hosted an urgent high level meeting on AI in September, France (the Council’s Chair), a Co-Chair of the UN’s Independent International Scientific Panel on Artificial Intelligence, and the CEOs of Anthropic, OpenAI, and Hugging Face each delivered opening remarks, expressing concerns about the future of humankind but without reference to human rights. Also in September, Norway and Finland launched A Call for Control of Frontier AI Models on the margins of the UN General Assembly that highlights grave concerns for the future of humanity. This initiative now has over 35 countries and the EU as signatories, but neglects to mention human rights (though there is a broad reference to international law)."
+   ],
+   "lede": "Advocates must continue pressing for governments, companies, and others to include human rights standards in discussions of AI."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQclVaTUtVeXlacV9rekJKNWlYejVIVjNtbTlLRC1kZFYxVDhHZ1FucXRkZlVsY2Uyd0xsTjVtN19HODlWUjNiTU9NUTJrWTRBcF8xcFZmdnNKakd6SzFpaFRqWG1LazZudTQzaDNKcWNCcUNtYlVLbWhsV0ZnMG1mejUzZThMMnVtYUdJUjYzWWx5eDVxWUpMR1p1S2lxbE5jSkhVTDRPVVNaTzN6WFdyamdFVTlSODA?oc=5",
+   "title": "Centrafrique: trois condamnations de 30 à 40 ans de prison dans l’affaire Guen",
+   "source": "DAKARACTU.COM",
+   "desk": "car",
+   "published": "2026-12-15T18:24:00+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "tags": [
+    "car"
+   ],
+   "via_google": true,
+   "lang": "fr",
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.icc-cpi.int/news/statement-first-vice-president-international-criminal-court-judge-rosario-salvatore-aitala",
+   "title": "Statement of First Vice-President of the International Criminal Court, Judge Rosario Salvatore Aitala, at the award ceremony of the 2026 Sakharov Prize for Freedom of Thought",
+   "source": "International Criminal Court",
+   "desk": "courts",
+   "published": "2026-12-15T16:53:47+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "Madame President, Honourable Members of the European Parliament,Ladies and gentlemen,I am delighted and emotional to address you on behalf of the Court’s President, Judge Tomoko Akane, who was in the impossibility to travel to Strasbourg due to unpredictable circumstances. The Second Vice President Reine Alapini-Gansou and I are humbled to accept the Sakharov Prize on behalf of the International Criminal Court and its officials, Judges – some of whom are here with us today - prosecutors, legal and administrative officials, interns and visiting professionals. Our staff has never wavered and we could not be prouder of them. We accept it on behalf of the Judges who have been convicted to lengthy prison terms by the very same judge who has sentenced to nineteen years Mr Alexei Navalny, who was awarded the Sakharov in 2021 and died in a Russian penal colony three years later. We accept it on behalf of the Judges, two of which are European nationals, the prosecutors and the staff member who were sanctioned by the United States. We dedicate the Prize to the victims: scores of innocent children, women and men who have been targeted by man-made Evil; and to the organisations of civil society without whom the International Criminal Court would not exist. Some of them have paid a high price merely for having defended victims, and must be protected. The 50000 euros grant will go where it belongs, to the Trust Fund for Victims.*There is something profoundly revealing about having to reward someone for defending freedom. It means that, somewhere along the line, freedoms and rights have become a luxury, or, worse still, a crime. That telling the truth and standing up to those in power can land you in a grave, in prison, or on a financial black list. The Sakharov Prize stems from there. But it is also an indictment: against those who murder, persecute and repress and against a world that has learnt to look without seeing, to be outraged just for a few minutes and then to move on. We have a name for this form of surrender: indifference. Indifference is the most powerful driving force in history. For the Evil that afflicts us all is not solely due to the wicked conduct of a few but also to the cynicism of the many who allow them to get away with it. Indifference is the most effective ally of tyranny. Those in power may slaughter, imprison, persecute the innocents, silence their voice, erase their names. But their victory will be complete only when all the others will look the other way.*Today your powerful voice is breaking through silence. It is particularly significant that this award to the Court comes from the European Parliament, the seat of European democracy and our national democracies. For the peoples of Europe on whose behalf you speak are clamouring for violence to cease to be the paradigm and the yardstick of international relations. They are calling on their governments to wake up from their slumber of reason and return to dialogue. They demand that States, nations and peoples under unjust attack be defended - all of them; that the innocent be protected from atrocities; that accountability for international crimes be ensured by independent courts, our Court. That dignity be recognised for all human beings, simply by virtue of their being human.That is why young people are taking to the streets: because they reject the unjust world our generation is handing down to them. We must support their commitment to creating a fairer world, provided it always remains peaceful and democratic.*In this dark day and age, wars are being waged against the innocent and the defenceless. War is not just about bombs. It is about deportations, apartheid, persecutions. It is about terrorism. It is about the lack of water, bread that never arrives while your child is starving before your eyes. It is about homes reduced to rubble, hospitals that can no longer treat patients, schools in tatters, desecrated places of worship. It is about the future of children swept away before they can even imagine it. It is hope shattered into pieces.Whilst the Court was courageously and stubbornly protecting the victims of these atrocities, it was hit by a wave of coercive measures. Convictions, sanctions, threats, cyberattacks, smear campaigns. The common aim is to silence the Court; prevent it from telling the truth and holding those in power to account.But the Court has continued to tell the world that power comes with responsibility. That even in war there is a morality to be upheld. That if left abandoned, the victims would have no choice but to hate and seek violent revenge on other innocents, thereby perpetuating the eternal cycle of evil. *The European Union and the Court are carved from the very same piece of wood. The ban of wars of aggression, the rules of humanity governing hostilities and the supremacy of fundamental rights and human dignity over the omnipotence of governments and majorities. These principles are not the result of some pacifist illusion or a technocratic exercise in law-making: they stem of a trauma. From the world wars, genocides, persecution and destruction. These are not legal rules, they are the foundations of human civilisation.But international law does not exist in the abstract. It exists if we are prepared to protect it when it becomes inconvenient. We cannot defend human rights every other day; call for justice only when it suits us. Freedom cannot be a political preference. Justice cannot depend on geopolitical alliances. Human dignity must not be a diplomatic variable. That is why the Sakharov Prize is so important. Not because a diploma can stop the clash of arms, return a dead child to the mother, open a prison door. But because it prevents the silence of the persecuted from becoming the oblivion for us all. And because it reminds the European Union of the very reason for its own existence: to replace the law of the strongest with the strength of the law. If it forgets this lesson now, the EU will not merely lose influence, it will lose its very reason for existing.*The Court’s continued operation and independence are of vital importance to the Union. In defending the Court, Europe is defending its own values. The Treaty on European Union sets them out clearly. Article 2 places the rule of law among the Union’s founding values. Article 19 requires effective judicial protection in the fields covered by Union law, and judicial independence is essential to that protection. Article 21 calls on the Union to uphold human dignity, human rights, equality, solidarity and respect for international law in its action on the international stage.There is a fundamental question of sovereignty, too. States exercise their sovereignty when they ratify treaties and establish an international court with jurisdiction over the most serious crimes of concern to the international community. They exercise it when they prosecute crimes committed on their territory and when, through the Rome Statute, they accept the Court’s jurisdiction over crimes committed in their territories. For the Union and its Member States, sovereignty also means protecting their economic, financial, digital and political autonomy when third countries seek to dictate how individuals and businesses in the Union conduct themselves.Over the past two years, the Court has taken extraordinary measures to maintain its operations, protect its independence, safeguard its staff and continue to administer justice. We have undertaken a major transformation of our digital infrastructure, moving towards European technology solutions. We have secured health insurance coverage for our staff despite the sanctions and restructured our banking operations. These steps have enabled our judges, prosecutors, investigators and staff to continue carrying out the mandate entrusted to us. We have now reached the limits of what the Court can achieve alone. Addressing the remaining vulnerabilities requires political, legislative and institutional action.In October, the European Council reaffirmed the Union’s readiness to take all necessary measures to protect international courts and their officials. It stressed the importance of unimpeded access to financial and other services and asked the Commission to take steps to protect the Court and mitigate the impact of sanctions. That readiness must now translate into action. Banking is the most urgent priority. Nine out of ten of our financial transactions take place in the European Union. Yet our ability to make those transactions remains vulnerable to decisions taken outside it.In our discussions over the past few days, and in the months leading up to them, we have often been asked what the Court needs. Two steps are urgent.First, we have put forward a concrete proposal for a sovereign banking arrangement in euros. The Court would have access to an account with a central bank in the euro area, supported by a payment mechanism that preserves its financial autonomy. I want to underline one point directly to the Commission and to the governments with which we are discussing this proposal. The Court must retain full control over its own judicial, financial and administrative operations, in accordance with the Rome Statute. Decisions about those operations must remain with the Court.Second, for two years we have called for effective legal and regulatory protection. That means urgently bringing the US sanctions targeting the Court within the scope of the EU Blocking Statute to protect EU operators from their extraterritorial effects. This Parliament has already called for action under the Statute. It also means providing practical guidance to banks and other service providers, backed by coordinated action from supervisors to address overcompliance, with a view to defending European sovereignty.We respectfully but firmly call on the Member States, the Commission and the Council to act now. President von der Leyen, we are willing to build on the constructive discussions we have had with the Commission. We would welcome the opportunity to meet with you to discuss how we can move forward.*The European Union has a special responsibility, given its history and the fact that the Court operates within its territory. However, the Court is, and must always remain, profoundly universal. The continued, wholehearted support of all regional groups - Africa, Asia-Pacific, Latin America and the Carribean, Western Europe - is an essential prerequisite for the Court’s legitimacy. We have clearly felt this determination during the last Assembly of State Parties and we fully confide that all States Parties will support the measures which must be undertaken by the European Union within its own territory. *I will return, in conclusion, to indifference. For that is where the most difficult battle is fought. Indifference affects individuals and States alike. It speaks in very polite terms. It says: «It’s complicated». It says: «There’s nothing we can do». It says: «The world has always been like this». It says: «The stronger do whatever they have the strength to do, and the weaker are defeated». This is how moral surrender is built: through millions of renunciations of responsibility. The Sakharov Prize reminds us that there always comes a time when we have to choose which side to be on. Not choosing already means having chosen. That moment is now. The European Parliament has taken a stance today. So, we did. The question for us all is whether we will still be capable of calling things by their proper names. Whether we will be able to recognise behind statistics. Behind wars, humans. And behind judgments, vibrant lives. Because freedoms can be crushed. Justice can be mocked or condemned. For the question of freedoms, fundamental rights and human dignity are not problems of those who lose them, they are a compelling duty for all the others who witness that violent deprivation. We will never stand and watch. Stay with us.Thank you.Videos and Photographs Image ©ICC-CPI",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.icc-cpi.int/sites/default/files/styles/press_release/public/2026-12/20261215-icc-sakharov-prize.jpg?itok=3Dcvt_4K",
+   "paragraphs": [
+    "Remarks delivered by First Vice-President of the International Criminal Court Judge Rosario Salvatore Aitala, at the award ceremony of the 2026 Sakharov Prize for Freedom of Thought at the European Parliament in Strasbourg, France",
+    "I am delighted and emotional to address you on behalf of the Court’s President, Judge Tomoko Akane, who was in the impossibility to travel to Strasbourg due to unpredictable circumstances.",
+    "The Second Vice President Reine Alapini-Gansou and I are humbled to accept the Sakharov Prize on behalf of the International Criminal Court and its officials, Judges – some of whom are here with us today - prosecutors, legal and administrative officials, interns and visiting professionals. Our staff has never wavered and we could not be prouder of them.",
+    "We accept it on behalf of the Judges who have been convicted to lengthy prison terms by the very same judge who has sentenced to nineteen years Mr Alexei Navalny, who was awarded the Sakharov in 2021 and died in a Russian penal colony three years later.",
+    "We accept it on behalf of the Judges, two of which are European nationals, the prosecutors and the staff member who were sanctioned by the United States.",
+    "We dedicate the Prize to the victims: scores of innocent children, women and men who have been targeted by man-made Evil; and to the organisations of civil society without whom the International Criminal Court would not exist. Some of them have paid a high price merely for having defended victims, and must be protected. The 50000 euros grant will go where it belongs, to the Trust Fund for Victims.",
+    "There is something profoundly revealing about having to reward someone for defending freedom. It means that, somewhere along the line, freedoms and rights have become a luxury, or, worse still, a crime. That telling the truth and standing up to those in power can land you in a grave, in prison, or on a financial black list. The Sakharov Prize stems from there.",
+    "But it is also an indictment: against those who murder, persecute and repress and against a world that has learnt to look without seeing, to be outraged just for a few minutes and then to move on. We have a name for this form of surrender: indifference. Indifference is the most powerful driving force in history. For the Evil that afflicts us all is not solely due to the wicked conduct of a few but also to the cynicism of the many who allow them to get away with it. Indifference is the most effective ally of tyranny. Those in power may slaughter, imprison, persecute the innocents, silence their voice, erase their names. But their victory will be complete only when all the others will look the other way.",
+    "Today your powerful voice is breaking through silence. It is particularly significant that this award to the Court comes from the European Parliament, the seat of European democracy and our national democracies. For the peoples of Europe on whose behalf you speak are clamouring for violence to cease to be the paradigm and the yardstick of international relations. They are calling on their governments to wake up from their slumber of reason and return to dialogue. They demand that States, nations and peoples under unjust attack be defended - all of them; that the innocent be protected from atrocities; that accountability for international crimes be ensured by independent courts, our Court. That dignity be recognised for all human beings, simply by virtue of their being human."
+   ],
+   "lede": "Remarks delivered by First Vice-President of the International Criminal Court Judge Rosario Salvatore Aitala, at the award ceremony of the 2026 Sakharov Prize for Freedom of Thought at the European Parliament in Strasbourg, France"
+  },
   {
    "url": "https://www.radiondekeluka.org/109855-affaire-guen-beina-boybanda-et-bahara-reconnus-coupables-crimes-de-guerre-et-de-crimes-contre-lhumanite",
    "title": "Affaire Guen: Beina, Boybanda et Bahara, reconnus coupables crimes de guerre et de crimes contre l’humanité",
@@ -309,6 +569,41 @@
    "lede": "Today’s judgment is a testament to the tireless work of activists over more than twenty years"
   },
   {
+   "url": "https://www.justsecurity.org/178981/dozen-officers-jury-uss-cole-trial/?utm_source=rss&utm_medium=rss&utm_campaign=dozen-officers-jury-uss-cole-trial",
+   "title": "Guantanamo Dispatches: A Dozen Officers Chosen for First Capital Trial by Military Commission at Guantanamo",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-15T12:00:56+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "cats": [
+    "Armed Conflict",
+    "Counterterrorism",
+    "Courts & Litigation",
+    "Executive Branch",
+    "Military",
+    "Military Commissions",
+    "Rule of Law",
+    "Terrorism & Violent Extremism"
+   ],
+   "description": "Jury selection in the USS Cole Bombing trial at Guantanamo recessed until next year on Wednesday with twelve jurors chosen.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/GettyImages-171665925.jpg",
+   "paragraphs": [
+    "Jury selection in the USS Cole Bombing trial recessed until next year on Wednesday with 12 jurors chosen – the most recent being an Army major who specializes in “psy-ops,” or influence operations, and began his military career as a Navy journalist in the 1990s.",
+    "At least eight more panel members are required before the group is narrowed down to 12 jurors and six alternates next year.",
+    "The major was the first candidate for the panel from the Special Operations branch of the Army that tries to advance a U.S. agenda in foreign populations. It is colloquially called “psy-ops,” or psychological operations, which he said he joined after a more routine 2010-11 deployment to Afghanistan as a transportation officer distributing supplies to U.S. bases.",
+    "“Of course we don’t like the word ‘propaganda,’” he said in response to a question from defense lawyer Allison Miller. “But it is influence operations.”",
+    "As a juror, he said, he would consider justice to be “doing right by the victims and the accused not based on emotion.”",
+    "Seventeen U.S. sailors were killed when al-Qaeda suicide bombers attacked the Cole while it was on a routine refueling mission in the port of Aden, Yemen, on Oct. 12, 2000. The bombing was later seen as a harbinger of the 9/11 attacks. The major said he initially enlisted in the Navy Reserve in 1989 and acquired the specialty of “journalist” before leaving in the mid-1990s for family reasons. He returned to military service as an Army officer in 2009, he said, because the Navy considered him too old for a commission.",
+    "Lawyers for Abd al-Rahim al-Nashiri, the man accused of plotting the bombing, opposed his inclusion in the jury because of his views on the death penalty, his prior Navy service, his family ties to the military, and his support of veterans causes, one commemorating victims of the 9/11 attacks.",
+    "But the judge, Army Col. Matthew Fitzgerald, called the officer open-minded. While the major described himself as inclined to believe that a murderer who had no excuse deserved to die, he did not have “an inelastic attitude” toward capital punishment. He told lawyers questioning him that he was “prepared to be surprised” by what he learned in the course of the trial and potential sentencing.",
+    "The judge quoted a remark by the officer who said he would want to “conduct a cost-benefit analysis” on confinement for life and whether in some instances a life sentence would be worse.",
+    "The dozen panel members chosen so far include five from the Army, four from the Air Force, and one each from the Space Force, Marines, and Navy."
+   ],
+   "lede": "Jury selection in the USS Cole Bombing trial at Guantanamo recessed until next year on Wednesday with twelve jurors chosen."
+  },
+  {
    "url": "https://www.justsecurity.org/178873/uss-cole-bombing-trial-will-take-year/?utm_source=rss&utm_medium=rss&utm_campaign=uss-cole-bombing-trial-will-take-year",
    "title": "Guantanamo Dispatches: Judge Forecasts the USS Cole Bombing Trial Will Take a Year",
    "source": "Just Security",
@@ -342,6 +637,78 @@
     "The Air Force captain enlisted in the service nearly 20 years ago and was commissioned in the late 2010s. He said that he would not be influenced by the fact that two other alleged co-conspirators in the Cole bombing plot were killed in separate U.S. military drone strikes, in 2019 and 2012."
    ],
    "lede": "Jury selection in the USS Cole bombing case will need to continue into early next year, and the judge expects the trial to span all of 2027."
+  },
+  {
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+   "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+   "source": "UN News",
+   "desk": "rights",
+   "published": "2026-12-15T12:00:00+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "description": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/18-12-2023-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "In a new report, the Independent International Commission of Inquiry on Ukraine found that Russian authorities used schools to assimilate Ukrainian children, instil loyalty to Russia and erode their Ukrainian identity, with the ultimate goal of consolidating the occupation.",
+    "One young woman told investigators that her school targeted her for writing her name in Ukrainian, holding long and repeated meetings to pressure her into changing the spelling so it would sound “more Russian”.",
+    "Hundreds of thousands of children had no option but to attend schools following the Russian curriculum, with Russian as the language of instruction.",
+    "Ukrainian language, history and literature were removed and the teaching of Ukrainian was dropped entirely in 2025 by order of Russia’s Ministry of Education, the independent UN investigators noted.",
+    "Ukrainian textbooks and symbols were confiscated or destroyed, and positive references to Ukraine were banned.",
+    "Several young people told the Commission that history lessons focused on “how the Russian Federation liberated eastern Ukraine from Nazis”. One mother said the main message of patriotic events was that “Ukraine has never existed and all Ukrainians are Nazis”.",
+    "Military training also became part of school life. A practical military module introduced in 2024 – compulsory for boys and optional for girls, typically aged 14 to 18 – covered drills, weapons handling, firing exercises and the use of drones. Teaching equipment included models of Kalashnikov assault rifles, pistols and hand grenades.",
+    "Outside school, children were enrolled in State-backed youth organisations which ran summer camps and military competitions. One such organisation says more than 500,000 children and young people in the occupied areas have joined.",
+    "The Commission found that some young men from the occupied areas who had been through such programmes as children later joined the Russian military to fight against Ukraine and were killed in combat."
+   ],
+   "lede": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry…"
+  },
+  {
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
+   "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
+   "source": "UN News",
+   "desk": "rights",
+   "published": "2026-12-15T12:00:00+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "description": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Kenya-IGF-01.jpg/image560x340cropped.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "The Internet Governance Forum (IGF) is taking place in Nairobi as AI transforms economies, societies and the digital environment, underscoring the need for inclusive and effective measures.",
+    "In remarks to the official opening on Tuesday, UN Secretary-General António Guterres warned that rapid advances in frontier technologies are reshaping the very foundations of the internet, outpacing existing rules and norms.",
+    "“No government, company or community can govern this global digital network alone,” he said in a video message.",
+    "“Developing countries must have real representation in shaping AI guardrails, so must young people and all those most affected by technological change.”",
+    "Roughly 11,000 people from over 160 countries are taking part in the forum in person or online, including representatives from governments, private sector, civil society and the tech and academic communities as well as youth.",
+    "More than 250 sessions are planned, addressing issues such as AI and the internet, cybersecurity, digital inclusion and persistent divides. Currently, two billion people worldwide are still offline and the fear is that AI could deepen inequality.",
+    "The forum is a direct outcome of the World Summit on the Information Society (WSIS), a UN process held in 2003 and 2005 aimed at ensuring all people have access to the internet and emerging technology.",
+    "Nairobi marks the IGF’s 21st annual meeting and the first to be held since the UN General Assembly established it as a permanent forum last December.",
+    "“This is more than an institutional milestone; it is a mandate to deliver,” said Li Junhua, UN Under-Secretary-General for Economic and Social Affairs."
+   ],
+   "lede": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of…"
+  },
+  {
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+   "title": "Child homicide rates in Latin America and Caribbean triple global average",
+   "source": "UN News",
+   "desk": "rights",
+   "published": "2026-12-15T12:00:00+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "description": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-Costa-Rica-UNICEF.jpg/image560x340cropped.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Regional figures suggest the rate is 7.1 per 100,000 people, compared to 2.1 per 100,000 globally.",
+    "“Violence is taking childhood away from children across Latin America and the Caribbean sometimes in an instant, when a child is killed, but also every day when fear determines whether they can go to school, play outside, see their friends or simply move safely through their communities,” said UNICEF regional director Roberto Benes.",
+    "In Brazil alone, 2,079 children and adolescents were murdered last year, while child homicides in Ecuador rose more than sixfold between 2021 and 2025.",
+    "Costa Rica recorded about one child or adolescent killed every week in 2025, the same year the UN verified the killing of 339 children in Haiti, although reported numbers could be even higher.",
+    "Meanwhile, police figures from Jamaica indicate that 168 children aged 17 and under were murdered between 2020 and 2024 while hundreds more suffered gunshot wounds.",
+    "These killings are only the most visible part of a much deeper crisis as armed gangs and organized criminal groups infiltrate communities, schools and homes, exposing children to recruitment, exploitation, sexual violence, displacement and intimidation.",
+    "Martha*, a woman from Ecuador, used to make a living selling soft drinks, water and ice until extortion forced her to shut down. Then her children were threatened. After two of her sons were pressured to join gangs, she eventually sent them away.",
+    "“I was desperate. I felt alone and completely powerless,” she said. “No mother wants her children to be separated from her so suddenly.”",
+    "In many countries, recruitment and violence are forcing families to flee their homes while communities face growing pressure. Extortion networks have threatened schools, putting children, educators and communities at risk."
+   ],
+   "lede": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in…"
   },
   {
    "url": "https://www.radiondekeluka.org/109826-affaire-guen-la-cour-penale-speciale-reconnait-edmond-beina-francois-boybanda-et-jean-bahara-coupables-de-crimes-contre-lhumanite",
@@ -928,6 +1295,17 @@
    "lede": "Brussels–Geneva–Paris, 14 December 2026 – As States tighten migration controls, those who defend the rights of people on the move are facing (…)"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNnBFUG0xMktqSHY1aU5LVndnS2VjWEtkWm9tdmNGckZrd1lOOFlGQnlIVWRydVdxTm5JbDlTb1RYeGNmM0VaRHZyd0JJRHVyMWJrRUZkeHY4V1BmdmhJNVlxZ1VuU2cxcm5FZFVsRWNjWER3ZDBPemN5VXdyLUVLbjhqM0hiYm1EaGJXZ29UcWg3WXRZYVhIaHVMMHpLUlBhemZNTWtXUDFNYzhOQ2JkTjdYMm9QOElUVVE?oc=5",
+   "title": "Rohingya Justice Hangs Between International Law And Great-Power Politics",
+   "source": "Eurasia Review",
+   "desk": "courts",
+   "published": "2026-12-14T17:17:15+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHJaOC01bzd0Qlh6TWhZd3RWM1REdEpVTGlFUUlrV2FFclZpaXpQNFZRa0xHUjgxbTRlekM1cGowY0ZaVU1KLWRxaDNzVU5Id09sMGRpdVBKQW9ISWcweUxfLUlEaVZ0ajI3T2lodk5WT25yRnZFZ3NpYzhUdzluUGc2TzZHcVRGY3dGMmtFRThGelc2SHR1OGxZVHREOVdpSWZZN3pONGhaek1TMG1XbC1IRHNaMUpxM01zbjl6OA?oc=5",
    "title": "Germany says ICJ Rohingya genocide ruling undermines its bid to dismiss Israel arms sales case",
    "source": "Middle East Eye",
@@ -1035,6 +1413,17 @@
     "Mike Lochtchinin was arrested on 1 July 2025 at the Ubylinka border crossing in Pskov Region while travelling to Saint Petersburg to visit his seriously ill father. Mike Lochtchinin complained of torture and other ill-treatment in detention. His health has deteriorated and his sight has been seriously impaired while in detention."
    ],
    "lede": "This case is a vivid illustration of the abject failure of the Russian judicial system to serve any justice to those who have crossed the authorities."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWVRLYTFCLTNMWGlpNTEyWmZjZWJwaGtwbGU3Nl9GLUpuTkNjaDczbDc5VVROMnAwYnk1VjRER1pRRU9IUnRtS01oclVJaThTRTgzdGVXYUdYS1VRaHFFeXczbzgwR2otNFl2ZzlCcUZZZHhtelg0ZEJyQUpkbHh1VzVQaTBRS21HeTEwTURDX1pINFpLSG1aWVV2SjljUEU?oc=5",
+   "title": "Myanmar’s Buddhist far right is mobilising",
+   "source": "The Conversation",
+   "desk": "courts",
+   "published": "2026-12-14T14:40:27+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.icc-cpi.int/news/icc-terminates-proceedings-against-saif-al-islam-gaddafi-following-confirmation-his-passing",
@@ -1258,6 +1647,30 @@
     "Just Security ( Bluesky - Facebook - LinkedIn - Threads) is a forum on law, rights, and U.S. national security."
    ],
    "lede": "Collection of articles analyzing the critical dimensions of Israel’s strikes and responses from Iran and other actors."
+  },
+  {
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+   "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+   "source": "UN News",
+   "desk": "rights",
+   "published": "2026-12-14T12:00:00+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "description": "The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on Monday.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UNHRC-Volker-Turk.jpg/image560x340cropped.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Between 1 June and 30 November, the UN human rights office ( OHCHR) verified that 2,087 civilians were killed and some 12,400 injured in territory controlled by Ukraine, a 76 per cent increase on a year earlier. On Friday, a Russian strike on two buses in Zaporizhzhia city reportedly killed 27 people and injured 50.",
+    "Civilian casualties in occupied territory and in the Russian Federation are reportedly also rising, he said, though OHCHR could not verify the Russian authorities’ figures as it has not been granted access.",
+    "“This war is now being waged against civilians: by raining death and terror from the skies, and by targeting the heat and water systems they rely on,” Mr. Türk said, citing near-daily Russian attacks on Ukraine’s energy facilities since late September. Ukrainian attacks on electricity infrastructure in occupied territory have also caused prolonged power outages.",
+    "He also warned that the Russian authorities have threatened to confiscate at least 56,400 private properties in occupied territory unless owners register them by 1 January 2027, which requires obtaining a Russian passport and travelling to occupied territory.",
+    "Noting that autonomous weapons are reportedly being used against people and civilian infrastructure, he said: “We urgently need a global ban on such weapons.”",
+    "“This war must stop,” Mr. Türk said, urging the Russian Federation to immediately cease the use of armed force against Ukraine and withdraw its military forces.",
+    "The UN peacekeeping mission in the Democratic Republic of the Congo (DRC), MONUSCO, has reinforced protection around the Plaine Savo displacement site in Ituri province’s Djugu territory, following clashes between the Cooperative for the Development of the Congo (CODECO) and Convention for the People's Revolution (CRP) armed groups on 10 December.",
+    "Peacekeepers have deployed additional patrols to deter threats to displaced families and prevent further violence. The Mission remains on heightened alert and is coordinating closely with the Congolese Armed Forces (FARDC), community leaders and representatives of displaced communities.",
+    "On 11 December, peacekeepers met army representatives in Bule to discuss further measures to protect civilians, and the Mission has also stepped-up engagement with local civil society leaders to strengthen early warning."
+   ],
+   "lede": "The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on Monday."
   },
   {
    "url": "https://corbeaunews-centrafrique.org/centrafrique-des-employes-de-lunops-au-bord-de-la-rupture/",
@@ -1806,6 +2219,17 @@
    "desk": "analysis",
    "published": "2026-12-13T18:48:51+00:00",
    "seen": "2026-12-14T05:01:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTnB2Y01jb094bnJobHp4cGljWjAtVEx2azJSaGVEX0RlMnRGQTV3NGZOajYzWExYTFdHeEdmNTd2S1JsT3p1eHlGck9Dc0ZCdkpwUVA4TjhSbmprajQ2S0hjZDI5VXFmZTJicFNWeFdzcXlybTV5dVl1aS1CclRfaXJnUF83R1M3SVh1WGhfaTBzQ3Z1OXdkdXptQQ?oc=5",
+   "title": "Myanmar forms committee to review ICJ Rohingya ruling",
+   "source": "New Age BD",
+   "desk": "courts",
+   "published": "2026-12-13T14:24:00+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2669,6 +3093,17 @@
    "tags": [
     "car"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uSGxFc1dxc0dZdm5yNnJQeWtlUWRRbGhobEEtTGZYZWd1SWlNWkZaeFc0ZElsaHU0T094eC14WG5CREt6bVVFR053dXB3dGRrUHhFNXBzSEJJa1hGXzRQZTlUOElpSURqRDA4S3N3QnBlSHlYV3c?oc=5",
+   "title": "Myanmar rejects UN push to enforce ICJ ruling as ‘Propaganda’",
+   "source": "New Age BD",
+   "desk": "courts",
+   "published": "2026-12-11T09:03:00+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOei1LaF9BZkkyNVRnZDJ3aHZVWVBrTzBlM2xoTUxrUFBneDJxNElGRXNSVG9leUxleVRja09ZV1UyWVRMNW1CWmJWNDJPbFZ6bFloRnJjMjVzS0JVdkFZa1p5ZnloX2Z1UTZ1NTZYTmhQbHdhZWFiVFpLSXdvV0ZybjBSUXNmOEZURUJhTEJJRWt2Q3Z4dFZ0Nzg5bFZDSUF1QU1Z?oc=5",
@@ -5835,6 +6270,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sNXFOa2NIZ084dTJSaUJlWE04R1U5Q2xjajljdlZzQ1NyMndqdk1LWm9DdG5Tb0tkOXVac04zY2ludldoWXdsMnRCRlV2ZTd4eGlIZDRybUdsMkItRGdkdmo3VXg1RVcyRVHSAW5BVV95cUxPOGdRUHRERU1oYXJrSzQtRXhuNzJaX2kyTFpnNnNYU19MWEdSNl9nYTNuMjVmWjNla2szY1ZVVnloSTh5YTRHOHNJeGZvQjJKRUNoR3RuRzNBZWRfbjlCYzRFZ19oc0FVVEEtV1NSZw?oc=5",
+   "title": "Malaysia Returns 1,450 Myanmar Nationals Despite Genocide Ruling, Exposing Rift Between Border Control and Refugee Protection",
+   "source": "The Korea Post",
+   "desk": "courts",
+   "published": "2026-12-08T09:23:08+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://blogs.icrc.org/law-and-policy/2026/12/08/protection-from-sexual-violence-under-the-fourth-geneva-convention-a-gender-perspective/",
    "title": "Protection from sexual violence under the Fourth Geneva Convention: a gender perspective",
    "source": "ICRC Law & Policy",
@@ -6040,6 +6486,17 @@
    "tags": [
     "car"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IVW94SkRhZThpd3JiX1p1N3hUa3JaYU9nQVVjNEF4LTJTa3pENTZvYi1OcmdrSlhfdDVVMXNaNDNzaUsyYmROVzRmLUZueFd6N2kzMUtocHlKQ3B6S21DUXJLODd6bjNh?oc=5",
+   "title": "Owed to All, Claimed by One",
+   "source": "Völkerrechtsblog",
+   "desk": "courts",
+   "published": "2026-12-08T07:02:59+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://corbeaunews-centrafrique.org/centrafrique-comment-le-systeme-touadera-a-transforme-la-gouvernance-en-une-machine-a-se-nourrir-sur-le-dos-du-peuple/",
@@ -9681,6 +10138,21 @@
    "fetched": true
   },
   {
+   "url": "https://www.coalitionfortheicc.org/node/3909",
+   "title": "Lettre ouverte aux États parties au Statut de Rome sur la protection de la compétence et de l’indépendance de la Cour pénale internationale",
+   "source": "Coalition for the ICC",
+   "desk": "courts",
+   "published": "2026-12-02T17:37:46+00:00",
+   "seen": "2026-12-16T08:01:37+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "Date: 01 December 2026 Author: Anonymous Document type: Letter File: FR - Lettre ouverte aux États parties au Statut de Rome à l’approche de la 25e session de l’Assemblée des États parties .pdf Topics: Global justice for atrocities Campaign for Global Justice Rome Statute",
+   "ftries": 1,
+   "fetched": true,
+   "lede": "Date: 01 December 2026 Author: Anonymous Document type: Letter File: FR - Lettre ouverte aux États parties au Statut de Rome à l’approche de la 25e session de l’Assemblée des États parties .pdf Topics: Global justice…"
+  },
+  {
    "url": "https://www.fidh.org/fr/themes/defenseurs-des-droits-humains/tunisie-saif-ayadi-defenseur-des-droits-humains-et-membre-de-l",
    "title": "Tunisie: Saif Ayadi, défenseur des droits humains et membre de l'association Damj, visé par un avis de recherche et cible d'une campagne de haine en ligne",
    "source": "FIDH",
@@ -9940,512 +10412,6 @@
    "lede": "Presentation of the organisation The International Federation for Human Rights (FIDH) is an NGO that brings together nearly 200 civil society (…)",
    "tags": [
     "icc"
-   ]
-  },
-  {
-   "url": "https://www.fidh.org/fr/com/recrutement/terms-of-reference-for-the-final-evaluation-support-civil-society-s",
-   "title": "Terms of reference for the final evaluation: Support civil society's documentation and advocacy on grave human rights viola- tions committed by North Korea",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-12-02T13:30:00+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "description": "Presentation of the organisation The International Federation for Human Rights (FIDH) is an NGO that brings together nearly 200 civil society (…)",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Presentation of the organisation The International Federation for Human Rights (FIDH) is an NGO that brings together nearly 200 civil society organisations worldwide. Founded in 1922, it is committed to defending fundamental freedoms and the universality of rights as defined in the Universal Declaration of Human Rights. Independent of any government and recognized for its expertise, FIDH works to strengthen mechanisms for the protection of human rights and human rights defenders by conducting advocacy campaigns, investigating violations, and pursuing legal action. Its headquarters are in Paris, and its teams are present in Africa, Latin America, Asia, and Europe. FIDH also has delegations to the International Criminal Court in The Hague, the European Union in Brussels, the United Nations in Geneva, and the African Union in Nairobi. More information is available on its website: www.fidh.org. Program description Context This action, implemented from 19 November 2025 to 18 May 2027, addresses one of the world’s most severe human rights crises. North Korea is a uniquely closed and repressive system in which no independent civil society can exist: fundamental freedom of expression, association, and assembly is absent, and any attempt to create independent civil society organisations is impossible under those circumstances. Human rights CSOs therefore cannot operate inside the country, and those working from outside serve as an essential lifeline for documenting violations and advocating for justice.",
-    "South Korea provides the most viable environment for this work. It hosts the largest community of North Korean escapees, whose testimonies are the cornerstone of documentation, advocacy, and accountability initiatives, and offers access to the regional and international networks that amplify them. For decades, the UN, international NGOs, and civil society have documented widespread abuses (arbitrary detention, torture, public executions, severe restrictions on movement, and a system of political prison camps). As affirmed by the 2014 UN Commission of Inquiry (COI), these violations amount to crimes against humanity. Yet the leading South Korea-based organisations in this field now face an existential funding crisis. This action is both an emergency lifeline and a long-term investment. It prevents the collapse of the North Korean human rights movement at a time when funding cuts threaten to erase decades of documentation and advocacy. By stabilising partner organisations, and by leveraging international networks, the action ensures that victims’ voices are heard, that evidence of crimes against humanity is preserved, and that the international community remains equipped to pursue accountability. Crucially, the action’s outreach and engagement with governments, international organisations, and private sector actors will not only raise awareness of North Korea’s systemic abuses but will also highlight the urgent need to sustain the CSOs documenting them. These advocacy efforts will be structured to encourage potential donations and contributions from a wider pool of stakeholders, thereby reinforcing the movement’s financial sustainability. Without such support, critical work will be lost, abuses will go undocumented, and the global response to one of the world’s gravest human rights crises will be fatally weakened. Objectives and activities. Overall objective: Support civil society organizations (CSOs) in their efforts to document, advocate, and pursue accountability for grave human rights violations committed by North Korea. Specific objective 1: Strengthen documentation of grave human rights violations, including those amounting to international crimes. Specific objective 2: Strengthen evidence-based advocacy and accountability mechanisms for grave human rights violations in North Korea to improve the human rights situation for North Koreans."
-   ],
-   "lede": "Presentation of the organisation The International Federation for Human Rights (FIDH) is an NGO that brings together nearly 200 civil society (…)",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://opiniojuris.org/2026/12/02/grand-trials-banal-emotions-understanding-the-lundin-case-as-an-interaction-ritual-chain/",
-   "title": "Symposium on Emotions and International Law: Grand Trials, Banal Emotions – Understanding the Lundin Case as an Interaction Ritual Chain",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-12-02T13:00:00+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "cats": [
-    "Courts & Tribunals",
-    "Europe",
-    "Featured",
-    "General",
-    "Symposia",
-    "Themes",
-    "atrocity crimes",
-    "banality"
-   ],
-   "description": "[Nina Törnqvist is a researcher at the sociology department at Uppsala University, Sweden. Together with Isabel Schoultz, Lund university, and Fanny Holm, Umeå university, she is working on a resea…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/anking_abstract_watercolour_shapes_b54b1175-3ad7-4a3f-84b5-2cdc46fb14be.png?fit=1024%2C1024&ssl=1",
-   "paragraphs": [
-    "[ Nina Törnqvist is a researcher at the sociology department at Uppsala University, Sweden. Together with Isabel Schoultz, Lund university, and Fanny Holm, Umeå university, she is working on a research project entitled ‘ Justice and accountability for business involvement in international crimes: Legal struggles and strategies in the Lundin case’ funded by Riksbankens Jubileumsfond (2023–2026).]",
-    "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute.",
-    "Following a sober end-of-trial review of the defense’s cost estimates in the wood-paneled Courtroom 34, it was with light steps that the legal professionals of the Lundin case made their way down the staircase of the Stockholm District Court. The mood was almost cheerful, and one of the defense attorneys turned to me with a smile and said, “It feels a bit like a summer holiday vibe.” The summer vacation vibe is easy to understand—it was the end of May, and trucks loaded with exuberant high school graduates were driving around the streets of Stockholm. The feeling was also linked to the fact that this 346-day trial—by far the longest in Sweden’s history—had finally come to an end.",
-    "Since September 2023, the members of the court, prosecutors, defense attorneys and victims’ counsel had met every week from Tuesday to Thursday to determine what happened in Block 5A in southern Sudan between 1999 and 2003. Based on their respective professional roles, their mission has been to establish a robust basis for deciding whether the two indicted corporate executives of Lundin Oil (now Orrön Energy) can be held responsible for complicity in alleged atrocity crimes. During the court proceedings, the prosecutors have argued that the two defendants, Ian Lundin and Alexandre Schneiter, aided and abetted the alleged war crimes committed by the Sudanese government and pro-government militias, by means of various business agreements. While the prosecutors claim that the Sudanese military entered this area to secure the conditions necessary for oil exploration and extraction, the defense argues that there isn’t even any evidence that civilians were subjected to systematic and indiscriminate attacks and displacement. From a legal perspective, the questions addressed in the Lundin trial are complex with only limited case law to draw upon and the trial is expected to have far-reaching implications for legal practice and advocacy in relation to corporate accountability for atrocities.",
-    "While the Lundin trial is unique in many ways, the court proceedings themselves have been characterized by an atmosphere of ordinariness and monotonous routine. Emphasizing the banality of everyday interactions in court should not be taken as suggesting that these interactions are insignificant. On the contrary, this post aims to elucidate the importance of everyday encounters and their emotional undercurrents in cases involving international law, with a particular focus on emotional energy. Amid legal struggles over questions of credibility, the weight of evidence, and intent, how can disputes over a coffee maker, the routine opening and closing of the court day and feelings linked to summer vacations find a place in a trial focused on complicity in war crimes—and what role do these feelings play?"
-   ],
-   "lede": "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute."
-  },
-  {
-   "url": "https://www.justsecurity.org/117692/when-the-guardrails-erode-series/?utm_source=rss&utm_medium=rss&utm_campaign=when-the-guardrails-erode-series",
-   "title": "“When the Guardrails Erode” Series",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-02T12:00:14+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "cats": [
-    "Democracy & Rule of Law",
-    "Democratic Backsliding & Solutions",
-    "Executive Branch",
-    "Series",
-    "Accountability",
-    "Corruption",
-    "Democracy",
-    "Department of Justice (DOJ)"
-   ],
-   "description": "Bringing together expert analysis that traces this erosion, assesses the risks for democratic governance, and outlines pathways to rebuild or even reinvent these safeguards.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2025/07/GettyImages-2217838534.jpg",
-   "paragraphs": [
-    "The U.S. anti‑corruption architecture — from inspector‑general offices to transparency rules and enforcement units, and more — is being systematically weakened. In our series, When Guardrails Erode, we bring together expert analysis that traces this erosion, assesses the risks for democratic governance, and outlines pathways to rebuild or even reinvent these safeguards.",
-    "The series will expand regularly and is paired with a continuously updated Anti‑Corruption Tracker that documents every concrete action in one place. Forthcoming pieces explore international accountability measures, FOIA, the role of inspectors general, and what states can do to protect against weakened federal anti-corruption measures, and more.",
-    "Dani Schulkin ( LinkedIn - Bluesky - X) is the Director of Democracy Initiatives at Just Security. She previously served as Senior Counsel to the Deputy Attorney General and Senior Advisor to the Homeland Security Advisor.",
-    "Amy Markopoulos ( LinkedIn) is a former career corruption prosecutor and senior Justice Department official. She most recently served as an Associate Deputy Attorney General and Deputy Chief of Staff for the Deputy Attorney General.",
-    "Maya Nir is an Assistant Editor at Just Security and a Research Scholar at NYU School of Law."
-   ],
-   "lede": "Bringing together expert analysis that traces this erosion, assesses the risks for democratic governance, and outlines pathways to rebuild or even reinvent these safeguards."
-  },
-  {
-   "url": "https://www.justsecurity.org/157827/accountable-artificial-intelligence-series/?utm_source=rss&utm_medium=rss&utm_campaign=accountable-artificial-intelligence-series",
-   "title": "Filling the Accountability Gap in AI Governance Series",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-02T12:00:01+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "cats": [
-    "AI & Emerging Technology",
-    "Artificial Intelligence (AI)",
-    "Cyber",
-    "Democracy & Rule of Law",
-    "Intelligence & Surveillance",
-    "Oversight",
-    "Social Media Platforms",
-    "Accountability"
-   ],
-   "description": "As the risks of AI continue to mount, this series asks what ought to happen when AI risks manifest into real harm.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/09/GettyImages-2261087989.jpg",
-   "paragraphs": [
-    "As the risks of artificial intelligence continue to mount, the expert analysis in this series engages the fundamental question of what ought to happen when AI risks manifest into real harm. This series will interrogate who is responsible, and on what standard, for both risk assessment failures and actual harm accrued – and what the costs of ignoring AI risk may be in real terms.",
-    "Over the coming weeks, contributions will be added to this series by experts who offer a variety of differing perspectives that don’t often appear in the same conversations, ranging from economists and investors, engineers, and civil society actors to public policy experts and current or former members of the AI development industry.",
-    "Just Security ( Bluesky - Facebook - LinkedIn - Threads) is a forum on law, rights, and U.S. national security."
-   ],
-   "lede": "As the risks of AI continue to mount, this series asks what ought to happen when AI risks manifest into real harm."
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/12/eu-protect-the-icc-from-us-sanctions/",
-   "title": "EU: Protect the ICC from financial strangulation under US sanctions",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-12-02T11:37:47+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "description": "Amnesty International and the International Federation for Human Rights call on the EU to urgently ensure ICC can access the European Central Bank and other public banking solutions.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/07/GettyImages-2268302332-1024x690.jpg",
-   "paragraphs": [
-    "On the occasion of the Assembly of States Parties to the Rome Statute, the International Criminal Court (ICC) faces the imminent prospect of being unable to access fundamental banking services.",
-    "Amnesty International and the International Federation for Human Rights (FIDH) call on the European Union and its member states to urgently ensure the Court can access the European Central Bank (ECB) and other public banking solutions. These must be pursued immediately, alongside other urgent and concrete measures to protect the ICC against US sanctions.",
-    "By weaponizing the international financial system, and insisting on the extraterritorial application of its sanction laws, the US administration seeks to obstruct the Court’s operations and ultimately deprive victims of crimes under international law of their right to justice and reparations.",
-    "The extraterritorial effects of US sanctions and European banking overcompliance threaten the Court’s ability to receive contributions from States Parties, pay its staff and service providers, and carry out its judicial activities.",
-    "Solutions exist and are both legally and operationally feasible. There are precedents of Eurosystem central banks maintaining banking services for entities targeted by unilateral US sanctions, in accordance with European law.",
-    "Appeasement will not stop the US from attacking the ICC. If anything, it will open up a Pandora’s Box and lead to further attacks on other judicial institutions and multilateral bodies that displease the US.",
-    "“Appeasement will not stop the US from attacking the ICC. If anything, it will open up a Pandora’s Box and lead to further attacks on other judicial institutions and multilateral bodies that displease the US. The ICC must apply now to the ECB for a bank account and EU member states must support the application. The practical hurdles will be addressed as long as there is political will to protect international justice and to stand up to predatory behaviours,” said Agnès Callamard, Secretary General of Amnesty International.",
-    "Article 23 of the Statute of the European System of Central Banks and of the ECB expressly provides for the ECB and national central banks to open accounts for international organizations. This legal framework offers a concrete avenue to secure the ICC’s long-term access to financial services by drawing on existing European financial institutions and payment infrastructures.",
-    "Furthermore, a coalition of European publicly owned banks with limited exposure to US jurisdiction could ensure continued access to banking services for judges, prosecutors, Court staff and civil society organizations targeted by sanctions, in accordance with applicable law.",
-    "Amnesty International and FIDH call on European authorities, the ECB and other relevant financial institutions to implement these solutions without delay."
-   ],
-   "lede": "Amnesty International and the International Federation for Human Rights call on the EU to urgently ensure ICC can access the European Central Bank and other public banking solutions.",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://www.fidh.org/en/issues/international-justice/international-criminal-court-icc/eu-protect-the-icc-from-financial-strangulation-under-us-sanctions",
-   "title": "European Union: Protect the International Criminal Court from financial strangulation under United States sanctions",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-12-02T11:17:32+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "description": "On the occasion of the Assembly of States Parties (ASP) to the Rome Statute, the International Criminal Court (ICC) faces the imminent prospect of (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/fidh-6-5b3ff.jpg?1796210239",
-   "paragraphs": [
-    "On the occasion of the Assembly of States Parties (ASP) to the Rome Statute, the International Criminal Court (ICC) faces the imminent prospect of being unable to access fundamental banking services. Amnesty International and the International Federation for Human Rights (FIDH) call on the European Union and its Member States to urgently ensure the Court can access the European Central Bank (ECB) and other public banking solutions. These must be pursued immediately, alongside other urgent and concrete measures to protect the ICC against United States (US) sanctions.",
-    "The Hague, 2 December 2026. By weaponising the international financial system, and insisting on the extraterritorial application of its sanction laws, the US administration seeks to obstruct the Court’s operations and ultimately deprive victims of crimes under international law of their right to justice and reparations.",
-    "The extraterritorial effects of US sanctions and European banking overcompliance threaten the Court’s ability to receive contributions from States Parties, pay its staff and service providers, and carry out its judicial activities.",
-    "Solutions exist and are both legally and operationally feasible. There are precedents of Eurosystem central banks maintaining banking services for entities targeted by unilateral US sanctions, in accordance with European law.",
-    "\" Appeasement will not stop the US from attacking the ICC. If anything, it will open up a Pandora’s Box and lead to further attacks on other judicial institutions and multilateral bodies that displease the US. The ICC must apply now to the ECB for a bank account and EU member states must support the application. The practical hurdles will be addressed as long as there is political will to protect international justice and to stand up to predatory behaviours, \" said Agnès Callamard, Secretary General of Amnesty International.",
-    "Article 23 of the Statute of the European System of Central Banks and of the ECB expressly provides for the ECB and national central banks to open accounts for international organisations. This legal framework offers a concrete avenue to secure the ICC’s long-term access to financial services by drawing on existing European financial institutions and payment infrastructures.",
-    "Furthermore, a coalition of European publicly owned banks with limited exposure to US jurisdiction could ensure continued access to banking services for judges, prosecutors, Court staff and civil society organisations targeted by sanctions, in accordance with applicable law.",
-    "Amnesty International and FIDH call on European authorities, the ECB and other relevant financial institutions to implement these solutions without delay.",
-    "\" What is at stake is not simply the ability of the ICC to operate, but the very principle that justice must apply equally to all, regardless of political or economic power. Europe must demonstrate that its commitment to international justice is stronger than the economic pressure exerted by those seeking to evade accountability, \" said Alexis Deswaef, FIDH President."
-   ],
-   "lede": "On the occasion of the Assembly of States Parties (ASP) to the Rome Statute, the International Criminal Court (ICC) faces the imminent prospect of (…)",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckFKV0QwWW9nb3VBNXlrOHlBU1VzUzNUWFluS1UzRjFUemZId08xaHp1ZEwxc1hUbDZEdUZLV1VzNGdUOEt6WGRoblAzMVhuWmJ2WkN3Y0RScUlpSmlvZTZ3aEJQSnJKTW8yXzBkTFFwd1JLTzFrY2pzN28wRGsxQm9aMEw2cmdKUWtVcDNPZ0w0dkJnSFNxRzhNRjV2ZXVpd28yNGpKTjBOSFJBdTJqdEtheDJJQQ?oc=5",
-   "title": "ICJ ruling against Myanmar raises hopes for Rohingya justice: Experts - www.daily-sun.com",
-   "source": "Google News",
-   "desk": "courts",
-   "published": "2026-12-02T11:12:02+00:00",
-   "seen": "2026-12-06T13:24:41+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://opiniojuris.org/2026/12/02/law-pine-ceilings-and-symbolic-thresholds-in-swedens-video-mediated-trials/",
-   "title": "Symposium on Emotions and International Law: Pine Ceilings and Symbolic Thresholds in Sweden’s Video-mediated Trials",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-12-02T11:00:00+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "cats": [
-    "Courts & Tribunals",
-    "Europe",
-    "Featured",
-    "General",
-    "Symposia",
-    "Themes",
-    "emotions",
-    "Sweden"
-   ],
-   "description": "[Cecilia Y. Nordquist is a postdoctoral researcher at the Department of Sociology at Lund University, Sweden. This post draws on material collected within the project “Trials in Transition: A Study…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/anking_abstract_watercolour_shapes_97980f31-194c-4360-803e-aceebf926508.png?fit=1024%2C1024&ssl=1",
-   "paragraphs": [
-    "[ Cecilia Y. Nordquist is a postdoctoral researcher at the Department of Sociology at Lund University, Sweden. This post draws on material collected within the project “Trials in Transition: A Study of Video Links in Courtrooms” funded by the Swedish Research Council (2023-01183) led by Associate Professor Lisa Flower.]",
-    "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute.",
-    "It is early in the morning; I have taken my usual seat at the back of the courtroom in the public gallery. The atmosphere is calm and quiet, solemn as us socio-legal scholars would describe it. Prior to my entrance to the room, the loudspeakers lining the courtroom hallways announced the case and now, a compilation of one professional judge and three lay judges will hear a case of assault that took place within a penitentiary. The judges are physically present in the courtroom together with one of the defence lawyers while the two defendants, the plaintiff, the second defence lawyer and the prosecutor are joining online. The court clerk enters the meeting code into the video conferencing system, and an automated voice informs us: “you are now entering a Cisco meeting.” The prosecutor, the plaintiff and the defendants pop up on the screen immediately, seemingly unaware that the link has been connected. After about a minute, the defence lawyer appears; he is seen from below, above him pine ceilings reminiscent of a mountain cabin.",
-    "While the other actors seem to hear the judge as she greets them good morning, the pine ceiling-surrounded lawyer does not respond. Instead, he seems engulfed in another conversation on his headphones visibly hanging from his ears. Several attempts to contact the lawyer pass. The judge shifts her attention between the screen and her own laptop for a few moments until she turns back to the clerk and asks him to call the defence lawyer. This offers a pause to the interaction as well as a pause from the situational unease. The court clerk picks up the landline and dials a number. On the screen we see the defence lawyer answering the call; his video remains silent and we are only privy to the clerk’s side of the conversation. The clerk asks him to log out and in again to see if it helps, without success. The judge turns forward and says: “the court will be in recess to solve this issue.”",
-    "During this recess, I step outside the courtroom and have a conversation with the defence lawyer physically present in court. He tells me that they run into these issues daily and that “this courthouse in particular is rather old, I guess you could say that it’s on its’ last legs.” He explains that likes remote participation as it allows him to join a custody hearing remotely, while limiting delays to decisions on remand or release; yet the use of video links comes at a cost. This cost, he explains, is particularly tangible when the lawyer and the defendant participate in a trial from different locations. In these instances, a feeling for the interaction and the collaboration between them is lost as he is unable to “whisper something to [his] client, or easily step out to talk for a bit…” Our conversation is cut short as the loudspeakers announce that the court is back in session. The judge leans forward and says: “now, let’s make sure everyone is with us.” When the initial connectivity issues have been resolved, eating about half an hour of the scheduled time, the trial runs with only minor complications for the remainder of the proceeding."
-   ],
-   "lede": "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute."
-  },
-  {
-   "url": "https://www.icc-cpi.int/vacancy/head-end-user-services-unit-p-3-2",
-   "title": "Head, End-User Services Unit (P-3)",
-   "source": "International Criminal Court",
-   "desk": "courts",
-   "published": "2026-12-02T10:45:35+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Head, End-User Services Unit (P-3) Nthenya.Nguta@… Wed, 12/02/2026 - 11:45 Vacancy Title Head, End-User Services Unit (P-3) Duty Station The Hague - NL VAN 24626 Vacancy Category Professional Date Fri, 01/01/2027 - 23:59 Link https://career5.successfactors.eu/sfcareer/jobreqcareer?jobId=24626&company=1657261P",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Head, End-User Services Unit (P-3) Nthenya.Nguta@… Wed, 12/02/2026 - 11:45 Vacancy Title Head, End-User Services Unit (P-3) Duty Station The Hague - NL VAN 24626 Vacancy Category Professional Date Fri, 01/01/2027 …"
-  },
-  {
-   "url": "https://www.fidh.org/fr/regions/europe-asie-centrale/france/eau-et-chlordecone-les-antilles-saisissent-a-nouveau-le-conseil-de-l",
-   "title": "Eau et chlordécone: les Antilles saisissent à nouveau le Conseil de l'Europe",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-12-02T09:59:57+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "description": "La Fédération internationale pour les droits humains (FIDH), en coopération avec ses organisations membres Kimbé Rèd FWI et la Ligue des droits de (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/_fr_cl92-ac1dc.jpg?1796140237",
-   "paragraphs": [
-    "Genève, Paris, Pointe-à-Pitre, le 2 décembre 2026. En Guadeloupe et en Martinique, les crises de l’eau et du chlordécone sont aussi des crises de droits humains. Six mois après l’extension de la Charte sociale européenne (CSE) aux territoires français dits d’Outre-mer, les quatre organisations déposent une nouvelle réclamation collective devant le Comité européen des droits sociaux. Cette procédure fait suite à une première réclamation déposée en 2024 par la FIDH, en coopération avec Kimbé Rèd FWI et la LDH, déclarée irrecevable en 2025 au motif que la France n’avait pas étendu l’application de la Charte à ces territoires.",
-    "Cette position, fondée sur une clause héritée de l’époque coloniale, avait suscité une mobilisation citoyenne et institutionnelle, notamment à la suite de la campagne « Tous humains », menée par Kimbé Rèd FWI. Elle avait finalement conduit la France à étendre l’application de la Charte sociale européenne à ses territoires d’Outre-mer, le 1er mai 2026.",
-    "En Guadeloupe, jusqu’à 80 % de l’eau produite est perdue dans les réseaux de distribution. Les coupures peuvent durer plusieurs semaines, voire plusieurs mois. La vétusté des infrastructures, les défaillances des systèmes d’assainissement et la pollution au chlordécone affectent également la qualité de l’eau distribuée. Environ 380 000 personnes sont concernées par cette situation. Les organisations dénoncent l’incapacité persistante des autorités à garantir un accès effectif et continu à l’eau potable. Il s’agit pourtant d’un droit fondamental et d’une condition indispensable à la protection de la santé et de la dignité.",
-    "Chlordécone: plus de 90 % de la population contaminée, des victimes toujours sans réparation",
-    "En Guadeloupe et en Martinique, plus de 90 % de la population a été contaminée au chlordécone, un pesticide utilisé dans les bananeraies des deux îles de 1972 à 1993, dont la présence dans l’environnement, notamment dans les sols et l’eau, entraîne des risques pour la santé humaine. Cette catastrophe sanitaire et environnementale concerne environ 750 000 personnes. Malgré cela, les dispositifs de prévention, de suivi sanitaire, de réparation et d’indemnisation restent largement insuffisants au regard de l’ampleur des préjudices.",
-    "Pour Sabrina Cajoly, fondatrice de Kimbé Rèd FWI, la procédure répond à un objectif immédiat: « obtenir des mesures d’urgence permettant de soulager les souffrances de la population. Elle doit aussi ouvrir la voie à la réparation d’inégalités systémiques historiques. Au-delà des crises de l’eau et du chlordécone, c’est bien la question de la justice environnementale dans l’ensemble des territoires dits d’Outre-mer qui est posée. »",
-    "« Le défaut persistant de garantie de l’accès à l’eau potable et l’absence de réparation des conséquences de la contamination au chlordécone portent atteinte aux droits à la santé et à l’eau », déclare Temur Shakirov, directeur du programme Europe et Asie centrale de la CIJ. « La France doit garantir ces droits en Guadeloupe et en Martinique comme dans le reste du pays, sans discrimination. »"
-   ],
-   "lede": "La Fédération internationale pour les droits humains (FIDH), en coopération avec ses organisations membres Kimbé Rèd FWI et la Ligue des droits de (…)"
-  },
-  {
-   "url": "https://www.justiceinfo.net/en/169543-police-violence-transitional-justice-under-fire.html",
-   "title": "Police violence: transitional justice under fire",
-   "source": "Justice Info",
-   "desk": "courts",
-   "published": "2026-12-02T09:59:10+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "cats": [
-    "Other",
-    "Human rights"
-   ],
-   "description": "Justice Info turns its focus on police violence. Across four continents, where those in power view the police as a tool for protecting the regime rather than the people, transitional justice initiatives are striving to provide remedies.",
-   "image": "https://www.justiceinfo.net/wp-content/uploads/Violences-policieres-police-violence_@Malo-Kerfriden-Justice-Info.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Justice Info turns its focus on police violence. Across four continents, where those in power view the police as a tool for protecting the regime rather than the people, transitional justice initiatives are striving to provide remedies."
-  },
-  {
-   "url": "https://www.fidh.org/en/region/europe-central-asia/france/water-and-chlordecone-the-french-caribbean-turns-once-again-to-the",
-   "title": "Water and chlordecone: the French Caribbean turns once again to the Council of Europe",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-12-02T09:58:50+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "description": "The International Federation for Human Rights (FIDH), in cooperation with its member organisations Kimbé Rèd FWI and the French Ligue des droits (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/_fr_cl92-2-9b548.jpg?1796205543",
-   "paragraphs": [
-    "Geneva, Paris, Pointe-à-Pitre, 2 December 2026. In Guadeloupe and Martinique, the water and chlordecone crises are also human rights crises. Six months after the European Social Charter (ESC) was extended to France’s so-called overseas territories, the four organisations have lodged a new collective complaint with the European Committee of Social Rights. This follows an initial complaint filed in 2024 by FIDH, in cooperation with Kimbé Rèd FWI and LDH, which was declared inadmissible in 2025 on the ground that France had not extended the application of the Charter to these territories.",
-    "This exclusion, which rested on a clause inherited from the colonial era, prompted mobilisation among civil society and public institutions, notably following the \" Tous humains \" campaign led by Kimbé Rèd FWI. It ultimately led France to extend the application of the European Social Charter to Guadeloupe, Martinique and other so-called overseas territories on 1 May 2026.",
-    "In Guadeloupe, up to 80% of the water produced is lost through the distribution network. Water cuts can last for several weeks or even months. Ageing infrastructure, failures in sanitation systems and chlordecone contamination also affect the quality of the water supplied. Approximately 380,000 people are affected. The organisations denounce the ’ continued failure of the French authorities to guarantee effective and uninterrupted access to safe drinking water. Access to safe drinking water is a human right and an essential condition for protecting health and human dignity.",
-    "In Guadeloupe and Martinique, more than 90% of the population has been contaminated by chlordecone, a pesticide used on banana plantations on the two islands between 1972 and 1993. Its presence in the environment, particularly in soil and water, poses risks to human health. This public health and environmental disaster affects approximately 750,000 people. Despite this, prevention, health monitoring, redress and compensation measures remain largely inadequate given the scale of the harm suffered.",
-    "For Sabrina Cajoly, founder of Kimbé Rèd FWI, a FIDH member organisation in Guadeloupe, the proceedings serve an immediate purpose: \" to secure emergency measures that will alleviate the suffering of the population. They must also pave the way for redress for historical systemic inequalities. Beyond the water and chlordecone crises, the issue at stake is environmental justice across all of France’s so-called overseas territories. \"",
-    "\" The continued failure to ensure access to safe drinking water and to provide redress for the consequences of chlordecone contamination undermines the rights to health and to water, \" said Temur Shakirov, Director of the ICJ Europe and Central Asia Programme. \" This is incompatible with France’s obligations under the European Social Charter, including the rights to protection of health and to housing. France must guarantee these rights in Guadeloupe and Martinique as in the rest of the country, without discrimination. \""
-   ],
-   "lede": "The International Federation for Human Rights (FIDH), in cooperation with its member organisations Kimbé Rèd FWI and the French Ligue des droits (…)"
-  },
-  {
-   "url": "https://www.icc-cpi.int/vacancy/programme-support-assistant-g-4",
-   "title": "Programme Support Assistant (G-4)",
-   "source": "International Criminal Court",
-   "desk": "courts",
-   "published": "2026-12-02T09:51:45+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Programme Support Assistant (G-4) Aleksandra.Mac… Wed, 12/02/2026 - 10:51 Vacancy Title Programme Support Assistant (G-4) Duty Station The Hague, NL VAN 24625 Vacancy Category General Service Date Wed, 12/09/2026 - 23:59 Link https://career5.successfactors.eu/sfcareer/jobreqcareer?jobId=24625&company=1657261P",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Programme Support Assistant (G-4) Aleksandra.Mac… Wed, 12/02/2026 - 10:51 Vacancy Title Programme Support Assistant (G-4) Duty Station The Hague, NL VAN 24625 Vacancy Category General Service Date Wed, 12/09/2026 …"
-  },
-  {
-   "url": "https://opiniojuris.org/2026/12/02/the-past-that-pleads-sentimental-memory-as-a-technology-of-legal-argument-at-the-icj/",
-   "title": "Symposium on Emotions and International Law: The Past That Pleads – Sentimental Memory as a Technology of Legal Argument at the ICJ",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-12-02T09:00:00+00:00",
-   "seen": "2026-12-04T07:53:00+00:00",
-   "cats": [
-    "Featured",
-    "General",
-    "Public International Law",
-    "Symposia",
-    "Themes",
-    "emotions",
-    "Genocide Convention",
-    "International Court of Justice"
-   ],
-   "description": "[Emiliano J. Buis is Chair of Public International Law and an Associate Professor of Ancient Greek Law and Culture at the University of Buenos Aires. He is also a senior researcher at the Nati…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/anking_abstract_watercolour_shapes_9495b023-7a95-435d-b673-31ebbcab3403.png?fit=1024%2C1024&ssl=1",
-   "paragraphs": [
-    "[ Emiliano J. Buis is Chair of Public International Law and an Associate Professor of Ancient Greek Law and Culture at the University of Buenos Aires. He is also a senior researcher at the National Scientific and Technical Research Council (CONICET).]",
-    "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute.",
-    "When Nicaragua v. Germany returned in September to the Peace Palace in The Hague —the seat of the International Court of Justice (ICJ)— the vocabulary had changed. Nicaragua accuses Germany of failing to prevent, and of facilitating, genocide in Gaza, above all by supplying arms to Israel. The hearings of 7-10 September 2026 on Germany’s preliminary objections were technical: whether a dispute existed, whether Germany had accepted the Court’s jurisdiction, and the Monetary Gold principle, which bars the Court from ruling on the responsibility of an absent State (here, Israel). Two and a half years earlier, when Nicaragua sought urgent provisional measures, the case had sounded very different. Germany began its defence by speaking about the Shoah. Nicaragua began its case by recalling a date: 9 April 1984, when it had sued the United States before the same Court.",
-    "The contrast is revealing. We tend to picture litigation before the ICJ as rational persuasion carried out through treaties, custom, precedent and technical interpretation. Yet in the verbatim records States spend a good deal of time talking about their past: genocide, colonial rule, apartheid, nuclear testing, foreign intervention. Far from decorative, these passages usually come at the opening of a speech, or at the precise moment a State has to explain why it, of all States, is standing before the Court.",
-    "My argument is that collective memory functions in these proceedings as a technology of legal argument, a tool that does real persuasive work. I call the phenomenon sentimental memory, by which I mean the deliberate use of emotionally charged representations of a collective past to claim or reinforce normative authority in the present. Not every historical reference in a pleading qualifies. Memory becomes sentimental when its argumentative force depends on an affective residue that outlives the event itself. The label carries no pejorative sense: I do not suggest that these memories are inaccurate, or that agents are manipulating judges. My interest lies in the courtroom as one of the places where feelings (guilt, grief, fear, resentment, pride, solidarity) are converted into legal claims. Nicaragua v. Germany is my starting point, but I read it alongside two other disputes: the Marshall Islands’ claims against nuclear-armed States and South Africa’s genocide case against Israel. The parties and legal questions differ, but in each a State turns to an emotionally charged past to explain why it speaks and what the law requires. The argument concerns how States construct legal authority through memory, rather than whether such appeals ultimately determine judicial outcomes."
-   ],
-   "lede": "This contribution is part of a symposium on ‘Emotions and International Law’ based on a workshop held on 4-5 June 2026 at the Geneva Graduate Institute."
-  },
-  {
-   "url": "https://www.icc-cpi.int/vacancy/cloud-platform-engineer-p-3-0",
-   "title": "Cloud Platform Engineer (P-3)",
-   "source": "International Criminal Court",
-   "desk": "courts",
-   "published": "2026-12-02T08:52:40+00:00",
-   "seen": "2026-12-03T11:29:06+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Cloud Platform Engineer (P-3) Nthenya.Nguta@… Wed, 12/02/2026 - 09:52 Vacancy Title Cloud Platform Engineer (P-3) Duty Station The Hague - NL VAN 24591 Vacancy Category Professional Date Fri, 01/01/2027 - 23:59 Link https://career5.successfactors.eu/sfcareer/jobreqcareer?jobId=24591&company=1657261P",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Cloud Platform Engineer (P-3) Nthenya.Nguta@… Wed, 12/02/2026 - 09:52 Vacancy Title Cloud Platform Engineer (P-3) Duty Station The Hague - NL VAN 24591 Vacancy Category Professional Date Fri, 01/01/2027 - 23:59 Link…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDZhWnJMRWY5bHA0aURQWHNlNmZ4Wkc3NWo1dDJkRm5QMVhjQ3R0T2FvVXhidGxUcHliLXpOaWs0QUNHT3lwRndTRi1jQjVXUEg2MHk1UnVKdEZEWTVvNk5sbDlvZjhOVzRmbE1hMkVSTHRsOW90R3ZmdFFuc0xkQlNCRGhXNFE5Vkk0YkNrM2NXTVV3UlVIcUdWUVJiUXE2ZnNVMFM3dlNNaFFf?oc=5",
-   "title": "Merchant Ships as Drone Launchpads – Maritime Law and Aviation Law at the Crossroads",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-12-02T08:09:22+00:00",
-   "seen": "2026-12-05T23:14:07+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.ejiltalk.org/merchant-ships-as-drone-launchpads-maritime-law-and-aviation-law-at-the-crossroads/",
-   "title": "Merchant Ships as Drone Launchpads – Maritime Law and Aviation Law at the Crossroads",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-12-02T08:00:33+00:00",
-   "seen": "2026-12-02T08:57:59+00:00",
-   "cats": [
-    "Armed Conflict",
-    "Arms Control",
-    "EJIL Analysis",
-    "Geneva Conventions",
-    "International Humanitarian Law",
-    "International Law and Technology",
-    "Jurisdiction",
-    "Law of the Sea"
-   ],
-   "description": "Background of the Discussion It was recently reported that two seafarers were prosecuted by the authorities of Singapore (in separate cases) under the Singaporean Air Navigation Act 1966 and the 20…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.ejiltalk.org/wp-content/uploads/2023/10/thomas-vimare-IZ01rjX0XQA-unsplash-scaled-1-scaled.jpg",
-   "paragraphs": [
-    "It was recently reported that two seafarers were prosecuted by the authorities of Singapore (in separate cases) under the Singaporean Air Navigation Act 1966 and the 2019 unmanned aircraft regulations of Singapore. Apparently, both seafarers flew drones – without a permit – from tankers anchored off Singapore, located in the Territorial Sea. Both seafarers operated the drones solely for recreational purposes. However, the drone flights took place within a five-kilometer exclusion zone, in the proximity of Changi Airport, at heights of roughly 43 and 76 meters. The administrative fines amounted to SGD 5,000 and SGD 3,000. One tanker was locally registered, the other tanker was foreign-registered. In October 2026, the Maritime and Port Authority followed up with Port Marine Notice No. 136 of 2026 (on “ Operation of Unmanned Aircraft over Singapore Port Waters ”) making reference to a notice of the Civil Aviation Authority of Singapore (CAAS). It reminded shipping companies and masters that aviation rules apply to unmanned aircraft (UA) launched from ships. Specifically, the reminder refers to the fact that “ it is an offence to operate an unregistered registrable UA within a No-Fly Zone without the requisite permits ”. Offenders could be fined with up to SGD 50,000 or jailed up to two years, or both.",
-    "In a broader context, this reminder raises interesting questions about legal regime interaction in areas of emerging technology. “Flyable equipment” will play an increasing role in commercial shipping operations. Singapore itself is the best practical example for this development because its port, one of the most important ports in the world, is leading in digitalization and has also authorized the official use of harbor drone services for a number of years already. Cargo-drone commercial delivery systems for ships at anchor and other commercial service uses of drones in ports and at sea will dramatically expand over the next years. This commercial development frequently just follows initial military usages: The war between Russia and Ukraine is widely seen as a massive catalyst for the deployment of weaponized drones and other types of service drones. In September 2026, the Black Sea witnessed the first ever autonomous naval drone-to-drone battle as part of which a Ukrainian drone boat destroyed a Russia naval drone. In another “world’s first”, in October 2026, Ukraine airlifted a wounded soldier from the front line by drone (in this case, the drone was a heavy “hexacopter”, piloted by a remote operator and, reportedly, the related evacuation capacities will soon scale up).",
-    "The following analysis is not centered in a military context. Warships and other State vessels are excluded from the discussion, and so are attribution and the law of armed conflict. Rather, the discussion will relate to “flyable equipment” on commercial ships and how this matter needs to be regulated efficiently at the crossroads of international maritime regulation and civil aviation law. However, the frequently used term “hybrid warfare” or “hybrid purposes” play a role in the discussion. There is a real-world risk of unidentified unmanned aerial vehicles (UAV)-based sabotage or espionage that could also be linked back to commercial vessels. Obviously, in the initial Singaporean example, the involved seafarers did not realize that flying a drone on board a tanker could be a matter of concern and did not intend to cause any harm. However, comparable cases have occurred in other parts of the world and the evidence on harmlessness is not always that clear: In September 2025, German authorities searched the cargo ship “Scanlark” in the Kiel Canal on suspicion that a drone had been launched from the ship to observe a warship. The most spectacular case occurred in the same month: French forces boarded the tanker “Boracay” off the Atlantic coast of western France in the Bay of Biscay near Saint-Nazaire to investigate the potentially fraudulent flag State registration of the ship. In March 2026, a court in Brest convicted the master of the “Boracay” (in absentia) for refusing to comply with the boarding order of the French naval authorities. One of the reasons for the boarding was initially linked to the fact that the ship had passed Denmark earlier, exactly during drone sightings that had forced the temporary closure of the airports of Copenhagen and Aalborg. At the same time, drones were also spotted near sensitive Danish military facilities and critical infrastructure in Denmark and northern Germany. Although the drone sightings in Denmark showed tracking matches with the earlier navigational patterns of the “Boracay”, this matter was later not fully investigated. Two other ships could have acted as potential launch platforms as well because they were also operating near the Danish coast during the drone incidents."
-   ],
-   "lede": "It was recently reported that two seafarers were prosecuted by the authorities of Singapore (in separate cases) under the Singaporean Air Navigation Act 1966 and the 2019 unmanned aircraft regulations of Singapore."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSS1uZHJ2aENPMkkyYTNQY3lUcmRHY2lxSzN3OEJnVHJreTdvSE1NbkZ2bDhNYjV2aWtWZmRKaGFTel93VEdwZGo1RWpKckVDTkpYc2lSVU9zY0U2cEpxV1hQUTFYVE9CSDVETE5EQVZaVmJZdzJBRFFjY2hxQ1VuazZCLVpPQkI2empvbEhkSDA?oc=5",
-   "title": "Myanmar junta continues war crimes despite ICJ ruling",
-   "source": "Burma News International",
-   "desk": "courts",
-   "published": "2026-12-02T08:00:00+00:00",
-   "seen": "2026-12-15T16:45:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CeDlrZGxSOG1SMHRJN3VGVTVwUkFzeVVnZXNiTWlEeXFNRHF5ZFltV3BDbVZzUUI0Zm9qVzdzTVhtVXFFWlR3N2hfZkhMRVd2YWtFam9tMmdKUkdoU243WGJaZ2txZzJkb0R6N1RUTHlJVjFXWFVHMExB?oc=5",
-   "title": "Genocide",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-12-02T08:00:00+00:00",
-   "seen": "2026-12-07T15:11:55+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/mahamat-zene-abrass-justice-kaga/",
-   "title": "Kaga-Bandoro: la famille de Mahamat Zène Abrass, dit « 11-11 », réclame justice et s’interroge sur le silence autour de sa mort",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-12-02T07:00:00+00:00",
-   "seen": "2026-12-02T08:57:59+00:00",
-   "cats": [
-    "Actualités en Centrafrique"
-   ],
-   "lang": "fr",
-   "description": "La famille de Mahamat Zène Abrass exige toute la vérité sur sa mort à Kaga-Bandoro et dénonce le silence autour des 90 millions de FCFA emportés.",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/11/feu-mahamat-zene-abrass-connu-sous-le-nom-de-11-11.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "La famille de Mahamat Zène Abrass, originaire de Kaga-Bandoro, réclame l’ouverture d’une enquête sérieuse sur les circonstances de sa mort. Plusieurs éléments concernant ses activités commerciales et une somme de 90 millions de FCFA évoquée par ses proches alimentent les interrogations de la famille, qui déplore l’absence de réaction depuis les faits.",
-    "Dans un entretien exclusif accordé à la rédaction de Corbeau News Centrafrique, Abdelkarim Mahamat Zène, fils du défunt, demande que toute la lumière soit faite sur la mort de son père. Il affirme que sa famille attend toujours la vérité et que les responsables éventuels répondent de leurs actes devant la justice.",
-    "Mahamat Zène Abrass occupait le poste de délégué des commerçants au marché à bétail de Kaga-Bandoro. Dans le cadre de ses activités, il servait notamment d’intermédiaire dans les transactions commerciales portant sur l’achat de bœufs.",
-    "À lire aussi: Selon l’avocat Me MBOE Dédé-Vianney, la justice à Bangui sert d’arme politique cachée pour attaquer les partis d’opposition",
-    "Des commerçants installés à Bangui lui transféraient régulièrement de l’argent pour effectuer des achats de bétail à Kaga-Bandoro. Il assurait ainsi une fonction d’intermédiaire entre les acheteurs de la capitale et les vendeurs.",
-    "À lire aussi: 66 ans après l’indépendance, le Territoire centrafricain abandonné à Wagner, et l’État centrafricain échoue à garantir la simple sécurité de ses citoyens",
-    "Selon les déclarations de quelques proches de la victime, une somme de 90 millions de FCFA destinée à ces opérations commerciales aurait été emportée lors d’une perquisition effectuée à son domicile.",
-    "Dans sa déclaration à CNC, Abdelkarim Mahamat Zène insiste sur la nécessité d’obtenir des réponses judiciaires. Il affirme que sa famille ne recherche ni vengeance ni haine, mais souhaite connaître les circonstances exactes de la mort de son père.",
-    "« Nous demandons simplement la vérité, une enquête sérieuse et que les responsables de sa mort répondent de leurs actes devant la justice », déclare-il.",
-    "Le fils du défunt déplore également le temps écoulé sans que sa famille obtienne, selon lui, les réponses attendues."
-   ],
-   "lede": "La famille de Mahamat Zène Abrass exige toute la vérité sur sa mort à Kaga-Bandoro et dénonce le silence autour des 90 millions de FCFA emportés.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261202-abolition-de-l-esclavage-il-y-a-une-omission-totale-sur-la-traite-transsaharienne-pour-biram-dah-abeid",
-   "title": "Abolition de l'esclavage: «Il y a une omission totale sur la traite transsaharienne» pour Biram Dah Abeid",
-   "source": "RFI Afrique",
-   "desk": "car",
-   "published": "2026-12-02T06:16:50+00:00",
-   "seen": "2026-12-02T08:57:59+00:00",
-   "cats": [
-    "Le grand invité Afrique"
-   ],
-   "lang": "fr",
-   "description": "Ce mercredi 2 décembre 2026 est la Journée internationale pour l'abolition de l'esclavage. Cette année a été marquée par l'adoption à l'ONU d'une résolution qui qualifie la traite des esclaves africains…",
-   "image": "https://s.rfi.fr/media/display/3fdf10b2-0e47-11ea-993f-005056a9aa4d/w:1024/p:16x9/000_par7911783_0.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Ce mercredi 2 décembre 2026 est la Journée internationale pour l'abolition de l'esclavage. Cette année a été marquée par l'adoption à l'ONU d'une résolution qui qualifie la traite des esclaves africains de « plus grave crime contre l'humanité ». C'était en mars dernier. Le projet de résolution était porté par le Ghana. Mais certains militants anti-esclavagistes dénoncent ce texte, ils appellent les Nations unies et l'Union africaine à revoir leur copie. C'est le cas de Biram Dah Abeid, président de l'IRA (Initiative pour la résurgence du mouvement abolitionniste) et figure de l'opposition mauritanienne. Il plaide pour une prise en compte de la traite intra-africaine, et dénonce aussi la persistance des pratiques esclavagistes en Mauritanie. Il répond aux questions de Magali Lagrange.",
-    "À lire aussi 178 ans après l'abolition de l'esclavage, les députés français abrogent à l'unanimité le Code noir"
-   ],
-   "lede": "Ce mercredi 2 décembre 2026 est la Journée internationale pour l'abolition de l'esclavage."
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings",
-   "title": "DR Congo: Islamist Armed Group’s Wave of Killings",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-12-02T05:00:01+00:00",
-   "seen": "2026-12-02T08:57:59+00:00",
-   "description": "The Islamic State-affiliated Allied Democratic Forces (ADF) killed several dozen villagers and attacked health centers on November 5, 2026 in an Ebola-affected area of North Kivu province, eastern Democratic Republic of Congo.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/11/202612afr_drc_beni_graves.jpeg?h=b3d415c6&itok=e9PirDqD",
-   "paragraphs": [
-    "(Kinshasa) – The Islamic State-affiliated Allied Democratic Forces (ADF) killed several dozen villagers and attacked health centers on November 5, 2026, in an Ebola-affected area of North Kivu province, eastern Democratic Republic of Congo, Human Rights Watch said today. The attack on the village of Cantine in Beni territory follows a wave of killings from May 30 to July 15 around the city of Beni that killed at least 61 civilians.",
-    "The ADF, which currently operates in areas heavily affected by the Ebola epidemic, has targeted and summarily killed civilians, including children, abducted others, and destroyed civilian property, acts that amount to war crimes. The earlier attacks were on the towns of Ngadi on May 30, Mbau on June 2, Munzambayi on June 11, Kididiwe on June 12, and Mangina on July 14 and 15.",
-    "“The brutal killings by the Allied Democratic Forces have put area residents in constant fear of the next attack,” said Janet Ngokadi, senior Congo researcher at Human Rights Watch. “The Congolese military’s failure to respond effectively after receiving repeated warnings underscores the urgent need for the government to strengthen measures to protect civilians.”",
-    "Between June 1 and November 10, Human Rights Watch interviewed 38 people by phone in North Kivu and 2 in person in Kinshasa, Congo’s capital, including witnesses to attacks, relatives of victims, local residents, civil society representatives, journalists, medical staff, United Nations staff, and Congolese authorities. Human Rights Watch also interviewed the military governor of North Kivu on November 13 and discussed the findings by phone with the Office of the Congolese Minister of Communications and Media on August 31. The minister responded to questions in a letter dated September 18.",
-    "The ADF has long been implicated in serious abuses against civilians in eastern Congo. Formed in Uganda, the ADF moved into eastern Congo in 1995. The armed group intensified attacks against civilians in 2014 and declared allegiance to the Islamic State in 2017. A joint operation by Ugandan and Congolese forces beginning in November 2021, known as “Operation Shujaa ,” pushed the ADF out of their strongholds around Beni, forcing them to retreat into more remote areas of North Kivu and Ituri, Haut-Uele, and Tshopo provinces.",
-    "Human Rights Watch documented numerous ADF massacres in Ituri and North Kivu in 2025 and early 2026. The attacks that began on May 30 were the first against Beni city and its surroundings since the ADF withdrew from the area more than three years ago.",
-    "“People started to flee their houses, but the [ADF] caught them and brought them back one by one,” said an Indigenous group member who witnessed the attack on Ngadi. “I was also caught, but thanks to God I managed to escape. Then they started to kill my people while I was still close by. I saw them decapitate them with machetes.”",
-    "The attack on Cantine followed rumors of an ADF presence near the village that caused some residents to flee and alert the authorities. Two residents reported that on November 5 at about 10 p.m., ADF fighters attacked the outskirts of the town, burning houses with people inside. The total number of casualties has not yet been established, but the World Health Organization reported that 66 civilians were killed, including three health workers, and that three health facilities were looted and burned."
-   ],
-   "lede": "The Islamic State-affiliated Allied Democratic Forces (ADF) killed several dozen villagers and attacked health centers on November 5, 2026 in an Ebola-affected area of North Kivu province, eastern Democratic Republic of Congo."
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/daniel-darlan-journaliste-radio-bangui/",
-   "title": "Centrafrique: Chris Can révèle une facette méconnue du parcours de Danièle Darlan, ancienne présidente de la Cour constitutionnelle",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-12-02T05:00:00+00:00",
-   "seen": "2026-12-02T08:57:59+00:00",
-   "cats": [
-    "Actualités en Centrafrique",
-    "CourConstitutionnelle",
-    "politique"
-   ],
-   "lang": "fr",
-   "description": "Découvrez comment Daniel Darlan, figure majeure de Centrafrique, a fait ses débuts professionnels dans le journalisme à Radio Bangui en 1971.",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/daniele-darlan-de-la-cour-constitutionnelle.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Avant de devenir juriste, enseignante et présidente de la Cour constitutionnelle, Danièle Darlan avait fait ses premiers pas dans le journalisme à Radio Bangui, en 1971. Une découverte historique racontée par Chris Can, dit « l’attaquant de pointe », qui remet en lumière une page méconnue de la vie de cette grande personnalité centrafricaine.Danièle Darlan, ancienne présidente de la Cour constitutionnelle de la République centrafricaine, a commencé son parcours professionnel par une ambition que peu de Centrafricains lui connaissaient: devenir journaliste.",
-    "Cette information, rapportée par Chris Can, connu sous le surnom de « l’attaquant de pointe », constitue une découverte particulièrement intéressante sur les premières années de cette personnalité qui a marqué l’histoire institutionnelle et universitaire du pays.En 1971, après l’obtention de son baccalauréat, la jeune Danièle Darlan ne rêve pas encore de magistrature ni de responsabilités institutionnelles. Son ambition est de travailler dans une rédaction et de participer à la fabrication de l’information radiophonique.Pour concrétiser ce projet, elle prend elle-même l’initiative d’écrire au directeur de Radio Bangui.",
-    "Dans sa lettre, elle sollicite un stage pendant les vacances scolaires. Sa démarche aboutit favorablement. Elle est admise comme pigiste au sein de la rédaction de la radio nationale.Danièle Darlan, une jeune bachelière dans les studios de Radio BanguiAffectée au service du Journal parlé, elle travaille sous la supervision de Raymond Nzengou. Elle découvre les différentes étapes de préparation des éditions, apprend les méthodes rédactionnelles et se familiarise avec les exigences du journalisme radiophonique.Selon le récit de Chris Can, cette première expérience ne se limite pas à une simple observation.",
-    "À lire aussi: À l’école primaire de Mboki, un seul enseignant contractuel et 6 « maîtres-parents » pour tous les élèves",
-    "Danièle Darlan participe véritablement aux activités de la rédaction. Après plusieurs semaines d’apprentissage, elle a même l’occasion de prendre part à la présentation du Journal parlé.Elle précise toutefois qu’elle ne présentait pas seule les éditions, compte tenu de la durée relativement courte de sa formation.À cette époque, elle réside à Sica 1 et rejoint la station par ses propres moyens. Son passage à Radio Bangui dure environ deux à trois mois.",
-    "À lire aussi: Prison de Ngaragba à Bangui: dénonciations entre détenus, placements au cachot et affrontement entre le régisseur et le chef de sécurité",
-    "Une période courte, mais suffisamment importante pour lui laisser des souvenirs positifs.En octobre 1971, elle quitte déjà la République centrafricaine pour poursuivre ses études supérieures en France. Cette première expérience journalistique prend ainsi fin, avant que le droit et l’enseignement ne deviennent les principaux domaines de sa carrière.Une découverte remarquable sur une personnalité qui a marqué la CentrafriqueL’intérêt du récit de Chris Can réside dans cette facette rarement évoquée du parcours de Danièle Darlan."
-   ],
-   "lede": "Découvrez comment Daniel Darlan, figure majeure de Centrafrique, a fait ses débuts professionnels dans le journalisme à Radio Bangui en 1971.",
-   "tags": [
-    "car"
    ]
   }
  ],
