@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:36:35+00:00",
+ "updated": "2026-12-18T05:14:48+00:00",
  "briefing": {
   "headline": "Ukraine, the Central African Republic and the Special Criminal Court",
   "period": "Dec 11–17",
@@ -44,6 +44,37 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHhMTW02Q2k3blhrVkU1eFVRQjNGay1ILTZLdHVDdVZGY0w4cF9MYU5aVkpzQUFSUXhvYkV6YXZVSnpNNE80X0dnejhQbElqWm42RmZ4M082WnE4SGhMclZ4MlBqNEVEbl9aTkpUbTdBRTg3ZUVOS3ltODBpd2pvNnRLQnpNLTRXSFFIdmpReVk2WnlYSy1GWUNNR29zUU9wVmc?oc=5",
+   "title": "ICJ ruling on Rohingya puts ASEAN’s relevance at stake",
+   "source": "Lowy Institute",
+   "desk": "courts",
+   "published": "2026-12-18T02:00:00+00:00",
+   "seen": "2026-12-18T05:14:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.amnesty.org/en/latest/news/2026/12/ecuador-mujeres-buscadoras-de-personas-desaparecidas-se-enfrentan-a-abandono-estatal/",
+   "title": "Ecuador: Women searchers of missing persons face state abandonment",
+   "source": "Amnesty International",
+   "desk": "rights",
+   "published": "2026-12-18T01:11:00+00:00",
+   "seen": "2026-12-18T05:14:48+00:00",
+   "description": "Women leading the search for more than 50 people allegedly disappeared by the military under President Daniel Noboa’s administration in Ecuador face alarming abandonment by the authorities and stalled criminal investigations that prevent them from learning the whereabouts of their loved ones, Amnesty International said today. “On the eve of the first International Day of…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.amnesty.org/en/wp-content/uploads/2019/12/whoweare_2944x1224_header.jpg",
+   "paragraphs": [
+    "“On the eve of the first International Day of Recognition for Women Searchers of Missing Persons, proclaimed by the United Nations this year, Ecuador has an enormous responsibility, still pending, towards the mothers, aunts, sisters and daughters of victims of enforced disappearance in the country. The authorities must urgently recognize and protect them and guarantee their right to know the truth about what happened to their loved ones,” said Ana Piquer, Amnesty International’s Director for the Americas.",
+    "“On the eve of the first International Day of Recognition for Women Searchers of Missing Persons, proclaimed by the United Nations this year, Ecuador has an enormous responsibility, still pending, towards the mothers, aunts, sisters and daughters of victims of enforced disappearance in the country. The authorities must urgently recognize and protect them and guarantee their right to know the truth about what happened to their loved ones”.",
+    "From 2024 to date, the Attorney General’s Office has opened criminal investigations into the possible enforced disappearance of at least 43 people at the hands of the military in Ecuador. Meanwhile, the organization CDH Guayaquil has recorded 53 cases. The disappearances have occurred in the context of the extensive military deployment ordered by President Daniel Noboa to combat organized crime groups, particularly along Ecuador’s coast. In the absence of responses from the state, the families of disappeared persons formed the Committee of Families for Truth and Justice in 2025, a group made up predominantly of women. This Committee serves as a network for mutual support and information-sharing, while also carrying out advocacy activities at the local and international levels to pressure the authorities to make progress in the search and investigations.",
+    "Despite the Committee’s remarkable efforts and repeated international calls, the whereabouts of the vast majority of disappeared persons remain unknown, and those suspected of criminal responsibility for these crimes have yet to be brought to justice. To a large extent, this has been the result of the Ministry of Defence’s lack of cooperation with the investigations, as it refuses to provide information about the security operations after which the victims disappeared.",
+    "The lack of access to justice, truth and reparations has had an enormous impact on the lives of women searchers of missing persons. In interviews with Amnesty International, they described impacts on their physical and mental health, financial difficulties, problems at work and school, stigmatization, and the breakdown of family and community relationships. Some women searchers also reported facing security challenges and institutional violence, including harassment by military personnel aimed at discouraging them from continuing their search."
+   ],
+   "lede": "“On the eve of the first International Day of Recognition for Women Searchers of Missing Persons, proclaimed by the United Nations this year, Ecuador has an enormous responsibility, still pending, towards the mothers…"
+  },
   {
    "url": "https://www.hrw.org/news/2026/12/17/fifa-lacks-rights-safeguards-for-2034-saudi-world-cup",
    "title": "FIFA Lacks Rights Safeguards for 2034 Saudi World Cup",
@@ -497,6 +528,17 @@
     "“Tackling transnational repression requires serious and ongoing commitment at all levels of government,” Pearson said. “The Australian government has shown a willingness to take this issue seriously but more needs to be done.”"
    ],
    "lede": "The Australian government should strengthen protections of diaspora communities from foreign governments’ repressive actions against their nationals living abroad."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTUE0N1J0SlA2TWE4VHVScElvNl9fXzljWVVNMjJDOVVSYkg3MmhiZXN2M2J6YnNZWi02TmVtNEFnVGVHUXVrQnN4VEp2cER3MFZ3NDhMaEF6YmZISklDM2dGSDdnNFhJdkdPTUZLeTYzTXNkb0NpX25ydGo3X2Nndy1pRGZsN0NoVTU4a0dXdVFEbC1OM3hScXJYLUY3OFM3cVNIQm81eWFlaXEyQVRtSTRLaGhoU2lrMWpuVXFR?oc=5",
+   "title": "Enforcement, jus cogens and the Veto: The Future of the ICJ’s Gambia v. Myanmar Judgement",
+   "source": "Opinio Juris",
+   "desk": "courts",
+   "published": "2026-12-17T13:00:45+00:00",
+   "seen": "2026-12-18T05:14:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://opiniojuris.org/2026/12/17/enforcement-jus-cogens-and-the-veto-the-future-of-the-icjs-gambia-v-myanmar-judgement/",
@@ -2360,6 +2402,17 @@
    "tags": [
     "car"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ1VVMlpQMDZqY0VzZ2RObHo2UWJPVXhEMXhWcjZRLWJiVXBWeDBObV92N2lrME44RkVRZzBtVTJVVW1KNW1YM3h4TTlJNlNFTktlcjZNbzdUaGRPdmoyWE5QNWtnZ3NyV0htZFdiZWFOWDF4eVp2all1eS1PUURuNmw5RS03UHkxUkdiYjltZk1JZGZWYURZ?oc=5",
+   "title": "Observers dismiss junta’s ICJ review committee as a delay tactic",
+   "source": "Burma News International",
+   "desk": "courts",
+   "published": "2026-12-15T14:35:44+00:00",
+   "seen": "2026-12-18T05:14:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.radiondekeluka.org/109849-bangui-une-jeune-maman-et-son-bebe-de-6-mois-tues-dans-un-braquage",
@@ -4440,6 +4493,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JUXdiTmdzR0Z4Nm5SeG5qVFhkcC10aWxpbHRnY2U0d1B6cHdmNUZWZmRqcGJvZzV6M3Znb05yX3AyTmtCTHFWV05WQlVTNmZqMWRzb05uQ1NZQTd3UmhaczRiSHBqQU1OcDFER3ZXazJpQzlCcTdoVFdEbw?oc=5",
+   "title": "Myanmar forms committee to review ICJ Rohingya ruling",
+   "source": "New Age BD",
+   "desk": "courts",
+   "published": "2026-12-13T14:24:00+00:00",
+   "seen": "2026-12-18T05:14:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YMi1Hc3liQXptdUFDNlZjMmFaZWpIVV9rTlZpdm55SUFucFBaUGxjQ1h6dlg0bnRMcE15b1pUdzdCYkVpNzBjcFVaVVFWeFBTR2FOcDJEMTJUTHBuaU42aGVGTU9FVVIyQTFoLTdHeTlXVXpJTGlGYXhR?oc=5",
    "title": "Myanmar forms committee to review ICJ Rohingya ruling",
    "source": "New Age BD",
@@ -4569,6 +4633,17 @@
     "Canadian Yearbook of International Law: The Canadian Yearbook of International Law, Canada’s leading peer-reviewed international legal journal published by CUP, invites submissions of articles, notes and comments, in English or in French, that advance critical thinking in all areas of public or private international law. Submissions for each annual volume are encouraged by 31 January, though manuscripts are considered on a rolling basis. All submissions are subject to double-blind peer review and must be submitted electronically via ScholarOne. The full call for papers is available here. Queries may be directed to the Editorial Office at CYIL-editor@uottawa.ca."
    ],
    "lede": "Workshop on General Principles of Law: Following the International Law Commission’s adoption on second reading of its twelve draft conclusions on general principles of law in 2026, the Chinese Journal of International…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpXzBSRVRETTYtSUFXVFFyTlFhYWVxV1FPd2M5SDFCcXFaMVkxX0t1UEs2U3J3NGc4V3pzYzVhakNnMm5kNTd6RDB1Y2YyUGl3aUQ5N2Z4RlpYd1lwX0JBeXlPalJkUVA2VUJr?oc=5",
+   "title": "Announcements and Events",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-13T08:00:00+00:00",
+   "seen": "2026-12-18T05:14:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1lTSHctRDkyVk51RXdJaXYtR19Zd0xHQ09LRTB2TWo3SkJ1ZVkxVGEzMlNjWGlNNkgyeC1fZnVGa1JzM0tmQzI0M1BNYXRMWUNQc3N1aEZiLXV2d2NyWWJBYTNaUmJFc1JKOGl3azg0al9SdzNkck1GV09UQmZWd2pKRjlKTmMyb3M3d00xNHRVYkZ0Nkwwdm5CZ0NZWkZrN184LWN5RdIBpwFBVV95cUxOR1lTSHctRDkyVk51RXdJaXYtR19Zd0xHQ09LRTB2TWo3SkJ1ZVkxVGEzMlNjWGlNNkgyeC1fZnVGa1JzM0tmQzI0M1BNYXRMWUNQc3N1aEZiLXV2d2NyWWJBYTNaUmJFc1JKOGl3azg0al9SdzNkck1GV09UQmZWd2pKRjlKTmMyb3M3d00xNHRVYkZ0Nkwwdm5CZ0NZWkZrN184LWN5RQ?oc=5",
@@ -4881,6 +4956,17 @@
     "Whether the target is the Viasat or Starlink network, or one of the several other commercial capabilities providing satellite services to Ukrainian forces, the contribution of foreign satellite services to Ukrainian military operations tests the boundaries of the law of neutrality and the 1967 Outer Space Treaty. The former might be assumed to preserve the neutrality of States in spite of the actions of their private space actors, while the latter appears to hold nation States directly responsible for private space activities. This issue is examined briefly by Duncan Blake and Stefan Musaki in a later post and has been examined in more depth on Articles of War here and here."
    ],
    "lede": "The Ukraine case study raises questions about adequacy of legal frameworks applicable to coercive and hostile space activities."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84Z3VSU0toby1CQUR6emNmX1dsMzF1clFKV3hOcDBLT2RkNVJlZXBJX0hkWEczU2I4SnZSVzRxVWVRd0FoWnIxanRpcDlSZmhmbG1DaS1Ydi0zTGRZdGpuZVlnaWJoX2Q2ZWVUclYycw?oc=5",
+   "title": "Junta Forms Steering Committee to Analyze ICJ Rulings",
+   "source": "Narinjara News",
+   "desk": "courts",
+   "published": "2026-12-11T19:31:35+00:00",
+   "seen": "2026-12-18T05:14:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUlNaZWx2eVBRZUZrQzVzSDY3ckhtT3hLdElCNTY2V1lsODRHSmZnVnMzMFZsUS1HcGVtT2VTcG1xMHY1b3Frd3NkVzdicF94TTdFYV9MT1BTR3FpSURKUlJsa1hvWjBqQ3kxclduZnF1Sl94YWlnei1ONlRaaXJTSkZBRE5mV3VrOG4xZ0RhVFgyNWZHRXY4eEtvbFI0bGtxWlBjNXBXclFmTVJXTGZ6MkMxcEZMSE15QmtXN05ldERXUk9hZ0pRX0x0b0lTdm8?oc=5",
@@ -6252,6 +6338,17 @@
    "lede": "The draft Bill is the first of its kind guaranteeing the rights of sanitation workers and a positive step towards meeting Pakistan’s international human rights commitments."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03ZjQycTM4bUV2dHNuZ1VGRnZzNm5TOF9lMFU2MEIxQ2xuSDNEX3N0bU5tYzduTVgwb05kclZNVHFyZ0J6T2tRQUJOa3k4WERTaUtQWDFMXzh4UC1hZk1pNlRwMzNFeC0zaldueVEwN2hYa2U0d3c?oc=5",
+   "title": "Justice for Rohingya children",
+   "source": "Leiden Law Blog",
+   "desk": "courts",
+   "published": "2026-12-10T10:48:00+00:00",
+   "seen": "2026-12-18T05:14:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.hrw.org/news/2026/12/10/azerbaijan-sentences-opposition-leader-to-17-years",
    "title": "Azerbaijan Sentences Opposition Leader to 17 years",
    "source": "Human Rights Watch",
@@ -6952,6 +7049,17 @@
     "Protected persons shall continue to have the benefit of such agreements as long as the Convention is applicable to them, except where express provisions to the contrary are contained in the aforesaid or in subsequent agreements, or where more favourable measures have been taken with regard to them by one or other of the Parties to the conflict."
    ],
    "lede": "How do the ICRC Commentaries, including the 2025 updated one, deal with the two key provisions, Article 7 and Article 8, of the GCs?"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUVWNZSGNfMTB5Xzl0VjRTX3RucVpfbDkyWExhN01JdDRNLWlobGFNYkx1WFNDYUM5QjhRY0dMQ003Z3RXeGpnTkhtMXdEUWZDVjZ2UExrWWRmaFE2S0hlZ1hYWl9xSnZyYUtHVjFrbkwtTzBBeEpDdy1pNnZOSFE?oc=5",
+   "title": "The fight against genocide gets a new weapon",
+   "source": "Taipei Times",
+   "desk": "courts",
+   "published": "2026-12-09T16:00:00+00:00",
+   "seen": "2026-12-18T05:14:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.justsecurity.org/167006/multilateralism-rio-treaty-transnational-drug-cartels/?utm_source=rss&utm_medium=rss&utm_campaign=multilateralism-rio-treaty-transnational-drug-cartels",
@@ -9879,6 +9987,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckdIVkhMTFJNSTZ3bmRaaWJqX3M0aXNmTHU0dWpGbHVFSU9kZFpXYjlta25DN2FIalBQT3pqTjJzaEZHY3FBdEF2My1zMWg3bGw3WnVvcU9icy12bExSTEEwZVdEdDBscWtfcjZzeldvX3huWDh5Rll2WEphTzMweFJ1QjVZRmRXRGQxSFlhN19FX3E5?oc=5",
+   "title": "Avi Bell on the International Court of Justice and Israel",
+   "source": "Middle East Forum",
+   "desk": "courts",
+   "published": "2026-12-07T08:00:00+00:00",
+   "seen": "2026-12-18T05:14:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmc1Mtdzk0a2tTejVMN002RDROaG5PM01ySjlxZk8tMkRlQjZrTm1YeE5kUXdUdTVsMjJSMU00b0lkbW1rRk5UcGowR2pLZnQ2TWFHcl9BcVg2VEVvaS1aSjdn?oc=5",
    "title": "Myanmar: guilty of genocide",
    "source": "civicus lens",
@@ -10075,188 +10194,6 @@
    "lede": "Face à l'insécurité dans l'Ouham-Pendé, la préfète Geneviève Chour-Gbadin admet les défaillances de l'administration et réclame l'aide de la MINUSCA.",
    "tags": [
     "car"
-   ]
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/12/why-calls-to-ban-police-use-of-stun-grenades-in-protests-must-be-heeded/",
-   "title": "Why calls to ban police use of stun grenades in protests must be heeded",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-12-06T20:23:13+00:00",
-   "seen": "2026-12-06T21:49:54+00:00",
-   "description": "Eighteen years ago, 15-year-old student Alexandros (Alexis) Grigoropoulos was fatally shot by a Greek police officer in central Athens. His murder triggered widespread anger and mass demonstrations erupted across Greece. Allegations of abuses in the policing of those demonstrations, coupled with a persistent lack of accountability, were brought into sharp focus yet again and the…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/05/GREECE-STUN-GRENADES-HEADER.png",
-   "paragraphs": [
-    "Eighteen years ago, 15-year-old student Alexandros (Alexis) Grigoropoulos was fatally shot by a Greek police officer in central Athens. His murder triggered widespread anger and mass demonstrations erupted across Greece. Allegations of abuses in the policing of those demonstrations, coupled with a persistent lack of accountability, were brought into sharp focus yet again and the date – 6 December – became an annual focus of protest which continues to this day. Nearly two decades on the collective wound left by the teenager’s death at the hands of law enforcement has not healed. And ironically, the demonstrations marking Alexandros’ death at times continue to be settings for further abuses by police. Amongst the most dangerous policing practice in the context of protests is the use of stun grenades.",
-    "Eighteen years ago, 15-year-old student Alexandros Grigoropoulous was fatally shot by a Greek police officer in central Athens",
-    "Greece has a long history of protest. Yet despite this tradition and despite repeated assurances by the Greek authorities that people’s right to freedom of peaceful assembly is guaranteed, Amnesty International’s decades long research reveals persistent breaches both in law and in practice.",
-    "In June, I was part of the panel at Amnesty International’s press conference in Athens launching the latest report ‘ Protests are not battlefields’ examining widespread and persistent concerns around policing of protests in Greece, including the use and the detrimental impact of stun grenades. The report revealed a pattern of reckless and dangerous deployment of stun grenades and misuse of other less lethal weapons that have turned peaceful demonstrations into scenes of chaos and fear. This latest analysis was coupled with a global call by the organization on authorities, in Greece and beyond, to ban the use of stun grenades in the context of protests.",
-    "For more than a decade I have documented the use of weapons by police and security forces, analysing patterns of police unlawful use of force across the world from Brazil to Hong Kong; France to Kenya. Around the world, police continue to acquire equipment and weapons for use in crowd-control settings such as tear gas, pepper spray, batons, water cannon as well as stun grenades. But far from enabling them to minimize any use of force, as legal obligations require, this equipment is being used to repress, intimidate, crush and often physically wound protesters. I have repeatedly seen a troubling pattern: weapons introduced in the name of ‘public safety’ end up being used in ways that harm those exercising their rights.",
-    "All types of law enforcement weapons can cause injuries, but there is something fundamentally problematic about the use of stun grenades in the context of public assemblies.",
-    "Stun grenades – also known “flash-bangs” – are military grade devices designed to disorientate people through an intense combination of sound and light. They can cause burns, hearing loss and other blast-related injuries. When used against crowds, they can trigger panic, stampedes and fires. Originally developed by the military for training exercises to simulate explosions they were then used by police in high-risk special operations, such as hostage or siege situations. Police and army training manuals emphasize that even in these situations they need to be used with extreme caution, due to their potential to damage hearing, among other effects. The consequences are not theoretical."
-   ],
-   "lede": "Eighteen years ago, 15-year-old student Alexandros (Alexis) Grigoropoulos was fatally shot by a Greek police officer in central Athens. His murder triggered widespread anger and mass demonstrations erupted across Greece."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHZiR2lNVFRrMGlqTnR0QldIV0hHYXNvWkxzcjNfbERtUXlHQjN2WGVwU3RxRjRNNnVKbC1tNXNaNVFGYUEtRy1TcFYyMG5mRTdsNEdwR0N1czZxRnJCdkJ3T294SDB3ckRmQTY2UEgzNk1SWVZTbW5hS2NnZG8tVU9ISlEzbk1KeDF2cWdMTGlJWFVIc3hJZlhwZ0k4aU8xX1pOZEtjWWROc3BYTk1JRjIxY0tSQ2RZWUlsdmF3?oc=5",
-   "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
-   "source": "The Guardian",
-   "desk": "courts",
-   "published": "2026-12-06T19:48:00+00:00",
-   "seen": "2026-12-13T00:02:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFcyYWhXR0RmNFJjNV9xalVsQm5YSjBHaTEyc0ZnUTRzNktmZFVONUd5YkU4bGlpQTR0OW9paW55b1JDcmRVZzBhS2tCX2N1QS1KOHVEYlRYbm9MWU9mLUdmcnNZdjdhdFlZa09xemluQm5hdUhmaTk3eTg1enJQS0lpOGlXeEw5V2NJYk03THZOZE1WYW5sLWlWRWwzNUVnUzE5S2tfZmhTakJkVDFsZktMQdIBugFBVV95cUxNVDRRNmFhZXRTNWt5a0JYZW1zTExzTXI3NkdwTDN6VEYxRDFHb3g4NXh1akRoWXdUYXE0SUYyRDZhdGRLTFlLdVFQbDVEWVJlZnRpekdmTG84Mm1MN2UxclN5TC0yS2ZRSjQxTjNRY3VhQWhDZ3l6MVFSankybFhEd2JpYkNITk16S2xNejEyd2pRbGh4R2lWV0g4UnVxckZ4NFpRT0tza0NZMGg4NmNWVS1zXzh3eDJxUkE?oc=5",
-   "title": "ICJ genocide verdict puts refugee policy under scrutiny",
-   "source": "The Hindu",
-   "desk": "courts",
-   "published": "2026-12-06T18:46:00+00:00",
-   "seen": "2026-12-14T22:29:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRDdrZFN2d3RaUUc4RDdIWUNGOWNuekJfamdyMGgwck4tSTlnQlgwNlFZWDNnTGZhZ19LbTBGNEE1NjU1Y0hJaGViN2NGa0lkWW9TSzNVYXRXTm9kM2szZ2R0SEtYRFM3Tmcyc3lEMjRCUHFhRWdEUXVoY2VPVDFCX3NZRFNJQjRkN3VYbUdqZHJmYVRzeWF2elFreng0UENid0xuSjJlelRFYUFzRU5OTFRVSkkxekxMZm1vUWlR?oc=5",
-   "title": "ASEAN’s Legal Obligations After The Gambia v. Myanmar: Why the Manila Review Must Change",
-   "source": "Opinio Juris",
-   "desk": "courts",
-   "published": "2026-12-06T16:39:04+00:00",
-   "seen": "2026-12-08T04:20:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2pWeW93Y1BES0NMazJiY3Q0ZUhHNFVXSUlmS3ZPdnBRaHpLQ3k2WmNyZHBrTGNiNTBCcmtCRm5uM3piM1hNYVNxUGYxSU0yQzJzZFdUUWhjdVQ0OU5pdFdLdzE1SWQyRTg5V0pacjVrdEF1bExPSktaRmRNUngxM1hWSHZqcFRMQlV3ZWd2ZllkdTlPUVFBMlZWN0FnUk82TW5RQQ?oc=5",
-   "title": "ICJ's ruling on Rohingya genocide sparks concern in Israel",
-   "source": "NPR",
-   "desk": "courts",
-   "published": "2026-12-06T13:12:29+00:00",
-   "seen": "2026-12-06T13:24:41+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://opiniojuris.org/2026/12/06/aseans-legal-obligations-after-the-gambia-v-myanmar-why-the-manila-review-must-change/",
-   "title": "ASEAN’s Legal Obligations After The Gambia v. Myanmar: Why the Manila Review Must Change",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-12-06T13:00:00+00:00",
-   "seen": "2026-12-06T21:49:54+00:00",
-   "cats": [
-    "Asia-Pacific",
-    "Featured",
-    "General",
-    "International Criminal Law",
-    "International Humanitarian Law",
-    "Public International Law",
-    "ASEAN",
-    "Rohingya"
-   ],
-   "description": "[Viven Rao Krishna Moorthi is a PhD researcher at Vrije Universiteit Brussel (VUB) and Advocate and Solicitor of the High Court of Malaya, Malaysia.] On 19 November 2026, the International Court of…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/ASEAN_Flags.jpg?fit=1200%2C903&ssl=1",
-   "paragraphs": [
-    "[ Viven Rao Krishna Moorthi is a PhD researcher at Vrije Universiteit Brussel (VUB) and Advocate and Solicitor of the High Court of Malaya, Malaysia.]",
-    "On 19 November 2026, the International Court of Justice (ICJ) delivered its merits judgment in The Gambia v. Myanmar, finding that Myanmar had committed genocide against the Rohingya in northern Rakhine State (para. 646).",
-    "Four days earlier, ASEAN leaders adopted their Review and Decision on the Implementation of the Five-Point Consensus (the Manila Review), which makes no mention of the Rohingya or international accountability and opens a conditional pathway to restoring Myanmar’s full political representation.",
-    "That contrast raises a question beyond diplomacy: what legal obligations does the judgment engage for ASEAN Member States? This post argues that ASEAN Member States’ response engages obligations under the ASEAN Charter, the Genocide Convention, and customary international law, rather than being merely a question of regional diplomacy.",
-    "In the Manila Review, ASEAN leaders acknowledged “insufficient progress” on the 2021 Five-Point Consensus (5PC). They upheld the collective ban restricting Myanmar to non-political representation at ASEAN Summits and Foreign Ministers’ Meetings (para. 24), while leaving its participation in sectoral ministerial bodies unrestricted. Simultaneously, however, the bloc pivoted toward “calibrated engagement” through a “phased and progress-based approach,” signalling that it “may consider the gradual restoration of Myanmar’s full political representation” upon “sustained and concrete progress” on the 5PC (para. 25). Paragraph 20 further tasked Foreign Ministers with maintaining constructive engagement while explicitly encouraging “individual ASEAN Member States” to engage Myanmar stakeholders in consultation with the Chair.",
-    "Following the Manila Review, Reuters reported on 18 November 2026 that Min Aung Hlaing was reconsidering Myanmar’s relationship with ASEAN as a bloc but would continue discussions with individual members. The report also noted his recent visits to Thailand, Malaysia and Vietnam, and increased bilateral engagement by nearly half of ASEAN’s members. On 20 November, Thailand’s Foreign Minister, Sihasak Phuangketkeow, defended Bangkok’s continued engagement, describing the ICJ proceedings as a matter between Myanmar and the Court and presenting re-engagement as a means of encouraging reduced violence, reconciliation, and humanitarian access. On 21 November, Myanmar’s Ministry of Foreign Affairs stated that Myanmar continued bilateral engagement with individual ASEAN Member States and criticised ASEAN for, in its view, failing to uphold the Charter’s principles of sovereignty and non-interference. On 22 November, Malaysia’s Ministry of Foreign Affairs reaffirmed the country’s commitment to international law, including its responsibilities as a State Party to the Genocide Convention, and stated that it would engage ASEAN and other stakeholders on matters arising from the judgment."
-   ],
-   "lede": "On 19 November 2026, the International Court of Justice (ICJ) delivered its merits judgment in The Gambia v. Myanmar, finding that Myanmar had committed genocide against the Rohingya in northern Rakhine State (para. 646)."
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/wagner-en-centrafrique-lempire-de-la-terreur-finance-par-le-kremlin-et-execute-par-le-dictateur-de-bangui-faustin-archange-touadera/",
-   "title": "Wagner en Centrafrique: l’empire de la terreur financé par le Kremlin, et exécuté par le dictateur de Bangui, Faustin-Archange Touadera",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-12-06T12:00:00+00:00",
-   "seen": "2026-12-06T21:49:54+00:00",
-   "cats": [
-    "Gouvernance",
-    "Twitter"
-   ],
-   "lang": "fr",
-   "description": "Les mercenaires russes de la milice Wagner contrôlent depuis plus de 8 ans la République Centrafricaine avec une violence inédite, pendant que Moscou",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/10/les-mercenaires-russes-du-groupe-wagner-en-operation-dans-l-ouham-pende-non-loin-de-bocaranga.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Les mercenaires russes de la milice Wagner contrôlent depuis plus de 8 ans la République Centrafricaine avec une violence inédite, pendant que Moscou empoche les richesses du pays, dont les miettes sont reversées à leur poupée de Bangui, Faustin-Archange Touadera.",
-    "Depuis 2018, la milice russe Wagner a transformé ce territoire d’Afrique centrale en laboratoire de sa domination. Les hommes armés de Evgueni Prigojine, patron proche du maître du Kremlin, ont débarqué officiellement en 2018 comme instructeurs militaires. La réalité s’avère bien différente de cette version officielle. Ces combattants aguerris en Syrie et en Ukraine ont vite compris l’opportunité qui s’offrait à eux dans ce pays ravagé par des années de guerre civile.",
-    "Le président Faustin-Archange Touadéra a ouvert grand les portes à ces nouveaux alliés. Son gouvernement fragile cherchait désespérément un soutien contre les rebelles qui menaçaient la capitale Bangui. Les Occidentaux, notamment la France, avaient progressivement réduit leur présence dans cette ancienne colonie. Moscou s’est engouffré dans ce vide avec une stratégie rodée ailleurs sur le continent.",
-    "Les paramilitaires russes ne se contentent pas d’entraîner l’armée centrafricaine. Ils accompagnent leurs femmes de l’armée nationale dans chaque opération militaire, prenant souvent les commandes directement. Leurs méthodes ne reculent devant aucune brutalité. Les villages soupçonnés d’abriter des rebelles subissent des représailles terribles. Les témoignages d’exécutions sommaires, de pillages et de viols se multiplient dans les rapports des organisations humanitaires.",
-    "Cette présence s’accompagne d’un pillage organisé des ressources naturelles. La Centrafrique regorge d’or, de diamants et de bois précieux. Wagner a obtenu des concessions minières directement du gouvernement en échange de sa protection. Les cargaisons de diamants et d’or partent régulièrement vers la Russie, échappant à tout contrôle fiscal ou douanier. Les populations centrafricaines ne voient jamais la couleur de ces richesses qui s’envolent vers Moscou.",
-    "À lire aussi: Maître Crépin Mboli-Goumba: « Il est à craindre que la situation ne puisse s’aggraver devant le refus du gouvernement de dialoguer », le refus du dialogue politique est devenu un risque sécuritaire majeur",
-    "Le coût mensuel de cette opération atteindrait plusieurs dizaines de millions de dollars par mois selon les estimations occidentales. Le Kremlin finance cette aventure africaine. Dans un premier temps, l’objectif de Poutine est d’affaiblir l’influence française en Afrique et d’accéder à des matières premières précieuses. Le calcul géopolitique l’emporte largement sur les considérations financières.",
-    "Les instructeurs de Wagner ont installé leur quartier général à quelques kilomètres du palais présidentiel, notamment au camp de Roux. Ils conseillent directement Touadéra sur les nominations au sein de l’armée et du gouvernement. Leur mainmise s’étend aux ministères clés comme celui des Mines ou de la Défense. Le président centrafricain dépend désormais totalement de ces hommes armés pour maintenir son pouvoir. Cette dépendance transforme le pays en protectorat russe de fait."
-   ],
-   "lede": "Les mercenaires russes de la milice Wagner contrôlent depuis plus de 8 ans la République Centrafricaine avec une violence inédite, pendant que Moscou empoche les richesses du pays, dont les miettes sont reversées à leur…",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmk2dmR5eGlzeDJKV2xCLXFXeklmajlldEE4TWwzVVNzUWtUV25KaHBSVmJkQVh2T2FkZEVhemM2RlVDcWpQbmpGU1NqRWpBSFJQaV80NDV6QTA2NDJ1eVJaTE1rQU5MUEpZaDFqR1NWQnhvVXFyaHg5U1Fldjl6OU5PRjdCX0ZlZjNmYk9iYnZvdXFuR2RBY01hLUVKelVpeGc?oc=5",
-   "title": "The ICJ Myanmar Genocide Ruling: Significance and Implications",
-   "source": "Next Century Foundation",
-   "desk": "courts",
-   "published": "2026-12-06T11:04:36+00:00",
-   "seen": "2026-12-08T04:20:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVjAzWUd3Tk5xdmpkVVY3aWJZMmZSTVUwRDFkTi1WbFlza2N6WERDX20zRi1qeHMtcDR6TnlZLU5ybG9TWklObFp0UkVkclNZdVZuYzdYZHpYNUhONldPaUo5Ny1sNkZyenhJOVd4em5Eanp1OENFZDdZWFM4UGhTeDVsY3FIck9jbzBpVnh6T25RcE5HR2NRR2puMm5XbnV0QjYtSndZR1VrYVF6VktZdjUtSjY4SUZUQW94d2hhZzVyTVAzVU9Rbk9oWXVseGcxUnV2Y2NPRGlaclBHT2JyajZrNFk2X3M1RVMzeFIzMU1FaGU2Z1E?oc=5",
-   "title": "I covered a massacre in Myanmar in 2017. The genocide ruling is a reminder of the importance of witness testimony",
-   "source": "The Guardian",
-   "desk": "courts",
-   "published": "2026-12-06T11:02:00+00:00",
-   "seen": "2026-12-06T13:24:41+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://opiniojuris.org/2026/12/06/who-is-served-by-an-historic-decision-the-gambia-v-myanmar-case/",
-   "title": "Who is Served by an “Historic” Decision? The Gambia v. Myanmar Case",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-12-06T11:00:00+00:00",
-   "seen": "2026-12-06T13:24:41+00:00",
-   "cats": [
-    "Featured",
-    "General",
-    "International Criminal Law",
-    "International Humanitarian Law",
-    "Public International Law",
-    "Genocide Convention",
-    "Rohingya",
-    "The Gambia v Myanmar"
-   ],
-   "description": "[Kim Christian Priemel is professor of contemporary history at the University of Oslo.] The plaudits came fast and a little predictable too. Shortly after the ICJ had handed down its decision in Th…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/201909asia_myanmar_rohingya.jpg?fit=946%2C534&ssl=1",
-   "paragraphs": [
-    "The plaudits came fast and a little predictable too. Shortly after the ICJ had handed down its decision in The Gambia v Myanmar, David Scheffer (who knows a thing or two about international criminal justice) called the decision “historic” and a “landmark,” plaudits echoed by many other observers. Philippe Sands, one of the foremost proponents – or should we say defenders? – of a robust international law (and indeed part of Gambia’s legal delegation at The Hague), opined that the decision “gives the [UN Genocide] convention practical, real meaning.” And my fellow historian Iva Vukušić was quoted declaring “a good day for international law. We needed it.” But did we? And who is that “we”?",
-    "For historians of law, it was indeed a good day, and not only for those who share Sands’ normative vision of wanting the Genocide Convention to be more than a scrap of paper. The decision is evidently ripe with historical significance: not only is it the first time the ICJ has found a state directly responsible for committing genocide, but the case is also a paradigmatic example of historical research’s role in such proceedings. On individual points, lawyers might indeed have saved their breath, e.g. when the question is broached whether or not the determination to win the war is compatible with genocidal intent: Holocaust historians have been arguing for decades that mass extermination of Jewish, Roma, and Slavic civilians was both the means and the objective of the German war (and to take this point one step further, see the reflections on IHL- compliant actions with genocidal intentions and consequences in a recent JCIL piece by Kevin Jon Heller).",
-    "As has been noticed, the Court’s assessment of the evidence presented by the parties appears to have been markedly more flexible than in past decisions on the matter of the Genocide Convention, including Bosnia v Serbia (2007) and Croatia v Serbia (2015). Evidence, especially of the circumstantial type, takes us immediately into the historian’s realm. It is less hyperbolic than it may sound that, at the end of the day, genocide proceedings are not really decided by legal argument but by the access to and the quality of available proof (which is why ICTR and Nuremberg/Tokyo were outliers rather than typical instances of international criminal justice). This reflects the fact that the Convention’s definition (as well as its copy-pasted versions in other statutes) is fairly simple. Room for legal interpretation and dogmatic creativity is rather limited, and cases revolve around questions of evidence and the expectations it will have to meet: when is genocidal action proven beyond doubt? How sure can we be that the victims were targeted in their capacity as members of a distinct group? And, notoriously, when does the will to destroy amount to genocidal intent?",
-    "Phrases such as the ICJ’s “only reasonable inference” render in legalese what actually is a matter of historical methodology: do we have convincing sources (and what makes them so?) to support the finding that there was deliberate, purposeful action by protagonists invested with, enabled by, or tolerated by state authority to “destroy, in whole or in part, a national, ethnical, racial or religious group”? And while the assembling of these sources is the researcher’s initial job, interpreting them meaningfully, i.e. in light of their historically contingent situation and multiple contexts, is just as important. Where exactly intent is located in any state, society, or both, is hardly ever straightforward. Neither are the ways in which intent can be communicated or, indeed, hidden. The same words or deeds may not necessarily mean the same thing in different circumstances. To historians (and other genocide scholars), circumstantial evidence therefore is not proof of a lower calibre; it is our empirical default position."
-   ],
-   "lede": "The plaudits came fast and a little predictable too.",
-   "tags": [
-    "icc"
    ]
   }
  ],
