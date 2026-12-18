@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:41:16+00:00",
+ "updated": "2026-12-18T21:55:19+00:00",
  "briefing": {
   "headline": "Ukraine, crimes against humanity and migrants and refugees",
   "period": "Dec 12–18",
@@ -44,6 +44,94 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNanVoeDdCSExpbzZDaml6eEhlcEY3RnVObngxWGpXUnppRUJWQkN3b25ZeWR2NmlLOUNJdHU0eklGa2FnNkdvam55WGFEd2tqUTlMM2JPVnpwVVNYNFVyQTZhek54QUpZWVlUTlYycDkybmo1Nk9mZHd2NE5DTjFrSDJkc01hQnVTNkV4LUNXNU9mMmE4TXlLajNzVzNOcnIyR3c4emlBWlNwWkIwaGpnUFRTeGx0MTBZUXZEOUVZdTNhckg1T3BBQ2Y4ZU45b0xOM2lhQzduRjFSM2xfTE1MNFdnNWktVWNQeHJpZWFrSVg4VzR2OWhwbVZMSFFjd3VsNkM0b2hSN2Q5ak0?oc=5",
+   "title": "The law won't call Gaza a genocide. But the radical left won't accept that",
+   "source": "Haaretz",
+   "desk": "courts",
+   "published": "2026-12-18T21:04:00+00:00",
+   "seen": "2026-12-18T21:55:19+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.hrw.org/news/2026/12/18/ugandas-military-detains-another-opposition-leader",
+   "title": "Uganda’s Military Detains Another Opposition Leader",
+   "source": "Human Rights Watch",
+   "desk": "rights",
+   "published": "2026-12-18T20:09:08+00:00",
+   "seen": "2026-12-18T21:55:19+00:00",
+   "description": "Military officers and plainclothes officers took Ugandan opposition politician and former presidential candidate Mugisha Muntu from a hotel in Kampala into custody on December 15.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612afr_uganda_Mugisha%20Muntu.JPG?h=fe57b9a2&itok=nJ8PIxey",
+   "paragraphs": [
+    "Military officers and plainclothes officers took Ugandan opposition politician and former presidential candidate Mugisha Muntu from a hotel in Kampala into custody on December 15. The military spokesperson, Chris Magezi, confirmed the arrest, stating that Muntu would be charged before the General Court Martial for his “involvement in ‘subversive activities’ and other crimes against the state of Uganda.” Magezi did not specify the details of the allegations against Muntu. Muntu’s party, the Alliance for National Transformation, reported that Muntu’s whereabouts remain unknown to his family and colleagues.",
+    "Muntu is a retired military officer who served as Uganda's army commander from 1989 until 1998.",
+    "His arrest followed a social media post by General Muhoozi Kainerugaba—Chief of Uganda’s Defense Forces and son of President Yoweri Museveni—who ordered Muntu’s arrest due to his political opposition to the president. Characterizing political dissent as a crime, Kainerugaba has also threatened to seek the death penalty for Muntu.",
+    "Ugandan authorities have long used military trials against political opposition in violation of international and regional fair trial and human rights standards. In May 2025, Parliament passed a bill allowing civilians to be tried before military courts. The African Commission on Human and Peoples’ Rights has emphasized that military courts should not have jurisdiction over civilians in any circumstances.",
+    "Muntu’s arrest and detention comes amid a broader pattern of civic repression in Uganda. In the last year, the Ugandan military has forcibly disappeared several government critics by arbitrarily seizing them and then refusing to acknowledge their detention or to disclose their whereabouts. After a prolonged disappearance, the military then handed them over to police for bogus prosecutions. Political activist Sam Mugumya appeared before the General Court Martial and was charged with treachery on November 18 having been forcibly disappeared for 449 days, following his abduction on August 26, 2025. Ugandan authorities had repeatedly denied holding him till October 2026, when Kainerugaba posted online that he was holding Mugumya and threatened to “shoot him to death.”",
+    "Lawyer and human rights activist Praise Aloikin has been forcibly disappeared since November 25 after immigration officials handed her to security officials. Aloikin was previously arrested and charged following her criticism of Kainerugaba on social media. Her whereabouts remain unknown.",
+    "The Ugandan authorities should immediately disclose Muntu’s and Aloikin’s whereabouts, release them along with Mugumya, and end their assault on political opposition in Uganda."
+   ],
+   "lede": "Military officers and plainclothes officers took Ugandan opposition politician and former presidential candidate Mugisha Muntu from a hotel in Kampala into custody on December 15."
+  },
+  {
+   "url": "https://lieber.westpoint.edu/ka-sat-hack-under-international-humanitarian-law/",
+   "title": "Dual Use in Space Series – The KA-SAT Hack Under International Humanitarian Law",
+   "source": "Articles of War",
+   "desk": "analysis",
+   "published": "2026-12-18T19:47:04+00:00",
+   "seen": "2026-12-18T21:55:19+00:00",
+   "cats": [
+    "AoW Posts",
+    "Blog",
+    "Cyber",
+    "Dual Use in Space Series",
+    "Acid Rain",
+    "AP I",
+    "attack",
+    "constant care"
+   ],
+   "byline": "Lieber Institute",
+   "description": "The post discusses classification issues arising from cyber operations against dual-use systems, focusing on hacking of the KA-SAT satellite.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://lieber.westpoint.edu/wp-content/uploads/2026/12/nasa-Q1p7bh3SHj8-unsplash.jpg",
+   "paragraphs": [
+    "Editors’ note: This post appears as part of a series highlighting chapters in The Issue of Dual Use in Space, on which presentations were made at a workshop hosted jointly by the University of New South Wales and National University of Singapore’s Centre for International Law.",
+    "This post discusses classification issues arising from cyber operations directed against “dual-use’’ space systems. It focuses on the hacking of the KA-SAT satellite as a case study. The case study highlights how the intersection between the space domain and the “duality” issue addressed in this series accentuates lingering uncertainties related to the application of international humanitarian law (IHL) to cyber operations.",
+    "To start, the post clarifies that the term “dual-use” has no legal meaning under IHL, which concerns itself with the opposite categories of “civilian objects” and “military objectives.” Under the principle of distinction, only the latter can be lawfully targeted, whereas the former enjoy protection from direct attack. A military objective is defined by Art. 52(2) of Additional Protocol I (AP I) as any object which by its nature, location, use or purpose makes an effective contribution to military action and whose capture, destruction or neutralization offers a definite military advantage in the circumstances ruling at the time. In this sense, space assets have become the quintessential “dual-use” objects, as they are often civilian in nature but used by the military at an increasing pace.",
+    "This dual-use use is certainly the case with the VIASAT-owned KA-SAT space system, a geostationary satellite that provides satellite broadband connectivity to parts of the Middle East and Europe, including most notably Ukraine. According to reports, the armed forces of Ukraine were using services provided by KA-SAT when a wiper malware later to be known as “Acid Rain,” disrupted the satellite’s user segment just as Russia was launching its full-scale invasion of Ukraine.",
+    "As we shall see below, there is a strong argument that some parts of KA-SAT space system were making an effective contribution to Ukraine’s military action, and its neutralization offered a definite military advantage to Russia (which has been allegedly held responsible for the hack). The fact that the KA-SAT satellite qualified as a military objective is, therefore, relatively unproblematic. A more complex task is the legal classification of the cyber operation itself, as doing so inevitably touches upon one of the most vexing legal questions surrounding the application of IHL to cyber operations: the interpretation of the notion of “attack” and, as a corollary to it, whether computer data qualify as “objects.”",
+    "These issues have been discussed several times in Articles of War (see Schmitt, Corn, Skalski and Hoduski ), including the case of the KA-SAT hack. This post does not seek to further contribute to the debate, but merely to outline the two main competing views and their practical application to the present scenario."
+   ],
+   "lede": "The post discusses classification issues arising from cyber operations against dual-use systems, focusing on hacking of the KA-SAT satellite."
+  },
+  {
+   "url": "https://www.hrw.org/news/2026/12/18/nigeria-prevent-election-violence-protect-rights",
+   "title": "Nigeria: Prevent Election Violence, Protect Rights",
+   "source": "Human Rights Watch",
+   "desk": "rights",
+   "published": "2026-12-18T19:35:00+00:00",
+   "seen": "2026-12-18T21:55:19+00:00",
+   "description": "Growing political violence, intimidation, and attacks on political activities are threatening people's ability to participate freely and safely in Nigeria’s upcoming elections.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612afr_nigeria_election_clash.jpg?h=c6980913&itok=WLqgTGhw",
+   "paragraphs": [
+    "(Abuja) – Growing political violence, intimidation, and attacks on political activities are threatening people’s ability to participate freely and safely in Nigeria’s upcoming elections, Human Rights Watch said today.",
+    "Nigeria is scheduled to hold its presidential and National Assembly elections on January 16, 2027, followed in February by gubernatorial and State House of Assembly elections. President Bola Ahmed Tinubu is seeking reelection amid a competitive political landscape. The ruling All Progressives Congress (APC) party particularly faces opposition from the African Democratic Congress (ADC) and the Nigeria Democratic Congress (NDC). Their candidates, Atiku Abubakar and Peter Obi, respectively, were prominent contenders in the 2023 presidential election under different parties.",
+    "“Violence and intimidation should not be allowed to undermine people’s ability to exercise their political rights,” said Anietie Ewang, Africa researcher at Human Rights Watch. “The authorities should investigate and prosecute attacks on political rallies, threats and intimidation against candidates and their supporters, and other acts of politically motivated violence to ensure that political participation is not overshadowed by fear.”",
+    "Tensions escalated in Rivers state on December 12, 2026, during an ADC presidential campaign rally in Port Harcourt.The rally was disrupted by movement restrictions imposed by some local government authorities for community clean-up exercises, commonly referred to as environmental sanitation, and police roadblocks that the ADC alleged were a ploy to make holding the rally difficult.",
+    "The ADC also accused suspected political thugs and individuals linked to the ruling APC of obstructing access to the rally site, damaging campaign vehicles, and using tear gas and gunfire to intimidate rally supporters. In a statement, the party alleged that armed men opened fire on the vehicle carrying Abubakar and that two supporters were killed en route to the rally.",
+    "The Rivers state ADC chairman, Chukwudi Dimkpa, told Human Rights Watch that the violence was not an isolated incident. He said that there had been several incidents across the state in which the ONELGA Security Planning and Advisory Committee, a prominent Rivers state vigilante group, had disrupted the party’s political meetings and campaigns. He said they attacked party members and destroyed property, including setting fire to homes used to host political events.",
+    "On November 25, gunmen opened fire during a campaign rally for Obi in Benin city, Edo state, injuring one person. The attack came two days after six people, including a former Delta state lawmaker, were killed and many others wounded by gunfire during an NDC campaign gathering in Uduere, Delta state. Earlier that month in Lagos, men armed with cutlasses, sticks, and stones disrupted an NDC town hall meeting, media reported.",
+    "Political activities involving the ruling APC have also reportedly been targeted, underscoring that electoral violence and intimidation have affected political actors across party lines."
+   ],
+   "lede": "Growing political violence, intimidation, and attacks on political activities are threatening people's ability to participate freely and safely in Nigeria’s upcoming elections."
+  },
   {
    "url": "https://www.icc-cpi.int/vacancy/personal-assistant-deputy-prosecutor-g-6-0",
    "title": "Personal Assistant to the Deputy Prosecutor (G-6)",
@@ -624,6 +712,21 @@
     "As long as Trump is there, in my opinion, that will not be possible. There is the date of 2036 – when the lease on the territory expires [the original 1966 agreement provided for a 50-year lease until 2016, and then a 20-year extension was agreed until 2036] – which could change things. Ultimately, it is one man and one man alone who stands in the way: Trump. Now, will things change with the Democrats taking control of Congress?"
    ],
    "lede": "More than 50 years after the deportation of some 2,000 inhabitants from the Chagos Archipelago, Mauritius and the United Kingdom remain in deadlock. And former Mauritian Foreign Minister Jean-Claude de l’Estrac does not mince his words."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wdGRWdTZsWnFDUjNhdUx3UE85SUVnWnc2QTgzbUVlbnFmMU02Q2lZWjh4Mnk4aHdnWG9CZW1IOGZRSGJ1MnFoNkRTTHBvUTVoWVdfbldBaE1uR283OEtr?oc=5",
+   "title": "Centrafrique: Condamnations historiques au pays",
+   "source": "allAfrica.fr",
+   "desk": "car",
+   "published": "2026-12-18T09:11:37+00:00",
+   "seen": "2026-12-18T21:55:19+00:00",
+   "tags": [
+    "car"
+   ],
+   "via_google": true,
+   "lang": "fr",
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://corbeaunews-centrafrique.org/charles-talingano-fidele-gouandjika-centrafrique-2/",
@@ -1653,6 +1756,21 @@
     "Kosovo’s diplomatic architecture is unusual. States that recognise Kosovo maintain conventional diplomatic missions within the framework of diplomatic relations with the Republic. States that do not recognise Kosovo may instead be represented through Liaison Missions established under UNMIK Regulation 2000/42. The Russian Liaison Mission belongs to this latter category, operating under the UNMIK framework rather than the 1961 Vienna Cconvention on Diplomatic Relations. Although Kosovo’s domestic legislation also regulates aspects of the status and privileges of Liaison Missions and their personnel, their position remains anchored in UNMIK Regulation 2000/42."
    ],
    "lede": "On 2 December 2026, Kosovo’s Minister of Foreign Affairs declared three officials personae non gratae: an official of the Russian Liaison Office in Prishtina and two staff of the United Nations Interim Administration…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5YTFaWlMycW5SeTdhVkJDZ3NBTG5aSDdsdFpOdHhWSVpXc2Qwd0NVWjVHNUZyMEZtdFZ2cTcxbUFZX29SUzFoaFh5U0FHNXU3MGltZDRpc2czSk5ybkllMTd2MnFxOHhWb2lyZWJUWQ?oc=5",
+   "title": "La justice centrafricaine rend les verdicts historiques",
+   "source": "allAfrica.fr",
+   "desk": "car",
+   "published": "2026-12-17T08:00:00+00:00",
+   "seen": "2026-12-18T21:55:19+00:00",
+   "tags": [
+    "car"
+   ],
+   "via_google": true,
+   "lang": "fr",
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://corbeaunews-centrafrique.org/nouradine-ramat-achgar-meca-bangui/",
@@ -5216,6 +5334,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hdk1OY0lFczNPWDdfZmZEYWVrZjk5Nl9PbmlxRlBYUzBGUzcwZDVuVEF4cTdFT3BKSVIwdjhDTkxCZjNUNk5JYW53QUtTcFlMdXl5NHBWQjV2RUJ0bG1md1pRN2lHX3hrOVlpX0hQUnM1NllTdnluXzRn?oc=5",
+   "title": "Myanmar forms committee to review ICJ Rohingya ruling",
+   "source": "New Age BD",
+   "desk": "courts",
+   "published": "2026-12-13T14:24:00+00:00",
+   "seen": "2026-12-18T21:55:19+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JUXdiTmdzR0Z4Nm5SeG5qVFhkcC10aWxpbHRnY2U0d1B6cHdmNUZWZmRqcGJvZzV6M3Znb05yX3AyTmtCTHFWV05WQlVTNmZqMWRzb05uQ1NZQTd3UmhaczRiSHBqQU1OcDFER3ZXazJpQzlCcTdoVFdEbw?oc=5",
    "title": "Myanmar forms committee to review ICJ Rohingya ruling",
    "source": "New Age BD",
@@ -8198,6 +8327,17 @@
    "lede": "(A) The Court’s articulation of the test: general formulation and application to the facts"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXajFWNTIwSHBwblA0aGZUckxkdWplNjV4Nk0zakd6STRnNUdtZVBidTJfanFrVVhlMlZlc3F5NXZiY0k5UjhqS2hpbVNOLVN4cjNrUnlKVVM?oc=5",
+   "title": "Adidas (XTRA:ADS) Under Pressure Over Myanmar Sourcing After ICJ Genocide Ruling",
+   "source": "Webull",
+   "desk": "courts",
+   "published": "2026-12-09T08:00:00+00:00",
+   "seen": "2026-12-18T21:55:19+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbTUtZUdNZ0s1WE9Wcl9VU2czelM4QndXTkt2WDYtdHFsQ2w2RXZCczRndzlyRWNzYzBqX1o2NlVfS1U5MER5ZGFDbWItWDc1RnRFaGM0UFVjeVNJV0tYWjdmZ0FhQUJldm9QcldOd1NWZnBJQXpDTXM5eDJNSEJGU0hYdzc5UGU3ajBkbk1JMkx6Z2JpU1FSUzRXVENXLXl2d0VBVW1pT0ItUzBjSG92OGR6RkxtTmhrWDFhamVCT0hpc3Nn?oc=5",
    "title": "Climate litigation trends in the UK/Europe after ICJ’s Advisory Opinion and KlimaSeniorinnen",
    "source": "Garden Court Chambers",
@@ -10101,110 +10241,6 @@
     "The Assembly also elected six members of the Committee on Budget and Finance, for a three-year term: Mr. Marco Giorgio Roberto Blasi (Italy); Ms. Neila Chabchoub (Tunisia); Ms. Satoko Sawada (Japan); Ms. Mateja Vraničar Erman (Slovenia); Mr. Fawzi A. Gharaibeh (Jordan); and Mr. Jorge Carvajal San Martin (Chile). Furthermore the Assembly elected the following members of the Board of Directors of the Trust Fund for Victims: Ms. Mônica Jacqueline Sifuentes (Brazil), who will serve for a four-year term; and Ms. Jeanne d'Arc Kajuru Kamukere (Democratic Republic of the Congo) and Mr. Zeinub Kebonang (Botswana), who will each serve for two-year terms."
    ],
    "lede": "The Assembly of States Parties to the Rome Statute of the International Criminal Court (\"the Assembly\") held its twenty-fifth session from 30 November to 7 December 2026 at the World Forum Convention Center in The Hague."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzMUpEUTlwN0diZnRnTW5paVlRaEUzbkVFamJJOHUtRGg1OGVGSnNqNEdZUW01UkpwNHpCNHcxeEg3SGNTaFk4VlBoaHo?oc=5",
-   "title": "Security Council, 10283rd Meeting (AM) Myanmar",
-   "source": "UN Meetings Coverage and Press Releases",
-   "desk": "courts",
-   "published": "2026-12-07T16:43:09+00:00",
-   "seen": "2026-12-08T04:20:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTS0xczZqaFBpZVVscVZpRWJFZ0pfYTBlcmI1ckV2d3NRbnZ1RjY0UmEwUm51dG9IV2ZTb2tlX0g4RmlLMHUzbXkyTzdZTDJWZmllMkw3M0ZGd0g5bkRMTEVhXzdpLTQyNnNFOVZfbkZhTTFEOWxZa0RfQ0RCeEhITG96dTE5aEpIeXBmRkhXOW5KMndPOWtnbkRCZEJWbjhJSnh5SlkzYVEwNEFJb29QRWRSSjNjMFZtTEtfcDRDdmdpdEhjbW8yX1h2cGpFdFhYUUh0ekZnNHhHYjZKWlZ1THFn0gHiAUFVX3lxTE9NLTFzNmpoUGllVWxxVmlFYkVnSl9hMGVyYjVyRXZ3c1FudnVGNjRSYTBSbnV0b0hXZlNva2VfSDhGaUswdTNteTJPN1lMMlZmaWUyTDczRkZ3SDluRExMRWFfN2ktNDI2c0U5Vl9uRmFNMUQ5bFlrRF9DREJ4SEhMb3p1MTloSkh5cGZGSFc5bkoyd085a2duREJkQlZuOElKeHlKWTNhUTA0QUlvb1BFZFJKM2MwVm1MS19wNEN2Z2l0SGNtbzJfWHZwakV0WFhRSHR6Rmc0eEdiNkpaVnVMcWc?oc=5",
-   "title": "UN Human Rights Council adopts call for Myanmar to comply with court’s Rohingya genocide ruling",
-   "source": "FOX 5 San Diego & KUSI News",
-   "desk": "courts",
-   "published": "2026-12-07T16:37:32+00:00",
-   "seen": "2026-12-09T02:34:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.fidh.org/en/issues/human-rights-defenders/nepal-women-human-rights-defenders-members-of-worec-simar-khatun-and",
-   "title": "Nepal: Women human rights defenders, members of WOREC, Simar Khatun and Gita Mishra assaulted and threatened",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-12-07T16:34:42+00:00",
-   "seen": "2026-12-08T04:20:42+00:00",
-   "description": "NPL 001 / 1226 / OBS 062 Harassment Gender-based violence/ Intimidation / Physical threats Nepal 7 December 2026 The Observatory for the (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/worec-9aae5.jpg?1796661243",
-   "paragraphs": [
-    "The Observatory for the Protection of Human Rights Defenders, a partnership of the World Organisation Against Torture (OMCT) and the International Federation for Human Rights (FIDH), requests your urgent intervention in the following situation in Nepal.",
-    "The Observatory has been informed about the physical assault, threats of sexual violence and intimidation of women human rights defenders and personnel of the Women’s Rehabilitation Centre (WOREC), Ms Gita Mishra (pseudonym) and Ms Simar Khatun (pseudonym). WOREC is a Nepali organisation working to prevent violence against women and promote women’s rights and social justice. The incident occurred while Ms Khatun and Ms Mishra were supporting a woman survivor of gender-based violence in her efforts to obtain justice in Dhanusha District, Madhesh Province.",
-    "On 22 November 2026, at approximately 1:30 p.m., a group of women human rights defenders and WOREC staff travelled to Mukhiyapatti Musharniya Rural Municipality to follow up on a survivor’s legal case and her child’s birth registration. Near the local police post, Ms Simar Khatun and Ms Gita Mishra were attacked by a group of approximately 20 men, following instructions of a man named Ganesh (pseudonym). They were beaten and subjected to sexually degrading remarks, while Ganesh instructed members of the group to rape them. During the assault, another individual, identified as Ravan, approached Ms Khatun with a sickle, while two other men attempted to strangle her using her shawl. Their gold jewelry was also stolen. The attack reportedly took place despite the presence of police personnel, who not only failed to provide effective protection, but also reportedly verbally abused the women while transporting them to the Dhanusha District Police Office.",
-    "On 22 November at approximately 10 p.m., a medical examination took place, after the police first delayed their referral. On 23 and 24 November, WOREC sought intervention from senior police officials and the National Human Rights Commission’s Madhesh Province Office, raising concerns about the police response to the incident. During subsequent discussions, police representatives reportedly suggested registering the complaint as “indecent behaviour” rather than investigating the allegations of attempted murder and sexual violence.",
-    "The Observatory recalls that WOREC personnel and women human rights defenders had been supporting a woman survivor of gender-based violence in her efforts to access justice. The survivor had reportedly been abandoned by her partner during pregnancy and had subsequently sought assistance from WOREC. In 2024, she gave birth to her child while staying at WOREC’s safe house. With the organisation’s support, she initiated legal proceedings against her former partner before the Dhanusha District Court and obtained a favourable decision concerning the legal recognition of her relationship. Despite this decision, the survivor continued to face difficulties in securing social support, her child’s birth registration and the implementation of legal remedies."
-   ],
-   "lede": "NPL 001 / 1226 / OBS 062 Harassment Gender-based violence/ Intimidation / Physical threats Nepal 7 December 2026 The Observatory for the (…)"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQazdYcFE4TkNhUVpRZFQ3QzFtSW83YlJiakR0MTFRZzN3OE9LZllpVExyenhYa083QURxVXdVa2JyQ0FxYllzR0NmNENFMXBjMWpkX3JVRzdIUmVoLUZBUU1KZVczcmREbTR1UHZ6NlN4S25vOUpDbnBsRjU0ODJTSGwxTlp5UXlQenRuaTdJX1NPN1VqR2g3Tk8tV3B4N1FMalNuQUVqcVp5MjRLMHJXamFUejF5T2p2NlRPUzIzMmlpdVo2akI0UFIzamEzdlZ4SjNEQlBxMA?oc=5",
-   "title": "Myanmar: Human Rights Council Member States must support the full implementation of the judgment in The Gambia v. Myanmar",
-   "source": "ICJ",
-   "desk": "courts",
-   "published": "2026-12-07T16:20:57+00:00",
-   "seen": "2026-12-08T04:20:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "http://www.scp-ks.org/en/summer-court-recess-2027",
-   "title": "Summer Court Recess 2027",
-   "source": "Kosovo Specialist Chambers",
-   "desk": "courts",
-   "published": "2026-12-07T16:12:18+00:00",
-   "seen": "2026-12-08T04:20:42+00:00",
-   "description": "Summer court recess 2027 (26/07/2027 - 13/08/2027)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://scp-ks.org/themes/custom/ksc_spo/images/default-images/default-in-focus.jpg",
-   "lede": "Summer court recess 2027 (26/07/2027 - 13/08/2027)"
-  },
-  {
-   "url": "http://www.scp-ks.org/en/winter-court-recess-2027",
-   "title": "Winter court recess 2027",
-   "source": "Kosovo Specialist Chambers",
-   "desk": "courts",
-   "published": "2026-12-07T16:05:28+00:00",
-   "seen": "2026-12-08T04:20:42+00:00",
-   "description": "Winter court recess 2027 (20/12/2027 - 07/01/2028)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://scp-ks.org/themes/custom/ksc_spo/images/default-images/default-in-focus.jpg",
-   "lede": "Winter court recess 2027 (20/12/2027 - 07/01/2028)"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85VGh3UlNPWnFIYVk3MWFudVNlc0hPbnpobDl0SFMtSjMxTjVBSDVCMHFIOUxBT09JVlRJMFlsSWR2aVJHTmJGWV9BWC1hYXVadWdUZTBYc1U?oc=5",
-   "title": "UN rights chief urges ICC referral for Myanmar after ICJ genocide ruling",
-   "source": "TRT World",
-   "desk": "courts",
-   "published": "2026-12-07T15:39:08+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlpFUkxYUWs0c1dvYTI0TDgyanNBekFMZUNqWkRvR0hrWERmWlNPVGRfQU9Yak5FVHpDVG80ZXUtcUtwZWpBN3hLZDZRMVFPa0RNZnZ5d0JkdkEyc3Y0TDJlcW9qTVBjOXJpa1JybUNoSjBIdkdlV1pkT0V5dU5hcDFrUVpmUHhObUVQaHZ0NzlLdDZuYmtDeQ?oc=5",
-   "title": "Myanmar: States Should Ensure Compliance with ICJ Judgment",
-   "source": "Human Rights Watch",
-   "desk": "courts",
-   "published": "2026-12-07T15:30:00+00:00",
-   "seen": "2026-12-08T04:20:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [
