@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:15:10+00:00",
+ "updated": "2026-12-19T06:13:48+00:00",
  "briefing": {
   "headline": "Ukraine, crimes against humanity and migrants and refugees",
   "period": "Dec 12–18",
@@ -7501,6 +7501,17 @@
    "lede": "On 9 November 2026, Health Day at COP31, WHO Director-General Tedros Adhanom Ghebreyesus told ministers in Antalya that ‘Health is the human face of climate change. It belongs in the negotiated text.’"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHdxOUlyeFNWNWlSdmN3cFpMcUc1UFRoSmpweVpyenpDRkJ6aUhGcVEteU5MXzlvV2Z2OTU0bWl6V0dMVXdxUkQ1VVRDb0ZUdzE0M0laUG52enczSGNyd1JzNVFFYXh0TER3S0NwVWFOakNJcFdoNWVXMGUzNDRnSWlfOWpxdV9UOTVVcWVqY0toOExJcXZYMFJhRQ?oc=5",
+   "title": "Guyana Says ExxonMobil Is Joining Roraima Block Disputed by Venezuela",
+   "source": "energynews.pro",
+   "desk": "courts",
+   "published": "2026-12-10T08:00:00+00:00",
+   "seen": "2026-12-19T06:13:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzZ1hvN1R3VEFLNWN3N2FVUDctdDNVMTlfRVBNU3JBYktDakFOQ1QxSEV2cHJDVm5uOENqalhVMnVObkRUbUZ1VUIzZzE5Q083b1ZoVFVGYmw2ZGFv?oc=5",
    "title": "Global Health",
    "source": "EJIL:Talk!",
@@ -10195,37 +10206,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://lieber.westpoint.edu/dual-use-space-series-introduction/",
-   "title": "Dual Use in Space Series",
-   "source": "Articles of War",
-   "desk": "analysis",
-   "published": "2026-12-07T18:17:26+00:00",
-   "seen": "2026-12-08T04:20:42+00:00",
-   "cats": [
-    "AoW Posts",
-    "Blog",
-    "Dual Use in Space Series",
-    "Space Law",
-    "book",
-    "dual-use",
-    "Duncan Blake",
-    "KA-SAT"
-   ],
-   "byline": "Lieber Institute",
-   "description": "Recent international developments expose the problem of dual use in space, the subject of the volume, The Issue of Dual Use in Space.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://lieber.westpoint.edu/wp-content/uploads/2026/12/SpaceX_Dragon_16_-_3.jpg",
-   "paragraphs": [
-    "Outer space has always resisted simple distinctions between the civilian and the military. Satellites built to connect communities, observe the Earth, navigate ships and aircraft, or support scientific research can also provide communications, intelligence, targeting data and other capabilities essential to military operations. Technologies developed to inspect, repair or refuel satellites may equally provide the means to interfere with them. Commercial systems can become deeply embedded in military operations without ever ceasing to serve millions of civilian users.",
-    "The war in Ukraine has brought this problem into particularly sharp focus. Commercial satellite communications and imagery have become integrated into Ukrainian military operations to an extent that is without precedent in armed conflict. Starlink has supported command and control and uncrewed systems, while commercial Earth observation satellites have provided intelligence that was once largely the preserve of States. Russia’s opening cyber operation against the Viasat KA-SAT network demonstrated the other side of the equation: once commercial space infrastructure contributes to military operations, it may itself become the object of hostile action with consequences extending well beyond the battlefield.",
-    "These developments expose what we call the problem of dual use in space. It is not merely a question of whether a particular satellite is designated as “civilian” or “military.” Regardless of any such designation, duality can arise from a system’s design, ownership, capability, purpose or actual use. It can concern the satellite, its payload, its ground infrastructure, the data it produces, the networks through which that data travels, or the people who operate it. The same capability may move between civilian and military functions over time or perform both simultaneously.",
-    "That is the subject of the forthcoming edited volume, The Issue of Dual Use in Space. Developed from a workshop jointly hosted by University New South Wales Canberra at the Australian Defence Force Academy and the National University of Singapore’s Centre for International Law, the edited book brings together scholars and practitioners to examine what the rapid integration of civilian, commercial and military space activity means for international law. Rather than treating “dual use” as a discrete legal category, the volume asks a harder and more practically important question: what happens when existing bodies of international law encounter technologies, actors, and activities that no longer fit comfortably within the assumptions on which familiar distinctions were built?",
-    "Mark Hilborne begins by putting the problem in its contemporary operational context. Ukraine has demonstrated how quickly commercially developed space capabilities can become intrinsic to warfare. His contribution examines Starlink, commercial satellite communications and remote sensing, showing how capabilities previously available principally to major military powers can now be acquired commercially and integrated into command, targeting and intelligence architectures. The result is not simply greater military capability, but a profound governance problem when privately owned infrastructure simultaneously supports civilian populations and military operations."
-   ],
-   "lede": "Recent international developments expose the problem of dual use in space, the subject of the volume, The Issue of Dual Use in Space."
   }
  ],
  "dropped": [
