@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:59:10+00:00",
+ "updated": "2026-12-19T20:14:30+00:00",
  "briefing": {
   "headline": "Ukraine, the ICC and arrest warrants",
   "period": "Dec 13–19",
@@ -44,6 +44,36 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.ejiltalk.org/in-response-to-russian-cyber-attacks-the-uk-needs-to-revisit-its-position-on-sovereignty-in-cyberspace/",
+   "title": "In Response to Russian Cyber Attacks, the UK Needs to Revisit its Position on Sovereignty in Cyberspace",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-19T07:27:38+00:00",
+   "seen": "2026-12-19T20:14:30+00:00",
+   "cats": [
+    "Cyber",
+    "Cyber Warfare",
+    "EJIL Analysis",
+    "cyber",
+    "cyber operations",
+    "cyber warfare",
+    "cyberspace sovereignty",
+    "United Kingdom"
+   ],
+   "description": "On 14 December, the UK government announced that Russia’s Federal Security Service (FSB) had “almost certainly carried out an offensive cyber-attack against a target in Britain’s energy sector” in …",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.ejiltalk.org/wp-content/uploads/2023/02/Cyber.jpeg",
+   "paragraphs": [
+    "On 14 December, the UK government announced that Russia’s Federal Security Service (FSB) had “almost certainly carried out an offensive cyber-attack against a target in Britain’s energy sector” in June. The operation, mounted by the FSB’s Centre 16, was the first known attack of its kind by the Russian state against the United Kingdom. According to the government, the same unit had conducted a December 2025 operation targeting Poland’s energy infrastructure. The operation had limited impact, and there was no risk of power cuts or a blackout. London responded by sanctioning Centre 16 under the Cyber (Sanctions) (EU Exit) Regulations 2020, which provide for the freezing of assets and the imposition of travel bans on those responsible for “relevant cyber activity,” defined to include activity that “undermines, or is intended to undermine, the integrity, prosperity or security of the United Kingdom or a country other than the United Kingdom” ( reg. 4(2)(a) ).",
+    "Prime Minister Andy Burnham accurately noted that “Russian aggression doesn’t stop at Ukraine’s borders.” The government framed the operation as part of Russia’s “hybrid activity – including cyber, sabotage, arson” against the United Kingdom and its allies. Indeed, cyber operations are a core element of Russia’s hybrid warfare campaign, and Centre 16 is one of its principal tools. In 2022, the US Justice Department indicted three of its officers for a years-long campaign designed to gain persistent access to energy companies worldwide. Three years later, the FBI warned that Centre 16 was targeting networking devices across critical infrastructure, and this year the UK’s National Cyber Security Centre joined allied agencies in issuing a similar warning. The operations in Poland and the United Kingdom signal a shift from gaining access to using it.",
+    "And cyber operations are especially well suited to hybrid warfare, as they rarely cause the physical damage or injury that would qualify them as an unlawful use of force, and they usually do not inflict enough pain to satisfy the coercive element of the prohibition on intervention. This being so, the lawfulness of most hostile cyber operations, including those mounted as part of a hybrid campaign, turns on whether they violate the target State’s sovereignty.",
+    "Yet, the government’s announcement nowhere characterizes Russia’s cyber operation as unlawful; it merely asserts that “the hostile intent was clear.” The silence is no accident. The United Kingdom is the only State that has expressly rejected the proposition that sovereignty is a primary rule of international law that cyber operations can violate. And it is that rule the operation, and other hostile cyber operations by States, most likely violated.",
+    "This essay examines that position and explains why, in an era of hybrid warfare, it has become a serious liability. We have long argued that sovereignty is a primary rule of international law (e.g., here, here, here, and here ). Russia’s campaign against the United Kingdom and its allies has made accepting it urgent, in and outside the cyber context. For reasons set forth below, we urge Prime Minister Burnham’s new government to embrace sovereignty as a primary international law rule applicable to cyber operations."
+   ],
+   "lede": "On 14 December, the UK government announced that Russia’s Federal Security Service (FSB) had “almost certainly carried out an offensive cyber-attack against a target in Britain’s energy sector” in June."
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNanVoeDdCSExpbzZDaml6eEhlcEY3RnVObngxWGpXUnppRUJWQkN3b25ZeWR2NmlLOUNJdHU0eklGa2FnNkdvam55WGFEd2tqUTlMM2JPVnpwVVNYNFVyQTZhek54QUpZWVlUTlYycDkybmo1Nk9mZHd2NE5DTjFrSDJkc01hQnVTNkV4LUNXNU9mMmE4TXlLajNzVzNOcnIyR3c4emlBWlNwWkIwaGpnUFRTeGx0MTBZUXZEOUVZdTNhckg1T3BBQ2Y4ZU45b0xOM2lhQzduRjFSM2xfTE1MNFdnNWktVWNQeHJpZWFrSVg4VzR2OWhwbVZMSFFjd3VsNkM0b2hSN2Q5ak0?oc=5",
    "title": "The law won't call Gaza a genocide. But the radical left won't accept that",
@@ -10192,17 +10222,6 @@
    "desk": "courts",
    "published": "2026-12-07T19:37:32+00:00",
    "seen": "2026-12-13T00:02:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVl91OTJabHhTUlMwZHktRjMySnpaQWJDdkttR0J2SGlDWFh5RXpNR2N3dTkxWjd3QVJZY21sY3BqVG1zLWFzN2pKbnJndDRVZG9DWWNtUGxzZ1ZEMXZ6d2swclVQQWdhaU1TLVJKTVBsUlVfdU1COEhhZC1BeEJHbTJ0RHdhS0Ftc25VM3JiV05zZjcxdHRBOC10czU5U1BHUVZfRkNXQWNMRG9tYUZtUThMSlRMY05QMDZuelpxTkFjOEF4YVAxV2xVZ1J1WGFz0gHQAUFVX3lxTFBWX3U5MlpseFNSUzBkeS1GMzJKelpBYkN2S21HQnZIaUNYWHlFek1HY3d1OTFaN3dBUlljbWxjcGpUbXMtYXM3akpucmd0NFVkb0NZY21QbHNnVkQxdnp3azByVVBBZ2FpTVMtUkpNUGxSVV91TUI4SGFkLUF4QkdtMnREd2FLQW1zblUzcmJXTnNmNzF0dEE4LXRzNTlTUEdRVl9GQ1dBY0xEb21hRm1ROExKVExjTlAwNm56WnFOQWM4QXhhUDFXbFVnUnVYYXM?oc=5",
-   "title": "UN Human Rights Council adopts call for Myanmar to comply with court’s Rohingya genocide ruling - WSAV-TV",
-   "source": "Google News",
-   "desk": "courts",
-   "published": "2026-12-07T19:37:32+00:00",
-   "seen": "2026-12-11T14:58:30+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
