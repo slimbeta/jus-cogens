@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-19T06:13:48+00:00",
+ "updated": "2026-12-19T12:03:35+00:00",
  "briefing": {
-  "headline": "Ukraine, crimes against humanity and migrants and refugees",
-  "period": "Dec 12–18",
-  "made": "2026-12-18T11:19:49+00:00",
+  "headline": "Ukraine, the ICC and arrest warrants",
+  "period": "Dec 13–19",
+  "made": "2026-12-19T12:03:35+00:00",
   "bullets": [
    {
-    "text": "Since February 2022, Starlink, a ‘ mega constellation’ of communication satellites operated by SpaceX, and its military segment Starshield, have become integral to the Ukrainian defence, supporting drone operations…",
-    "source": "Opinio Juris",
-    "url": "https://opiniojuris.org/2026/12/17/starlinks-services-disruption-in-the-ukraine-war-direct-responsibility-or-complicity-of-the-state/",
+    "text": "Russian authorities are increasingly bringing grave criminal charges against lawyers and human rights defenders in retaliation for their legitimate work, Human Rights Watch said today.",
+    "source": "Human Rights Watch",
+    "url": "https://www.hrw.org/news/2026/12/18/russia-human-rights-lawyers-and-activists-face-grave-charges",
     "theme": "Ukraine"
+   },
+   {
+    "text": "The International Federation for Human Rights (FIDH) and its Venezuelan member organisation PROVEA welcome the unsealing of International Criminal (…)",
+    "source": "FIDH",
+    "url": "https://www.fidh.org/en/region/americas/venezuela/venezuela-judges-unseal-first-ever-icc-arrest-warrants-in-the",
+    "theme": "the ICC"
+   },
+   {
+    "text": "The International Criminal Court’s two arrest warrants for crimes against humanity in Venezuela represent a welcome and decisive step towards justice and a rejection of the prevailing impunity in the country.",
+    "source": "Amnesty International",
+    "url": "https://www.amnesty.org/en/latest/news/2026/12/venezuela-icc-arrest-warrants-bring-victims-one-step-closer-to-justice/",
+    "theme": "arrest warrants"
    },
    {
     "text": "La chambre d’appel de la Cour pénale spéciale (CPS) a rendu son verdict dans les affaires Ndélé 1 et Ndélé 2, concernant les accusés poursuivis pour des crimes contre l’humanité et des crimes de guerre commis à Ndélé en…",
@@ -18,28 +30,16 @@
     "theme": "crimes against humanity"
    },
    {
-    "text": "More than 50 years after the deportation of some 2,000 inhabitants from the Chagos Archipelago, Mauritius and the United Kingdom remain in deadlock.",
-    "source": "Justice Info",
-    "url": "https://www.justiceinfo.net/en/170617-this-is-second-sell-off-of-the-chagos-islands.html",
+    "text": "An analysis of the differences between the Trump administration’s policy of third country deportations and expedited removal.",
+    "source": "Just Security",
+    "url": "https://www.justsecurity.org/179477/third-country-deportation-case-scotus-false-analogy/?utm_source=rss&utm_medium=rss&utm_campaign=third-country-deportation-case-scotus-false-analogy",
     "theme": "migrants and refugees"
    },
    {
-    "text": "Charles Talingano exige que Fidèle Gouandjika vive longtemps pour répondre des crimes et des détournements commis en Centrafrique.",
-    "source": "Corbeau News Centrafrique",
-    "url": "https://corbeaunews-centrafrique.org/charles-talingano-fidele-gouandjika-centrafrique-2/",
+    "text": "Le directeur général de l’Office national de promotion et de gestion des infrastructures sportives (ONASPORTS), Hervé Sévérin Lidamon, est suspendu de ses fonctions pour une durée de trois mois, avec suspension de solde.",
+    "source": "Radio Ndeke Luka",
+    "url": "https://www.radiondekeluka.org/110012-centrafrique-le-directeur-general-lonasports-sanctionne-par-le-conseil-dadministration",
     "theme": "the Central African Republic"
-   },
-   {
-    "text": "The Israeli military is killing and wounding Palestinian civilians in Gaza, including children, near the “Yellow Line” to which Israeli forces withdrew under the October 2025 US-backed ceasefire.",
-    "source": "Human Rights Watch",
-    "url": "https://www.hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children",
-    "theme": "Israel and Palestine"
-   },
-   {
-    "text": "The International Federation for Human Rights (FIDH) and the World Organisation Against Torture (OMCT) in the framework of the Observatory for the (…)",
-    "source": "FIDH",
-    "url": "https://www.fidh.org/en/issues/human-rights-defenders/ecuador-national-court-of-justice-upholds-acquittal-of-three",
-    "theme": "torture"
    }
   ]
  },
@@ -248,6 +248,17 @@
     "We use the term as military practitioners do, and as much of the debate has taken it, which is broader than the legal test alone. Under international humanitarian law (IHL), an object may lawfully be targeted if it qualifies as a military objective: meaning the object makes an effective contribution to military action by its nature, location, purpose or use, and its destruction, capture, or neutralisation offers a definite military advantage in the circumstances ruling at the time. But that test operates inside a doctrinal architecture. Targeting aims to degrade an adversary’s “capabilities,” and in Australian and allied doctrine a capability is far more than its platform. Fundamental Inputs to a Capability include materiel, organisation, personnel, doctrine, training, infrastructure, logistics, support systems, and information."
    ],
    "lede": "The post explores international law and targeting in the space domain amid the complexity of increasing duality."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXNDMExlNkVpOTl5dFRRcWxmOUhFa0FlLW9LTFAxRlBEM0RodEstd1E2OEZDS3B0RDZUby0xYzhGYklRS3ZhaTBTQ3NMeGJIako3c2NLTFBsVEhpb08zaTE3RXEtc3ZkSHJoMXY0a2phWG1VTzlCdzU5TmRPSllUT294c3pqbGJzTjB1V0hPd1lCbnVyZ3VSNVEwOFYxdw?oc=5",
+   "title": "The Gambia v. Myanmar: the ICJ’s Finding on Discriminatory Nationality Law",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-18T15:38:49+00:00",
+   "seen": "2026-12-19T12:03:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.ejiltalk.org/the-gambia-v-myanmar-the-icjs-finding-on-discriminatory-nationality-law/",
@@ -9639,6 +9650,28 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ1E0QnktT1lBcGhTbVBDRUdFLUdSWkw2S1hkWVliTjJsQ216WGJGNHdPNE1HZzhPcVNfSUEwUTJySTlLWW91Mmx2N0hteENaMkhpV0liZXk4eUJ2ekQ4TkJaNE5odGhnNmR4NU5HQW9GUl8xWEhwdmduT2s4TjJoYzNkaGxTdnNB?oc=5",
+   "title": "Full implementation of ICJ verdict demanded at UNHRC session",
+   "source": "New Age BD",
+   "desk": "courts",
+   "published": "2026-12-08T08:00:00+00:00",
+   "seen": "2026-12-19T12:03:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WNnF2bGdlYUZuNm1XZE1qUTdZTXhSbUNVMFZRM0haNkpraVFfVzlCQnhNTzVLT0tuV2M4QnlCQlVGd0tiRFJnV19kS1kwQ0hldHRZMlM0Rmo2LU9lQ2psQkN2LWl6bVBDM3M2TDhvNEI?oc=5",
+   "title": "UN envoy urges UNSC follow-up action on Myanmar genocide ruling",
+   "source": "New Age BD",
+   "desk": "courts",
+   "published": "2026-12-08T08:00:00+00:00",
+   "seen": "2026-12-19T12:03:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yM2tBMlRlZUQ1MGw4Z3pnYVkzbENudm1ja1NfUm5kMWtZWWpWcTg3TEI0Y3lxVEpieDlHR0dVSjhDU2xwazJ4V0R5U1dvbzVNbVlzTUhlRERiclhTVW05VV9VRGZwUkt2THNURm95TGswVE84d01NSldR?oc=5",
    "title": "UN envoy urges UNSC follow-up action on Myanmar genocide ruling",
    "source": "New Age BD",
@@ -10170,39 +10203,6 @@
    "desk": "courts",
    "published": "2026-12-07T19:37:32+00:00",
    "seen": "2026-12-11T00:05:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeVZyMTBNVWhIMUlfcmVwbzFiWXFPeVFWYk9qVklEQnlLZ0xxY3hjQk15NWVOemdHUG9Ea0Vnd0hpbVh2SWlXOGZLNk1mcFRTWndHUTlTYnIxcmk5VTNnRTVnUlZNbHRmZURhWVA5RjdxUE5pTjduMW5XRFZucnBidGZKRTBmTEtMRzVFamFYSHpiNDZrNThqMWtFR2hCdUI3aGhRbWJxZzJCTWZTWG4tbHRFX04wejYxSVZjUFFkcUV5eTBtTEcxc0M0c3ZQcENhUTNB?oc=5",
-   "title": "U.N. Human Rights Council adopts call for Myanmar to comply with ICJ genocide ruling",
-   "source": "Los Angeles Times",
-   "desk": "courts",
-   "published": "2026-12-07T18:58:30+00:00",
-   "seen": "2026-12-17T07:14:19+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOakpjZV9TSUlnQ2pBeGZLY0U1QVNPYlNNYlp3eGJON0Y3VlRmSFphekFLaEttTmRTcjdzRlpoc3ByWnY1bFp2UHNnQk8tRVhvN3BWZ3BMNEtjbjRPYVNDMURxUFVJUGZiQzcxZnIwcEJKaDF5OHlEU2VnMWJsbnVab2tWLTV6OEtzZnFyNzl3a09hZW4xZ0N5X0lYTTEtaE5ETThIVlRoaw?oc=5",
-   "title": "China and Russia defend Myanmar’s military as UN debates genocide ruling",
-   "source": "Myanmar Now",
-   "desk": "courts",
-   "published": "2026-12-07T18:54:20+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT3ZoT0FheU9felUtaGhXQzAyQVlUZGRGUWVNWnMta0Zlbkh4RTZFNzhzWGhBajl1UHFWQ0R0cUxNeHNyNktHZHZQcVVlZFJ4UHRPVEIwM3JCd2JHU1RfV0FZNndBSzB5U29oSlFHMXhNLTh1MzJZcEc2U0VKblRpYmthMmpxNFpoOXFvcXY4VXJkYkFndzFwWHpfQkhDZFZVMFFiQy1zOXZyM09DMlN0d0FiSmFuXzFTWHc?oc=5",
-   "title": "Human Rights Council Calls on Myanmar to Fully Comply with the International Court of Justice’s Judgement on Justice and Accountability for Rohingya Muslims and Other Minorities in Myanmar",
-   "source": "ohchr",
-   "desk": "courts",
-   "published": "2026-12-07T18:38:53+00:00",
-   "seen": "2026-12-08T04:20:42+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
