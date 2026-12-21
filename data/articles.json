@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:29:44+00:00",
+ "updated": "2026-12-21T05:31:08+00:00",
  "briefing": {
   "headline": "Ukraine, the ICC and arrest warrants",
   "period": "Dec 14–20",
@@ -44,6 +44,41 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains",
+   "title": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains",
+   "source": "Human Rights Watch",
+   "desk": "rights",
+   "published": "2026-12-21T05:00:00+00:00",
+   "seen": "2026-12-21T05:31:08+00:00",
+   "description": "Sudan People’s Liberation Movement-North (SPLM-N) forces have arbitrarily detained numerous Otoro civilians, including aid workers, apparently on the basis of their ethnicity, in the Nuba Mountains in Sudan’s South Kordofan state since March 2026.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612afr_suda_Abdul%20Rahim%20Dagalo_and_Abdelaziz%20Al-Hilu.JPG?h=a2edda05&itok=3F7ZwOIH",
+   "paragraphs": [
+    "(Nairobi) – Sudan People’s Liberation Movement-North (SPLM-N) forces have arbitrarily detained numerous Otoro civilians, including aid workers, apparently on the basis of their ethnicity, in the Nuba Mountains in Sudan’s South Kordofan state since March 2026, Human Rights Watch said today. Families have no access to their relatives in detention and forces have not shared information of the detainees’ whereabouts, raising concerns that the detainees may be forcibly disappeared.",
+    "“The Sudan People’s Liberation Movement-North has for months been arbitrarily detaining civilians in the Nuba Mountains, apparently because of their ethnic identity, creating a climate of fear,” said Mohamed Osman, Sudan researcher at Human Rights Watch. “The group’s leadership should immediately disclose the whereabouts of all those detained and end unlawful detentions.”",
+    "The Sudan People’s Liberation Movement-North (SPLM-N), a primarily ethnic Nuba armed group, has controlled the Nuba Mountains in Sudan’s South Kordofan state since 2011. While the area had experienced conflict throughout the 2010s, it has been one of the most stable parts of Sudan since hostilities broke out between Sudan’s army, the Sudanese Armed Forces, and the Rapid Support Forces (RSF) in 2023. Ethnic Otoros are also Nuba.",
+    "In February 2025, the group announced an alliance with the RSF. In March, fighting broke out in the mountains between those forces and fighters from the ethnic Otoro community, many of whom were themselves also SPLM-N fighters. Since then, reports have emerged of killings and arbitrary detentions of civilians, destruction of villages, and significant civilian displacement.",
+    "Human Rights Watch interviewed 13 people between October and December 2026 from the region, including two former detainees, three relatives of detainees, and eight aid workers, journalists, activists, and community leaders.",
+    "Five people, three of them ethnic Otoro, said that the armed group has carried out targeted detentions of prominent members of the Otoro community known for their activism or community work, such as aid workers with local and international organizations, as well as civil servants and traders.",
+    "They include Najwa Musa Kaunda, a prominent women’s rights activist, detained in early April, allegedly for speaking out against SPLM-N abuses against civilians on social media. She was sentenced by a military court and imprisoned in Tabanya prison, South Kadugli, said people interviewed, including a relative, local monitors, and the Strategic Initiative for Women in the Horn of Africa, a regional women’s rights group.",
+    "Her relative said the group also detained her brother, Aymen Kaunda, in October, reportedly for publicly speaking out against the detention campaign and his sister’s imprisonment. One relative said in October that his whereabouts remained unknown.",
+    "A list of detainees provided by an Otoro community leader in October includes the names of 42 aid workers detained since the outbreak of the fighting. The list also included names of Otoro members of the armed wing of the SPLM-N. Two local activists said they had verified 22 cases of arbitrary detention of civilians between April and November, including at least 11 community leaders. Human Rights Watch was not able to confirm the current number of Otoro community members still in detention."
+   ],
+   "lede": "Sudan People’s Liberation Movement-North (SPLM-N) forces have arbitrarily detained numerous Otoro civilians, including aid workers, apparently on the basis of their ethnicity, in the Nuba Mountains in Sudan’s South…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ0R4X19fSVJxUkRibVBsOTdJbHV1T2pDY3Z6SU5ObnJPdzFUOTBGdjIxcEFCVU5lSzFsdHRQMVNyT2dZQ2FZQ0FPblV0QVlWVmItdzNWSXdxOTh1cDIzd0lnX2ttVFVKUFVEUmFVTUxBMFZqdG9pT1hHR3RaWkJCVnBUOGxVTWRoQ01HdHgxUFBhYURydEJuZjZ2RG9DU3VUSV9zYlUyTUhHSUYzZXlkdlZCVQ?oc=5",
+   "title": "UN expert says Australia must assess climate impacts of oil and gas projects",
+   "source": "Jurist.org",
+   "desk": "courts",
+   "published": "2026-12-21T03:49:09+00:00",
+   "seen": "2026-12-21T05:31:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://www.justsecurity.org/179988/rubio-somali-mass-deportation-law/?utm_source=rss&utm_medium=rss&utm_campaign=rubio-somali-mass-deportation-law",
    "title": "No Conceivable Legal Basis: White House Targeting of Somali Refugees",
@@ -103,6 +138,17 @@
    "desk": "courts",
    "published": "2026-12-20T11:00:00+00:00",
    "seen": "2026-12-20T14:29:30+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQNldUSTVBY3k5Wll0YVdiZ01NRzBSSER1TG1WWGl2Rk5TVlpva0NkSGhkRUZjYXowZDRjQlhXa3B3dkFWVmZQbkpkS2dKUUdfUl92SXRDSGloc3hyeG5kMWhyck50TVU4UG1LNkRmSGNkSEl2djM2di1hcVFmRjZfVzJkQlkyTjF5YXQ2U2tvSGRHellfODBNLUdHMDRCTjRIa2NodGZXQ1A4U1ZCWE5sT1lSdTRIRS1nM1loa3dtN3ZTVERwYjUzTDJkSFFRMEZaaWV6QVFiZ2lyUEhNSnpHNDVoZlZ2cWN3dDNBRGJSaUpMYzQ2bVNhYnM4enc1aThpVVFtbV9pUUJHRjlxRjNQc2k2bzlVLTlTekhzQjE4azdmcU15ZXFiLTFDN1kzS3p3SkRHQnMxRzJOTk5faWNGUmhsdw?oc=5",
+   "title": "Announcements: CfP Conceptualising the Freedom to Think; CfP Confronting Unilateralism and Minilateralism in a Planetary Age; CfS ESIL Annual Conference; CfEL SWAIL III; CfS Canadian Yearbook of International Law; CfS IHL in Canada",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-20T10:07:46+00:00",
+   "seen": "2026-12-21T05:31:08+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1089,6 +1135,28 @@
    "tags": [
     "car"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YRnV3U3p5YUVsaTYtdnVlNkY4QVhHeU5ucERDVngxWlMxVm04NG03TkZjdU8wRjlTTHdHS0ZFS0NQVVRVLTh0cGZKU2JscDlTWHpuX0dQdkRINlE?oc=5",
+   "title": "Human Rights",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-18T08:00:00+00:00",
+   "seen": "2026-12-21T05:31:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3N01VN1FaNTNnUndTVkVORDNuS2JEdUVZSnlLQWY3c1k3amxMejRRZ2ZzMlJWUjNobndidWJFeHJfSXlvbGVaa090LWc4VDA0R1hSZ0dZMUZlRWV5QWpjSEY1Y3Z0WVBzbG1lUjdR?oc=5",
+   "title": "International Criminal Law",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-18T08:00:00+00:00",
+   "seen": "2026-12-21T05:31:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTjB6NGJDanF4d0J0dW1JRWVBcFdwdU5TLU1GNjR5MWNBeFh0VFlVOHl3TDBrdC1nZG90cXVqSmY4djI3REVILUs2dEkwUjlsQlhIRzM2WHR2cHNockk4Y0M2cUppNkZVVlpvZnBWNG5mQXA5aldZc2RDSU44OGlGR1FFbXBPM1Fjdm41bmUwYWhWTS1SczFVbU5tUFpjZVdPb05zLXJZd2ExaFVVT0Q2U0VBdnRsZDItb25OUkszSnY3VnBHZjlXcnFfN2xGSW5WYkYxZG5yTkEzNnc4dVVwMjQ1NzFFSVBiT3hiMkVDMUNkbDBDd191WHc1YWlsZW5HZHFmTGZpS2p4WXdPOUxZekpGWQ?oc=5",
@@ -4272,6 +4340,28 @@
    "lede": "On 20 November, the day after the International Court of Justice found that Myanmar committed genocide against the Rohingya, Bangladesh’s State Minister for Foreign Affairs said Dhaka would press the UN and its partners…"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSkk0cTR5VGtuVzBCandxaW5sV3hheGtNdXlZOEhKdnpjVkk5eHR6ZWhYLUxsY0tuMHdDakY5ZXdYcUxjQlhPYUQwaHBrbHh1R1M0OTVaQU1BNWdlWVhyRE5JTmNiRnh4TGNCQWNXOEo1NU9FU3ctWUIzRENiaktWTG52UDFQN215VzJEYmdmVTZnbnNKdXlOX2pScDV4N1h2ZXlDUFphUVJfTXBIQUY1TjZvZGlwQm9ibGc?oc=5",
+   "title": "'Fuelling Hatred': Myanmar Genocide Ruling Spotlights General Turned President",
+   "source": "Cambodianess",
+   "desk": "courts",
+   "published": "2026-12-15T08:00:00+00:00",
+   "seen": "2026-12-21T05:31:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CdGFxT2hlc0wzMFlFVUNKUWJRVDRkZjFJWTBWa1psaU0yRXdva05KMnhoLXROVUs0c0VxQWVaMzRJSGMyVlVNZnJOcEJTcWx4cmcybGU2OEFrYkFvZHBpaDVUamVtRTlOXzRLdHJEdU5CRjBvS1hfSlRsU2JObUE?oc=5",
+   "title": "Yisrael Gantz warns: Agreements could freeze construction in",
+   "source": "NewsCord",
+   "desk": "courts",
+   "published": "2026-12-15T08:00:00+00:00",
+   "seen": "2026-12-21T05:31:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXpnNzBydkE5RlQ0TWdaMnBXVV9ZdUlFX0FReUZ2OWpKVG1pYUNUUVRIRFhTanR4b0JvUko2WmdwendRQ1VLOEQzNThOS2dGV1BzVUtIRGQ3WVA3aVZZSk5Bd3RFYlhJSms2Ml93QUk4RUVmN0hpc3Z3NzcybkxQcTd4NVZLVGlSWE1xckpMNXRHbW9iNm11TmZEQTJlY2hrV1pWaFRNSlFSWExicFJOUHJDWDJqeWFVRHFnUEpHaVM3aUM1?oc=5",
    "title": "UN Probe Detects Hate Speech Spike Since Myanmar Genocide Ruling",
    "source": "The Irrawaddy",
@@ -4411,6 +4501,17 @@
    "desk": "courts",
    "published": "2026-12-15T04:59:22+00:00",
    "seen": "2026-12-16T18:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BZ3UtV3RwZDVSVnZib0xaaFVsal9GSVZBNDBhUE1HUmlsX3lxSklyb0dJRW1iUHN0eUNwSWtlRV9qREdPQ2R2b3dzVXViTVBXbXlacXh6aUlYUTFfc0VTSXdEOTJVOHBm?oc=5",
+   "title": "Genocide ruling as Myanmar’s Rohingya crisis hits Thailand",
+   "source": "Nation Thailand",
+   "desk": "courts",
+   "published": "2026-12-15T04:38:00+00:00",
+   "seen": "2026-12-21T05:31:08+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -5721,6 +5822,21 @@
    "published": "2026-12-13T12:39:00+00:00",
    "seen": "2026-12-20T19:18:30+00:00",
    "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa3hDeFdxZnRPTzlFYUwwSVJxR3hxYlRIVU1oTXN2R3NMZHptYWJpSnJkUXlNS3k0Qm83YTNZSWF4aGdYcDB0eDlYRllpVEdfY0lTaUR1TEZVUkh2YVFfT0MtVWxSWkhHWUpmYzlVak9FNFBJQzZDeWhmSWxSS3dDVEZCOEpMR3VXUlNRcFpUeW4?oc=5",
+   "title": "Centrafrique: une ONG alerte sur le mauvais état des droits humains dans le pays",
+   "source": "AOL.co.uk",
+   "desk": "car",
+   "published": "2026-12-13T11:30:21+00:00",
+   "seen": "2026-12-21T05:31:08+00:00",
+   "tags": [
+    "car"
+   ],
+   "via_google": true,
+   "lang": "fr",
    "ftries": 1,
    "fetched": true
   },
@@ -8260,6 +8376,17 @@
    "lede": "Top expert discusses Trump administration giving little assistance to Singapore's Megaspeed investigations despite repeated requests."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaXZYLW8zNnFUVlVDcm1GUHV0MHRtWEdiWS1pMkJQNFY1cUxnZW43NmpzaFNPTGZzQlJXVnptbFgxQV81QUtMZERBZmIzdWpyQ3VRN1JRRURaay1Gd09rWk8yQl9IR0w0c216SFJYSzdGbkYxREtmV0FZOXNOYnlxYjRNYklHQkV6R2x6UXdseVBkNGxLZWxWSS1LNnpVbTNpY0VORGE5Qi1tLTFFQUpENXYyRUhvNDBmc1Nn?oc=5",
+   "title": "Human Rights Council adopts resolution on Myanmar after special session on ICJ judgment",
+   "source": "CAP Freedom of Conscience",
+   "desk": "courts",
+   "published": "2026-12-09T16:22:51+00:00",
+   "seen": "2026-12-21T05:31:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://lieber.westpoint.edu/articles-7-8/",
    "title": "GC IV Commentary Series",
    "source": "Articles of War",
@@ -10084,153 +10211,6 @@
    "desk": "courts",
    "published": "2026-12-08T08:00:00+00:00",
    "seen": "2026-12-19T12:03:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yM2tBMlRlZUQ1MGw4Z3pnYVkzbENudm1ja1NfUm5kMWtZWWpWcTg3TEI0Y3lxVEpieDlHR0dVSjhDU2xwazJ4V0R5U1dvbzVNbVlzTUhlRERiclhTVW05VV9VRGZwUkt2THNURm95TGswVE84d01NSldR?oc=5",
-   "title": "UN envoy urges UNSC follow-up action on Myanmar genocide ruling",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-18T17:41:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONU8wY21pMmFTeXJpcWY2dnF4Vks1Y0dDcVN0b1huQ3BENmpIRlNwR1I4Q2tVQnh1ZF83QkFpZllXb0p6M2huVlhZQVl5TlJsQVJUV3J4d1QxamNUQzR3VVJsS2NhV1JiX18ySm9UbGh3X1ptNTNRa1lScmpNTEtQcWtWcHVtMElCWlZ2MWxUNjBBS2NaVjRwR2RsNm5TendJNmc?oc=5",
-   "title": "Landmark ICJ Ruling against Myanmar Could Shape Israel Genocide Case",
-   "source": "خبرگزاری بین المللی قرآن",
-   "desk": "courts",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-17T23:36:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1FqWEdGR1VHT2hlUV80T3dkZkhSLUNMSkpxNVJLRzZLVDhxT1IwYThlZUhuNm1fWVpIY3g5RXBoTDJfUW1HV1IyUWxLYXlhNF8wcllFRFBOd2FCMnltZ0d1WUs4eGFjYWU2Nkd4clJnOXAzOGhpNk5vZG10YXNGOFJQaGNNUUhCcUpxSjFvY2NjTEYyaV81Wmc5OE42dkhRRmRFUDB6Sml4OGNOSHdVQVVoQQ?oc=5",
-   "title": "Full implementation of ICJ verdict demanded at UNHRC session",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-17T07:14:19+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZklXM3R3WGJzSF9pNG1ia0NpQlpGUFdYRkkwOUxNbE1Gb2phMnQ2ZVQzN0ZvY29FRVBZbVdMYUlXeXFRWXVFUktjbFVfd3NscS1BSGUwalJyYTFWTDRCbzFoMnBUWHN1MG5mMnVGTHRnTk5YTExQZEhiN2dJM0VJZkVtM19NNkFZZEN1d2lyNVNyOEtwUTc3ZE82cF9sNDJkYUJHNGpuVVRfbjN0M0VGeG12YzNRQ09IRGRrWHlGUS1veTNjSHBF0gHOAUFVX3lxTE43U1B6UjFiek4yUVZuZllwR3c1UVBOWTZISFBmSHRNaVFieTNWblh0UVhCRjRad3RmNzFSNEFWSThuaVZZSzlrVWZ3YUpVQ1lUZGo3MWhGekp1QmRGemFwMjdla1k2Q3FydGF1bHpmYUF4TVpoYTAzOEhuaTU4MmFzMG5KaUtIaHNJY2szYUZERlBYOE1UT1lSbzYxNm8zUHJvR1BhWXJWdWZGakJXQkY4VzBQMTl0Y290cGNtZm5hYTd3NVMySUJpQUdDNE5R?oc=5",
-   "title": "UNHRC adopts call for Myanmar to comply with ICJ genocide ruling",
-   "source": "The Hindu",
-   "desk": "courts",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-17T07:14:19+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmZxcW9DUkhmdzlrUzlFS0lfRFNxb21XQjVNVnkySzZ3Y3NIejRGeng3TndzV3RVNmlYWENPa21ZSVhkOVRMaHdHd1lqX1hqM1ZROW93ZnJxYjdGa0lsclp2NVV4N0o4d19fRGFoRkZmQjRYNkZlS2FTcW11M3VfWVBIRjNDUmQ1dEdKcnpHbjdkUUpFQ2ZFQWZRWkIyNG8wdHFyUWJkcUozVkVqam1YV2Z3cExkYmc0dXFSSExKczk?oc=5",
-   "title": "UN rights council urges Myanmar to comply with genocide ruling as Security Council adds pressure",
-   "source": "联合早报",
-   "desk": "courts",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-17T00:55:14+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcENIaFdvcnJ1UFVhbU9OYzVKa2Vyd1duMFdHMWVHalVHRWVmTzRBNkQ0dERJempwZnBHXzJCVTJ2cS14UEpuOF9yam0yTjRaNjRNVnlEM1pidVllT2w1SE0xYi1HQ2JGdFRpeFQ1SlJ4OWtTSlhEbHdjRXdKUVF2V2xOczlYNk9IeFBkaWh2aGNmcWdnV2wwM3VtLVJTS0swT05Ec3JyNEhkZUN2MElYMDdEa1pKZ3U2NmlXRjlacjU2eHJ1UzRpc1hyVTFVSHZnbWoxSFNR?oc=5",
-   "title": "Obligation to Protect: What the ICJ Decision on Myanmar Means for ASEAN and the International Community",
-   "source": "Global Centre for the Responsibility to Protect",
-   "desk": "courts",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-12T07:41:33+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/akroussoulback-wagner-faca-peuls/",
-   "title": "Centrafrique: à Akroussoulback, les Wagner noirs rackettent les éleveurs peuls, des soldats FACA, de l’ethnie peule, menacent désormais de réagir",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "cats": [
-    "Sécurité en Centrafrique",
-    "Twitter",
-    "FACA",
-    "GroupesArmés",
-    "Wagner"
-   ],
-   "lang": "fr",
-   "description": "À Akroussoulback, les supplétifs russes rackettent les éleveurs peuls, provoquant la colère directe des soldats FACA de l'armée centrafricaine.",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2020/03/deux-combattants-rebelle-du-fprc-dans-la-ville-de-ndélé-le-5-aout-2017-par-cnc.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Une trentaine de supplétifs des mercenaires russes, communément appelés Wagner noirs, déployés à Akroussoulback, dans la préfecture de Bamingui-Bangoran, multiplient les actes de racket contre les éleveurs peuls dans la brousse. Leurs agissements provoquent une vive réaction de soldats FACA peuls, anciens rebelles intégrés dans l’armée nationale.",
-    "Le village d’Akroussoulback, situé à environ 85 kilomètres de Ndélé, chef-lieu de la préfecture de Bamingui-Bangoran, connaît une nouvelle montée de tension. Selon les informations recueillies par la rédaction du CNC, les mercenaires russes du groupe Wagner ont récemment déployé 38 de leurs supplétifs Wagner noirs dans cette localité. Ces hommes, formés et encadrés par les mercenaires russes, multiplient désormais les opérations de racket contre les éleveurs peuls de la région.",
-    "D’après les informations recueillies par la rédaction du CNC, ces supplétifs se rendent dans la brousse à la rencontre des éleveurs. Ils les interceptent, bloquent leurs troupeaux de bœufs et leur réclament de l’argent. Certains éleveurs se retrouvent ainsi sous la pression de ces hommes armés, qui utilisent la menace pour leur soutirer de l’argent et exercer un contrôle sur leurs animaux.",
-    "À lire aussi: Maître Crépin Mboli-Goumba: « Il est à craindre que la situation ne puisse s’aggraver devant le refus du gouvernement de dialoguer », le refus du dialogue politique est devenu un risque sécuritaire majeur",
-    "Ces pratiques ont rapidement provoqué une réaction au sein des forces armées centrafricaines présentes à Akroussoulback. Des soldats FACA peuls, anciens combattants de groupes rebelles intégrés dans l’armée nationale, ont appris les agissements de ces supplétifs. Ils ont directement exprimé leur mécontentement et leur opposition à ces méthodes.",
-    "À lire aussi: Centrafrique: arrestations, restrictions des manifestations et peur des représailles, Martial Pabandji dénonce le recul des libertés publiques sous Touadéra",
-    "Selon les informations du CNC, ces militaires ont clairement averti les Wagner noirs qu’ils n’accepteraient plus de les voir s’en prendre aux éleveurs peuls dans la brousse. Ils leur ont rappelé que les personnes rackettées appartiennent à leur communauté et qu’ils ne pouvaient pas rester silencieux face à de telles pratiques.",
-    "Leur avertissement est sans ambiguïté: si les supplétifs Wagner noirs recommencent à intercepter les éleveurs, à bloquer leurs troupeaux et à leur extorquer de l’argent, ils auront affaire aux soldats FACA peuls présents dans la localité.",
-    "D’après les informations recueillies par la rédaction du CNC, ces pratiques de racket et de récupération forcée de biens seraient enseignées aux supplétifs par les mercenaires russes qui les encadrent. Le principe consiste à s’en prendre aux populations, à récupérer de l’argent ou des biens sous la menace, puis à partager le butin entre les hommes impliqués.",
-    "Cette méthode, qui se développe désormais à Akroussoulback, risque de provoquer de nouveaux affrontements entre les supplétifs Wagner noirs et les soldats FACA peuls présents dans la localité."
-   ],
-   "lede": "À Akroussoulback, les supplétifs russes rackettent les éleveurs peuls, provoquant la colère directe des soldats FACA de l'armée centrafricaine.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/12/08/us-excessive-force-by-ice-as-arrests-mount",
-   "title": "US: Excessive Force by ICE as Arrests Mount",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "description": "Immigration and Customs Enforcement (ICE) officers have repeatedly used excessive and unjustifiable force against immigrants, activists, and others since Markwayne Mullin assumed leadership of the Department of Homeland Security (DHS) in March 2026.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612usp_us_ICE_detaining.jpg?h=a12357e4&itok=5LPA21s4",
-   "paragraphs": [
-    "(Washington, DC) – Immigration and Customs Enforcement (ICE) officers have repeatedly used excessive and unjustifiable force against immigrants, activists, and others since Markwayne Mullin assumed leadership of the Department of Homeland Security (DHS) in March 2026, Human Rights Watch said today. These abuses have occurred against a backdrop of increasing ICE arrests, which now average 50,000 per month.",
-    "Following national backlash to concentrated immigration enforcement campaigns that inflicted serious abuses in and around Los Angeles, Chicago, and Minneapolis in 2025 and early 2026, the Trump administration has pursued more diffuse enforcement efforts. But these operations remain violent. Since the end of the operation in Minneapolis and Secretary Mullin’s takeover in March, ICE has physically struck, tased, pepper-sprayed, and shot people, killing a US citizen and two immigrants and injuring others. The most recent shooting occurred on December 4, leaving the man who was shot in critical condition.",
-    "“ICE officers are unlawfully detaining and violently abusing people, often with total impunity,” said Reagan Williams, crisis and conflict researcher at Human Rights Watch. “Their documented patterns of abuse demand accountability.”",
-    "Human Rights Watch investigated 14 incidents between May and October. Researchers analyzed 27 videos of some incidents, or moments before or afterward, including body camera footage where available; reviewed victim and witness testimony; examined legal filings and judicial decisions; and, in some cases, interviewed victims or their lawyers. Human Rights Watch also reviewed a police report, medical examiner findings, and 911 audio recordings. Human Rights Watch wrote to senior ICE and DHS leadership on November 18 with a summary of findings but has received no response.",
-    "ICE’s frequent use of excessive force and other abuses have been repeatedly documented by human rights organizations and other advocates and have led to the creation of tracking tools, including an online dashboard maintained by members of Congress and a database of reported harm from enforcement activity run by the Human Security Initiative.",
-    "The unlawful killings of US citizens Renee Good and Alex Pretti in Minneapolis in January during a brutal, large-scale enforcement campaign in Minnesota known as “Operation Metro Surge” prompted national outrage. Former Homeland Security Secretary Kristi Noem, who oversaw DHS during Operation Metro Surge, was removed and replaced by Secretary Mullin.",
-    "Mullin has not initiated another comparable operation, but ICE has continued to commit abuse under his leadership, amid a surge of arrests. Between March 24, when Mullin was sworn in as DHS Secretary, and August 8, 2026, the last date in the most recently released ICE data, ICE arrested nearly 168,000 people, with thousands of these detentions ultimately challenged —many successfully—as unlawful.",
-    "The average of 1,234 people arrested by ICE per day over that 4.5-month period compares with an average of 1,124 in the preceding 4.5 months, a 10 percent increase. The highest weekly arrest rates of the entire Trump administration occurred in June and July, though more recent data has not been released. Only 27 percent of those arrested since Secretary Mullin took over have a prior criminal conviction."
-   ],
-   "lede": "Immigration and Customs Enforcement (ICE) officers have repeatedly used excessive and unjustifiable force against immigrants, activists, and others since Markwayne Mullin assumed leadership of the Department of Homeland…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0R3dVZrSGZpYnY0c09zaWJ2MnNFcU9LQXBJSFJTeWQxVkJMbXBObVItTjlObjdzWUwtcWp6czBtOHJZRnk4Z3JmcGNtaXpXM3dOMTJlNlVFU2xQVFJQZmpCa2szXzhEdXpfY1ZZanQ0Ti1qcGxnc20xalMxcXB0QTJaZDNtMHRwbUdOYm5Jc2c4TWhSTk1INV9mVERjU3g5X0VWQlgyZ1Njbm1feHNVRUhqTTVBWEpz0gG4AUFVX3lxTE1zRHd1VmtIZmlidjRzT3NpYnYyc0VxT0tBcElIUlN5ZDFWQkxtcE5tUi1OOU5uN3NZTC1xanpzMG04cllGeThncmZwY21pelczd04xMmU2VUVTbFBUUlBmakJrazNfOER1el9jVllqdDROLWpwbGdzbTFqUzFxcHRBMlpkM20wdHBtR05ibklzZzhNaFJOTUg1X2ZURGNTeDlfRVZCWDJnU2NubV94c1VFSGpNNUFYSnM?oc=5",
-   "title": "UN rights council urges Myanmar to comply with Rohingya genocide ruling",
-   "source": "Free Press Kashmir",
-   "desk": "courts",
-   "published": "2026-12-08T07:48:57+00:00",
-   "seen": "2026-12-13T00:02:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNelIzWFdteEJSb1ZuVExQcWFSbWo3RlZPNWt5NHBVNnVtdm4xVTEwbFRYcnVZT1ROTUZSUXVIS2dJVnBIeFBqdXU1b01PU0VYbUVuRUlTeUdpdldIVHdYeUczb1pPNS1TVTJUSzJRRVE3VGpEb3NjOWppS1RVZ0NxQkdoaEk1ckJ5WEVWSzdRVlVNekthMUxlMTc5RktoRVZGLVZHa2RzV1FqQ29XXzVIUHFRONIBuAFBVV95cUxNc0R3dVZrSGZpYnY0c09zaWJ2MnNFcU9LQXBJSFJTeWQxVkJMbXBObVItTjlObjdzWUwtcWp6czBtOHJZRnk4Z3JmcGNtaXpXM3dOMTJlNlVFU2xQVFJQZmpCa2szXzhEdXpfY1ZZanQ0Ti1qcGxnc20xalMxcXB0QTJaZDNtMHRwbUdOYm5Jc2c4TWhSTk1INV9mVERjU3g5X0VWQlgyZ1Njbm1feHNVRUhqTTVBWEpz?oc=5",
-   "title": "UN rights council urges Myanmar to comply with Rohingya genocide ruling",
-   "source": "Free Press Kashmir",
-   "desk": "courts",
-   "published": "2026-12-08T07:42:50+00:00",
-   "seen": "2026-12-20T08:03:32+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
