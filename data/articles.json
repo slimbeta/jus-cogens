@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-21T05:31:08+00:00",
+ "updated": "2026-12-21T15:05:11+00:00",
  "briefing": {
   "headline": "Ukraine, the ICC and arrest warrants",
-  "period": "Dec 14–20",
-  "made": "2026-12-20T14:29:30+00:00",
+  "period": "Dec 15–21",
+  "made": "2026-12-21T15:05:11+00:00",
   "bullets": [
    {
-    "text": "On 14 December, the UK government announced that Russia’s Federal Security Service (FSB) had “almost certainly carried out an offensive cyber-attack against a target in Britain’s energy sector” in June.",
-    "source": "EJIL:Talk!",
-    "url": "https://www.ejiltalk.org/in-response-to-russian-cyber-attacks-the-uk-needs-to-revisit-its-position-on-sovereignty-in-cyberspace/",
+    "text": "The greatest harm drones cause civilians in Ukraine does not necessarily come from the technology, it comes from choices.",
+    "source": "Articles of War",
+    "url": "https://lieber.westpoint.edu/behind-controller-what-drone-course-kyiv-taught-me-ihl-part-ii/",
     "theme": "Ukraine"
+   },
+   {
+    "text": "Yielding to U.S. demands would severely curtail the Court's ability to bring cases while shielding war criminals based on their nationality.",
+    "source": "Just Security",
+    "url": "https://www.justsecurity.org/179229/rubios-end-state-icc-damaging/?utm_source=rss&utm_medium=rss&utm_campaign=rubios-end-state-icc-damaging",
+    "theme": "the ICC"
    },
    {
     "text": "International Criminal Court judges on December 17, 2026 unsealed two arrest warrants arising out of the court’s investigation in Venezuela.",
     "source": "Human Rights Watch",
     "url": "https://www.hrw.org/news/2026/12/18/icc-unseals-venezuela-arrest-warrants",
-    "theme": "the ICC"
-   },
-   {
-    "text": "The International Federation for Human Rights (FIDH) and its Venezuelan member organisation PROVEA welcome the unsealing of International Criminal (…)",
-    "source": "FIDH",
-    "url": "https://www.fidh.org/en/region/americas/venezuela/venezuela-judges-unseal-first-ever-icc-arrest-warrants-in-the",
     "theme": "arrest warrants"
    },
    {
@@ -30,20 +30,560 @@
     "theme": "crimes against humanity"
    },
    {
-    "text": "An analysis of the differences between the Trump administration’s policy of third country deportations and expedited removal.",
-    "source": "Just Security",
-    "url": "https://www.justsecurity.org/179477/third-country-deportation-case-scotus-false-analogy/?utm_source=rss&utm_medium=rss&utm_campaign=third-country-deportation-case-scotus-false-analogy",
-    "theme": "migrants and refugees"
+    "text": "À Langbashi, à Bangui, des mercenaires Wagner ont arrêté 63 personnes et exigé 50 000 francs par tête.",
+    "source": "Corbeau News Centrafrique",
+    "url": "https://corbeaunews-centrafrique.org/langbashi-wagner-rafle-rancon/",
+    "theme": "the Central African Republic"
    },
    {
-    "text": "Hervé Lidamont, directeur de l'ONASPORTS à Bangui, suspendu trois mois après une altercation filmée avec le ministre.",
-    "source": "Corbeau News Centrafrique",
-    "url": "https://corbeaunews-centrafrique.org/onasports-herve-lidamont-suspendu/",
-    "theme": "the Central African Republic"
+    "text": "More than 50 years after the deportation of some 2,000 inhabitants from the Chagos Archipelago, Mauritius and the United Kingdom remain in deadlock.",
+    "source": "Justice Info",
+    "url": "https://www.justiceinfo.net/en/170617-this-is-second-sell-off-of-the-chagos-islands.html",
+    "theme": "migrants and refugees"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.radiondekeluka.org/110130-arnaque-le-parquet-de-baoro-appelle-a-la-vigilance",
+   "title": "Arnaque: le parquet de Baoro appelle à la vigilance",
+   "source": "Radio Ndeke Luka",
+   "desk": "car",
+   "published": "2026-12-21T14:49:31+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "Justice",
+    "Société",
+    "centrafrique",
+    "Le Reste de l'Actu"
+   ],
+   "lang": "fr",
+   "description": "Fr : Sa : À Baoro, dans la Nana-Mambéré, des individus usurpent l’identité d’officiers de police judiciaire pour escroquer la population, en prétendant notamment venir en aide à des proches victimes d’accidents. Devant la multiplication de ces arnaques, le procureur près le Tribunal de grande instance de Baoro, Odilon Amadi Ngaïganam, appelle à la vigilance.…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.radiondekeluka.org/wp-content/uploads/2026/12/Baoro.jpg",
+   "paragraphs": [
+    "À Baoro, dans la Nana-Mambéré, des individus usurpent l’identité d’officiers de police judiciaire pour escroquer la population, en prétendant notamment venir en aide à des proches victimes d’accidents. Devant la multiplication de ces arnaques, le procureur près le Tribunal de grande instance de Baoro, Odilon Amadi Ngaïganam, appelle à la vigilance. Il s’est confié à Sabrina Larissa Naïlo."
+   ],
+   "lede": "À Baoro, dans la Nana-Mambéré, des individus usurpent l’identité d’officiers de police judiciaire pour escroquer la population, en prétendant notamment venir en aide à des proches victimes d’accidents.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.icc-cpi.int/vacancy/human-resources-programme-assistant-g-4",
+   "title": "Human Resources Programme Assistant (G-4)",
+   "source": "International Criminal Court",
+   "desk": "courts",
+   "published": "2026-12-21T14:46:52+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "Human Resources Programme Assistant (G-4) makrem.bensale… Mon, 12/21/2026 - 15:46 Vacancy Title Human Resources Programme Assistant (G-4) (24656) Duty Station The Hague, NL VAN 24656 Vacancy Category General Service Date Mon, 01/04/2027 - 23:59 Link https://career5.successfactors.eu/sfcareer/jobreqcareer?jobId=24656&company=1657261P",
+   "ftries": 1,
+   "fetched": true,
+   "lede": "Human Resources Programme Assistant (G-4) makrem.bensale… Mon, 12/21/2026 - 15:46 Vacancy Title Human Resources Programme Assistant (G-4) (24656) Duty Station The Hague, NL VAN 24656 Vacancy Category General Service…"
+  },
+  {
+   "url": "https://www.justsecurity.org/179229/rubios-end-state-icc-damaging/?utm_source=rss&utm_medium=rss&utm_campaign=rubios-end-state-icc-damaging",
+   "title": "The Possibility of Surrender: Why Rubio’s End State for the ICC Would be so Damaging",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-21T14:14:27+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "Courts & Litigation",
+    "Diplomacy",
+    "Executive Branch",
+    "Human Rights",
+    "International Criminal Law",
+    "International Law",
+    "Rule of Law",
+    "Sanctions"
+   ],
+   "description": "Yielding to U.S. demands would severely curtail the Court's ability to bring cases while shielding war criminals based on their nationality.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/GettyImages-2298779447.jpg",
+   "paragraphs": [
+    "Last month, the International Criminal Court (ICC) withdrew its arrest warrant against Sylvestre Mudacumura, a notorious rebel leader whose militia has committed war crimes against civilians in the Democratic Republic of the Congo (DRC). Mudacumura was reportedly killed in combat seven years ago; the ICC’s judges were persuaded to end the Court’s proceedings against him in response to the accumulated evidence of his death.",
+    "As belated as this action is, having Mudacumura’s case in the news could prove timely in one way: he was a Rwandan national and Rwanda is not an ICC member state, so his case helps illustrate what it would look like if the ICC’s member states yield to the Trump administration’s demands in its campaign against the Court. Mudacumura, like many ICC defendants, could not have been prosecuted at the ICC under the terms that U.S. officials are trying to impose on the Court as a condition of its survival.",
+    "The Trump administration has made clear that it would accept all manner of collateral damage to prevent ICC scrutiny of the actions of Israeli and U.S. officials on the territory of ICC member states. But as those member states continue to engage in dialogue among themselves and with U.S. officials about the U.S. demands, it is essential they consider in detail what it would actually look like to reach and live under the U.S. government’s desired end-state for the Court.",
+    "The ICC would not just be barred from pursuing hypothetical cases against U.S. officials. Accepting the U.S. demands would slash holes in the ICC’s actual docket far beyond Palestine and Afghanistan, to the benefit of defendants that include Russian President Vladimir Putin and every one of his lieutenants charged with crimes in Ukraine. It would change the calculus that made joining the ICC attractive in the first place for members like Ukraine and Armenia. It would turn a defendant’s nationality into an object of ongoing litigation and cynical manipulation by governments. And the actual process of surrendering to U.S. demands would involve a demoralizing and urgent campaign to get more than 100 national legislatures and governments to put in place the required changes to the ICC’s Rome Statute, all playing out under threats of ever-tighter U.S. sanctions.",
+    "Defying the Trump administration has risks. For two more years, it will still hold levers of immense financial power at the international level despite its congressional allies’ loss of both chambers in the November midterm elections. Losing the ICC would be devastating, most tangibly if U.S. agencies are able to incapacitate it in the middle of landmark trials of crimes in the Philippines and Libya. But the immediate and long-term costs of conceding to U.S. demands would be enormous too. All the more reason for states parties to find a way to say “no” and sustain that position with a practical defense of the Court.",
+    "One way to avoid the “tremendous damage” the Trump administration has threatened to inflict on the ICC would be to accede to its demands, but those demands have not always been specific. Secretary of State Marco Rubio framed his Oct. 9 announcement of financial sanctions against the entire ICC as leaving open “an opportunity for States Parties to negotiate and present a solution to address our concerns,” given the six-month window during which certain prohibitions flowing from the sanctions would be suspended by Treasury Department licenses. Rubio left unsaid, though, what that “solution” must entail."
+   ],
+   "lede": "Yielding to U.S. demands would severely curtail the Court's ability to bring cases while shielding war criminals based on their nationality.",
+   "tags": [
+    "icc"
+   ]
+  },
+  {
+   "url": "https://www.justsecurity.org/179236/icc-negotiations-crossroads/?utm_source=rss&utm_medium=rss&utm_campaign=icc-negotiations-crossroads",
+   "title": "The ICC at a Negotiation Crossroads: Taking (Some of) the Concerns Seriously",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-21T13:49:36+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "Armed Conflict",
+    "Atrocities",
+    "Courts & Litigation",
+    "Diplomacy",
+    "Executive Branch",
+    "Featured Articles",
+    "International and Foreign",
+    "International Criminal Law"
+   ],
+   "description": "Experts examine some of the legal concerns raised by critics of the International Criminal Court and its Office of the Prosecutor.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/GettyImages-2298779561.jpg",
+   "paragraphs": [
+    "The new raft of institutional sanctions imposed by the U.S. administration against the International Criminal Court (ICC) represents yet another escalation of the United States’ ongoing campaign to dismantle the Court “ brick by brick.” At the heart of the U.S. attack on the Court is the allegation that the institution threatens U.S. sovereignty because it has the capacity to prosecute American service members and other officials without the consent of the U.S. government. A related allegation is that the Court’s exercise of legal power is ideologically objectionable because it is controlled by “radical judges” and “soulless global bureaucrats.” President Donald Trump has also said he wants to stop ICC proceedings against U.S. allies, including former Israeli Prime Minister Benjamin Netanyahu, as one of the reasons for his administration’s opposition to the Court.",
+    "Many supporters of the ICC reject the narrative that the Court poses a threat to U.S. sovereignty, ideology, and national interests. They note that no U.S. citizens are currently under investigation by the Court and that no arrest warrant has ever been requested against a U.S. citizen. They might also highlight that, last month, the Court announced it would limit its Afghanistan investigation to Taliban crimes only. Others underscore that the Court merely applies international law that is already binding on the United States. Specifically, the Court’s territory-based jurisdictional powers mirror the territorial jurisdiction individually enjoyed by States parties, who could – at least in theory – investigate and prosecute Americans who have committed war crimes in their territory. In addition, the ICC operates as a court of last resort, affording priority to national proceedings and respecting national sovereignty. Finally, it is claimed that the Court is an independent institution that follows objective international law standards and should not be seen as a political or ideological threat to the United States.",
+    "To avert the most harmful parts of the U.S. sanctions package from entering into force, some State parties appear willing to negotiate with the United States’ changes to the ICC Statute or the provision of other guarantees. The Assembly of States Parties, which has just held its 25th session in The Hague, considered the impending sanctions and moved to appoint a contact group to discuss with the United States ways to avoid them. It is against this backdrop that we address the exchange between some of the Court’s critics and its defenders. Our goal is to identify areas in which some reform might be considered in order to accommodate reasonable legal concerns of third States, and areas where third States’ criticisms of the Court are unfounded.",
+    "To be clear, we do not support the sanctions imposed against the Court and its individual office holders. We continue to believe that the Court has an important role to play in international life and that the world would be a more dangerous and less just place without it. Contrary to U.S. Secretary of State Marco Rubio, we regard it as vital that an institution like the Court continue to quote laws to “men with swords.” Still, we do wish to express doubt about the wisdom of certain interpretative choices made over the years by the Court and the Office of the Prosecutor which have exacerbated political tensions around the Court and have given rise to valid legal concerns among third States, or non-member States, about the direction the Court is taking."
+   ],
+   "lede": "Experts examine some of the legal concerns raised by critics of the International Criminal Court and its Office of the Prosecutor.",
+   "tags": [
+    "icc"
+   ]
+  },
+  {
+   "url": "https://lieber.westpoint.edu/behind-controller-what-drone-course-kyiv-taught-me-ihl-part-ii/",
+   "title": "Behind the Controller: What a Drone Course in Kyiv Taught Me About IHL",
+   "source": "Articles of War",
+   "desk": "analysis",
+   "published": "2026-12-21T13:13:03+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "AoW Posts",
+    "Blog",
+    "Emerging Technologies",
+    "Law of Armed Conflict",
+    "AI",
+    "AP I",
+    "Chiara Redaelli",
+    "civilian"
+   ],
+   "byline": "Lieber Institute",
+   "description": "The greatest harm drones cause civilians in Ukraine does not necessarily come from the technology, it comes from choices.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://lieber.westpoint.edu/wp-content/uploads/2026/12/Fpv_92oshbr.jpg",
+   "paragraphs": [
+    "Editors’ note: This is the second in a two-part post on the author’s legal reflections from completing a reconnaissance drone operator’s course in Ukraine.",
+    "In my assessment, the greatest harm drones cause civilians in Ukraine does not necessarily come from the technology. It comes from choices: treating every moving person or vehicle as a target; leaving armed drones unaccounted for; and striking people whom the operator can plainly see. Those choices are becoming harder to disguise.",
+    "In Part I, drawing on the aerial reconnaissance course I completed at the Global Drone Academy in Kyiv, I argued that drones, as such, are not the problem. An operator watching a live feed sees enough to respect the principle of distinction and can abort until impact. I then examined the challenges arising from certain types of drones. This second part turns to the two other categories of challenges including how drones are used and the violations drones make easier to commit and, increasingly, harder to deny.",
+    "International Committee of the Red Cross (ICRC) legal advisers have rightly flagged, in a recent analysis, what happens to a one-way drone that does not find its target. The course I took confirmed that planning for the end of a flight is already part of operator training. On a full battery, I could keep a Mavic reconnaissance quadcopter in the air for about 25 minutes, and our instructors told us that a good pilot can stretch it to 35 minutes before turning back. If electronic warfare pushes a reconnaissance drone over enemy territory and the battery will not last the return flight, trainees are taught to climb as high as possible, so that the drone crashes rather than falling into enemy hands. For an unarmed quadcopter, this is a sensible and entirely lawful way of denying equipment to the enemy. FPV strike drones work differently. They carry a warhead, they are not meant to return, and their batteries, built for speed and power rather than endurance, usually last only a matter of minutes. Much of that time is spent reaching the target area, which leaves the pilot little time to observe, identify and decide. This is one reason why strike pilots depend on reconnaissance drones, which can stay over the area long enough to watch. Drones carrying a warhead call for the same discipline, and the legal stakes are far higher. An armed drone that simply runs out of battery produces uncontrolled impacts and unexploded ordnance, and an operator with no plan for an unused munition may be tempted to spend it on whatever moves rather than waste it.",
+    "The applicable law already exists. The duty to take all feasible precautions in the choice of means and methods (AP I, art. 57(2)(a)(ii)) extends to how a mission ends: designated safe disposal areas; disarming or self-destruct functions; and return to home settings. A drone that fails to detonate is an explosive remnant of war, which brings in the clearance, recording and warning obligations of Protocol V to the Convention on Certain Conventional Weapons (CCM). Here, too, frontline practice offers a starting point. Crews already log the serial number of every aircraft lost. Recording where an armed drone was lost, and whether it detonated, would turn a logistics routine into compliance with Protocol V, Article 4."
+   ],
+   "lede": "The greatest harm drones cause civilians in Ukraine does not necessarily come from the technology, it comes from choices."
+  },
+  {
+   "url": "http://www.scp-ks.org/en/blogs/live-update-court/decisions-requests-temporary-release-jakup-krasniqi",
+   "title": "Decisions on requests for temporary release for Jakup Krasniqi",
+   "source": "Kosovo Specialist Chambers",
+   "desk": "courts",
+   "published": "2026-12-21T12:48:48+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "description": "To date, KSC Judges have approved 15 custodial visits by a detainee of the Specialist Chambers to Kosovo for humanita",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "In November, Trial Panel II granted the transfer of Mr Jakup Krasniqi to Kosovo for the purpose of a custodial visit, which took place over four days between 18 and 21 November 2026.",
+    "Mr Krasniqi made a second request less than 2 weeks later. On this occasion, having given weight to security issues and operational requirements, the Court of Appeals Panel denied the request. The visit was not denied for financial reasons.",
+    "The legal framework of the Kosovo Specialist Chambers allows detained persons to make requests for a custodial visit to Kosovo when there are compelling humanitarian grounds. The relevant judges decide on any such requests, based on the information provided at the time a request is made."
+   ],
+   "lede": "In November, Trial Panel II granted the transfer of Mr Jakup Krasniqi to Kosovo for the purpose of a custodial visit, which took place over four days between 18 and 21 November 2026."
+  },
+  {
+   "url": "https://www.justsecurity.org/99958/just-securitys-artificial-intelligence-archive/?utm_source=rss&utm_medium=rss&utm_campaign=just-securitys-artificial-intelligence-archive",
+   "title": "Just Security’s Artificial Intelligence Archive",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-21T12:00:45+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "AI & Emerging Technology",
+    "Archives",
+    "Artificial Intelligence (AI)",
+    "Courts & Litigation",
+    "Democracy & Rule of Law",
+    "Diplomacy",
+    "Human Rights",
+    "Intelligence & Surveillance"
+   ],
+   "description": "Just Security's collection of 100+ articles analyzing the implications of AI for governance, democracy, human rights and warfare.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2024/04/BeFunky-collage1-5.jpg",
+   "paragraphs": [
+    "Since 2020, Just Security has been at the forefront of analysis on rapid shifts in AI-enabled technologies, providing expert commentary on risks, opportunities, and proposed governance mechanisms. The catalog below organizes our collection of articles on artificial intelligence into general categories to facilitate access to relevant topics for policymakers, academic experts, industry leaders, and the general public. The archive will be updated as new articles are published. The archive also is available in reverse chronological order at the artificial intelligence articles page.",
+    "The Trust Deficit: How U.S Foreign Policy is Reshaping Global AI Procurement By Sabeen Dhanani and Lakshmee Sharma (December 17, 2026)",
+    "The Myth of Inevitability: AI Safety, Industry Incentives, and the Role of Law By David S. Rubenstein (November 23, 2026)",
+    "A Model for Governing the AI Frontier (Part II) By Craig Martin and Michael J. Kelly (November 18, 2026)",
+    "A Game-Theory Basis for U.S.-China Cooperation on AI Governance (Part I) By Craig Martin and Michael J. Kelly (November 17, 2026)",
+    "Just the Docs: Nonprofits Sue Five Frontier AI Companies to Freeze Development, Citing Cyberattack and Catastrophic Risks By Matthew Nagle (November 13, 2026)",
+    "Frontier AI and Independent Evaluations: Some Inconvenient Questions By Evelyn Aswad (October 22, 2026)",
+    "The AI Governance Momentum: Why We Need to Fill the Accountability Gap Now By Julie Owono (September 28, 2026)",
+    "September 12th’s Red Alert: How International Lawyers Should Answer AI Leaders’ Wakeup Call By Harold Hongju Koh and Beatrice A. Walton (September 16, 2026)",
+    "Tying Tech to the Mast: What Independent Oversight at the AI Frontier Must Get Right By Suzanne Nossel (September 15, 2026)"
+   ],
+   "lede": "Just Security's collection of 100+ articles analyzing the implications of AI for governance, democracy, human rights and warfare."
+  },
+  {
+   "url": "https://www.justsecurity.org/153313/syllabus-supplements-russia-war-against-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=syllabus-supplements-russia-war-against-ukraine",
+   "title": "“In Focus” Syllabus Supplements: Russia’s War Against Ukraine (2022–2026)",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-21T12:00:43+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "Armed Conflict",
+    "Atrocities",
+    "Civilian Harm",
+    "Human Rights",
+    "Humanitarian",
+    "International Criminal Law",
+    "International Human Rights Law",
+    "International Justice"
+   ],
+   "description": "This syllabus supplement offers curated articles intended to be combined with traditional casebooks in a law or higher ed classroom.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/08/syllabus-supplement-wp.jpg",
+   "paragraphs": [
+    "Overview: This supplement includes materials that examine Russia’s war against Ukraine through the lens of international humanitarian law, reparations and compensation, the crime of aggression, NATO’s role, and litigation before the International Court of Justice, alongside the most recent developments in the conflict (last updated December 2026; additional relevant analysis may also have been published since then, available on Just Security’s website ). As with all articles on Just Security, the articles represent the views of the individual authors.",
+    "Access the Russia’s War Against Ukraine (2022–2026) In Focus Syllabus Supplement via PDF here. Additional syllabus supplements, including our new “In Focus” syllabus supplements, are available here.",
+    "SECTION II — International Humanitarian Law, International Human Rights Law, and International Criminal Law",
+    "Clara Apt and Viola Gienger, Tracking Russia’s Eliminationist Rhetoric Against Ukraine (Current as of December 2026; updated periodically)",
+    "Just Security ( Bluesky - Facebook - LinkedIn - Threads) is a forum on law, rights, and U.S. national security."
+   ],
+   "lede": "This syllabus supplement offers curated articles intended to be combined with traditional casebooks in a law or higher ed classroom."
+  },
+  {
+   "url": "https://www.justsecurity.org/127518/jus-ad-bellum-syllabus-supplements/?utm_source=rss&utm_medium=rss&utm_campaign=jus-ad-bellum-syllabus-supplements",
+   "title": "Jus Ad Bellum: Syllabus Supplements",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-21T12:00:37+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "Armed Conflict",
+    "Featured Articles",
+    "International Law",
+    "Use of Force",
+    "Armed Conflicts",
+    "Jus ad Bellum",
+    "Jus Ad Bellum Syllabus Supplement",
+    "Syllabus Supplements"
+   ],
+   "description": "This jus ad bellum (JAB) syllabus supplement offers curated articles intended to be combined with traditional coursebooks.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/08/syllabus-supplement-wp.jpg",
+   "paragraphs": [
+    "This jus ad bellum (JAB) syllabus supplement offers curated articles from Just Security’s archives. This resource is intended to be combined with traditional coursebooks and other materials in a law school or other higher education classroom setting. The selections have been curated to reflect recent, compelling illustrations of core JAB topics that are likely to lead to rich classroom discussion (last updated December 2026; additional relevant analysis may also have been published since then, available on Just Security’s website ). As with all articles on Just Security, the articles represent the views of the individual authors.",
+    "Our thanks to Ananya Agustin Malhotra, Sarena Martinez, and the American University, Washington College of Law Rule of Law summer project for their invaluable contributions to the original publication.",
+    "Access the Jus Ad Bellum / Use of Force Syllabus Supplement via PDF here. Additional syllabus supplements, including our new “In Focus” syllabus supplements, are available here.",
+    "Danae Askar ( LinkedIn) is Legal Editor for Just Security and a research scholar at NYU School of Law.",
+    "Rebecca Hamilton ( Bluesky - LinkedIn - X) is a Professor of Law at American University, Washington College of Law. She is an Executive Editor at Just Security."
+   ],
+   "lede": "This jus ad bellum (JAB) syllabus supplement offers curated articles intended to be combined with traditional coursebooks."
+  },
+  {
+   "url": "https://www.justsecurity.org/120805/immigration-law-policy-syllabus-supplements/?utm_source=rss&utm_medium=rss&utm_campaign=immigration-law-policy-syllabus-supplements",
+   "title": "Immigration Law & Policy: Syllabus Supplements",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-21T12:00:33+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "Immigration",
+    "International Law",
+    "education",
+    "Immigration Syllabus Supplement",
+    "Syllabus Supplements"
+   ],
+   "description": "Supplemental reading for course in immigration law and policy.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/08/syllabus-supplement-wp.jpg",
+   "paragraphs": [
+    "This immigration law syllabus supplement offers curated articles from Just Security’s archives, intended to be combined with traditional casebooks and other materials in a law school or other higher education classroom setting where recent immigration events are relevant. The selections have been curated to reflect recent, compelling illustrations of core immigration topics that are likely to lead to rich classroom discussion (last updated December 2026; additional relevant analysis may also have been published since then, available on Just Security’s website ). As with all articles on Just Security, the articles represent the views of the individual authors.",
+    "Each section is sequenced to begin with articles that have a broader focus or that otherwise provide background information, and then to move to more specific examples within the topic.",
+    "Our thanks to the American University, Washington College of Law Rule of Law summer project for their invaluable contributions to the original publication.",
+    "Access the Immigration Law & Policy Syllabus Supplements via PDF here. Additional syllabus supplements, including our new “In Focus” syllabus supplements, are available here.",
+    "Danae Askar ( LinkedIn) is Legal Editor for Just Security and a research scholar at NYU School of Law.",
+    "Rebecca Hamilton ( Bluesky - LinkedIn - X) is a Professor of Law at American University, Washington College of Law. She is an Executive Editor at Just Security."
+   ],
+   "lede": "Supplemental reading for course in immigration law and policy."
+  },
+  {
+   "url": "https://www.justsecurity.org/127521/international-humanitarian-law-syllabus-supplements/?utm_source=rss&utm_medium=rss&utm_campaign=international-humanitarian-law-syllabus-supplements",
+   "title": "International Humanitarian Law: Syllabus Supplements",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-21T12:00:24+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "International Law",
+    "Humanitarian Intervention",
+    "Humanitarianism",
+    "IHL Syllabus Supplement",
+    "International Humanitarian Law (IHL)",
+    "Syllabus Supplements"
+   ],
+   "description": "This syllabus supplement offers curated articles intended to be combined with traditional casebooks in a law or higher ed classroom.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/08/syllabus-supplement-wp.jpg",
+   "paragraphs": [
+    "This international humanitarian law (IHL) syllabus supplement offers curated articles from Just Security’s archives. This resource is intended to be combined with traditional course casebooks and other materials in a law school or other higher education classroom setting where these topics are relevant. The selections have been curated to reflect recent, compelling illustrations of core IHL topics that are likely to lead to rich classroom discussion (last updated December 2026; additional relevant analysis may also have been published since then, available on Just Security’s website ). As with all articles on Just Security, the articles represent the views of the individual authors.",
+    "Our thanks to Ananya Agustin Malhotra, Sarena Martinez, and the American University, Washington College of Law Rule of Law summer project for their invaluable contributions to the original publication.",
+    "Access the International Humanitarian Law / Law of Armed Conflict Syllabus Supplement via PDF here. Additional syllabus supplements, including our new “In Focus” syllabus supplements, are available here.",
+    "Note: You may also be interested in Kevin Jon Heller, A Reply to Goodman Re: War/Not War with Al-Qaeda (September 2013)",
+    "Danae Askar ( LinkedIn) is Legal Editor for Just Security and a research scholar at NYU School of Law.",
+    "Rebecca Hamilton ( Bluesky - LinkedIn - X) is a Professor of Law at American University, Washington College of Law. She is an Executive Editor at Just Security."
+   ],
+   "lede": "This syllabus supplement offers curated articles intended to be combined with traditional casebooks in a law or higher ed classroom."
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/langbashi-wagner-rafle-rancon/",
+   "title": "La caisse de l’État est-elle vide? Les Wagner ont bien compris le jeu: ils arrêtent plus de 60 personnes dans la rue et exigent 50 000 francs par tête pour un prétendu renflouement de la caisse de l’État. Voilà la septième république des voleurs.",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-21T12:00:00+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "Sécurité en Centrafrique",
+    "Twitter",
+    "Touadéra",
+    "Wagner"
+   ],
+   "lang": "fr",
+   "description": "À Langbashi, à Bangui, des mercenaires Wagner ont arrêté 63 personnes et exigé 50 000 francs par tête. Le détail de la rafle et du racket en Centrafrique.",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2024/08/les_wagner_a_bangui.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Le 13 décembre au soir, les mercenaires russes du groupe Wagner ont arrêté 63 personnes au quartier Langbashi, à Bangui. Chaque victime a dû payer 50 000 francs CFA pour être libérée.",
+    "Dimanche 13 décembre 2026, vers 20 h, un convoi des mercenaires russes du groupe Wagner arrive de Bimbo, à la sortie sud-ouest de la capitale. Il compte trois véhicules: deux Land Cruiser et un gros camion. Le convoi s’arrête sur le pont Langbashi, dans le 6e arrondissement. Aussitôt, les mercenaires russes du groupe Wagner commencent à arrêter les passants.",
+    "Personne n’est épargné. « Que tu aies tes papiers ou non, ils t’embarquent », raconte l’une des victimes jointe au téléphone par la rédaction du CNC. Et ce n’est pas tout! Au fur et à mesure, les jeunes hommes arrêtés sont jetés à l’arrière du gros camion.",
+    "À lire aussi: Élites et dérive du pouvoir en Afrique francophone: l’expérience centrafricaine selon Maurice LENGA",
+    "Ensuite, le convoi repart jusqu’au marché Langbashi et s’arrête de nouveau. Les mercenaires entrent dans les buvettes et les bars au bord de la route. Ils ramassent les clients et arrêtent tous ceux qui passent. Selon les témoins, et comme l’a confirmé un internaute, environ 63 personnes sont arrêtées cette nuit-là.",
+    "À lire aussi: La route plutôt que le fleuve: comment le régime du Président Baba Kongoboro sabote la solution la moins chère pour le carburant centrafricain",
+    "Cette nuit-là, après avoir mis la main sur ces malheureux, les Russes les conduisent directement au commissariat central, au quartier 200 Villas, non loin du centre national de basket-ball Martin Ngoko. Sur place, les mercenaires russes demandent aux policiers de leur réserver un coin à part. Ils refusent que les personnes arrêtées au quartier Langbashi soient mélangées avec les détenus de droit commun déjà incarcérés. Les policiers acceptent finalement la demande des Russes et leur donnent une pièce vide dans le bâtiment. Après avoir placé leurs victimes dans la pièce, les Wagner repartent chez eux.",
+    "Le lendemain, c’est-à-dire le lundi dans la matinée, les Wagner reviennent et comptent leurs détenus un par un. Ils constatent qu’il en manque un. Or, pendant la nuit, le policier en faction avait lui aussi voulu tirer profit du jeu des Wagner. L’un des détenus, qu’il connaissait très bien, lui avait donné une somme d’argent; les rumeurs parlent de 20 000 francs. Le policier l’avait libéré dans la nuit et l’homme était rentré chez lui tranquillement. Les Wagner, constatant qu’il manque une personne parmi les 63, deviennent furieux. Les mercenaires crient et la tension monte vite.",
+    "Ils font venir le directeur général de la police. Devant lui, le policier jure qu’on lui a amené 62 personnes, pas 63. Le DG prend la défense du policier: « C’était 62, pas 63. » Les Russes refusent toujours. Sur place, personne n’est satisfait. Les mercenaires russes décident alors d’emmener le policier dans leur base, où ils ont leur propre prison spéciale. Il ne sera libéré que le 18 décembre, soit quatre jours plus tard."
+   ],
+   "lede": "À Langbashi, à Bangui, des mercenaires Wagner ont arrêté 63 personnes et exigé 50 000 francs par tête. Le détail de la rafle et du racket en Centrafrique.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.amnesty.org/en/latest/news/2026/12/libya-at-least-10-men-forcibly-disappeared-are-at-risk-of-execution/",
+   "title": "Libya: At least 10 men forcibly disappeared are at risk of execution",
+   "source": "Amnesty International",
+   "desk": "rights",
+   "published": "2026-12-21T12:00:00+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "description": "The Libyan Arab Armed Forces (LAAF) must immediately reveal the fate and whereabouts of at least 10 men sentenced to death who have been forcibly disappeared for up to 13 months and end their assault on the right to life, said Amnesty International today, amid mounting fears of secret executions following a recent resumption in…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/12/320788-scaled.jpg",
+   "paragraphs": [
+    "The Libyan Arab Armed Forces (LAAF) must immediately reveal the fate and whereabouts of at least 10 men sentenced to death who have been forcibly disappeared for up to 13 months and end their assault on the right to life, said Amnesty International today, amid mounting fears of secret executions following a recent resumption in implementation of the death penalty.",
+    "In August 2026, the LAAF de facto authorities, in control of larges parts of eastern and southern Libya, resumed executions for the first time since 2010. Since then, the authorities have arbitrarily executed at least 58 men within the space of two months following torture-tainted convictions and grossly unfair trials by military courts.",
+    "“The resumption of executions in Libya for the first time in 15 years has already dealt a severe blow to the right to life. It is horrifying that families of people sentenced to death are left in agonizing uncertainty over whether their loved ones could be next or whether they have already been executed in secret. The LAAF must immediately reveal the fate and whereabouts of all men at risk of execution and allow them regular contact with their families and the outside world,” said Mahmoud Shalaby, Middle East and North Africa Regional Researcher at Amnesty International.",
+    "“The 10 men were sentenced to death after grossly unfair trials by military courts often relying on torture-tainted evidence, and therefore their executions would amount to arbitrary deprivation of life. The LAAF must immediately halt all executions, quash all death sentences, and urgently establish an official moratorium on executions as a first step towards abolition.",
+    "“They must also investigate all allegations of torture and other ill-treatment and ensure that anyone charged for internationally recognizable offences receives a fair trial before a civilian court, excluding any evidence obtained under coercion and without recourse to the death penalty.”",
+    "Evidence gathered by Amnesty International indicates that at least 10 people believed to be detained in Gernada Prison are under final sentence of death and at imminent risk of execution. The individuals were convicted mainly in relation to the armed conflict between the LAAF and rival armed groups between 2014 and 2018.",
+    "They 10 men have been denied family visits and phone calls since at least November 2025, while LAAF officials also continue to withhold information about their fate and whereabouts from their families in what amounts to enforced disappearance. The real number of those at risk of execution is likely higher. At least 22 others detained in Gernada Prison are under sentence of death; it is not known whether their convictions and death sentences were upheld on appeal.",
+    "To investigate the conditions of people sentenced to death in eastern Libya, Amnesty International spoke with eight families of individuals in detention, lawyers who have access to the proceedings against those sentenced to death, and human rights defenders who are in regular contact with families of individuals at risk of execution in Gernada Prison."
+   ],
+   "lede": "The Libyan Arab Armed Forces (LAAF) must immediately reveal the fate and whereabouts of at least 10 men sentenced to death who have been forcibly disappeared for up to 13 months and end their assault on the right to…"
+  },
+  {
+   "url": "https://www.radiondekeluka.org/110105-linga-theatre-linquietude-du-village-face-aux-cas-de-feminicide",
+   "title": "Linga théâtre: l’inquiétude du village face aux cas de féminicide",
+   "source": "Radio Ndeke Luka",
+   "desk": "car",
+   "published": "2026-12-21T10:40:40+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "Justice",
+    "Linga - théâtre",
+    "Sketch Linga",
+    "Société",
+    "centrafrique",
+    "L'Émission du jour"
+   ],
+   "lang": "fr",
+   "description": "Pour cet épisode, les notables interpellent sur la montée des cas de féminicide dans le village.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.radiondekeluka.org/wp-content/uploads/2025/05/P1320485-scaled.jpg",
+   "lede": "Pour cet épisode, les notables interpellent sur la montée des cas de féminicide dans le village.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.fidh.org/en/issues/human-rights-defenders/turkey-severe-repression-of-human-rights-defenders-and-civil-society",
+   "title": "Turkey: Severe repression of human rights defenders and civil society before and during COP31",
+   "source": "FIDH",
+   "desk": "rights",
+   "published": "2026-12-21T10:22:11+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "description": "From 9 to 20 November 2026, the 31st United Nations Climate Change Conference (COP31) took place in Antalya, Turkey, amid an escalating crackdown (…)",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/protests_turkey_-_democracy_now_1_-4b7b2.png?1797848500",
+   "paragraphs": [
+    "From 9 to 20 November 2026, the 31st United Nations Climate Change Conference (COP31) took place in Antalya, Turkey, amid an escalating crackdown on civil society and human rights defenders. The Observatory for the Protection of Human Rights Defenders, a partnership between the International Federation for Human Rights (FIDH) and the World Organisation Against Torture (OMCT), along with the Center for International Environmental Law (CIEL), denounce this intensification of repression, and call on the Turkish authorities to immediately release human rights defenders, lawyers and activists detained for exercising their rights, end proceedings based solely on legitimate human rights work, and repeal or amend provisions that impose unjustified restrictions on civil society.",
+    "Paris-Geneva, 21 December 2026. COP31 in Antalya offered an opportunity to advance international commitments on environmental protection and climate action, including the protection of environmental human rights defenders, who continue to face threats, intimidation and criminalisation around the world because of their legitimate activities. Yet, the conference took place amid a crackdown on human rights defenders and civil society organisations in Turkey which restricted their ability to express their concerns freely and safely and meaningfully contribute to discussions of climate justice. A crackdown on civil society that began well before COP31",
+    "The weeks leading up to COP31 were marked by police operations, detentions and judicial proceedings targeting human rights defenders, lawyers and trade unionists across Turkey.",
+    "On 3 November 2026, less than a week before the opening of COP31, counter-terrorism police detained three people during home raids in Antalya: Mehmet Şerif Özdemir, board member of the Antalya branch of the Human Rights Association (İHD) and of the All Retirees’ Union (Tüm Emekliler Sen); Kazım Yiğit, lawyer and board member of the Antalya branch of the Progressive Lawyers Association (ÇHD); and İlhan Karakurt, president of the municipal workers’ union Tüm Bel-Sen and spokesperson for the Antalya branch of the Confederation of Public Employees’ Trade Unions (KESK). Lawyers were initially unable to access the case file due to a confidentiality order. All three were released by 5 November, following their statements to the prosecutor, although the investigations remained ongoing. During questioning, investigators asked them about two joint public statements concerning prisoners’ rights. Kazım Yiğit was detained on suspicion of membership of a terrorist organisation.",
+    "On 9 November, the first day of COP31, 23 people were detained during police raids in Izmir as part of investigations concerning alleged organisational propaganda, targeting members of several left-wing and socialist organisations. Their participation in a commemorative event was cited as evidence. The Human Rights Foundation of Turkey (TIHV) reported that all 23 were released on 11 November. The pressure on lawyers and human rights defenders continued during the conference. On 17 November, police operations targeted six lawyers from ÇHD along with other individuals. Emrah Kanbay and Göksel Akbaba were released under judicial supervision, while Bahattin Özdemir, Yemen Cankan, Erdoğan Akdoğdu and Veysi Çetin were placed in pre-trial detention. The lawyers were accused of membership in the Communist Labour Party of Turkey, an organisation that effectively ceased to exist approximately 40 years ago and is designated as a terrorist organisation by the Turkish authorities."
+   ],
+   "lede": "From 9 to 20 November 2026, the 31st United Nations Climate Change Conference (COP31) took place in Antalya, Turkey, amid an escalating crackdown (…)"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWxRdmQxSWVsZDhfLVg0aWlWQlR4QVZsZDhDOXNENEhFa2NrMzdRbG1YTjJkOUd1c1B3UzNmYnBwek9nMk0zNkU3VTdqNUhoLTM3SDYydHpnM0RsR0o0MEtHNy1TNmp2T3JsbFhzMnRZb2JsbWE5RmN5YmMxVDdFb21DM18weGhoNDlPN0tOWmFHaGhQRjBnMENuYy1MY3pzSkFsNkY4dW1JUjhISXhDV3dpNTlXSGFxNzhZRA?oc=5",
+   "title": "Bangladesh says landmark ICJ ruling provides strong basis for Muslim repatriation",
+   "source": "Myanmar Peace Monitor",
+   "desk": "courts",
+   "published": "2026-12-21T10:02:38+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/greve-syndicat-et-nouveau-chef-de-la-minusca-le-bras-de-fer-des-employes-de-lunops-avec-leur-responsable/",
+   "title": "Grève, syndicat et nouveau chef de la MINUSCA: le bras de fer des employés de l’UNOPS avec leur responsable",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-21T10:00:00+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "Société"
+   ],
+   "lang": "fr",
+   "description": "Écouter l'articleTélécharger Les employés de l'UNOPS veulent une grève dès la semaine prochaine. Leur bureau syndical temporise, au nom du nouveau chef",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2025/06/manifestation-devant-la-minusca-bangui.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Les employés de l’UNOPS veulent une grève dès la semaine prochaine. Leur bureau syndical temporise, au nom du nouveau chef de la MINUSCA. Les travailleurs, eux, refusent d’attendre encore.",
+    "À l’UNOPS, la patience des employés est à bout. Arriérés, salaires versés à moitié, réponses méprisantes de la hiérarchie: les contractants individuels et les journaliers en ont assez. Ils réclament une grève à l’UNOPS et demandent à leur bureau syndical, qu’ils ont eux-mêmes élu, de déposer un préavis. Selon eux, le dépôt pourrait intervenir lundi, mardi ou mercredi.",
+    "Pour l’instant, le bureau refuse de suivre la base. Son argument: le nouveau chef de la MINUSCA vient d’arriver et ne maîtrise pas encore le dossier. Il faudrait donc lui laisser du temps.",
+    "Cette position irrite les membres. À leurs yeux, le bureau tourne en rond pendant que les familles s’enfoncent dans la misère. La colère gronde désormais contre ceux qui sont censés les défendre.",
+    "À lire aussi: Martin Ziguélé: Touadéra « connaissait très bien l’état du pays » avant son arrivée au pouvoir en 2016, donc il est hors de question de faire un petit malin",
+    "Cet argument ne convainc pas les employés. Le nouveau chef de la MINUSCA, le Malien Mohamed Ag Ayoya, n’est pas un nouveau venu. Nommé le 18 novembre 2026, il a pris ses fonctions le 2 décembre. Depuis janvier 2023, il occupait le poste de représentant spécial adjoint du secrétaire général de l’ONU en Centrafrique. Il coordonnait aussi l’action humanitaire des Nations unies dans le pays. Sa nomination ressemble à une simple promotion.",
+    "À lire aussi: Tunisie: un étudiant centrafricain distingué pour son excellence académique à l’Université Centrale de Tunisie",
+    "Pour les employés, aucune raison ne justifie d’attendre. « On n’est pas face à un nouveau », répètent-ils. Même s’il ignorait le dossier, une grève lui ferait vite comprendre son ampleur. C’est en effet la MINUSCA qui commande l’UNOPS en Centrafrique.",
+    "Ces travailleurs servaient d’abord la MINUSCA. Lors de l’arrivée de l’UNOPS, la mission les a transférés vers ce nouvel employeur. Au départ, leur contrat durait un an, renouvelable. Il est ensuite passé à six mois, puis à trois mois, puis à un seul mois. Aujourd’hui, beaucoup travaillent sans contrat du tout. Dans quel pays du monde accepte-t-on une telle dérive?",
+    "Note: les deux premiers groupes sont réservés uniquement aux publications officielles du CNC"
+   ],
+   "lede": "Les employés de l’UNOPS veulent une grève dès la semaine prochaine. Leur bureau syndical temporise, au nom du nouveau chef de la MINUSCA.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.amnesty.org/en/latest/news/2026/12/afghanistan-taliban-must-halt-forced-evictions-in-kabul/",
+   "title": "Afghanistan: Taliban must halt forced evictions in Kabul’s predominantly Shia-Hazara neighbourhood",
+   "source": "Amnesty International",
+   "desk": "rights",
+   "published": "2026-12-21T09:56:27+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "description": "Amnesty International calls on the Taliban to halt forced evictions and arbitrary detention of residents resisting eviction in Kabul's Omid-e Sabz township.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/12/DSC_2412-1024x678.jpg",
+   "paragraphs": [
+    "The Taliban must immediately halt the ongoing forced eviction of residents of a predominantly Shia-Hazara neighbourhood in Afghanistan’s capital Kabul and end the arbitrary arrest and detention of those resisting eviction, Amnesty International said today.",
+    "The neighbourhood, known as the Omid-e Sabz residential township, has been targeted by the Taliban through the confiscation of the privately acquired land and the imposition of prohibitively high rents, which can force residents to vacate their homes.",
+    "“Forcing people to pay exorbitant rents to live in the homes they already own, unilaterally and sharply raising rents for existing tenants, and subjecting those who resist eviction to arbitrary detention is yet another example of the Taliban’s relentless assault on the rights of people in Afghanistan,” said Smriti Singh, Amnesty International’s Regional Director for South Asia.",
+    "“The Taliban’s actions flagrantly violate the right to adequate housing, including protection against forced evictions. These violations must end immediately.”",
+    "Amnesty International has documented how the Taliban have stripped residents of their security of tenure in Omid-e Sabz, requiring homeowners and tenants to either pay prohibitively high rents or vacate their homes. Several residents have already been forcibly evicted.",
+    "Between October and November 2026, Amnesty International spoke to 13 people, including through 10 in-depth interviews with affected individuals and eyewitnesses to arbitrary detention. The organization also reviewed publicly available media reports, some of the Taliban’s publicly announced decisions concerning the township, and relevant “decrees”.",
+    "On 27 November 2026, Amnesty International contacted the Taliban’s de facto Ministry of Foreign Affairs and the de facto Ministry of Justice by email about its findings. No response had been received by the time of publication.",
+    "In April 2026, the Taliban’s de facto special court declared the entire Omid-e Sabz township “Emirati” land (government-owned land). The township is a planned private residential development, comprising homes, schools, mosques, parks, and commercial zones, developed with the approval of the former government before the Taliban’s return to power in 2021.",
+    "Thousands of people, predominantly Shia-Hazaras, a community that already faces growing marginalization and discrimination under Taliban rule, live in the township.",
+    "In August 2026, the Taliban instructed residents to vacate their properties within one week. In late September, they began surveying properties, assessing the number of rooms in each building and whether they were occupied. As part of this ongoing process, homeowners and tenants are required to either agree to pay rent set by the Taliban or vacate their homes. According to several interviewees, the Taliban have taken over the township’s private security arrangements. This further assertion of control risks creating an increasingly intimidating environment for residents facing forced eviction."
+   ],
+   "lede": "Amnesty International calls on the Taliban to halt forced evictions and arbitrary detention of residents resisting eviction in Kabul's Omid-e Sabz township."
+  },
+  {
+   "url": "https://www.ejiltalk.org/the-uns-project-to-renew-the-international-tax-system-has-reached-the-impasse-we-all-knew-was-coming/",
+   "title": "The UN’s project to renew the international tax system has reached the impasse we all knew was coming.",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-21T08:00:17+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "Domestic Courts",
+    "Economic Development",
+    "Human Rights",
+    "International Economic Law",
+    "International Law and Domestic Law",
+    "International Organizations",
+    "Sources of International Law",
+    "Treaty Law"
+   ],
+   "description": "International taxation is undergoing a profound yet highly contested transformation. Traditionally, the field has been characterised by a pronounced emphasis on fiscal sovereignty and a fragmented …",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://s0.wp.com/i/blank.jpg",
+   "paragraphs": [
+    "International taxation is undergoing a profound yet highly contested transformation. Traditionally, the field has been characterised by a pronounced emphasis on fiscal sovereignty and a fragmented institutional and normative architecture. Rather than being governed by a comprehensive multilateral framework, its international legal rules have developed predominantly through an extensive, yet normatively narrow, network of bilateral double taxation agreements (DTAs), complemented by the de facto leadership of the OECD in the development of soft-law instruments. While the UN has made important contributions, this institutional arrangement has reflected the disproportionate influence of high-income countries (HICs), which constitute the majority of OECD membership. The proposed UN Framework Convention on International Tax Cooperation (FCITC) is meant to change this legacy paradigm. The Framework Tax Convention is perhaps the most prominent institutional expression of a broader shift in the position of taxation within the international legal order, although by no means the only one. This shift is also reflected in the growing recognition of commitments relating to fiscal capacity ( SDG 17.1 and Seville Declaration ), the increasing attention paid by human rights mechanisms to the adequacy of tax systems and international tax cooperation, and the emerging consideration of tax measures in recent climate jurisprudence ( ICJ Climate Change Advisory Opinion and IACtHR Climate Change Advisory Opinion paras 203, 263, 329, 350). The FCITC’s stated aim is to create an international tax system that is to advance sustainable development, is based on a fair allocation of international taxing rights and guided by respect for human rights. Many of its objectives, principles and commitments have already been more or less fixed through a series of General Assembly resolutions ( 77/244; 78/230 and 79/235 ), which -with some exceptions- secured majority support from the Global South, while states of the Global North abstained or voted against.",
+    "Despite the lack of agreement on what the FCITC should accomplish, particularly when it comes to a North-South distribution of taxing rights, the project has steamed ahead in recent years, and the Intergovernmental Negotiating Committee (INC) now has until July 2027 to finalise the Convention and two Protocols. Before it can do so, however, it must resolve what is perhaps its most fundamental operational question: should the FCITC’s rules, in some way or another, take priority over the expansive network of thousands of existing and future tax treaties?",
+    "It is tempting to interpret the tensions surrounding the FCITC as yet another political contest between the Global South, bolstered by the voting power of the G77, and the Global North. Yet the debate also raises several doctrinal questions that warrant closer examination. These include whether, and by what means, the international legal system can accommodate an additional normative layer of equity in the allocation of taxing rights alongside an existing network of bilaterally negotiated treaties."
+   ],
+   "lede": "International taxation is undergoing a profound yet highly contested transformation. Traditionally, the field has been characterised by a pronounced emphasis on fiscal sovereignty and a fragmented institutional and normative architecture."
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/crepin-mboli-goumba-denonce-justice/",
+   "title": "Crépin Mboli-Goumba dénonce la dérive dictatoriale du régime Touadéra « Une justice sélective qui blanchit les criminels et traque la jeunesse »",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-21T06:00:00+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "cats": [
+    "Opposition",
+    "BRDC",
+    "MboliGoumba",
+    "Touadéra"
+   ],
+   "lang": "fr",
+   "description": "À Bangui, Crépin-Mboli Goumba dénonce une justice centrafricaine sélective qui protège les criminels et emprisonne arbitrairement la jeunesse.",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/10/mitre-crepin-mboli-goumba-a-gauche-et-martin-ziguele-a-droite-photo-cnc.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Le coordonnateur du BRDC dénonce le traitement réservé aux jeunes leaders de la société civile arrêtés et compare leur situation à celle du ministre chef rebelle d’Hassan Bouba.",
+    "Maître Crépin Mboli-Goumba, coordonnateur du Bloc républicain pour la défense de la Constitution (BRDC), a vivement critiqué le fonctionnement de la justice centrafricaine, vendredi 30 octobre 2026, lors d’une conférence de presse organisée au siège de son parti PATRIE, à Bangui.",
+    "L’opposant a dénoncé les arrestations des jeunes responsables de la société civile et les différences de traitement judiciaire qu’il observe entre ces derniers et certaines personnalités proches du pouvoir. Interrogé sur les déclarations de Faustin-Archange Touadéra, qui affirme vouloir laisser la justice accomplir son travail, Crépin Mboli-Goumba a directement contesté l’indépendance de l’institution judiciaire.",
+    "« Si le président dit que la justice doit faire son travail, nous savons très bien ce que c’est que la justice en notre pays. Elle est à géométrie variable », a-t-il déclaré.",
+    "À lire aussi: À Bimbo, le nouveau maire choisit de faire sa publicité de luxe face à l’urgence insalubre du marché public",
+    "Pour le président du parti PATRIE, les autorités judiciaires font preuve d’une grande sévérité envers les citoyens qui exercent leurs libertés constitutionnelles, tandis que d’autres personnalités bénéficieraient d’un traitement beaucoup plus favorable. « La justice est sévère lorsqu’il n’y a même pas d’infraction et que les gens expriment leurs droits constitutionnels. Exemple, les jeunes leaders.",
+    "À lire aussi: Or, diamants, bois, tramadol: les révélations choc de l’ancienne ministre Marie-Reine Hassen sur l’empire criminel de Wagner en Centrafrique",
+    "La justice regarde ailleurs lorsqu’il s’agit de Bouba », a-t-il affirmé. Des jeunes arrêtés pour avoir appelé à une journée ville morte Les déclarations de Crépin Mboli-Goumba interviennent après les arrestations de plusieurs responsables de la société civile, le 15 octobre 2026, à Bangui. Parmi les personnes interpellées figurent Quentin Ngouando, Elysée Nguémalé, Barry Mardios et Igor Mokpem.",
+    "Ces responsables avaient participé à la mobilisation contre la hausse du prix du carburant et à l’appel à la journée ville morte du 12 octobre. Pour le coordonnateur du BRDC, ces jeunes ont simplement exercé leurs droits en appelant les Centrafricains à exprimer pacifiquement leur mécontentement face aux difficultés économiques.",
+    "Il estime que leurs revendications concernent directement les conditions de vie de la population et ne constituent aucune infraction pénale. « Ces jeunes, ils ont décidé de braver la peur dans laquelle tout le monde est ici pour porter des revendications qui touchent l’ensemble de la société », a-t-il expliqué."
+   ],
+   "lede": "À Bangui, Crépin-Mboli Goumba dénonce une justice centrafricaine sélective qui protège les criminels et emprisonne arbitrairement la jeunesse.",
+   "tags": [
+    "car"
+   ]
+  },
   {
    "url": "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains",
    "title": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains",
@@ -1504,6 +2044,17 @@
    "lede": "Trial Chamber VI of the International Criminal Court (ICC) will deliver the sentencing judgment in the case of The Prosecutor v. Mahamat Said Abdel Kani in a public hearing on 20 January 2027, at 09:30 (The Hague time)."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdTRNRGJud0t5cVZNV3pGcHhfTGxkbmZaZ005a05DVjEwUEJnZHFlTjN4VmNKaDV4VDkwaVJVZG5YWEcxd3BpdWNaYjRKS3l3bGFSR0FZYUdKVV85Mnc0bmZldS1PYU9HaVdpaDN5VkJqTmhpSWliQ3BwRzVMOUcyLUJfb09xSzJzVTV4QkhncW9JZllKdVFvTE9SWUQ1SVBJNkI2QWlqTGo2d0RIc1NEaFlNc2RBYnVGaHU2SjFBVUbSAcYBQVVfeXFMT3FZbXdFNDQ5LWxVTHJJMjFNbGxfRnBWbG12aDJOMG1VR0VKalAtNTk4OGc3Rm5pUzJPNF9TZ0hyUDR2Z1YtZ19zejVwRXdEZWhfajNOMjV2VC1WOXdWdks3b1NzaUJ3U3pKSlllX1FvaW03RTRpYXRBd2VhOEMzcHBOS1lBUEZtNHgzMDFJNF82RlNRZ3pUT3JXZloxQ3BEX19UeGFEUFE3NHlXTlhNeld2TGlLaFRWLTZFZ0ozaVNBSDYwUlVB?oc=5",
+   "title": "Peace as Power: How the ICJ Rohingya ruling opens a strategic path for India",
+   "source": "Organiser",
+   "desk": "courts",
+   "published": "2026-12-17T15:31:50+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.hrw.org/news/2026/12/17/good-news-for-children-in-2026",
    "title": "Good News for Children in 2026",
    "source": "Human Rights Watch",
@@ -1969,6 +2520,17 @@
     "These revelations expose the increasingly absurd and dangerous scope of the prosecution. Activities undertaken within internationally recognised multilateral fora, including cooperation with UN human rights mechanisms and participation in international climate negotiations, are now being presented as evidence of terrorism."
    ],
    "lede": "One year after their arrest upon returning from COP30, Indigenous rights defender Daria Egereva and human rights defender Natalia Leongardt remain (…)"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQmViZ1hRNGplTGRJcXZnUC1naWJKZUM3eXBGUkwtWDVtM094cXl5SkcxSlFrSDVmdHRZenJCUDNDaWoxb3ktdGNkbG9IX2hSYUlLdnJxeW96YUxIQmpydnE1ZFk5NVB5cEJyTkE4ZEhrenhhQTdVekQwMFlGSnAyVGhQb3dFbldVR2E0Nm5mRVV1bjJJTk40Qkd1Q0M1OUozVm9LbU5UVUw5SU10YVphd1gyeFROZ3RzY1l6bjVNUnhmUFRIRk1FRTdfZFJaRlJ4?oc=5",
+   "title": "Myanmar seeks diplomatic thaw but Rohingya refugees still face hurdles returning home",
+   "source": "联合早报",
+   "desk": "courts",
+   "published": "2026-12-17T09:43:34+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://corbeaunews-centrafrique.org/cest-ce-quun-dictateur-veut-entendre-la-mere-de-steve-bendo-ndeny-appelle-touadera-a-la-clemence-et-a-la-liberation-des-leaders-de-la-societe-civile/",
@@ -3462,6 +4024,17 @@
    "desk": "courts",
    "published": "2026-12-15T23:24:10+00:00",
    "seen": "2026-12-16T18:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcTlKa2ZBNGJYaGM5RGJrTmprQi10Y3JKUUdreXZla09ueWstUDg3WGdYRmpVblJVaVllWUlfT1NoR0RBM2I1cWlfWi1ESWlDVktjaGw4d0xDcmJBUUZOSzdGNDlMUGp3M3pWODZkRXl3eWVRNENrVHg5dDVqQjhMT0dR?oc=5",
+   "title": "Belize, Guatemala to Meet Ahead of ICJ Hearing",
+   "source": "Greater Belize Media",
+   "desk": "courts",
+   "published": "2026-12-15T23:05:24+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -5685,6 +6258,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWZkQzBHbVI1WEE3ejhBekMyQ1VuREk2N1BsZUYxVGU2R1otVTB4YnlQaFpmUkdnYTNYaVdXYVI3aHZkTlotaWhHUUtJdE9nQnYyd3FBd2pwRWVZZkY3Wm91WHNUU2RZNzd0b0RvbXN2T1N0LWZjYnNiZHltRWhBU2t4UlZBOXRtYkdQTG52RmE5LUQ4OUs3NUQzUW1WX0dUUmxQZmw3S2kyYm0tN1FER0JQMGhsQzB2QlJr?oc=5",
+   "title": "ICJ ruling in the Gambia v Myanmar: Legal implications and next steps for Malaysia",
+   "source": "Awani International",
+   "desk": "courts",
+   "published": "2026-12-14T01:23:07+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVWM5R2F2QXdYWUZUSVJmdGVkZWFIUDdTOEw0TndGVlJ0V2hqVzdjYm5yU29LWS01R3plbGV0cWFGTFhzWTQtQUIwSHR3OHVWbTdBaUswNnlYc1BfeS1YUzRLbHJrT1FZckh5ejJXRlJVMUVHc2xHZHM0ajRaX1N6cFdUZWVFRTY0Qk8ycGF4MmpzRU5ySDNycHQ1TWdBM3RmT20wRXJ2dEJSazVF?oc=5",
    "title": "When It Rains, It Pours: The ICJ Judgment And Myanmar’s Reckoning",
    "source": "Eurasia Review",
@@ -5868,6 +6452,17 @@
    "tags": [
     "car"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1U5NEsya3lmeGVyQnktTUMxZHN3TVZMMzFnUXBvRGhGZnlObGdLUHU1OTkwdTJQeVdMNVk2d1FoTzRHOGxGMmoyUlBvOW5USGhlcXNGUmstMUdpaHM4NUlMMXd0Y1RuRUIxMk44UkdEZkd4cTU2ZWxCLWdLVG00WTUwTGZkWmE0S2ZJTlFKUkdaR3RIT3VaVDZLVzdjU2cybVFMbHFzaDZHYnMzY2FhaUxWOHBwQTA?oc=5",
+   "title": "First ever genocide by preventing birth ruling could open door for others, say experts",
+   "source": "Newswav",
+   "desk": "courts",
+   "published": "2026-12-13T11:28:40+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUE1BNWY0YkZpbzlpREZoVmVyeTBMQ2dhQ1lkR3VJQXB1b25Jcl9WbHdPWTdGV2gydl9VMFF3WkFNRERUN3R6VS1NNDNQYkEyMEVIS1YtVGFkbTgzWUR3b3BYTjVtX2wzQmpLaXdBQWRvb2VSY2tZWUpib2pyVFR2RnBCQQ?oc=5",
@@ -6226,6 +6821,17 @@
    "desk": "courts",
    "published": "2026-12-11T21:08:35+00:00",
    "seen": "2026-12-12T07:41:33+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcV9vX3ducmM4Q0xmTndqb1ZZVVlsMDFLRUw3VjA4R0FKZ1NPc0pEU3RPM3ZYN3BkaWpXRGJhRDNLZnUtVy1qZEI3UDM0YkNLWFc5cTRUWm5EVDFmTFowejVRSktvcUxHNVZsUzF0X0I3WEJOSjQ3UUlxTGpDRFlFNjlwV0lMVE5tM0F1c2tMTHZTcU5SWW8wT2MxalluYWpkYlRxUjNzMjdJMEphaFgxRERyQVVqamlHa0o4?oc=5",
+   "title": "Restoring Human Rights and Dignity to the Displaced Rohingya After a Long-Awaited Verdict",
+   "source": "South Asian Herald",
+   "desk": "courts",
+   "published": "2026-12-11T20:51:48+00:00",
+   "seen": "2026-12-21T15:05:11+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -9786,434 +10392,6 @@
    "tags": [
     "car"
    ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbmFWVkJ1cWZ3aTJmNy1VY2dPaEh5TGYtT01BQ1lDNXMzOVoybl9iX2ZwR1MtTzNJODN1ZUNtemp0b1luRjJKR0JGNS1lR0xUbTVWV3prQ011bFZWNUtZX2IzcGlhZDNHWDNHWDVtWUVJRnJmMlVhR2ZRbnQySHFkWGRaMDBvVDdhZFNMZVgtV1lEV0dMc1VwdDF5dFRQY29pVmVLMmluNlNwdExENmVpS1EyUQ?oc=5",
-   "title": "UNHRC Calls on Myanmar to Comply with ICJ Genocide Ruling Over Rohingya Crisis",
-   "source": "LawStreet Journal",
-   "desk": "courts",
-   "published": "2026-12-08T11:50:17+00:00",
-   "seen": "2026-12-20T14:29:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.justsecurity.org/131639/symposium-updated-commentary-fourth-geneva-convention/?utm_source=rss&utm_medium=rss&utm_campaign=symposium-updated-commentary-fourth-geneva-convention",
-   "title": "Protecting Civilians in Good Faith: A Joint Symposium on the Updated ICRC Commentary on the Fourth Geneva Convention",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-08T11:00:00+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "cats": [
-    "Armed Conflict",
-    "Human Rights",
-    "International and Foreign",
-    "International Criminal Law",
-    "International Human Rights Law",
-    "International Justice",
-    "International Law",
-    "Law of Armed Conflict/IHL"
-   ],
-   "description": "Expert authors examine key interpretive issues and selected topics in the updated Commentary on the Fourth Geneva Convention.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/02/GC-IV-Commentary-image.jpg",
-   "paragraphs": [
-    "Just Security, in collaboration with the International Committee of the Red Cross (ICRC) and EJIL:Talk!, presents this joint symposium on the ICRC’s recently updated Commentary on the Fourth Geneva Convention (GC IV) of 1949 on protection of civilians during war. Expert authors examine selected topics addressed in the updated Commentary and key interpretive issues that have arisen over decades of practice under GC IV, ranging from the treatment of civilian populations living under occupation, to humanitarian relief and access, to how emerging technologies impact the application of GC IV’s provisions.",
-    "We encourage you to visit this page regularly, as the Symposium will be updated with new installments as they are published.",
-    "Just Security ( Bluesky - Facebook - LinkedIn - Threads) is a forum on law, rights, and U.S. national security."
-   ],
-   "lede": "Expert authors examine key interpretive issues and selected topics in the updated Commentary on the Fourth Geneva Convention."
-  },
-  {
-   "url": "https://www.justiceinfo.net/en/169767-navi-pillay-i-see-a-great-future-for-international-law-because-people-demand-it.html",
-   "title": "Navi Pillay: “I see a great future for international law, because people demand it”",
-   "source": "Justice Info",
-   "desk": "courts",
-   "published": "2026-12-08T10:38:15+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "cats": [
-    "In-Depth Interviews",
-    "international law",
-    "peace"
-   ],
-   "description": "Navanethem (“Navi”) Pillay of South Africa will officially receive the Nobel Peace Prize on December 10 in Oslo. She spoke to Justice Info about her views of international law, and how she will use her prize.",
-   "image": "https://www.justiceinfo.net/wp-content/uploads/Navanethem-Navi-Pillay_in-depth-interview-portrait_@Benoit-Peyrucq-Justice-Info.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "NAVI PILLAY: I say yes. I come from a country that resolved the end of apartheid peacefully, and all my ways of fighting apartheid were through the law – that’s peaceful means instead of resorting to violence. And the same at the International Criminal Tribunal for Rwanda (ICTR). The goal of that Statute adopted by the Security Council, not only for Rwanda but also former Yugoslavia, was to maintain peace. The International Criminal Court (ICC) Statute also spells that out as the goal.",
-    "They told me they gave it to me as an individual for my lifetime’s work, and I’d like to believe that. I don’t know if they ever had any intention of avoiding open support for the ICC. Their support for international justice is very open indeed, and they said so. They also selected me soon after I, as chair of the UN commission on Gaza, had delivered the report on Gaza, finding that genocide had occurred. So I can’t comment on what people are thinking, but I am glad it’s me. I got tons of letters, not only from judges and lawyers but also from human rights defenders, activists and my old office, the Office of the High Commissioner for Human Rights. We all see this award as support for human rights, justice and peace.",
-    "It was a deliberate choice, but obviously I was invited. I was told that the staff were meeting. They had just received news that the whole institution of the ICC was now subject to sanctions by the Trump administration. The staff were very worried, because it affects them in many ways and may well make the court dysfunctional. The president of the court told them they’d invited someone, but the staff didn’t know who it was. And let me tell you, it was such a moving, emotional moment. I told them that this court would not function, there would be no international justice, were it not for them, so they play an extremely important role. All their digital communication system has been cut down, they can’t use credit cards, and don’t know whether they will be paid their salaries. That’s why I felt it’s very important that I go and support them. And I will continue to support them with this new-founded power that I have.",
-    "Yes, I do. These are public institutions and the public should play a role to make them accountable. Let’s remember that these international courts are a very recent development. After the World War II Nuremberg tribunals, nothing further happened for 50 years. Now over the last 30 years we have these tribunals, including the ICTR on the Rwandan genocide, which was based in Arusha, Tanzania. So I would say first, let’s give them a chance to grow and develop. They are constantly refining their rules and regulations. The ICC is such an improvement on the ad hoc tribunals for Rwanda and former Yugoslavia in this respect. When I sat there in Arusha, Rwandans kept complaining mainly that there was no reparation for victims. So we took that up and convinced the drafters of the Rome Statute, which created the ICC, to provide for victims’ participation in the court proceedings and for victims’ reparation."
-   ],
-   "lede": "Navanethem (“Navi”) Pillay of South Africa will officially receive the Nobel Peace Prize on December 10 in Oslo. She spoke to Justice Info about her views of international law, and how she will use her prize.",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://www.coalitionfortheicc.org/document/asp25-general-debate-statement-delivered-coalition-international-criminal-court-cicc",
-   "title": "ASP25 - General Debate statement delivered by the Coalition for the International Criminal Court (CICC)",
-   "source": "Coalition for the ICC",
-   "desk": "courts",
-   "published": "2026-12-08T10:26:23+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25–GD-CICC-Statement-3-12-2026.pdf Topics: Civil society in the ICC system/civil society Assembly of States Parties",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25–GD-CICC-Statement-3-12-2026.pdf Topics: Civil society in the ICC system/civil society Assembly of States Parties"
-  },
-  {
-   "url": "https://www.coalitionfortheicc.org/document/asp25-general-debate-statement-delivered-informal-network-venezuelan-ngos",
-   "title": "ASP25 - General Debate statement delivered by the Informal Network of Venezuelan NGOs",
-   "source": "Coalition for the ICC",
-   "desk": "courts",
-   "published": "2026-12-08T10:20:08+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25-GD-Joint-Statement-VEN-3-12-SPA.pdf Topics: Civil society in the ICC system/civil society Assembly of States Parties",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25-GD-Joint-Statement-VEN-3-12-SPA.pdf Topics: Civil society in the ICC system/civil society Assembly of States Parties"
-  },
-  {
-   "url": "https://www.coalitionfortheicc.org/document/asp25-general-debate-statement-delivered-behalf-physicians-human-rights",
-   "title": "ASP25 – General Debate Statement delivered on behalf of Physicians for Human Rights",
-   "source": "Coalition for the ICC",
-   "desk": "courts",
-   "published": "2026-12-08T10:19:05+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25-GD-PHR-3-12-ENG.pdf Topics: Civil society in the ICC system/civil society Assembly of States Parties",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25-GD-PHR-3-12-ENG.pdf Topics: Civil society in the ICC system/civil society Assembly of States Parties"
-  },
-  {
-   "url": "https://www.coalitionfortheicc.org/document/asp25-general-debate-statement-delivered-behalf-alhaq-al-mezan-and-pchr",
-   "title": "ASP25 – General Debate Statement delivered on behalf of Al-Haq, Al Mezan and PCHR",
-   "source": "Coalition for the ICC",
-   "desk": "courts",
-   "published": "2026-12-08T10:18:04+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25-GD-Joint-Statement-Palestine-3-12-ENG.pdf Topics: Civil society in the ICC system/civil society Assembly of States Parties",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25-GD-Joint-Statement-Palestine-3-12-ENG.pdf Topics: Civil society in the ICC system/civil society Assembly of States Parties"
-  },
-  {
-   "url": "https://www.coalitionfortheicc.org/document/asp25-general-debate-statement-delivered-behalf-fidh-aff-association-des-victimes-parents",
-   "title": "ASP25 – General Debate Statement delivered on behalf of FIDH, the AFF, the Association des victimes, parents et amis du 28 septembre 2009 (AVIPA), the Mukwege Foundation and the Global Network of Victims and Survivors to End Wartime Sexual Violence (SEMA",
-   "source": "Coalition for the ICC",
-   "desk": "courts",
-   "published": "2026-12-08T10:16:31+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25-GD-On behalf of FIDH, the Alliance Féministe Francophone (AFF), the Association des victimes, parents et amis du 28 septembre 2009 (AVIPA3-12-FRA.pdf Short Teaser: Statement delivered on behalf of FIDH, the Alliance Féministe Francophone (AFF), the Association des victimes, parents et amis du 28 septembre 2009 (AVIPA), the Mukwege Foundation and the Global Network of Victims and Survivors to End Wartime Sexual Violence (SEMA) Topics: Civil society in the ICC system/civil society Assembly of States Parties",
-   "ftries": 2,
-   "lede": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25-GD-On behalf of FIDH, the Alliance Féministe Francophone (AFF), the Association des victimes, parents et amis du 28 septembre 2009…",
-   "fetched": true
-  },
-  {
-   "url": "https://www.coalitionfortheicc.org/document/asp25-general-debate-statement-delivered-behalf-refugees-libya-libya-crimes-watch-route",
-   "title": "ASP25 – General Debate Statement delivered on behalf of Refugees in Libya, Libya Crimes Watch, Route Justice and the European Centre for Constitutional and Human Rights (ECCHR)",
-   "source": "Coalition for the ICC",
-   "desk": "courts",
-   "published": "2026-12-08T10:12:52+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25-GD-Joint-Statement-Libya-3-12-ENG.pdf Topics: Civil society in the ICC system/civil society Assembly of States Parties",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25-GD-Joint-Statement-Libya-3-12-ENG.pdf Topics: Civil society in the ICC system/civil society Assembly of States Parties"
-  },
-  {
-   "url": "https://www.coalitionfortheicc.org/document/asp25-general-debate-statement-delivered-coalition-burundaise-pour-la-cour-penale",
-   "title": "ASP25 – General Debate Statement delivered by the Coalition Burundaise pour la Cour Pénale Internationale",
-   "source": "Coalition for the ICC",
-   "desk": "courts",
-   "published": "2026-12-08T10:04:35+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25-GD- Coalition Burundaise pour la Cour Pénale Internationale (CBPCPI)-3-12-FRA.pdf Topics: Assembly of States Parties",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Date: 03 December 2026 Author: Anonymous Document type: Statement File: ASP25-GD- Coalition Burundaise pour la Cour Pénale Internationale (CBPCPI)-3-12-FRA.pdf Topics: Assembly of States Parties"
-  },
-  {
-   "url": "https://www.coalitionfortheicc.org/document/asp25-general-debate-statement-delivered-philippine-coalition-international-criminal-court",
-   "title": "ASP25 – General Debate Statement delivered by the Philippine Coalition for the International Criminal Court",
-   "source": "Coalition for the ICC",
-   "desk": "courts",
-   "published": "2026-12-08T10:02:45+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Date: 03 December 2026 Author: Anonymous Open Tags: ASP25 Document type: Statement File: ASP25-GD-Philippine Coalition for the ICC-3-12-ENG.pdf Topics: Assembly of States Parties",
-   "ftries": 2,
-   "lede": "Date: 03 December 2026 Author: Anonymous Open Tags: ASP25 Document type: Statement File: ASP25-GD-Philippine Coalition for the ICC-3-12-ENG.pdf Topics: Assembly of States Parties",
-   "fetched": true
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/on-troque-une-souverainete-contre-une-autre-le-grand-cri-dalarme-de-martin-ziguele-sur-le-piege-de-wagner-en-centrafrique-et-au-sahel/",
-   "title": "« On troque une souveraineté contre une autre »: Le grand cri d’alarme de Martin Ziguelé sur le piège de Wagner en Centrafrique et au Sahel",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-12-08T10:00:00+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "cats": [
-    "Opposition",
-    "Twitter"
-   ],
-   "lang": "fr",
-   "description": "Lors d’un entretien exclusif accordé à la journaliste internationale Samantha Ramsamy sur sa chaîne indépendante, l’ancien Premier ministre centrafricain",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/11/martin-ziguele-lors-des-obseques-de-maitre-nicolas-tiangaye.webp",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Lors d’un entretien exclusif accordé à la journaliste internationale Samantha Ramsamy sur sa chaîne indépendante, l’ancien Premier ministre centrafricain",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.coalitionfortheicc.org/asp25-civil-society-statements",
-   "title": "ASP25 Civil society statements",
-   "source": "Coalition for the ICC",
-   "desk": "courts",
-   "published": "2026-12-08T09:59:03+00:00",
-   "seen": "2026-12-09T02:34:10+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Share this page Twitter Twitter Twitter Mail",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "The following organisations delivered statements in person during the ASP25 General Debate, which was held on 3 December 2026:",
-    "Al-Haq, the Al Mezan Center for Human Rights and the Palestninian Centre for Human Rights (PCHR)",
-    "Refugees in Libya, Libya Crimes Watch, Route Justice and the European Centre for Constitutional and Human Rights (ECCHR)",
-    "The International Federation for Human Rights (FIDH), the Alliance Féministe Francophone (AFF), the Association des victimes, parents et amis du 28 septembre 2009 (AVIPA), the Mukwege Foundation and the Global Network of Victims and Survivors to End Wartime Sexual Violence (SEMA)"
-   ],
-   "lede": "The following organisations delivered statements in person during the ASP25 General Debate, which was held on 3 December 2026:"
-  },
-  {
-   "url": "https://www.fidh.org/fr/regions/afrique/burkina-faso/burkina-faso-harcelement-judiciaire-des-autorites-a-l-encontre-de",
-   "title": "Burkina Faso: Harcèlement judiciaire des autorités à l'encontre de journalistes et d'activistes en exil, visé·es par des demandes d'extradition",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-12-08T09:54:34+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "description": "Paris-Genève, le 8 décembre 2026. L’Observatoire pour la protection des défenseur·es des droits humains, un partenariat de la Fédération (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/marteau2_sitefidh_tingey_injury_law_firm-2fa59.jpg?1796723260",
-   "paragraphs": [
-    "Paris-Genève, le 8 décembre 2026. L’Observatoire pour la protection des défenseur·es des droits humains, un partenariat de la Fédération internationale pour les droits humains (FIDH) et de l’Organisation mondiale contre la torture (OMCT), dénonce avec la plus grande fermeté les mandats d’arrêt et demandes d’extradition émis par les autorités judiciaires burkinabè à l’encontre de journalistes, de lanceur·ses d’alerte et d’activistes en exil, poursuivi·es pour des faits de « terrorisme » en raison de leur expression critique à l’égard des autorités de transition. L’Observatoire appelle les États où ces personnes ont trouvé refuge à rejeter toute demande d’extradition.",
-    "Le 13 novembre 2026, lors d’une conférence de presse, le procureur général près la Cour d’appel de Ouagadougou a annoncé l’émission de 14 mandats d’arrêt assortis de demandes d’extradition et de sept mandats d’arrêt simples, visant 21 personnes en exil, parmi lesquelles les journalistes Newton Ahmed Barry, ancien rédacteur en chef du bimensuel L’Événement et aujourd’hui chroniqueur à Radio France Internationale (RFI), Inoussa Ouédraogo, ancien directeur de publication du journal Bendré, Issaka Lingani, ancien directeur de publication du journal L’Opinion, Adama Ouédraogo dit Damiss, ancien directeur de publication du journal Le Dossier, Abdoulaye Barry, ancien directeur de la télévision 3TV, Yacouba Ladji Bama, ancien journaliste du journal Le Pays et reporter et promoteur du journal en ligne Bamyinga, Wassim Nasr, journaliste français de la chaîne France 24, les activistes et lanceurs d’alertes Omar Coulibaly, Naïm Touré, Alassane Conombo, Al Hassane Barry et Aminata Rachow, ainsi qu’un ancien ministre et d’anciens officiers. Ils font face à diverses accusations, notamment de « complicité d’association de malfaiteurs terroristes », « complicité de détention illégale d’armes à feu à des fins terroristes », « apologie du terrorisme », « complicité de financement du terrorisme ou incitation à la rébellion ». Une instruction est également en cours contre la chaîne de télévision française France 24 pour « complicité d’association de malfaiteurs terroristes » et de « complicité d’apologie du terrorisme ».",
-    "Le procureur général a en outre indiqué que des demandes de coopération avaient été adressées à la Côte d’Ivoire, à la France et aux États-Unis, ainsi qu’à la plateforme de réseau social Meta pour identifier les administrateur·rices des pages jugées « complaisantes à l’égard du terrorisme ». Dix pages Facebook appartenant à certains des activistes cités plus haut ont ainsi fait l’objet de demandes d’ « entraide pénale internationale » pour « complicité d’association de malfaiteurs terroristes », « apologie du terrorisme » et « divulgation d’images et de vidéos à connotation terroriste ».",
-    "L’adoption, le 20 octobre 2026, d’un nouveau Code pénal rétablissant la peine de mort pour les faits de terrorisme, d’espionnage et de trahison, et prévoyant des peines d’emprisonnement pour les délits de presse, renforce les préoccupations quant aux risques encourus par les journalistes et activistes ciblé·es par les autorités burkinabè en cas de remise à celles-ci."
-   ],
-   "lede": "Paris-Genève, le 8 décembre 2026. L’Observatoire pour la protection des défenseur·es des droits humains, un partenariat de la Fédération (…)"
-  },
-  {
-   "url": "https://www.radiondekeluka.org/109466-session-criminelle-de-bangui-15-ans-de-travaux-forces-pour-eric-ouagouma",
-   "title": "Session criminelle de Bangui: 15 ans de travaux forcés pour Éric Ouagouma",
-   "source": "Radio Ndeke Luka",
-   "desk": "car",
-   "published": "2026-12-08T09:35:59+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "cats": [
-    "Justice",
-    "centrafrique",
-    "Le Reste de l'Actu"
-   ],
-   "lang": "fr",
-   "description": "La première affaire examinée dans le cadre de la session criminelle extraordinaire ouverte, le 7 décembre à la Cour d’appel de Bangui, s’est soldée par une condamnation. Éric Ouagouma a été reconnu coupable du meurtre de son épouse, Nadège Ouagoué, et condamné à 15 ans de travaux forcés. Une peine inférieure à celle requise par…",
-   "image": "https://www.radiondekeluka.org/wp-content/uploads/2024/07/Cour-dappel-1024x610.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "La première affaire examinée dans le cadre de la session criminelle extraordinaire ouverte, le 7 décembre à la Cour d’appel de Bangui, s’est soldée par une condamnation. Éric Ouagouma a été reconnu coupable du meurtre de son épouse, Nadège Ouagoué, et condamné à 15 ans de travaux forcés. Une peine inférieure à celle requise par le ministère public, qui avait demandé la réclusion à perpétuité.",
-    "Avant l’examen de cette affaire, cette première journée d’audience a été marquée par la prestation de serment des jurés populaires. Ces citoyens, appelés à siéger aux côtés des magistrats, prennent part aux délibérations qui précèdent les décisions de justice.",
-    "Les débats se sont ensuite concentrés sur le dossier d’Éric Ouagouma. L’accusé était poursuivi pour avoir mortellement poignardé son épouse. Selon les éléments évoqués au cours de la procédure, une dispute sur fond de jalousie serait à l’origine du drame.",
-    "Au regard de la gravité des faits, le ministère public, représenté par Jean Vidal Damas, procureur général près la Cour d’appel de Bangui, a requis les travaux forcés à perpétuité. Après examen du dossier, les juges ont toutefois retenu des circonstances atténuantes en faveur de l’accusé.",
-    "« Sur la culpabilité, déclare l’accusé Ouagouma Éric coupable de meurtre sur la personne de Ouagoué Nadège, en application des articles 51 et 52 du Code pénal. En répression, lui accorde des circonstances atténuantes en application de l’article 50 du Code pénal. En conséquence, le condamne à 15 ans de travaux forcés », a prononcé Thierry Joachim Pessiré, président de l’audience.",
-    "À l’issue du verdict, M e Paul Yakola, avocat d’Éric Ouagouma, estime que la décision rendue par les juges est juste. Il se réserve toutefois la possibilité de faire appel, si son client en exprime le souhait.",
-    "Cette session criminelle extraordinaire doit se poursuivre avec l’examen d’autres dossiers concernant une quarantaine de personnes poursuivies pour différentes infractions. Parmi elles figurent des mineurs. Selon le parquet général, leurs procès se dérouleront à huis clos, conformément aux dispositions applicables à cette catégorie de justiciables.",
-    "-Lire aussi: Justice: la Cour d’appel de Bangui ouvre une session criminelle extraordinaire"
-   ],
-   "lede": "La première affaire examinée dans le cadre de la session criminelle extraordinaire ouverte, le 7 décembre à la Cour d’appel de Bangui, s’est soldée par une condamnation.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sNXFOa2NIZ084dTJSaUJlWE04R1U5Q2xjajljdlZzQ1NyMndqdk1LWm9DdG5Tb0tkOXVac04zY2ludldoWXdsMnRCRlV2ZTd4eGlIZDRybUdsMkItRGdkdmo3VXg1RVcyRVHSAW5BVV95cUxPOGdRUHRERU1oYXJrSzQtRXhuNzJaX2kyTFpnNnNYU19MWEdSNl9nYTNuMjVmWjNla2szY1ZVVnloSTh5YTRHOHNJeGZvQjJKRUNoR3RuRzNBZWRfbjlCYzRFZ19oc0FVVEEtV1NSZw?oc=5",
-   "title": "Malaysia Returns 1,450 Myanmar Nationals Despite Genocide Ruling, Exposing Rift Between Border Control and Refugee Protection",
-   "source": "The Korea Post",
-   "desk": "courts",
-   "published": "2026-12-08T09:23:08+00:00",
-   "seen": "2026-12-16T08:01:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://blogs.icrc.org/law-and-policy/2026/12/08/protection-from-sexual-violence-under-the-fourth-geneva-convention-a-gender-perspective/",
-   "title": "Protection from sexual violence under the Fourth Geneva Convention: a gender perspective",
-   "source": "ICRC Law & Policy",
-   "desk": "analysis",
-   "published": "2026-12-08T09:12:25+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "cats": [
-    "Analysis",
-    "Gender",
-    "Gender and conflict",
-    "ICRC Commentaries",
-    "IHL",
-    "Law and Conflict",
-    "Protecting civilians in good faith: a joint symposium on the updated ICRC Commentary on the Fourth Geneva Convention",
-    "Sexual Violence"
-   ],
-   "description": "Beyond gender and outdated notions of honour: how the Fourth Geneva Convention protects everyone from sexual violence in armed conflict.",
-   "image": "https://blogs.icrc.org/app/uploads/sites/102/2026/12/Evelyn-Verdín-unsplash.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Sexual violence remains prevalent in armed conflicts worldwide, with grave and devastating consequences for victims/survivors, their families, and communities. Sexual violence is linked to, and stems from, harmful social, traditional, and cultural perceptions of gender and the associated power dynamics, which are exacerbated in armed conflict settings. It is a gendered phenomenon; gender, amongst a range of other interconnected factors (including race, ethnicity, religion, nationality, sexual orientation, disability, health, detention, and displacement), can influence the risk of being subjected to sexual violence. Today, the prohibition of sexual violence is strongly entrenched in international law. [1]",
-    "In this post, part of our series on Protecting civilians in good faith: a joint symposium on the updated ICRC Commentary on the Fourth Geneva Convention, ICRC Thematic Legal Adviser Padmaja Menon explores how the Fourth Geneva Convention relative to the Protection of Civilian Persons in Time of War ( GC IV) safeguards protected persons of all genders from sexual violence, and spotlights some of the topical discussions on this issue in the recently published updated Commentary on GC IV. Notably, the updated Commentary benefited from the peer review feedback of experts in gender and sexual violence under international law.",
-    "Although sexual violence had been prohibited implicitly in a number of international humanitarian law (IHL) instruments, [2] GC IV is the first instance where acts of sexual violence are explicitly referenced as prohibitions in a treaty (para. 2201 ). Article 27(2) provides specific protection to women and girls against “any attack on their honour, in particular against rape, enforced prostitution, or any form of indecent assault.” Though only certain acts are expressly listed in Article 27(2), the phrase “in particular” makes clear that it is merely illustrative, and that Parties to a conflict (including the Occupying Power, as the case may be) must protect women and girls from all kinds of sexual violence (para. 2259 ), i.e., any act of a sexual nature committed under coercive circumstances (para. 2254, citing Akayesu Trial Judgment, para. 688).",
-    "The formulation of Article 27(2) has, nevertheless, been strongly criticized, and rightly so, for its language that directly connects sexual violence committed against women and girls to the concept of ‘honour’, thereby characterizing victims/survivors of sexual violence as less ‘honourable’ (paras 2280, 2289 ). This postulation stems from a gendered perception of ‘honour’ – one that defines a woman or girl by her perceived chastity and her sexual value to her family and community – which has been used to justify and perpetuate violence against women and girls rather than prevent it (para. 2289 ). [3]",
-    "Acknowledging this, the updated Commentary analyses the contemporary ‘ordinary meaning’ of Article 27(2), concluding that despite its outdated wording, “attack on their honour” ought to be interpreted as attacks against a person’s physical or mental integrity, “uncoupled from the idea of a woman’s reputation and honour” (paras 104, 2290 ). The jurisprudence of international criminal tribunals has also similarly redefined sexual violence, interpreting ‘honour’ “in the sense of “dignity”, without thereby detracting from its view that these are violent crimes” (para. 2291, citing Kunarac Trial Judgement, para. 531, fn 1299). Pertinently, the references to sexual violence in the 1977 Additional Protocols appear without the word ‘honour’ ( AP I, Article 75(2)(b), Article 77(1); AP II, Article 4(2)(e))."
-   ],
-   "lede": "Beyond gender and outdated notions of honour: how the Fourth Geneva Convention protects everyone from sexual violence in armed conflict."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOENFdXBaWGtSSFFYdG1iNzNIYy0xUFZfR2hzZWp4eHotVVNoVDlEYmVWZ1ZRNkZ4ZTJpSk1oV18xZGl0R21BUkJ1YjVscVVSaHJWLW8xYkFWXzFteUxLclVLZnlLMl9EUzdmdXVyWmswTmRNckVuVldpU2NsUFZKV0lLYVRrdi1ZWVphNkhMdGxxUVpDV1FWVlRjdnVrYmN3ZU9RMFB0d2dHSXAzSmRyZzFZZVZVcTdSbURac0FCODhSV3BqemtWYXdSNFdVR1l3SnZCWllTNVZscXNPWGVxQlNn?oc=5",
-   "title": "SAC-M Lauds the UN Human Rights Council’s Special Session on the ICJ’s Milestone Myanmar Genocide Judgment",
-   "source": "Special Advisory Council for Myanmar",
-   "desk": "courts",
-   "published": "2026-12-08T09:11:57+00:00",
-   "seen": "2026-12-09T02:34:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1BoZ2pUWFFTY1BfenlnTnpJU2FWcVJVRmt1d3ljR2NmZkR3WFVZd0d4c1RIbzNPQURKdV9VckVMaGRib2RSTjhyTFE0cGd5M29TZ1JSTmFSWldUeEFwNjJVY0lUT1duN1JNSWZLMUZfNDA1eEVFekdoQkRXNEcyTlZUb3B3eWJva0hJRVloeWZiVjlybm5FUVc5aHVaVEk?oc=5",
-   "title": "Baroness Winterton commits £8 million after Rohingya genocide judgment",
-   "source": "www.labourhome.co.uk",
-   "desk": "courts",
-   "published": "2026-12-08T09:09:02+00:00",
-   "seen": "2026-12-14T05:01:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb3lGbnNpYm5iX3FiY3VTYlJlblc2RnlrSlBEV1M0dkFGZWtVS0lIcWl0YXlUV0F6MWU2ZTZ5TF81RmtUaEpScE4tWDlQaTVYUUQxZ0NwQXFEQWRRMTE2LWlkYVdlZ0x5UlN0Qm5MLV9WbjFmbVVhVUVMNFpUem9nOGotSms2X3ZtU2doRF84eGNsZTQtdW1UaG9URkRWQUhkZ2R2TlBGOVI5MW0yQnktX0xHZ1h4T3dzLWxXMA?oc=5",
-   "title": "Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Introduction to the Symposium",
-   "source": "Opinio Juris",
-   "desk": "courts",
-   "published": "2026-12-08T09:01:36+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.fidh.org/en/issues/human-rights-defenders/burkina-faso-nouvelle-condamnation-de-l-avocate-benjamine-esther-doli",
-   "title": "Burkina Faso: Nouvelle condamnation de l'avocate Benjamine Esther Doli pour diffamation",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-12-08T08:49:01+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "description": "Nouvelles informations BFA 003 / 0925 / OBS 054.2 Condamnation / Harcèlement judiciaire / Restriction à la liberté d’expression Burkina Faso 8 (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/me_esther_doli-050cf.jpg?1796719568",
-   "paragraphs": [
-    "8 décembre 2026 L’Observatoire pour la protection des défenseur·es des droits humains, un partenariat de la Fédération internationale pour les droits humains (FIDH) et de l’Organisation mondiale contre la torture (OMCT), a reçu de nouvelles informations et vous prie d’intervenir de toute urgence concernant la situation suivante au Burkina Faso.",
-    "L’Observatoire a été informé de la nouvelle condamnation de Maître Ini Benjamine Esther Doli, avocate et défenseure des droits humains. Ex-substitute du Procureur du Faso près le Tribunal de grande instance de Bobo-Dioulasso, ex-Commissaire du gouvernement du Tribunal administratif de Ouagadougou nommée en mai 2019, elle est inscrite au Tableau de l’Ordre des avocats du Burkina Faso depuis juillet 2024.",
-    "Le 25 novembre 2026, le Tribunal de grande instance (TGI) Ouaga a reconnu Me Doli coupable de diffamation envers la police municipale de Ouagadougou et l’a condamnée à 12 mois d’emprisonnement ferme et à une amende de 500 000 francs CFA (approximativement 762 euros). Me Doli était absente lors du prononcé du jugement et le tribunal a décerné un mandat d’arrêt à son encontre. La juridiction a également condamné Me Doli à verser un franc symbolique de dommages et intérêts à la commune de Ouagadougou, constituée partie civile. Le 20 septembre 2026, elle avait été interpellée par les services de sécurité Burkinabé aux frontières entre le Burkina Faso et la Côte d’Ivoire lors qu’elle effectuait un voyage en Côte d’Ivoire pour des raisons médicales. Elle a été poursuivie par le procureur et placée sous contrôle judiciaire.",
-    "Cette nouvelle condamnation fait suite à des publications diffusées par Me Doli sur son compte Facebook le 15 août 2026, où elle critiquait la probité de certains acteurs impliqués dans la lutte contre la prostitution. Les autorités communales de Ouagadougou ont estimé que les propos de Me Doli visaient les agents de la police municipale mobilisés lors de cette opération et porteraient atteinte à leur honneur et à leur considération. Lors d’une première audience tenue le 4 novembre 2026, Me Doli avait contesté avoir spécifiquement visé la police municipale et affirmait que ses publications s’inscrivaient dans une réflexion globale sur les différents acteurs intervenant dans la lutte contre la prostitution.",
-    "L’Observatoire rappelle que Me Esther Doli avait déjà été condamnée, le 10 novembre 2025, à un an d’emprisonnement ferme et à une amende d’un million de francs CFA (approximativement 1 525 euros) pour « outrage au chef de l’État » et « entreprise de démoralisation des forces armées », en raison de publications sur son compte Facebook critiquant les autorités militaires actuellement au pouvoir au Burkina Faso. Elle avait également été poursuivie pour « trahison », mais relaxée de ce chef d’accusation. Après avoir interjeté appel, elle a été partiellement acquittée par la Cour d’appel de Ouagadougou le 17 février 2026, qui l’a notamment relaxée du chef d’« entreprise de démoralisation des forces armées ». Sa condamnation pour « outrage au chef de l’État » a été maintenue, mais sa peine d’emprisonnement a été ramenée à 12 mois avec sursis. Elle est sortie de prison le 17 février 2026. Elle avait été enlevée à son domicile à Ouagadougou, dans la nuit du 31 août au 1er septembre 2025, vers 1h30, par des individus armés « se présentant comme étant de la gendarmerie nationale », peu après son retour au pays suite à un voyage dans un pays étranger."
-   ],
-   "lede": "Nouvelles informations BFA 003 / 0925 / OBS 054.2 Condamnation / Harcèlement judiciaire / Restriction à la liberté d’expression Burkina Faso 8 (…)"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HTnA4NVAxRkJkQWp0QzBUTDJqMFZUc0hubXdMMUl4ZlpNLXpIeVRYQ0dNaFJuaXdWOFBuQ2xiX1AxeGg0MTg3aWFyY3JHUHY2VUNQdVRINlM2aDlKVmNUdXA4LUtGV3NDc3ZlTVVZb0ZzbDJkd2xTVzlQTzZSQQ?oc=5",
-   "title": "The Gambia v. Myanmar: The ‘Genocide or War’ Debate",
-   "source": "EJIL: Talk!",
-   "desk": "courts",
-   "published": "2026-12-08T08:07:51+00:00",
-   "seen": "2026-12-08T16:38:44+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uVTZFdDJoSENBMEdsSGNaQnRPa1V0dEFoTlZUNmtCZy1GMTczOElLVkk1ajJiZ0s0dGhiMG5LQVFLbE1KY3I1OXJ1RzhRUmN0endaUXlveElnZ1l5SWRkTm15TQ?oc=5",
-   "title": "Rohingya activist praises ICJ genocide ruling | NHK WORLD-JAPAN News",
-   "source": "NHKニュース",
-   "desk": "courts",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-20T14:29:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mbzBqY2s4Z3NIQ3dqc082XzBEQ2M0U01uNFlqZ2IwbmFnQ3RSMV9EZlJBTFBJLVBBeGZfSmI0MEtvTHBfczdTVkJpWHlUeG96eldEbDJFUUduSjRFX0JEWjlWNnZOeDNTR0xVempnSGc5bFZUcWc?oc=5",
-   "title": "UN envoy urges UNSC follow-up action on Myanmar genocide ruling",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-20T08:03:32+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ1E0QnktT1lBcGhTbVBDRUdFLUdSWkw2S1hkWVliTjJsQ216WGJGNHdPNE1HZzhPcVNfSUEwUTJySTlLWW91Mmx2N0hteENaMkhpV0liZXk4eUJ2ekQ4TkJaNE5odGhnNmR4NU5HQW9GUl8xWEhwdmduT2s4TjJoYzNkaGxTdnNB?oc=5",
-   "title": "Full implementation of ICJ verdict demanded at UNHRC session",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-19T12:03:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WNnF2bGdlYUZuNm1XZE1qUTdZTXhSbUNVMFZRM0haNkpraVFfVzlCQnhNTzVLT0tuV2M4QnlCQlVGd0tiRFJnV19kS1kwQ0hldHRZMlM0Rmo2LU9lQ2psQkN2LWl6bVBDM3M2TDhvNEI?oc=5",
-   "title": "UN envoy urges UNSC follow-up action on Myanmar genocide ruling",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-19T12:03:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [
