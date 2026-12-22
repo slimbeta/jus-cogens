@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:15:51+00:00",
+ "updated": "2026-12-22T23:50:53+00:00",
  "briefing": {
   "headline": "Ukraine, the ICC and arrest warrants",
   "period": "Dec 16–22",
@@ -44,6 +44,84 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.justsecurity.org/149055/revamping-consolidated-umbrella-agency/?utm_source=rss&utm_medium=rss&utm_campaign=revamping-consolidated-umbrella-agency",
+   "title": "Revamping the Consolidated “Umbrella” Agency",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-22T22:27:21+00:00",
+   "seen": "2026-12-22T23:50:53+00:00",
+   "cats": [
+    "Congress",
+    "Democracy & Rule of Law",
+    "Executive Branch",
+    "Immigration",
+    "Oversight",
+    "Rule of Law",
+    "Cybersecurity and Infrastructure Security Agency (CISA)",
+    "Department of Homeland Security (DHS)"
+   ],
+   "description": "Congress should break up DHS’s “umbrella agency” model so FEMA, USCIS, and CISA can fulfill their own missions.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/10/GettyImages-464382252.jpg",
+   "paragraphs": [
+    "I say this as a constitutional limited government conservative, I don’t think DHS should exist.",
+    "– Interview with Cameron Hamilton, Administrator of the Federal Emergency Management Agency (FEMA)",
+    "Immigration and security overreach and failures, as well as profound limitations to the federal government’s capacity to respond to natural disasters, are rooted in a deeper problem: the bundling of all these components into an “umbrella” agency, the Department of Homeland Security (DHS). What makes an agency an “umbrella” agency is not its headcount, though a large staff can hinder how well an agency operates. Rather, an “umbrella” agency consists of multiple subcomponents that have unique mandates and an attendant, complicated structure with a “ bundle of institutional arrangements.” Umbrella agencies may simultaneously over-prioritize and undervalue subcomponent missions. For example, U.S. Immigrations and Custom Enforcement (ICE), located within DHS, is funded and empowered by DHS to a degree that has allowed it to inflict significant harm on citizens and noncitizens alike. In contrast, DHS has hamstrung and underfunded important subcomponents, including the U.S. Citizenship and Immigration Services (USCIS), FEMA, and the Cybersecurity and Infrastructure Security Agency (CISA).",
+    "Earlier this year, the federal government faced the longest partial shutdown in U.S. history, due to a congressional battle over funding for DHS. One major disagreement between Democratic and Republican lawmakers involves the way that ICE operates. Democrats sought to end practices such as alleged racial profiling and officers’ covering their faces, and to impose limits on the use of force after federal agents killed two U.S. citizens in Minnesota. The latter party would like to continue funding DHS to the fullest extent possible. ICE officers would ordinarily work without pay during a lapse in DHS funding. However, during the shutdown, the Trump Administration promised to pay ICE and U.S. Customs and Border Patrol (CBP) staff from the immense funding directed toward these agencies in the “One Big Beautiful Bill Act” (although the money was not specifically marked for salaries).",
+    "DHS is the parent agency to more than just the immigration policing apparatus. It also includes USCIS. USCIS has a partly humanitarian mission and also adjudicates employment-based immigration petitions and documentation. USCIS has been overwhelmed by DHS’s national security mandate since DHS’s inception in 2002, which has slowed down or even halted USCIS’s benefits adjudication process for noncitizens deemed to be potential national security threats. In this vein, pressure from DHS has even led to USCIS’s rejection of its humanitarian mission. The lines between DHS subcomponents are also blurring in immigration enforcement, as DHS has sent CBP into the interior of the U.S. to reinforce ICE’s presence, despite CBP’s specific responsibility to remain at the country’s borders.",
+    "DHS’s focus on national security has undercut not only immigration and infrastructure resilience, but also disaster management. FEMA’s absorption into DHS produced a fragmented disaster management structure spanning dozens of agencies, with non-FEMA spending consistently overshadowing FEMA’s own disaster obligations — the institutional fingerprint of an agency whose authority has been diluted by a larger department’s competing priorities. Twenty years ago, in the wake of Hurricane Katrina, “ transition costs and structural problems associated with the creation of DHS… accelerated a process through which FEMA’s natural disaster and mitigation missions were eviscerated.” This hindered not only FEMA’s response to the crisis, but also its ability to prepare for the disaster. Problems included slowdowns and stops in “the development of a hurricane federal response plan for the region,” limits to “evacuation routes and no provision for evacuating one hundred thousand people without transportation,” the omission of several options for evacuation, and the rushed scheduling of and failure to fund participants in an essential simulation “intended to identify additional problems and refine disaster planning.” The agency’s resulting failure to allocate adequate resources to stave off severe risks in New Orleans—risks that the agency had previously recognized—“left tens of thousands of people stranded in the city” before Hurricane Katrina even struck."
+   ],
+   "lede": "Congress should break up DHS’s “umbrella agency” model so FEMA, USCIS, and CISA can fulfill their own missions."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWGlPVDhmOTE0aGNJbzBkaVlxQ25GZlpkdGpWWnNXNE1YRjlqUEhhMGw4eUlBTnlBS2NpQ1JuRWNJVy12Q3BiNkNEVjFaQTBWVG1BT2hkaVhTdjZRTjFDMDdHMVVXUEIwVjMzYW05NXo2VFItOFBUZGpDM0tRcUt4dV9zbVU4alR6U3JDVE1Yd0xJb29XakxZc2FvTzBTdw?oc=5",
+   "title": "UN Human Rights Council Calls On Myanmar To Fully Comply With ICJ Judgment",
+   "source": "American Society of International Law",
+   "desk": "courts",
+   "published": "2026-12-22T20:56:27+00:00",
+   "seen": "2026-12-22T23:50:53+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.amnesty.org/en/latest/news/2026/12/daria-apakhonchich-designated-as-a-foreign-agent-in-russia-i-became-an-enemy-of-the-people-because-of-my-professional-work/",
+   "title": "Daria Apakhonchich, designated as a “foreign agent” in Russia: “I became an ‘enemy of the people’ because of my professional work”",
+   "source": "Amnesty International",
+   "desk": "rights",
+   "published": "2026-12-22T19:18:17+00:00",
+   "seen": "2026-12-22T23:50:53+00:00",
+   "description": "Teacher, activist, artist, Russia’s “foreign agent” No. 3 — how would you describe yourself today? For many years, it was important to me to be able to combine teaching and activism, and to make time for art. Now I’m in my second emigration and am focusing more on art; I’ve also published several books. I…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/12/9db48cc8d1cb4a13bed6e46c262a7de5.jpg",
+   "paragraphs": [
+    "In December 2020, artist, writer, and feminist activist Daria Apakhonchich became one of the first five Russian citizens to be added as individuals to the registry of “mass media performing the functions of a foreign agent.” The grounds for this designation was the receipt of payments related to her teaching work – including a salary from the Russian Red Cross.",
+    "Following Russia’s invasion of Ukraine in 2022, she began transforming the quarterly “foreign agent” reports – detailed declarations of her income, spending, and activities she was required to submit to the Ministry of Justice – into anti-war comics. She was placed on a wanted list and later sentenced in absentia to a fine for failing to comply with reporting requirements. She now faces the prospect of imprisonment if returned to Russia.",
+    "Amnesty International is launching an educational module on human rights that focuses on Russia’s “foreign agent” legislation. Through the experiences of Daria Apakhonchich and others, the course shows what these laws mean for the people and organisations they target.",
+    "In this Q&A, Daria Apakhonchich recounts how the “foreign agent” designation transformed her life – and how the law is used to stigmatize and isolate those the authorities consider undesirable.",
+    "For many years, it was important to me to be able to combine teaching and activism, and to make time for art. Now I’m in my second emigration and am focusing more on art; I’ve also published several books. I hope I’ll be able to return to teaching soon, too.",
+    "When I learned that I had been designated a “foreign agent” I was in shock. I immediately understood that my life as an activist in Russia was over. I realized they wouldn’t leave me alone. Being put on that list threatened my professional work and meant losing many civil rights.",
+    "Almost immediately, they searched our home. It was clearly connected to the designation: they wanted to find out more about my private life and perhaps find compromising material. There were also smaller incidents. At one point, people demanded that my name be removed from a collection of academic articles. Some students’ parents became afraid that working with me would get them into trouble.",
+    "I’m an artist, and it matters to me that the world has an aesthetic dimension as well. As soon as I was designated a “foreign agent,” I wanted to make something along those lines, but the risks held me back. After I emigrated, and then the full-scale invasion began, I realized how much I missed being able to speak directly about the war. I thought that someone would read the reports anyway, so I started sending anti-war comics to the Ministry of Justice. I never thought they could influence the people working there. I saw it more as an act of personal defiance.",
+    "First and foremost, these reports are for me and for other people who have had this kind of experience: dealing with a “totalitarian system.”",
+    "I can’t say the criminal case surprised me. This is inevitable for people designated as “foreign agents.” But I’m sorry that it closes off the possibility of returning to Russia until the regime changes."
+   ],
+   "lede": "In December 2020, artist, writer, and feminist activist Daria Apakhonchich became one of the first five Russian citizens to be added as individuals to the registry of “mass media performing the functions of a foreign agent.”"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTE9ET18xeFNhNmxCenl3VjVYOU84X1JETHU3NTZtSE51TlM2UHctRGJrX2E0LW43VHJ3RTNlQU5lVVZZRmFHRVRrRng4UGxCVmRCVTlkMktYclIwbFc4SjdocXVTWEVjdEloZW13Y3ZlQjhMM3ZnWVVvWXVtRS1HazV3bVVfRFhRSm1FVjBGYw?oc=5",
+   "title": "Belize Seeks Continued OAS Involvement After ICJ Ruling",
+   "source": "Greater Belize Media",
+   "desk": "courts",
+   "published": "2026-12-22T18:36:15+00:00",
+   "seen": "2026-12-22T23:50:53+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://www.hrw.org/news/2026/12/22/attacking-the-messenger-in-dr-congo",
    "title": "Attacking the Messenger in DR Congo",
@@ -359,6 +437,30 @@
     "The order attributes the Coastal State Rule to ‘relevant jurisprudence’ (para. 60), quoting Mauritius/Maldives (Preliminary Objections, para. 110) and citing the three Annex VII awards that developed it, beginning with Chagos (2015). There, by three votes to two, the tribunal declined jurisdiction over Mauritius’s claim that the United Kingdom was not ‘the coastal State’, because the ‘relative weight’ of the dispute lay with sovereignty (para. 211) and because drafters who had allowed States to opt out of delimitation disputes could not have accepted compulsory jurisdiction over the ‘more fundamental’ questions of territorial sovereignty (paras. 215–217). The rule was thus a test of where a dispute’s centre of gravity lies, not a bar on any claim that touches on sovereignty. In Chagos itself, the tribunal upheld Mauritius’s other claims (para. 547), and later decisions applied the test claim by claim, letting part of each dispute proceed accordingly ( South China Sea, 2015, paras. 152–153; Coastal State Rights, 2020, paras. 193–198)."
    ],
    "lede": "On 28 November 2026, the International Tribunal for the Law of the Sea rejected, by 18 votes to 3, Argentina’s request for provisional measures in the Case concerning hydrocarbon exploitation in the South-West Atlantic…"
+  },
+  {
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+   "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+   "source": "UN News",
+   "desk": "rights",
+   "published": "2026-12-22T12:00:00+00:00",
+   "seen": "2026-12-22T23:50:53+00:00",
+   "description": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "At least 1,253 children were killed or injured in the first 11 months of 2026, 79 per cent more than in the same period last year, according to the UN human rights monitor ( HRMMU ).",
+    "The threat follows them wherever they are – at home, at school, in supermarkets or out with friends.",
+    "It’s not just children who are under fire. On 14 December, a teacher was reported killed at home in Dnipropetrovsk region while teaching a fourth-grade class online.",
+    "In frontline communities, tens of thousands of children learn underground, some for eight hours a day, while others spend entire days and nights below ground as attacks continue above.",
+    "“Some of Ukraine’s youngest children are making their first friends, learning to count and celebrating their birthdays underground,” said Anne-Claire Dufay, UNICEF Representative in Ukraine.",
+    "“For them, this is becoming the ordinary experience of childhood. Shelters are saving lives, but children should not have to spend another year of their childhood underground.”",
+    "“Even Christmas celebrations have been forced underground,” said Ms. Dufay. “In Kharkiv, children have performed Christmas concerts in metro stations, while in Zaporizhzhia, teachers were moved to tears during a Saint Nicholas celebration in a UNICEF -supported kindergarten shelter, recalling how such festivities once took place in the kindergarten’s music hall.”",
+    "At a UNICEF -supported children’s hospital in Zaporizhzhia, children and their families move into an underground shelter by 6 p.m. every evening and stay until morning, and frequent daytime alerts send them back down for hours at a time. Even surgery has taken place below ground.",
+    "UNICEF is supporting essential services for children, from equipping shelters and providing alternative energy as well as mental health support."
+   ],
+   "lede": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF)…"
   },
   {
    "url": "https://www.icc-cpi.int/news/france-makes-voluntary-contribution-eur-100000-trust-fund-victims-icc",
@@ -1845,6 +1947,17 @@
    "desk": "courts",
    "published": "2026-12-19T10:46:45+00:00",
    "seen": "2026-12-22T19:15:51+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1hZ1RBU0ZIbUtSUkVYMDREckluMXpIUWFkUDJxZFBLSEZ0b0cxUno3ZXY4dGJoY0gwX1ppemhva2ZMY2JqUHdwa1NR?oc=5",
+   "title": "ICJ ruling puts Rohingya crisis back in focus: Home Minister",
+   "source": "Daily Observer",
+   "desk": "courts",
+   "published": "2026-12-19T10:44:14+00:00",
+   "seen": "2026-12-22T23:50:53+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -8775,6 +8888,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0NTVlUGQtZmYzdGtaZkN0M2ZVLTVEVFhPdTJwSFAwc21QNnc3TFAtVHFrWDFyOVZYb2NyRVpHY04xVG1pckQ4bm5XdVhfS0pkRDhTc1FEdEl5c1JoQV9TMVVaSDFQemd6eGNLZjRab1BNNmJuc0M3cQ?oc=5",
+   "title": "ICJ Genocide Judgment: Myanmar, the Rohingya and International Justice",
+   "source": "Red Lion Chambers",
+   "desk": "courts",
+   "published": "2026-12-10T23:03:45+00:00",
+   "seen": "2026-12-22T23:50:53+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.hrw.org/news/2026/12/10/china-new-xinjiang-rules-entrench-ideological-control",
    "title": "China: New Xinjiang Rules Entrench Ideological Control",
    "source": "Human Rights Watch",
@@ -10273,165 +10397,6 @@
     "Heading into COP31, negotiators were expected to make meaningful advancement on adaptation efforts at the national level. In the end, negotiations on practical implementation—including National Adaptation Plans (NAPs), Adaptation Communications, and Adaptation Committee discussions—all ended with procedural conclusions. That means no substantive agreement was reached, and discussions were not meaningfully advanced."
    ],
    "lede": "COP31's lack of progress on adaptation, loss and damage, and financing leaves vulnerable communities even more exposed to the climate crisis."
-  },
-  {
-   "url": "https://www.radiondekeluka.org/109525-kaga-bandoro-les-victimes-de-violences-basees-sur-le-genre-privilegient-les-reglements-a-lamiable",
-   "title": "Kaga-Bandoro: les victimes de violences basées sur le genre privilégient les règlements à l’amiable",
-   "source": "Radio Ndeke Luka",
-   "desk": "car",
-   "published": "2026-12-09T13:53:15+00:00",
-   "seen": "2026-12-09T16:32:42+00:00",
-   "cats": [
-    "Justice",
-    "Société",
-    "centrafrique",
-    "Le Reste de l'Actu",
-    "sécurité"
-   ],
-   "lang": "fr",
-   "description": "Fr : Sa : Les violences basées sur le genre continuent d’être enregistrées à Kaga-Bandoro dans la préfecture de la Nana-Gribizi. Ces actes sont récurrents, notamment dans la périphérie de la ville. La gendarmerie locale évoque un chiffre moyen de cinq cas par mois, pendant que les victimes ou leurs familles privilégient les règlements à…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.radiondekeluka.org/wp-content/uploads/2024/12/Kaga-Bandoro-1.jpg",
-   "paragraphs": [
-    "Les violences basées sur le genre continuent d’être enregistrées à Kaga-Bandoro dans la préfecture de la Nana-Gribizi. Ces actes sont récurrents, notamment dans la périphérie de la ville. La gendarmerie locale évoque un chiffre moyen de cinq cas par mois, pendant que les victimes ou leurs familles privilégient les règlements à l’amiable. Emmanuel Samboli-Fils s’est intéressé à ce sujet."
-   ],
-   "lede": "Les violences basées sur le genre continuent d’être enregistrées à Kaga-Bandoro dans la préfecture de la Nana-Gribizi. Ces actes sont récurrents, notamment dans la périphérie de la ville.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.justsecurity.org/177121/pardon-proof-congress-enforce-subpoenas/?utm_source=rss&utm_medium=rss&utm_campaign=pardon-proof-congress-enforce-subpoenas",
-   "title": "A Pardon-Proof Way for Congress to Enforce Its Subpoenas",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-09T13:49:15+00:00",
-   "seen": "2026-12-09T16:32:42+00:00",
-   "cats": [
-    "Congress",
-    "Courts & Litigation",
-    "Democracy & Rule of Law",
-    "Executive Branch",
-    "Featured Articles",
-    "Oversight",
-    "Rule of Law",
-    "Congressional Investigation"
-   ],
-   "description": "Civil contempt offers Congress a way to enforce their subpoenas powers that cannot be undermined by presidential pardons.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/GettyImages-2307878543.jpg",
-   "paragraphs": [
-    "The assumption has taken hold among many in Washington that President Donald Trump can neutralize Congress’s subpoena power simply by promising to pardon anyone who, one way or another, defies it.",
-    "The reasoning goes like this: the next Congress’s main enforcement tool for its investigatory and oversight powers is criminal contempt. If Congress made a criminal referral to the Department of Justice, there is ample reason to doubt that this Department of Justice is going to act to enforce any congressional subpoenas with which the Trump administration does not wish to comply. Moreover, the criminal contemnor need not fear a future criminal action under a new DOJ in two years, since President Trump can pardon the contemnor before he leaves office. In short, witnesses who know a pardon is around the corner, can, so this logic goes, thumb their nose at Congress.",
-    "That reasoning is wrong. It overlooks a tool at the incoming Congress’s disposal. There is another type of contempt, one that courts have used for generations. And which a presidential pardon cannot reach. Civil contempt. I know it well, as I used it repeatedly when I was a federal prosecutor. It is true that civil contempt has not often been used to enforce congressional subpoenas (as opposed to grand jury subpoenas), but there is no reason it cannot work and work expeditiously.",
-    "When a person disobeys a federal subpoena, they can face two types of contempt: one is criminal and the other is civil.",
-    "Criminal contempt punishes past defiance. It generally requires a federal prosecutor to instigate the case against the contemnor by obtaining a grand jury indictment and then trying the case. This is what happened when Steve Bannon disobeyed a congressional subpoena. Congress referred the matter to DOJ in October 2021; prosecutors evaluated the case and then sought and obtained a grand jury indictment for criminal contempt in November 2021; Bannon was convicted at trial in 2022, and served four months in jail. Because it was a federal criminal matter, the president can (and later did) pardon him (although in that case it was after his imprisonment, as the president was not in office to act earlier). Such a pardon is on solid legal ground too, as the Supreme Court a hundred years ago said the presidential pardon power reaches criminal contempt. Because of that pardon power, criminal contempt is a weak safeguard against an autocratic president determined to protect his allies, since by a stroke of a pen he can vitiate any future criminal case before it gets started, even one a future Department of Justice might want to bring.",
-    "Civil contempt works differently. Civil contempt exists not to punish, but to coerce. The sanction for civilly disobeying a subpoena is solely meant to get a person to do what the subpoena requires and what the court has ordered. It applies pressure until the person complies, and then it stops. That is why courts say that civil contemnors hold the keys to their own cells – if a civil contemnor is jailed, for instance, she is released as soon as she complies with the order. Because the sanction is civil and coercive – not criminal and punishment — there is no criminal offense for a president to pardon."
-   ],
-   "lede": "Civil contempt offers Congress a way to enforce their subpoenas powers that cannot be undermined by presidential pardons."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU29XcTFYZlM5QU5WVTN4UmMtLUprdnlobDgzQlRMMWpReFp2aDEwMzNQdS1TS3k5NzRDRDlwdzRzaVJlYVNBMngyak9idm91MEdVNnBWZ2toTG1Tei1pMDdEaEtYS01MMDNIekJOZkdadHF0cjhIRFA2R3lsTjBsYmdBWW1zVS10MUttb2FoX3dDYTdxNmlPenQweEZ0eEl2VlBnamtsUmhONHlvOTl4d3RzUWpMMFhCTXVB?oc=5",
-   "title": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Remedying Genocide",
-   "source": "Opinio Juris",
-   "desk": "courts",
-   "published": "2026-12-09T13:02:18+00:00",
-   "seen": "2026-12-09T16:32:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IbVZNYy0tRV9JYkJiSnpGTTZPMWNZTDlDbi1udUFCSjF0ZG5fUnliSDVpcnZqaU9nZTVxamZpSWhxT2dhdFRlYjlPUXU2SFdWaXlkdV90TnJBMWREMEJCM2NVNVZ0N2VjR2R0UVVjZHdkdFJsU3RxNXVBajFqdw?oc=5",
-   "title": "« Les procès, c’est quand? »: Landry Makokpala, survivant et activiste en attente de justice pour les victimes des conflits en RCA",
-   "source": "Amnesty International",
-   "desk": "car",
-   "published": "2026-12-09T12:46:22+00:00",
-   "seen": "2026-12-09T16:32:42+00:00",
-   "tags": [
-    "car"
-   ],
-   "via_google": true,
-   "lang": "fr",
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://oubanguimedias.com/2026/12/09/lambassade-de-france-salue-les-actions-du-ciaf-centrafrique/",
-   "title": "L’ambassade de France salue les actions du CIAF-Centrafrique",
-   "source": "Oubangui Médias",
-   "desk": "car",
-   "published": "2026-12-09T12:13:22+00:00",
-   "seen": "2026-12-09T16:32:42+00:00",
-   "cats": [
-    "Société",
-    "’ambassade de France",
-    "Bangui",
-    "Centrafrique",
-    "CIAF",
-    "CPI",
-    "RCA"
-   ],
-   "lang": "fr",
-   "description": "Les deux attachés de coopération de l’ambassade de France en Centrafrique ont effectué, lundi 7 décembre 2026, une visite au centre d’écoute de Bimbo. Cette visite avait pour objectif d’évaluer les actions du Comité interafricain (CIAF-Centrafrique) en matière de soutien aux survivants et survivantes des différentes crises militaro-politiques. À l’issue de cette évaluation, l’ambassade a…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://oubanguimedias.com/wp-content/uploads/2026/12/Visite-au-centre-decoute-de-Bimbo.-Photo-Caleb-Zimango.jpg",
-   "lede": "Les deux attachés de coopération de l’ambassade de France en Centrafrique ont effectué, lundi 7 décembre 2026, une visite au centre d’écoute de Bimbo.",
-   "tags": [
-    "car",
-    "icc"
-   ]
-  },
-  {
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
-   "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-   "source": "UN News",
-   "desk": "rights",
-   "published": "2026-12-09T12:00:00+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "description": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the structure and burying those sheltering inside.",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-12-2022-OCHA-Zaporizhzhya-Ukraine.jpg/image560x340cropped.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "“My wife went to the school for a piece of bread but never came back,” said a man from the settlement. “The shelter was deep, but the bomb penetrated all the way to the bottom.”",
-    "The UN human rights office ( OHCHR) verified that 67 civilians, 38 women and 29 men, were killed in one of the deadliest attacks on civilians since 2022. The local administration had announced the time and place of the aid distribution on social media the day before.",
-    "The attack is one of many documented in a new OHCHR report, released on Wednesday, which found that civilian harm in Ukraine over the past six months reached levels unseen since early 2022.",
-    "Between 1 June and 30 November, at least 2,087 civilians were killed and 12,390 injured in territory controlled by the Government of Ukraine – a 76 per cent increase on the same period in 2025.",
-    "Every month’s toll was higher than in the same month of any previous year, including 2022. In the same period, aerial glide bombs killed at least 446 civilians and injured 2,319, a 152 per cent rise on 2025.",
-    "In Russian-occupied areas of Ukraine, OHCHR verified 108 civilians killed and 274 injured, though the real toll is likely much higher. Russian authorities reported 427 civilians killed and 2,935 injured in the Russian Federation, figures OHCHR could not verify.",
-    "OHCHR voiced particular alarm over attacks on energy facilities. Since late September, Russian armed forces have struck electricity and heating infrastructure in government-controlled areas almost daily, causing outages that began earlier and were more extensive than last year.",
-    "Ukrainian forces also struck energy facilities in occupied territory, causing prolonged outages in areas including Crimea and Luhansk region.",
-    "Both sides also intensified attacks on economic targets. Russian forces struck railway and port infrastructure, shopping centres, gas stations and the warehouses of retail and food companies, while Ukrainian forces hit oil refineries, data centres and e-commerce warehouses in the Russian Federation."
-   ],
-   "lede": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the…"
-  },
-  {
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
-   "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
-   "source": "UN News",
-   "desk": "rights",
-   "published": "2026-12-09T12:00:00+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "description": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN’s top rights official said on Wednesday.",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/09-12-2026_OHCHR_Turk.jpg/image560x340cropped.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "“These human rights defenders need to be heard, rather than subjected to unnecessary or disproportionate force, arrests, instrumentalization and internet shutdowns that we saw in some countries this year,” said UN High Commissioner for Human Rights, Volker Türk, in his annual review, ahead of Human Rights Day on 10 December.",
-    "Paying tribute to all those who work to defend people’s fundamental freedoms around the world, the UN rights chief acknowledged that people everywhere continue to demand a real say in their future, including through peaceful demonstrations over issues such as corruption, the cost of living and limited opportunities.",
-    "“We cannot allow digital spaces to become breeding grounds for abuse. States and technology companies must act to prevent and address these harms, while fully respecting human rights,” he insisted.",
-    "Turning to Sudan, where fighting between former allies the Sudanese Arrmed Forces and the paramilitary Rapid Support Forces erupted in April 2023, Mr. Türk expressed alarm over worsening violence, particularly in Blue Nile state",
-    "“It is more urgent than ever to tackle the influx of weapons,” he said, highlighting the devastating impact of drone strikes on civilians and reiterating his call to extend the arms embargo on Darfur to the whole country.",
-    "The UN human rights office, OHCHR, has previously warned that drone attacks are taking an increasingly deadly toll, accounting for three-quarters of the civilian deaths it documented during the first three months of 2026.",
-    "Increasing insecurity and violence in the eastern Democratic Republic of the Congo (DRC) are also hampering humanitarian assistance and medical activities, including efforts to contain fast-spreading Ebola, the High Commissioner added.",
-    "In particular, the advance of armed groups towards Uvira in South Kivu province remained a cause for concern, he stressed.",
-    "Turning to Gaza, the UN human rights chief noted that flooding has severely damaged the makeshift shelters where some 1.4 million displaced Palestinians have been forced to live."
-   ],
-   "lede": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing…"
   }
  ],
  "dropped": [
