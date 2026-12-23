@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:50:53+00:00",
+ "updated": "2026-12-23T05:55:37+00:00",
  "briefing": {
   "headline": "Ukraine, the ICC and arrest warrants",
   "period": "Dec 16–22",
@@ -44,6 +44,64 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://corbeaunews-centrafrique.org/lois-contre-les-violences-sexuelles-en-centrafrique-mais-pour-qui-parle-la-minusca/",
+   "title": "Lois contre les violences sexuelles en Centrafrique: Mais pour qui parle la MINUSCA?",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-23T02:00:00+00:00",
+   "seen": "2026-12-23T05:55:37+00:00",
+   "cats": [
+    "Crimes et Justice",
+    "Twitter"
+   ],
+   "lang": "fr",
+   "description": "Écouter l'articleTélécharger Chaque vendredi, l’émission « Que dit la loi » sur Guira FM diffuse de grands discours sur la protection des citoyens. Les",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2023/07/Wagner-depart-premier.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Chaque vendredi, l’émission « Que dit la loi » sur Guira FM diffuse de grands discours sur la protection des citoyens. Les spécialistes de la MINUSCA s’y succèdent pour énumérer les articles du Code pénal, les traités internationaux et le fameux système juridique moniste qui donne une valeur supralégale aux conventions. Pourtant, à l’écoute de ces leçons de droit, une question s’impose immédiatement: à qui s’adressent réellement ces paroles, alors que l’impunité dicte sa loi sur le terrain?",
+    "La réalité vécue par la population est aux antipodes de cette théorie. Dans les villes de province, les soldats des forces armées détachés pour assurer la sécurité sont devenus les premiers dangers pour les habitants. Les abus de pouvoir se traduisent par des agressions constantes et des viols commis sur des enfants de 12 et 13 ans. Ces hommes en uniforme agissent à la manière de seigneurs locaux, conscients que personne ne viendra leur demander des comptes.",
+    "Ce tableau s’assombrit encore avec le comportement des mercenaires russes. Pour eux, l’infraction se fait au grand jour, sans la moindre retenue, y compris au cœur de la capitale. Les enlèvements de femmes et de filles mineures sont réguliers. L’épisode survenu au quartier Benz-Vi il y a deux ans reste gravé dans les mémoires: un mercenaire a fait usage de son arme à feu au milieu de la population pour faire le vide et enlever de force une jeune fille, avant de s’enfuir à bord d’un véhicule avec deux de ses complices. Face à de tels actes commis à ciel ouvert, les institutions nationales restent muettes.",
+    "C’est ici que le discours de la MINUSCA perd toute crédibilité aux yeux des Centrafricains. Pendant que les véritables auteurs des crimes les plus graves circulent en totale liberté et dictent leur volonté par les armes, la rigueur de la justice retombe sur les catégories les plus vulnérables. On voit ainsi des mineurs de 10 à 14 ans jetés en prison, parfois sur de simples soupçons, servant de boucs émissaires à un système judiciaire impuissant contre les puissants.",
+    "Parler de textes juridiques et de la gratuité des plaintes devient une formule vide de sens quand la force brute remplace le droit. Tant que les Nations Unies et le gouvernement fermeront les yeux sur les crimes des militaires et des mercenaires étrangers, les rappels à la loi ne seront qu’un exercice stérile, totalement déconnecté de la détresse des familles centrafricaines.",
+    "Note: les deux premiers groupes sont réservés uniquement aux publications officielles du CNC"
+   ],
+   "lede": "Chaque vendredi, l’émission « Que dit la loi » sur Guira FM diffuse de grands discours sur la protection des citoyens.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.justsecurity.org/180441/2026-2027-just-security-resources/?utm_source=rss&utm_medium=rss&utm_campaign=2026-2027-just-security-resources",
+   "title": "Catch Up on 2026 and Look Ahead to 2027 with Just Security Resources",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-23T01:21:04+00:00",
+   "seen": "2026-12-23T05:55:37+00:00",
+   "cats": [
+    "Featured Articles",
+    "Holiday",
+    "Other",
+    "Armed Conflicts",
+    "Climate Change",
+    "Climate security",
+    "Congress",
+    "Corruption"
+   ],
+   "description": "Catch up on the news of the year in law, security, and democracy, with a variety of Just Security collections, trackers and timelines, and other resources.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/GettyImages-2305350901.jpg",
+   "paragraphs": [
+    "We hope that the holiday season gives you the opportunity to catch your breath and spend meaningful time in the ways and spaces that are important to you. If you also find yourself wanting to catch up on the news of the year in law, security, and democracy, our growing set of Resources offers a good place to start:",
+    "Also in 2026, we launched new series and special projects that will continue in 2027, including:",
+    "To all of the members of our community, thank you for reading, writing, and thinking with us in 2026.",
+    "Just Security ( Bluesky - Facebook - LinkedIn - Threads) is a forum on law, rights, and U.S. national security."
+   ],
+   "lede": "Catch up on the news of the year in law, security, and democracy, with a variety of Just Security collections, trackers and timelines, and other resources."
+  },
   {
    "url": "https://www.justsecurity.org/149055/revamping-consolidated-umbrella-agency/?utm_source=rss&utm_medium=rss&utm_campaign=revamping-consolidated-umbrella-agency",
    "title": "Revamping the Consolidated “Umbrella” Agency",
@@ -3118,6 +3176,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1la2NKNi1tVGRWRlBuRW9XZmxRYzVocHJnZWFpMjFLbVN2YmdsaElKdTNwSWd2Ui1qN2JTQ2ZmWmV2ZnJRam9mZ1pOWWphdw?oc=5",
+   "title": "Humaiun discusses Rohingya return, Moroccan trade ties - www.daily-sun.com",
+   "source": "Google News",
+   "desk": "courts",
+   "published": "2026-12-17T18:00:00+00:00",
+   "seen": "2026-12-23T05:55:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa2dNN29DazZ4ZGU2d0JuX0RtZ1ZCb0pHclBtdFNKYVBWZ3ZpdHFGOE9aWF9mcHFDZ0x2UWtaWTFWYWxMQ3M4WUtGWk1GLWs1dllkMjk2WHJkWnlrektDRGZFaUJsMzJyOFV4dHFkcXJRdmVsNU92YVl6V21DNkV4SlIxTy13allsWU5jMmhmWDE0ZVR3XzdfUDdCRWp0R3JWT3cyRFYtUFQ0QjFoaURJM3NqV0FZb3dIR3FuU1FQb9IBxAFBVV95cUxOQS1YSHpGV0hwZVhNWmE4T1M3dUNmQ0NZOGdwdnNyUzFLd18tUUY4ODFjQUs4b1MwbTdMcGdiMjEwX2RuZlhRaWVkN204NFh0MlB5OTFrVWZHM2FDcTdRWE51RnV0b0txcl9BbmktYVB5OWhuSUZKaTNiQldvVnVWdHN5eWtSYnJEWWlfc0wyUC03RkdfdjhxUjlyRk5OWW02LWNzTjlOOWhMRy16aWt4SHlpM2g3VGxhWFVXLVYxVEt3bXBa?oc=5",
    "title": "Peace as Power: How the ICJ Rohingya ruling opens a strategic path for India",
    "source": "Organiser",
@@ -3441,6 +3510,17 @@
     "Accordingly, in a hypothetical request for enforcement, Gambia would need to ascertain Myanmar’s failure to comply with the Judgement. This was the case of the only (unsuccessful) draft resolution attempting to enforce an ICJ judgement – Nicaragua – ( S/18428 ). In casu, the US –a party to the case– vetoed the draft. Accordingly, Gambia could request the SC to either adopt a general formula “urgently calling” Myanmar to comply with the Judgement in its entirety or a specific one compelling Myanmar to comply with the obligations whose failure sustains the request. Thereafter, the draft would be put to a vote that requires the concurring vote of the permanent members (Article 27(3) UN Charter)."
    ],
    "lede": "Is the international community ready to uphold in practice the fundamental values that underpin its foundations?"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdjh0dUg5S1JTWEJLZFFiODVNU3B1ZUNVVWtrQ3J6N2lHVUhqdmd6N0ItYVBRQWk2R0pQNkFxdWZXeWFZSGZraTBuM0RFclBEemhKbGZwOTJ6OHBmenRBWDJ1SzByOUtUdWVYMUdlbHNoTkZIU3UwUUUxRmZ5ODgxNWNLcFptTGxEcDB6MGlJb0M3MDBDVzRxVjlfRDlRS0dKdHlobFh0bVFZSmRD?oc=5",
+   "title": "ICJ verdict strengthens grounds for Rohingya repatriation: Humaiun",
+   "source": "Daily Sun",
+   "desk": "courts",
+   "published": "2026-12-17T12:26:10+00:00",
+   "seen": "2026-12-23T05:55:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
@@ -7963,6 +8043,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSmYySlhvWThoM0JSdjc2ZDFEcnJWWDBOOVB6RG5ITDk5YnlYbmoyYTViR21zeHUxVDV1eVJCeEVNU2dmV2c4bHBWSWJnMGx6azJGOHBjN3JHakdRXzFWckg0djZxMUUxcmZ6Z2djZHk0WWpVbGhqT0JoSXBZakdqUURsbnZnU2o5TjY2OE1WRnFNeFZ3?oc=5",
+   "title": "What ICJ's Rohingya ruling means for Bangladesh?",
+   "source": "The Financial Express",
+   "desk": "courts",
+   "published": "2026-12-12T02:50:11+00:00",
+   "seen": "2026-12-23T05:55:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaTGhfNTA5WEdoMVlpUjlveC1tYXdZNjhfV0xBZGRWSklFWEFKWW9La1E3WThhNDZOaHJWdV92Q01DSEtWaDRHdFhwQ2h1Nm1halpaTnNNRnd5NVBGMWk1QQ?oc=5",
    "title": "Saying the G word",
    "source": "Tamil Guardian",
@@ -8660,6 +8751,17 @@
     "In the Latvian case ( HMM) there were 26 applicants, all Iraqi Kurds. The ECtHR established Article 3 violations in respect of 19 of them (all 19 due to the inhumane conditions at the border zone and in 12 cases also for refoulement to Belarus), as well as Article 5 violations (arbitrary detention and lack of court review) in respect of four out of the same 19 individuals. Most of the victims were children or their family members. The case against Lithuania was brought by four Cuban nationals who, after being pushed back and forth six times across the Belarusian border were ultimately granted refugee status in Lithuania ( COCG para 119). By eleven votes against six, the ECtHR concluded that despite the pushbacks, Article 3 had not been violated. A violation of Article 5 was nevertheless established in respect of all four applicants due to arbitrary detention, failure to give reasons for the detention, and lack of court review. There were 32 Afghan applicants in the Polish case in which a central factual contention related to the question whether individuals within a makeshift camp at the Polish-Belarusian border guarded by both Polish and Belarusian officials had been within the jurisdiction of Poland. By the time the case reached the Grand Chamber, contact had been lost with most of the applicants (see, AR para 200) and only two of them remained. ECtHR established a breach of ECHR Article 34 (interim measures) in respect of both, but on the facts a majority of twelve judges held that only one of the two had been within Poland’s jurisdiction, and only on one single day, and was therefore on the merits a victim of an Article 3 violation by refoulemen t to Belarus."
    ],
    "lede": "On 24 November 2026, the 17-member Grand Chamber of the European Court of Human Rights (ECtHR) issued its long-awaited judgments concerning the treatment of asylum-seekers by three neighbouring states of Belarus from 2021-2022."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXgtMU91OEpTNDBVc2lfbjVVM01CWXQyV1pDa3JyNnpzbWpURndaU2lQVEFDdE9uc3BkVWF1NWxBY3lYaW5Wb1JYX1JncUlONnN4aDlPOWM2N3pMMHpPc0syMndJNUY5N2hXMTA3M3BQNWVLX0dLbHNybFcyQWh1TGpXLXlmVzlmXzFHNGttUVppTVpxck1heHVPakdOcjlHRlphSm9IakJPN0xVeFFFSnJ5bmtSWU1TcWREN0lvbkVXWTVXTE41bXBhUQ?oc=5",
+   "title": "‘Brutal and genocidal’ — high court upholds UCT’s Gaza resolutions in split decision",
+   "source": "Daily Maverick",
+   "desk": "courts",
+   "published": "2026-12-11T08:00:00+00:00",
+   "seen": "2026-12-23T05:55:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNDE2MzRrTllKTDc4SUFJQ1Y5YUxPdERlVVVoWkY1a2dKZ1hVTzJDOXpSVVpDMWNIM2R1M2M3ZkJVMDJwWjJBSHZkVElsTWg5TXNQUWdnUEtFUUpsejZoU1lIWng2Z0tkVDJxTUR0d2MyLVBZSW9CYkZ0ZjMxRjEzeldKbU5BQWpORWQwR1hWZjhJVHlTU3o0?oc=5",
@@ -10266,137 +10368,6 @@
     "But, according to Singapore’s Ministry of Home Affairs, the first time that Singapore became aware that the United States was interested in Megaspeed and Alice Huang was more than four months after Singapore’s investigation began, on June 24, 2025, when the Commerce Department’s Bureau of Industry and Security (BIS) conducted a Post-Shipment Verification check at Megaspeed, in Alice Huang’s presence. On the same day, the Singapore Police Force (SPF) interviewed Huang, and then impounded her passport, in order to secure her presence in Singapore for purpose of the ongoing investigation into Megaspeed. On June 24, BIS agents also interviewed Alice Huang."
    ],
    "lede": "Top expert discusses Trump administration giving little assistance to Singapore's Megaspeed investigations despite repeated requests."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaXZYLW8zNnFUVlVDcm1GUHV0MHRtWEdiWS1pMkJQNFY1cUxnZW43NmpzaFNPTGZzQlJXVnptbFgxQV81QUtMZERBZmIzdWpyQ3VRN1JRRURaay1Gd09rWk8yQl9IR0w0c216SFJYSzdGbkYxREtmV0FZOXNOYnlxYjRNYklHQkV6R2x6UXdseVBkNGxLZWxWSS1LNnpVbTNpY0VORGE5Qi1tLTFFQUpENXYyRUhvNDBmc1Nn?oc=5",
-   "title": "Human Rights Council adopts resolution on Myanmar after special session on ICJ judgment",
-   "source": "CAP Freedom of Conscience",
-   "desk": "courts",
-   "published": "2026-12-09T16:22:51+00:00",
-   "seen": "2026-12-21T05:31:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://lieber.westpoint.edu/articles-7-8/",
-   "title": "GC IV Commentary Series",
-   "source": "Articles of War",
-   "desk": "analysis",
-   "published": "2026-12-09T16:12:15+00:00",
-   "seen": "2026-12-09T16:32:42+00:00",
-   "cats": [
-    "AoW Posts",
-    "Blog",
-    "GC IV Commentary Series",
-    "Law of Armed Conflict",
-    "agreement",
-    "commentary",
-    "form",
-    "GC IV"
-   ],
-   "byline": "Lieber Institute",
-   "description": "How do the ICRC Commentaries, including the 2025 updated one, deal with the two key provisions, Article 7 and Article 8, of the GCs?",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://lieber.westpoint.edu/wp-content/uploads/2026/12/261205-M-FS018-9014.jpg",
-   "paragraphs": [
-    "The two provisions of the 1949 Geneva Conventions (GC) singled out here, Articles 7 and 8 of GC IV (appearing as common articles 6/6/6/7 and 7/7/7/8 of the GCs) concern different objects but have a common legal core. On their wider content, see my previous contribution to Articles of War. In this post, I will examine treatment of these articles in the International Committee of the Red Cross (ICRC) updated Commentary to the Fourth Geneva Convention.",
-    "Article 7 allows belligerent parties to the GCs to conclude special agreements to implement, develop, and concretize their international humanitarian law (IHL) duties. In this sense, the article is merely declaratory or ex abundante cautela. Under their general treaty-making powers, belligerent parties have the faculty to conclude agreements as they like.",
-    "However, there is another, distinct, and important legal layer to Article 7, namely its regulation of the relationship of such special agreements with the GCs. Here, the general rule of the law of treaties, namely Article 41 of the Vienna Convention on the Law of Treaties (VCLT), is in part derogated and in part complemented by stating that special agreements shall not diminish the rights of protected persons.",
-    "Thus, a special agreement that is indifferent to such rights or enhances them is allowed. Conversely, a special agreement that diminishes the rights of protected persons remains valid but cannot derogate from the GCs duties; it thus leads to international responsibility for the breach of the latter.",
-    "Article 7 does not prescribe voidness for any “rights-diminishing” special agreement. And such voidness does not flow from the general rules on the law of treaties, unless the rights diminished in the GCs are of a jus cogens nature (then under Article 53 of the VCLT and related customary international law, such a voidness would follow). There remains the possibility to construe voidness by a teleological interpretation of Article 7. But this legal ground is shaky and State practice does not validate, for the time being, such a progressive construction.",
-    "In short, there are two legal layers to Article 7: one is an empowerment to conclude agreements; the other a limitation of this empowerment to maintain the integrity of the rights of protected persons. There is thus a cross-movement: power; and restriction of power.",
-    "In addition to the agreements expressly provided for in Articles 11, 14, 15, 17, 36, 108, 109, 132, 133 and 149, the High Contracting Parties may conclude other special agreements for all matters concerning which they may deem it suitable to make separate provision. No special agreement shall adversely affect the situation of protected persons, as defined by the present Convention, nor restrict the rights which it confers upon them.",
-    "Protected persons shall continue to have the benefit of such agreements as long as the Convention is applicable to them, except where express provisions to the contrary are contained in the aforesaid or in subsequent agreements, or where more favourable measures have been taken with regard to them by one or other of the Parties to the conflict."
-   ],
-   "lede": "How do the ICRC Commentaries, including the 2025 updated one, deal with the two key provisions, Article 7 and Article 8, of the GCs?"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUVWNZSGNfMTB5Xzl0VjRTX3RucVpfbDkyWExhN01JdDRNLWlobGFNYkx1WFNDYUM5QjhRY0dMQ003Z3RXeGpnTkhtMXdEUWZDVjZ2UExrWWRmaFE2S0hlZ1hYWl9xSnZyYUtHVjFrbkwtTzBBeEpDdy1pNnZOSFE?oc=5",
-   "title": "The fight against genocide gets a new weapon",
-   "source": "Taipei Times",
-   "desk": "courts",
-   "published": "2026-12-09T16:00:00+00:00",
-   "seen": "2026-12-18T05:14:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.justsecurity.org/167006/multilateralism-rio-treaty-transnational-drug-cartels/?utm_source=rss&utm_medium=rss&utm_campaign=multilateralism-rio-treaty-transnational-drug-cartels",
-   "title": "A Potential Return to Multilateralism: Invoking the Rio Treaty to Address the Threat Posed by Transnational Drug Cartels",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-09T14:14:41+00:00",
-   "seen": "2026-12-09T16:32:42+00:00",
-   "cats": [
-    "Diplomacy",
-    "Featured Articles",
-    "Human Rights",
-    "International and Foreign",
-    "International Criminal Law",
-    "International Law",
-    "Law Enforcement",
-    "Assembly of States Parties"
-   ],
-   "description": "With a return to multilateralism, the United States can discard problematic narratives while combatting narco-trafficking and organized crime.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/gettyimages-1236503466-594x594-1.jpg",
-   "paragraphs": [
-    "Nearly eight decades after its adoption, the Rio Treaty – a regional treaty of the Americas that can impose binding obligations – is being invoked as a United States-led coalition of States Parties proposes collective sanctions against transnational criminal organizations.",
-    "On Sept. 22, the United States released a joint statement on “Defending Hemispheric Sovereignty” along with the States participating in the Shield of the Americas: Argentina, Bolivia, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador, Guyana, Honduras, Panama, Paraguay, Peru, and Trinidad and Tobago. The statement described the threat “posed by transnational narco-terrorist organizations, which endanger the peace and security of our hemisphere,” and announced the “first joint action … to confront the scourge of narco-terrorism.” In particular, the statement declared an “intention to impose, as applicable and in accordance with our respective international and domestic legal obligations, asset freezes; immigration and visa restrictions for members, associates, and supporters of the organizations; and criminal liability for individuals knowingly providing material support, including logistical support, to the organizations, among other measures.” The statement included a list of 24 organizations that would be the focus of this joint action, including Mara Salvatrucha, Tren de Aragua, Cartel de Sinaloa, Cartel de los Soles, FARC Dissident Groups, and the ELN.",
-    "The signatories indicated they would request the President (or Chair) of the Organization of American States (OAS) Permanent Council to convene a “meeting of consultation to decide on the establishment of an Organ of Consultation under Articles 6 and 13 of the Inter-American Treaty on Reciprocal Assistance (Rio Treaty).” That meeting occurred on Nov. 20, and resulted in the adoption of a resolution calling for the convocation of the Rio Treaty’s Organ of Consultation within 75 days “for the purpose of consultation and the examination of possible diplomatic, legal, or other measures not involving the use of armed force.”",
-    "This essay provides a short briefer on the Rio Treaty (known as “TIAR” in Spanish) and the role it could play in States’ efforts to combat narco-trafficking and organized crime in the hemisphere. It also addresses whether the collective measures noted above could be adopted pursuant to the treaty and the more legally complicated question of whether these measures would be binding on all parties.",
-    "The Rio Treaty was adopted in 1947 and entered into force the following year. The treaty, which is grounded in the “principles of inter-American solidarity and cooperation,” has several primary components. First, it “formally condemn[s] war” and obliges States Parties “not to resort to the threat or the use of force in any manner inconsistent with the provisions of the Charter of the United Nations or of this Treaty.” States Parties must “undertake to submit every controversy which may arise between them to methods of peaceful settlement,” including by use of the procedures in the Inter-American System and the United Nations. Second, it establishes a collective defense obligation in the event of an “armed attack” against any American State, which “shall be considered as an attack against all the American States.” Third, it provides a framework for collective action, discussed further below, to address situations falling short of an armed attack that “might endanger the peace of America,” by which it means the Americas."
-   ],
-   "lede": "With a return to multilateralism, the United States can discard problematic narratives while combatting narco-trafficking and organized crime.",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdjhEcGh6TnJvcGxYQ0w5cEtpYnk5LWkyZzBJZ2xCbElaeWVKNV8tU3VqdW5vcEt0WmVWcUNLNHZzV0xpdjZUai1lR1p5VUdQZ3hYQy0xam1mLUpuSG9oTzVydEs1T2ViT3pvTVlDVGFUWXdBOVlycHN0dER3MGxPUmhVS0pualF3c294eEZsRXZubXdxNmlzdmdxWERSYkMyUkNmUm5KMG10ZmM5ZDZuQlhJczZfazFRSHEyNXlfU2FsRzdNTktRUmdJa0N3cmxVX1ZPQzZYR081U0lSd2NaS01mVQ?oc=5",
-   "title": "The Duty of Third States to Prevent Genocide after The Gambia v. Myanmar: From ‘No Finding? No Problem!’ to ‘No Finding, No Problem!’",
-   "source": "EJIL: Talk!",
-   "desk": "courts",
-   "published": "2026-12-09T14:09:15+00:00",
-   "seen": "2026-12-09T16:32:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.justsecurity.org/167193/cop31-displaced-communities-climate-policy/?utm_source=rss&utm_medium=rss&utm_campaign=cop31-displaced-communities-climate-policy",
-   "title": "What COP31 Really Means for Displaced Communities",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-09T14:05:06+00:00",
-   "seen": "2026-12-09T16:32:42+00:00",
-   "cats": [
-    "Climate Change",
-    "Diplomacy",
-    "Human Rights",
-    "International Justice",
-    "Climate disparities",
-    "Climate Justice",
-    "Climate policy",
-    "climate preparedness"
-   ],
-   "description": "COP31's lack of progress on adaptation, loss and damage, and financing leaves vulnerable communities even more exposed to the climate crisis.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/gettyimages-2306220213-594x594-1.jpg",
-   "paragraphs": [
-    "The failure of Parties at COP31 to reach consensus on an overarching political agreement, or cover decision, known as the “Antalya Pact,” has taken up much of the airtime in the post-COP coverage as well as having taken over much of the negotiating space. During COP, this was a major problem: the desire for a headline-grabbing cover decision superseded the nuance of expertise on climate issues. The Antalya Pact served as a smokescreen for the other failures of the negotiations to be decisive and make progress on the technical issues that each COP must address for global progress to prevent and address the worst impacts of climate change.",
-    "At the end of the day, much of the COP negotiations are about efforts to ensure that those who must reduce emissions or adapt to the brunt of climate impacts are able to do so, through support for mitigation, adaptation, and loss and damage. In practice, this means negotiations over the “means of implementation” (or the transfer of finance, resources, and technical assistance) to developing countries and communities therein that are hit hardest by the climate crisis—a crisis they did little to cause.",
-    "Among those most affected are people fleeing their homes for reasons related to climate change and those forcibly displaced by conflict who experience climate change impacts after they have fled, including displaced people, migrants, and relocated communities. In negotiation rooms, developing countries attempt to hold developed countries—those that became wealthy from the industrial processes built on fossil fuels and greenhouse gas emissions—accountable for supporting efforts to respond to the crisis.",
-    "But what about those who don’t get a seat at the negotiating table? Millions of refugees fleeing conflict, stateless people, and others displaced across borders are not represented by their origin or host governments that sit around the tables at COP each year. And millions of people who have moved internally within their countries are also often marginalized and may not be adequately represented by their governments.",
-    "Nevertheless, the decisions (and lack thereof) made at COP to address the climate crisis affect these communities, whether or not they are represented. COP31’s failure to make meaningful progress on adaptation, loss and damage, and financing writ large leaves people even more exposed to the climate crisis, particularly those already displaced, migrating, planning to relocate, or those facing impacts from climate change who prefer to stay or lack adequate resources to move out of harm’s way in a dignified manner.",
-    "Heading into COP31, negotiators were expected to make meaningful advancement on adaptation efforts at the national level. In the end, negotiations on practical implementation—including National Adaptation Plans (NAPs), Adaptation Communications, and Adaptation Committee discussions—all ended with procedural conclusions. That means no substantive agreement was reached, and discussions were not meaningfully advanced."
-   ],
-   "lede": "COP31's lack of progress on adaptation, loss and damage, and financing leaves vulnerable communities even more exposed to the climate crisis."
   }
  ],
  "dropped": [
