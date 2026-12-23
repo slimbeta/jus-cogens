@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-23T05:55:37+00:00",
+ "updated": "2026-12-23T13:40:58+00:00",
  "briefing": {
   "headline": "Ukraine, the ICC and arrest warrants",
-  "period": "Dec 16–22",
-  "made": "2026-12-22T11:29:53+00:00",
+  "period": "Dec 17–23",
+  "made": "2026-12-23T13:40:58+00:00",
   "bullets": [
    {
-    "text": "The greatest harm drones cause civilians in Ukraine does not necessarily come from the technology, it comes from choices.",
-    "source": "Articles of War",
-    "url": "https://lieber.westpoint.edu/behind-controller-what-drone-course-kyiv-taught-me-ihl-part-ii/",
+    "text": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF)…",
+    "source": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
     "theme": "Ukraine"
    },
    {
-    "text": "The French Republic, a State Party to the Rome Statute of the International Criminal Court (ICC) since 2000, has made a voluntary contribution of EUR 100,000 to the Trust Fund for Victims (TFV), reaffirming its…",
-    "source": "International Criminal Court",
-    "url": "https://www.icc-cpi.int/news/france-makes-voluntary-contribution-eur-100000-trust-fund-victims-icc",
+    "text": "On 1 December 2026, in the fourth round of voting, the Assembly of States Parties elected Justice Njoki Ndung’u of Kenya’s Supreme Court to the last of six vacant seats on the International Criminal Court, by 82 votes…",
+    "source": "Opinio Juris",
+    "url": "https://opiniojuris.org/2026/12/23/electing-a-judge-is-the-easy-part-what-justice-ndungus-election-asks-of-kenya/",
     "theme": "the ICC"
    },
    {
@@ -24,26 +24,186 @@
     "theme": "arrest warrants"
    },
    {
-    "text": "À Birao, chef-lieu de la préfecture de la Vakaga, les miliciens d’autodéfense formés et encadrés par les mercenaires russes, communément appelés « Wagner noirs », multiplient les agressions contre la population.",
-    "source": "Corbeau News Centrafrique",
-    "url": "https://corbeaunews-centrafrique.org/wagner-noirs-birao-agressions/",
-    "theme": "victims and reparations"
-   },
-   {
-    "text": "La chambre d’appel de la Cour pénale spéciale (CPS) a rendu son verdict dans les affaires Ndélé 1 et Ndélé 2, concernant les accusés poursuivis pour des crimes contre l’humanité et des crimes de guerre commis à Ndélé en…",
+    "text": "Le Président de la République, Faustin-Archange Touadéra, a annoncé la construction d’une nouvelle université dénommée « Université de Bangui 2 », accompagnée d’une cité universitaire d’une capacité d’accueil de 10 000…",
     "source": "Oubangui Médias",
-    "url": "https://oubanguimedias.com/2026/12/18/centrafrique-la-cps-condamne-definitivement-les-accuses-des-affaires-ndele-1-et-ndele-2/",
-    "theme": "crimes against humanity"
+    "url": "https://oubanguimedias.com/2026/12/23/centrafrique-touadera-annonce-la-construction-de-luniversite-bangui-2-un-projet-ambitieux-de-10-000-places-pour-2027/",
+    "theme": "the Central African Republic"
    },
    {
-    "text": "En Centrafrique, le 25 novembre dernier, les médias ont observé une « Journée sans information » à l'appel du principal syndicat de presse.",
-    "source": "RFI Afrique",
-    "url": "https://www.rfi.fr/fr/podcasts/menaces-sur-l-information/20261219-centrafrique-apr%C3%A8s-la-journ%C3%A9e-sans-information-les-journalistes-toujours-menac%C3%A9s",
-    "theme": "the Central African Republic"
+    "text": "International Criminal Court judges on December 17, 2026 unsealed two arrest warrants arising out of the court’s investigation in Venezuela.",
+    "source": "Human Rights Watch",
+    "url": "https://www.hrw.org/news/2026/12/18/icc-unseals-venezuela-arrest-warrants",
+    "theme": "Venezuela"
+   },
+   {
+    "text": "TUR 002 / 1226 / OBS 66 Arbitrary detention / Judicial harassment / Obstacles to freedom of expression and association / Degrading treatment in (…)",
+    "source": "FIDH",
+    "url": "https://www.fidh.org/en/issues/human-rights-defenders/turkey-four-kaos-gl-members-and-a-journalist-face-trial-after-100",
+    "theme": "press freedom"
    }
   ]
  },
  "articles": [
+  {
+   "url": "http://www.scp-ks.org/en/blogs/live-update-court/thaci-et-al-administration-justice-public-redacted-version-trial-judgment",
+   "title": "Thaçi et al. (administration of justice): Public redacted version of trial judgment available",
+   "source": "Kosovo Specialist Chambers",
+   "desk": "courts",
+   "published": "2026-12-23T11:03:10+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "description": "A public redacted version of the trial judgment, pronounced on 17 November 2026 in the Thaçi et al.",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "A public redacted version of the trial judgment, pronounced on 17 November 2026 in the Thaçi et al. (administration of justice) case, is now available in our Public Court Records. More details in the press release."
+   ],
+   "lede": "A public redacted version of the trial judgment, pronounced on 17 November 2026 in the Thaçi et al."
+  },
+  {
+   "url": "https://opiniojuris.org/2026/12/23/electing-a-judge-is-the-easy-part-what-justice-ndungus-election-asks-of-kenya/",
+   "title": "Electing a Judge is the Easy Part: What Justice Ndung’u’s Election Asks of Kenya",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-12-23T11:00:00+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "cats": [
+    "Courts & Tribunals",
+    "Featured",
+    "General",
+    "Assembly of State Parties",
+    "International Criminal Court",
+    "Kenya"
+   ],
+   "description": "[Joshua Kimani is a lawyer at Munyeri Advocates, Nairobi, and a constitutional law researcher and writer.] On 1 December 2026, in the fourth round of voting, the Assembly of States Parties elected …",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/International-Criminal-Law-What-Do-You-Do-if-You-Accidentally-Breach-Laws.jpg?fit=1200%2C800&ssl=1",
+   "paragraphs": [
+    "[J oshua Kimani i s a lawyer at Munyeri Advocates, Nairobi, and a constitutional law researcher and writer.]",
+    "On 1 December 2026, in the fourth round of voting, the Assembly of States Parties elected Justice Njoki Ndung’u of Kenya’s Supreme Court to the last of six vacant seats on the International Criminal Court, by 82 votes to 22 for Senegal’s candidate ( KBC ). She joins the five judges elected in the first round, from Denmark, Spain, Japan, Switzerland and The Gambia ( The Star ). Their nine-year terms begin in March 2027. She will be the second Kenyan on the Court’s bench, after Justice Joyce Aluoch.",
+    "The election came in a difficult season for the Court. The United States has extended its sanctions to the Court as a whole; Tajikistan announced its withdrawal from the Rome Statute a day after hosting President Putin; and Niger, Burkina Faso, Mali and Chad have also left ( HRW briefing note ). On 19 November, the leaders of the United States, Russia and China declared respect for the immunity of officials “paramount” and warned the Court not to “abuse its jurisdiction” ( Meduza ).",
+    "This post does not assess the judge-elect’s qualifications or record, which States Parties have now judged. Its subject is the State that nominated her. My argument is that a seat on the bench is the beginning of Kenya’s obligations, not their reward. A State Party that campaigns for a judgeship invites the question of how it will behave when the Court asks something of it. Kenya can answer that question in three ways: by stating plainly that Article 27 of the Rome Statute binds it, as its own law already provides; by managing the judge-elect’s move from the national to the international bench so that her independence is protected from the first day; and by publishing how it nominates candidates for international judicial office. The argument is doctrinal and policy-oriented; it draws on the Rome Statute, Kenyan constitutional and case law, and public statements, and it does not concern any pending case.",
+    "Kenya’s relationship with the Court has not been simple. In October 2013, after the Court opened cases arising from Kenya’s 2007 to 2008 post-election violence, an African Union summit took the position that “sitting heads of state and governments should not be prosecuted while in office” and sought a deferral of the Kenyan cases ( Al Jazeera ). In June 2014, the AU adopted the Malabo Protocol, whose Article 46A bis bars charges before the proposed African Court against “any serving AU Head of State or Government” ( HRW ). The last of the Kenyan cases ended in April 2016, when a Trial Chamber vacated the charges without prejudice to future prosecution ( ICC ).",
+    "Kenya’s present position is more nuanced. When Washington widened its sanctions in October, Foreign Affairs Principal Secretary Korir Sing’Oei rejected them: “What it needs is urgent reform. Not sanctions.” In the same statement he said the Court “deserves serious criticism” for being “selective in its focus” ( Kenyans.co.ke ). That is the stance of a critical friend, and it is legitimate. Criticism of the Court’s selectivity has been made in good faith across Africa and beyond. But a State that now has a judge on the bench has moved from critic to stakeholder. Its criticism will be read alongside its conduct, and its conduct will be tested most sharply on immunity and cooperation."
+   ],
+   "lede": "On 1 December 2026, in the fourth round of voting, the Assembly of States Parties elected Justice Njoki Ndung’u of Kenya’s Supreme Court to the last of six vacant seats on the International Criminal Court, by 82 votes…",
+   "tags": [
+    "icc"
+   ]
+  },
+  {
+   "url": "https://www.icc-cpi.int/vacancy/translator-arabic-p-3",
+   "title": "Translator (Arabic) (P-3)",
+   "source": "International Criminal Court",
+   "desk": "courts",
+   "published": "2026-12-23T10:54:38+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "Translator (Arabic) (P-3) eunjune.jung@i… Wed, 12/23/2026 - 11:54 Duty Station The Hague, NL VAN 24663 Vacancy Category Professional Date Wed, 01/20/2027 - 23:59 Link https://career5.successfactors.eu/sfcareer/jobreqcareer?jobId=24663&company=1657261P",
+   "ftries": 1,
+   "fetched": true,
+   "lede": "Translator (Arabic) (P-3) eunjune.jung@i… Wed, 12/23/2026 - 11:54 Duty Station The Hague, NL VAN 24663 Vacancy Category Professional Date Wed, 01/20/2027 - 23:59 Link…"
+  },
+  {
+   "url": "https://www.fidh.org/en/issues/human-rights-defenders/turkey-four-kaos-gl-members-and-a-journalist-face-trial-after-100",
+   "title": "Turkey: Four Kaos GL members and a journalist face trial after 100 days in pre-trial detention",
+   "source": "FIDH",
+   "desk": "rights",
+   "published": "2026-12-23T10:13:15+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "description": "TUR 002 / 1226 / OBS 66 Arbitrary detention / Judicial harassment / Obstacles to freedom of expression and association / Degrading treatment in (…)",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/turkey_-_kaos_gl_sitefidh-53ed3.png?1798020735",
+   "paragraphs": [
+    "The Observatory for the Protection of Human Rights Defenders, a partnership of the International Federation for Human Rights (FIDH) and the World Organisation Against Torture (OMCT), requests your urgent intervention in the following situation in Turkey.",
+    "The Observatory has been informed about the judicial harassment and arbitrary detention of Nedime Erdoğan, Umut Derin Eroğlan, Janset Kalan and Baran Çağlar Çetinkaya, members of Kaos GL’s Board of Directors, and Tuğba Tekerek, a freelance journalist. Founded in 1994, Kaos GL is one of Turkey’s oldest LGBTQIA+ organisations and media outlets and first to gain legal association status in the country.",
+    "Tomorrow, on 24 December 2026, the Ankara 27th Criminal Court of First Instance is due to hold the first hearing in proceedings against 17 individuals, including principal and substitute members of Kaos GL’s Board of Directors and Supervisory Board, as well as journalists and arts and culture writers. Among them, Nedime Erdoğan, Umut Derin Eroğlan, Janset Kalan, Baran and Tuğba Tekerek have been detained at Ankara Sincan Prison Campus since September 15, 2026, and will have spent 100 days in detention by the date of their first hearing. Three other human rights defenders, Selin Berghan, Burçin Kalkın, and Metin Uzun, members of Kaos GL’s Supervisory Board, were released on 11 November 2026, following the court’s preliminary review.",
+    "The defenders face charges of violating Article 32/p of the Law on Associations and Article 226 of the Turkish Penal Code for “publication of obscene materials” and “obscenity in places visible to children”. The prosecution is seeking prison sentences of between one and three years, as well as judicial fines, for each one of them.",
+    "The content presented as evidence by the prosecution includes journalistic articles, a television series review and queer artworks published on Kaos GL’s online newspaper and social media accounts. These include an article by Tuğba Tekerek on the elections and anti-LGBTQIA+ legislation in Georgia, a report on Olympic athlete Campbell Harrison kissing his boyfriend during the 2024 Paris Olympics, a review of the television series Agatha All Along, and illustrations by LGBTQIA+ artists.",
+    "The prosecution alleges that these publications violate public morality and encourage children towards homosexuality. However, as pointed out by Kaos GL’s legal counsel, there is no offence of \"encouraging homosexuality\" under Turkish criminal law.",
+    "The Observatory is particularly concerned that five of the above-mentioned human rights defenders have remained in pre-trial detention for 100 days despite the nature of the charges and the sentencing limits involved. According to the defence lawyers, the alleged offences do not justify pre-trial detention and, even in the event of a conviction, would not require the defenders to serve time in a closed prison. Their continued detention therefore raises serious concerns regarding the necessity and proportionality of this measure."
+   ],
+   "lede": "TUR 002 / 1226 / OBS 66 Arbitrary detention / Judicial harassment / Obstacles to freedom of expression and association / Degrading treatment in (…)"
+  },
+  {
+   "url": "http://www.scp-ks.org/en/public-redacted-version-trial-judgment-thaci-et-al-obstruction-justice-case-issued",
+   "title": "Public Redacted Version of Trial Judgment in Thaçi et al Obstruction of Justice Case Issued",
+   "source": "Kosovo Specialist Chambers",
+   "desk": "courts",
+   "published": "2026-12-23T10:10:33+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "description": "A public redacted version of the full Trial Judgment in the case of the Specialist Prosecutor v.",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "A public redacted version of the full Trial Judgment in the case of the Specialist Prosecutor v. Hashim Thaçi, Bashkim Smakaj, Isni Kilaj, Fadil Fazliu and Hajredin Kuçi was issued today and can be accessed on the KSC website. It contains details on the Single Trial Judge’s reasoning and the evidence assessed by him in reaching his findings.",
+    "The Trial Judgment was pronounced at a public hearing on 17 November 2026, and the full judgment was immediately delivered to Mr. Thaçi, Mr. Smakaj, Mr. Kilaj, Mr. Fazliu and Mr. Kuçi and their respective legal teams during the hearing. A summary of the judgment was also made available to the public on 17 November.",
+    "The case concerns offences against the administration of justice and public order, in relation to a different trial before this court (Thaçi et al., known as Case 6,) in which Mr Thaçi was a defendant facing charges of war crimes and crimes against humanity.",
+    "The Single Trial Judge found that Mr Thaçi had disclosed confidential information about several witnesses in his war crimes trial to persons visiting him in detention in 2023, and that he had conveyed instructions through visitors to witnesses about how they should testify in his war crimes trial. Mr Thaçi’s co-accused in this case were persons visiting him in detention.",
+    "The Single Trial Judge found Hashim Thaçi guilty of attempted obstruction of official persons in performing official duties, violating the secrecy of proceedings, and contempt of court, for which he was sentenced to 17 months of imprisonment, to be served separately from any sentence imposed for his conviction in the Thaçi et al. war crimes case.",
+    "Bashkim Smakaj was found guilty of attempted obstruction of official persons and assisting contempt of court, for which he was sentenced to 12 months of imprisonment. With credit for time served, the Single Trial Judge considered that his sentence had been served and discharged him.",
+    "Fadil Fazliu was found guilty of attempted obstruction of official persons and assisting contempt of court, for which he was sentenced to 12 months of imprisonment. With credit for time served, the Single Trial Judge considered that his sentence had been served and discharged him.",
+    "Hajredin Kuçi was found guilty of one count of contempt of court for which he was sentenced to one month, suspended for a period of one year and to be discharged if he does not commit any other offence under the Kosovo Criminal Code during that period.",
+    "In pronouncing the Trial Judgment, the Single Trial Judge emphasized the inherent gravity of the offences committed. He noted that obstruction of official duties relating to ongoing trial proceedings was an attack on the integrity of the judicial system, which is an essential foundation for the rule of law."
+   ],
+   "lede": "A public redacted version of the full Trial Judgment in the case of the Specialist Prosecutor v."
+  },
+  {
+   "url": "https://opiniojuris.org/2026/12/23/after-burdov-banca-sistema-and-the-future-of-the-right-to-enforcement-in-an-age-of-fiscal-scarcity/",
+   "title": "After Burdov? Banca Sistema and the Future of the Right to Enforcement in an Age of Fiscal Scarcity",
+   "source": "Opinio Juris",
+   "desk": "analysis",
+   "published": "2026-12-23T09:00:00+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "cats": [
+    "EU Law",
+    "Europe",
+    "Featured",
+    "General",
+    "International Human Rights Law",
+    "European Court of Human Rights"
+   ],
+   "description": "[Dr. Mikhail Galperin has been a member of the Faculty of Law at the National Research University Higher School of Economics (HSE) since 2010, and has served as a Professor since 2017. In 2021, he …",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/European_Court_of_Human_Rights.jpg?fit=1200%2C675&ssl=1",
+   "paragraphs": [
+    "[ Dr. Mikhail Galperin has been a member of the Faculty of Law at the National Research University Higher School of Economics (HSE) since 2010, and has served as a Professor since 2017. In 2021, he founded and has since headed the Chair of International Dispute Resolution at the HSE School of International Law.]",
+    "Across Europe, mass demonstrations over wages, social spending and public services, particularly in France, Spain and Italy, reflect growing tensions over the allocation of increasingly scarce public resources. Yet while these choices are being contested in the streets and national parliaments, a potentially more consequential legal question is emerging in Strasbourg: can a State’s inability to pay justify its failure to honour a final judicial decision?",
+    "On 13 November 2026, the Grand Chamber of the European Court of Human Rights (“ECtHR”) published its questions to the parties in Banca Sistema S.p.A. v Italy (Application no. 37249/24). Banca Sistema, a professional purchaser of receivables owed by public authorities, acquired claims against the Italian municipality of Cosenza. Although the claims were established by enforceable judicial decisions, the municipality’s financial distress and the operation of the insolvency procedure prevented ordinary enforcement. On 16 July 2026, the ECtHR’s Chamber delivered a short, unanimous judgment finding violations of Article 6 § 1 (fair trial) and Article 1 of Protocol No. 1 to the Convention (protection of possessions). Nothing in the judgment appeared to announce a fundamental doctrinal controversy. Yet on 2 November 2026, the Grand Chamber panel accepted the referral of Banca Sistema upon the Italian Government’s request. Eleven days later, the Court published extensive questions addressing the possible differentiation of its entire non-enforcement jurisprudence, and a Grand Chamber hearing was promptly scheduled for 17 March 2027. The Grand Chamber expressly asks whether its jurisprudence should distinguish clearly between deliberate or arbitrary non-enforcement and failures resulting from insufficient financial resources, budgetary crises or structural difficulties. It raises a broader question about the limits of international human rights adjudication where individual judicial entitlements encounter collective resource constraints and distributive choices.",
+    "Nearly a quarter of a century after Burdov v Russia, Strasbourg may be approaching a turning point in its understanding of the right to enforcement under Article 6 of the European Convention on Human Rights (“Convention”). Indeed, Banca Sistema may become a new leading case governing the enforcement of judicial decisions generally, rather than merely another judgment concerning public insolvency.",
+    "The traditional starting point is familiar. In Hornsby v Greece (1997), the ECtHR established that the right to a court would be illusory if a final and binding judicial decision could remain inoperative to the detriment of one party. That case concerned the failure of the Greek authorities to comply with judicial decisions concerning the applicants’ right to operate a private language school. In Burdov v Russia (2002), it reinforced that principle in the context of the State’s failure to satisfy a judicially established financial obligation to compensate the applicant, a liquidator of the Chernobyl nuclear disaster, for health damage. A State authority could not rely upon a lack of funds as an excuse for failing to honour a judgment debt. The logic was compelling. If public authorities could invoke their own financial difficulties to avoid compliance, the binding character of judicial decisions would become dependent upon executive discretion. The subsequent judgment in Gerasimov and Others v Russia (2014) extended this jurisprudence to the non-enforcement of judgments imposing obligations in kind, including to provide social housing."
+   ],
+   "lede": "Across Europe, mass demonstrations over wages, social spending and public services, particularly in France, Spain and Italy, reflect growing tensions over the allocation of increasingly scarce public resources."
+  },
+  {
+   "url": "https://oubanguimedias.com/2026/12/23/centrafrique-touadera-annonce-la-construction-de-luniversite-bangui-2-un-projet-ambitieux-de-10-000-places-pour-2027/",
+   "title": "Centrafrique: Touadéra annonce la construction de l’Université Bangui 2, un projet ambitieux de 10 000 places pour 2027",
+   "source": "Oubangui Médias",
+   "desk": "car",
+   "published": "2026-12-23T08:44:32+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "cats": [
+    "Non classé",
+    "Bangui",
+    "Centrafrique",
+    "Faustin Archange Touadera",
+    "Minusca",
+    "RCA"
+   ],
+   "lang": "fr",
+   "description": "Le Président de la République, Faustin-Archange Touadéra, a annoncé la construction d’une nouvelle université dénommée « Université de Bangui 2 », accompagnée d’une cité universitaire d’une capacité d’accueil de 10 000 étudiants, au PK27, sur la route de Boali. Cette annonce a été faite ce mardi 22 décembre 2026, à l’occasion de son discours sur…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://oubanguimedias.com/wp-content/uploads/2026/12/Le-President-centrafricain-Faustin-Archange-Touadera.-Photo-Anderson-Kabou-.jpg",
+   "lede": "Le Président de la République, Faustin-Archange Touadéra, a annoncé la construction d’une nouvelle université dénommée « Université de Bangui 2 », accompagnée d’une cité universitaire d’une capacité d’accueil de 10 000…",
+   "tags": [
+    "car"
+   ]
+  },
   {
    "url": "https://corbeaunews-centrafrique.org/lois-contre-les-violences-sexuelles-en-centrafrique-mais-pour-qui-parle-la-minusca/",
    "title": "Lois contre les violences sexuelles en Centrafrique: Mais pour qui parle la MINUSCA?",
@@ -3107,6 +3267,17 @@
    "lede": "Dozens were injured on December 14 when Papuan protesters clashed with the police outside the United Nations office in Jakarta."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMFdWM0tWSU1uYVVyRk9XcEpwMFRPVlpXWDZ0ZHVOOFk1WmdGWFBVTXRsakdPYlhLclVKME1vblphaDJlVEdTaXd0WVFGSjI5UUVpdUt2ZGF2NVNwWHpVVjBpNkpjaDVhejFqcGRQUlhNRmVtaGlMWERFSWQ1U0ZuZHBjeERQTjE5OERCMW5rRXJXcldoZDV3cXl4RlJMSms?oc=5",
+   "title": "Latest Trending News",
+   "source": "The Sun Malaysia",
+   "desk": "courts",
+   "published": "2026-12-17T19:22:37+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVUtmbTk1SVNNMHRRTnVrSmw4OEEzWlZzckgzdS1pY3dlNWRBcm9pR0JWSnBCaVFJdWV4YlZNTk9aVllVVFVtdHVmdEl1dnlUN0xJZmhtMTBLLVJNT1Q1d0ZiUzVVT0VpbVFrT19FOWcxN3lWUGR0TE9Wb3VMWEh4ekpRWkxUcFc1SjBhb25JV0VJZ1VxbW1lMUhqcFJFWUFIelVVZVJ4T3dTMmJHTFc1Rg?oc=5",
    "title": "CPS: les peines de dix prévenus confirmées en appel dans l’affaire « Ndélé 1 »",
    "source": "MINUSCA",
@@ -4197,6 +4368,17 @@
     "“I told him not to leave the building,” Abu Mansi said. “I tried to stop him from leaving, but he insisted on leaving the building. He stepped outside, stood in the street, and he was shot immediately. He was shot in front of me.” He said both he and Hassan were unarmed."
    ],
    "lede": "The Israeli military is killing and wounding Palestinian civilians in Gaza, including children, near the “Yellow Line” to which Israeli forces withdrew under the October 2025 US-backed ceasefire."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU0VFaW9HaUJRN3BsVDVfUXB2UVliWVJ6WDRWN3pscjhzZV92S2VzZkZ4ODJ3d1JYcU0tYkFEYmZIWnplQVVTbFZVYnJmcmU1XzdudERmMVBNQ28wSkMtc0ZnWWdmbFVQWnlVNkk4YTdKQkstbl9aVDJmVXE0bktKMWZHU2QwN0cySXc?oc=5",
+   "title": "The Rohingya Judgment That Changed International Law",
+   "source": "Canberra Daily",
+   "desk": "courts",
+   "published": "2026-12-17T03:32:12+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYkU0dU54VjU1YkFhYmRnX0VOMnp5TUlBSHU1d2s4MTQ1MFZTZkN5UWtoeUJMOFJPTDNIaDZ2RGpuM1VoNVFSZ3VwWm9TZ3UwbWgtTDZzM3pxLU8yN1hQbmVKWjFOaFZoekhrR1psOExpVTNfZm10QlYwbFFNeEVMSUtvcEFuZDJiRU1tcENrRG5MY0N3T0NDODhRaWxrZkIxbEE?oc=5",
@@ -7343,6 +7525,28 @@
    "lede": "A hallmark of the war in Ukraine, which raises important questions of legal interpretation and application, is Russia’s deployment of information warfare in support of its aggression."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWDhmNnU0XzVXWHZ3dFhqNUk0VUpaZ3FvQTl1SThfYThqNl9EYXBqeVhseWNBbTlVaUtUenpoSklkZDFGTFUyU2MydTNyX0JCR19NNmtNUERrd1pIeTNPSTNsamlrRGJmWm5oV3JYME9ZczZNV3pqN3FzWTItZVVwRTVXLUlHbWVnVTFmLXhlMnQ1YWN3Q2xld0M5aGswaEp1d25qVVhQeDg1Z2ozMU1TRkxub2MtdXZWVGdoODl0Njh6bEdUVGd2RQ?oc=5",
+   "title": "Over 25,000 rally in Taunggyi to protest ICJ ruling against Myanmar",
+   "source": "The Star",
+   "desk": "courts",
+   "published": "2026-12-14T08:23:00+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMXBlZzdDUWdBenZiMGhnWGZjNFM5WWFBQ19ldnoyUFdJN3dZa2dFel9UZjFqRktfdldlR0FfVGZXbWY0NUtrOXVTeVQybGhIeTJvYjlzTDJ1SGtpUThpQldFSW8zQkxGUXZaZE53TzlOd0JCdHpzZ29TUllsdzc0Z1E5cDhGVkN0alZhb3hpR0JTdm5ub1hZZG4zN1ZxVlhhZkJFYldrZWgtLUUzMEJtU2FFWTdSNHNoYTdUWnVFdkc0c0FZMHdFV1NRVlVMR0doSVhCZW9pNTdmLWZjT3hSbi1tVHlXUDdlQ1JmclFqeVpHWmct?oc=5",
+   "title": "International Court of Justice hands down Myanmar judgment: Western Sydney University expert available for interview",
+   "source": "Western Sydney University",
+   "desk": "courts",
+   "published": "2026-12-14T08:14:16+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT0d0WkQ5cHRqb016M2hGMXJLRkZsX0tSYjhEMDRjR29qYmNGRFEtVFVtdV9LUXFXQjhKVWlJV25veWI2WjJmZHlBXzFEWjVjdnBmUTl4N2tjeDRfLTRWcHVHQXhMLU5OT290X2trNnRjRmRRd0lhV2l4M0JqZ0U0V2dMbDg2OEo2TDFJb0VR?oc=5",
    "title": "The Sagaray Affair: The Art of Making Silence Waive Immunity",
    "source": "EJIL:Talk!",
@@ -7914,6 +8118,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEF5WmlGUXR5MVZrZkZNZnFJMm1BWXFDTm45blZWREx5bExjMjFWa09WWjN6bHJvVEJVWUQyREROcWE1dWxVdjFqN0NZUzRFaEF6OE9mTFdjYk5HX1lKclFaM3ZPNUhIaHgwQjVyX3lFQXo2NXVfaXRfcWJvOUl1djZHNzFNVXUyS242d3dJQVAxUQ?oc=5",
+   "title": "The Rohingya genocide ruling is bad news for Israel’s defenders",
+   "source": "https://theracket.news/",
+   "desk": "courts",
+   "published": "2026-12-12T13:33:47+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://opiniojuris.org/2026/12/12/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-beyond-the-judgement-how-member-states-must-hold-myanmar-to-account/",
    "title": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Beyond the Judgement – How Member States Must Hold Myanmar to Account",
    "source": "Opinio Juris",
@@ -8008,6 +8223,17 @@
     "As for the IIMM, which has an express mandate to collect evidence ‘in accordance with international criminal law standards’ [115], the Court considered its materials to have ‘considerable evidential weight because of the demanding standard of proof and methodology applied by the Mechanism’ [119]. The Court explained that NGO reports would also be taken into account but given ‘lower evidential weight’ [124]."
    ],
    "lede": "There was never any question that UN fact-finding reports would feature prominently in The Gambia v Myanmar."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZNmlvUWlHMzRsU2tibTZrWmlfWGUyZWctRGhnVWo4aWdyWWl5NnpKbTBVRkRlQ0l5Z0ZQLUM0V0hRekd1aVhMWHEyRlZGUWtFdEMzaVRIbG94LWxj?oc=5",
+   "title": "Palestinian mission to UN in Geneva accuses Israel of restricting Gaza aid",
+   "source": "The Jerusalem Post",
+   "desk": "courts",
+   "published": "2026-12-12T08:00:00+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTJXOUNISnpHRkdNbGZqNU1IVWdBMDFBbnh0Y3pzSUV0bTI2eDdqRHdTWi1IY2JaZmNmOGl3VkY1TjdydEs4WDJ4SEJ4eUkwdEgxZE9SSmFUWkJLZ2gxcVVrUVpGQ1lBQlhzUmFvUFB2SWpuMDdFMTVLT1JiVm1hOVZVa0x4MkVodU9hTDJPYlFud1Azdzl1S25HNmlXeDFjQnBkczZqc05EQQ?oc=5",
@@ -9925,6 +10151,17 @@
    "lede": "On 9 November 2026, Health Day at COP31, WHO Director-General Tedros Adhanom Ghebreyesus told ministers in Antalya that ‘Health is the human face of climate change. It belongs in the negotiated text.’"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZUFTeVc1UXZobFFEZ3ZsZ255TzRYSEJjTl9Ta0JSMU1rVVdFa3JLN19mMWdiSHlCRUZJY2FnQUpKZkszWGRiRmZJb0trNkRLSmttUHJWYl9Ec2JqSUk5QmtvSHBONnFVZ0YwX2xhdFF0a2Jjbl96SGtpMTVzYWlDS1l1cWZkREQ1VnpONWpiSjU1SlAwLUZtUjIzdFlYdmctdkJWeVFiRHc5TU5odWl0OQ?oc=5",
+   "title": "Pacific Islands Students Fighting Climate Change",
+   "source": "Right Livelihood",
+   "desk": "courts",
+   "published": "2026-12-10T08:00:00+00:00",
+   "seen": "2026-12-23T13:40:58+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc19WaFVMUHlIb0VvQ2JXOHlMRnVGQU84SWFWcnVLNHhuSWo5R1hxVUxNNkRvNEx6WHFKcmVhTWgwZFZRQ0NzaXNsOWlQNkRwaHpTZGdKZTFVLXVRMDBDRzdIVjdvNzd5ZnhlTU91Ui1ORy1MaHFwbkZ3SmYtTmdzaVY2R1JMbXBnYmdURW9NbkFlRWRXTThka2c0WlZPQkcwOVVLb082cERuQlNB?oc=5",
    "title": "Nobel laureate Pillay hopes new Israeli govt will respect international law",
    "source": "EWN",
@@ -10074,300 +10311,6 @@
     "The deteriorating human rights situation in Burkina Faso, Mali and Niger makes an unconditional rapprochement particularly concerning, the three organizations said. Since taking power by coups, the military authorities of the three countries have consolidated authoritarian rule, dismantled democratic institutions, and intensified repression against the political opposition, media, and civil society. They have criminalized consensual same-sex conduct and prolonged the countries’ political transition without clear plans for democratic elections."
    ],
    "lede": "Nine European Union member states have called on the European Commission to resume cooperation with the military authorities in Burkina Faso, Mali and Niger, without specifying conditions for engagement or addressing…"
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/12/10/relaunching-human-rights-press-awards-in-asia",
-   "title": "Relaunching Human Rights Press Awards in Asia",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-12-10T04:58:50+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "description": "The Alliance for Journalists’ Freedom (AJF), supported by Human Rights Watch, the Foreign Correspondents Club of Thailand (FCCT), and Mosaic Media Innovation Network marked World Human Rights Day today by announcing that they will co-administer the Human Rights Press Awards that were long administered from Hong Kong. Submissions open today and will run through February 15, 2027.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2022/12/202212asia_hongkong_apple_daily_paper.jpg?h=a130fd67&itok=LAUtmyzw",
-   "paragraphs": [
-    "(Bangkok) – The Alliance for Journalists’ Freedom (AJF), supported by Human Rights Watch, the Foreign Correspondents Club of Thailand (FCCT), and Mosaic Media Innovation Network marked World Human Rights Day today by announcing that they will co-administer the Human Rights Press Awards that were long administered from Hong Kong. Submissions open today and will run through February 15, 2027.",
-    "The Human Rights Press Awards will be organized from Australia and hosted across the Asia-Pacific region on a rotating annual basis. The 2027 awards will be hosted in Bangkok in June 2027 in collaboration with the Foreign Correspondents Club of Thailand.",
-    "The awards were administered by the Foreign Correspondents Club of Hong Kong for over a quarter century, but suspended in 2022. Human Rights Watch and the Walter Cronkite School of Journalism and Mass Communication at Arizona State University co-administered the awards from 2023 – 2024.",
-    "The Human Rights Press Awards recognize the best in human rights reporting in Asia and have a long and distinguished history of recognizing outstanding reporting on human rights issues. Previous winners include the Philippine journalist and Nobel Prize winner Maria Ressa, and the Malaysian-born Los Angeles Times Pulitzer Prize winning photojournalist Marcus Yam.",
-    "“Awards for great journalism benefit everyone which is why we are so proud to get these awards back up and running,” said Peter Greste, executive director of the Alliance for Journalists’ Freedom. “They acknowledge those who are doing some of the bravest and most important reporting in the region, encourage journalists to take on critically important stories, and signal the importance of quality journalism in upholding human rights. The awards are the most prestigious and important human rights journalism awards in the region, and their return is timely since human rights are at threat all over the Asia-Pacific region.”",
-    "The awards’ goal is to reward journalists who report on issues affecting people’s basic rights and focus attention on threats to those freedoms across the Asia-Pacific. This year the awards will introduce two new categories: Investigative Writing: Business and Human Rights, and the People’s Choice Photo Award. For the first time, the awards will also include reporting from Pacific Island Nations, and will introduce a rotating language category that will be allow entries to be submitted each year in the host country’s language (Thai for 2027).",
-    "This year, there will be nine categories ranging from breaking news to commentary and include all mediums: writing, photography, video, audio, and multimedia. There are no fees for submitting nominations. The specific categories are:",
-    "“Journalists across Asia continue to expose abuses, often at great personal risk,” said Elaine Pearson, Asia director at Human Rights Watch. “Reviving these awards is our way of ensuring that their courage and work are recognized, and by adding new categories and including the Pacific Island nations we can expand that recognition. Adding a rotating language category means more local reporters can submit work in their own language, and we can highlight the courageous reporting from the host country.”"
-   ],
-   "lede": "The Alliance for Journalists’ Freedom (AJF), supported by Human Rights Watch, the Foreign Correspondents Club of Thailand (FCCT), and Mosaic Media Innovation Network marked World Human Rights Day today by announcing…"
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/violations-droits-humains-forces-centrafrique/",
-   "title": "Le Réseau des défenseurs des droits de l’homme en Centrafrique accuse certains éléments des forces de défense et de sécurité de violations des droits humains",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-12-10T03:00:00+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "cats": [
-    "Droits de l'homme",
-    "FACA",
-    "Gouvernement"
-   ],
-   "lang": "fr",
-   "description": "Des violations droits humains sont commises par des forces de sécurité en Centrafrique selon le REDAC, qui dénonce les barrières illégales.",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/patrouille-des-soldats-FACA-appuyes-par-les-mercenaires-de-Wagner-et-les-gendarmes-au-marche-du-PK5-dans-le-troisieme-arrondissement-de-Bangui.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Le Réseau des défenseurs des droits de l’homme en Centrafrique ( REDAC) met en cause certains éléments des forces de défense et de sécurité dans des violations des droits humains rapportées à travers le pays. Cette position a été exposée par Maître Bruno Yacinth Piegba, vice-président du Réseau des défenseurs des droits de l’homme en Centrafrique, lors d’un entretien consacré à la situation des droits humains en 2026.",
-    "Selon lui, des personnes chargées de protéger la population seraient elles-mêmes impliquées dans certains actes portant atteinte aux droits fondamentaux.",
-    "« Les droits de l’homme sont violés par certains de ceux qui sont chargés de les protéger », a déclaré Maître Yacinth Piegba.",
-    "Le responsable du REDAC cite notamment la multiplication des barrières illégales comme un exemple concret de violations dénoncées par son organisation.",
-    "Il rappelle que les autorités ont adopté un texte interdisant ces barrières. Malgré cette interdiction, certaines continueraient d’exister sur plusieurs axes routiers.",
-    "« Les barrières illégales continuent de survivre parce qu’il y a des gens qui continuent de violer ces lois-là », affirme-t-il.",
-    "Maître Yacinth Piegba attribue l’installation de certaines de ces barrières à des éléments des forces de défense et de sécurité. Il cite notamment les routes de Damara, Bambari, Bangassou, Mbaïki et Boali.",
-    "Selon lui, les usagers y sont confrontés à des contrôles et à des demandes de formalités alors que ces dispositifs ont été interdits par les autorités.",
-    "Le REDAC estime que la peur constitue également un obstacle important au traitement des violations des droits humains.",
-    "Maître Yacinth Piegba explique que certaines victimes hésitent à porter plainte lorsqu’elles craignent des représailles de la part des personnes qu’elles mettent en cause."
-   ],
-   "lede": "Des violations droits humains sont commises par des forces de sécurité en Centrafrique selon le REDAC, qui dénonce les barrières illégales.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/12/09/india-anti-christian-violence-on-the-rise",
-   "title": "India: Anti-Christian Violence on the Rise",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-12-10T01:30:00+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "description": "Hindu vigilante groups in Indian states ruled by the Hindu nationalist Bharatiya Janata Party (BJP) have threatened Christian worshipers, vandalized churches, and disrupted prayer meetings and funerals.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612asia_india_christian_protest.jpg?h=790be497&itok=fwiTEQN9",
-   "paragraphs": [
-    "(Tokyo) – Hindu vigilante groups in Indian states ruled by the Hindu nationalist Bharatiya Janata Party (BJP) have threatened Christian worshipers, vandalized churches, and disrupted prayer meetings and funerals, Human Rights Watch said today. Indian authorities have failed to protect Christians from attack and the misuse of laws against them, which can escalate around Christmas celebrations.",
-    "In November 2026, the United Christian Forum, a Delhi-based organization, wrote to Prime Minister Narendra Modi urging him to ensure a peaceful Christmas, citing 150 attacks against Christians on Christmas 2025. Since the Modi-led administration took office in 2014, there have been nearly 1,000 attacks on Christians, reported Karwan-e-Mohabbat, a civil society collective.",
-    "“The Indian government is failing to protect Christians against escalating attacks,” said Elaine Pearson, Asia director at Human Rights Watch. “Vigilante groups that target Christians or Muslims have political protection, while the authorities wrongfully criminalize religious minorities.”",
-    "Violence against Christians, about 2 percent of India’s population, rose by 400 percent from 2014 to 2025. In 2026, Christian groups documented at least 416 attacks through September. A majority were in BJP-run states such as Uttar Pradesh, Chhattisgarh, Madhya Pradesh, Odisha, and West Bengal.",
-    "The Modi administration’s repression of Muslims has been widely reported. In addition, since 2014, several state governments have enacted or strengthened “anti-conversion” laws, ostensibly to prevent forced or induced conversions into other faiths apart from Hinduism through force, fraud, or allurement.",
-    "BJP administrations in 13 states have used these laws to disproportionately target religious minorities, criminalizing interfaith marriages and conversions to Christianity, particularly among Dalit and Indigenous Adivasi communities. They violate the right to freedom of religion and belief under international human rights law and have emboldened vigilante violence.",
-    "“The scope of misuse lies in the broad definitions of what is deemed to be a conversion, allurement and force,” said John Dayal, the former president of the All India Catholic Union. “Why is providing free education and health service a crime?”",
-    "In Uttar Pradesh, Christians have come under increasing attacks since 2024, when the government amended its law to allow “any person” to file a complaint of forced conversion. Since then, the law has enabled harassment and violence, and the authorities have filed at least 263 cases. In July, police arrested a pastor and his wife in Lucknow and five others, after a neighbor accused them of forcibly converting him to Christianity.",
-    "“There is an atmosphere of fear,” the pastor, who is out on bail, told Human Rights Watch. “We are afraid to go out on Sundays. During Christmas, big crowds come every year but now we don’t know if we should organize such meetings on public ground because we could be targeted by vigilantes.”",
-    "In West Bengal, attacks against Christians have surged since the BJP formed the state government in May. A BJP leader alleged that schools run by Christian missionaries engaged in “anti-India activities,” which Christian groups denied. In at least 60 incidents between May and September, Hindu militants raided prayer meetings, vandalized churches, harassed worshipers, disrupted funeral services, and assaulted and accused pastors, according to the US-based India Hate Lab. Most attacks targeted informal prayer halls for smaller congregations. In many instances, the police refused to file a formal complaint and did so only in 16 cases, according to the Bangiya Christiya Pariseba (BCP or Bengal Christian Council), an umbrella body of Christian groups in the state."
-   ],
-   "lede": "Hindu vigilante groups in Indian states ruled by the Hindu nationalist Bharatiya Janata Party (BJP) have threatened Christian worshipers, vandalized churches, and disrupted prayer meetings and funerals."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVAyeUEzcjBwa0U3V3NEWTFmSXJtcVJldlpBVzZOQmhlRERmZEx3SjBOR1MzRll4SlJJT2lNQ1lJUlEwd0xmVWxnaEZqdmhwejlDOE5UMEFpSEJUV3FldjlHU25vVUg5bUpvNTk4M0JxNmgzUjBFQzNUVDVTUTFESHhHZWo3Mk52YVUxTGpVQWVDTkI1Z2pyaXVabzk0S2NFcFpVaDJpakRjaUY0Q3c?oc=5",
-   "title": "Rohingya Justice: The Urgent Need to Turn a Historic Judgment into Action",
-   "source": "Countercurrents",
-   "desk": "courts",
-   "published": "2026-12-10T01:05:24+00:00",
-   "seen": "2026-12-14T05:01:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/12/global-amnestys-flagship-annual-letter-writing-campaign-turns-25/",
-   "title": "Global: Amnesty’s flagship annual letter-writing campaign turns 25",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-12-10T01:01:00+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "description": "Amnesty International is marking the 25th anniversary of Write for Rights",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/12/320344-1024x433.jpg",
-   "paragraphs": [
-    "With human rights under threat from the global rise of authoritarian practices, and predators who are intent on attacking accountability and the rule of law, Amnesty International is marking the 25th anniversary of Write for Rights, its annual global letter-writing campaign, on Human Rights Day (10 December) when millions of people come and act together to change lives.",
-    "“To mark the 25 th anniversary of Write for Rights, Amnesty is sharing the stories of nine people from around the world whose lives have been profoundly affected by authoritarian practices. People have been imprisoned for their activism or abducted for voicing their beliefs, while others face years in prison for their human rights work,” said Agnès Callamard, Amnesty International’s Secretary General.",
-    "“These injustices form part of a troubling global trend, but together we can deliver a powerful response and remind victims of injustice that they are not alone, that there are people the world over who think of them, who care, who advocate and campaign for their freedom, for a dignified life, for justice.”",
-    "People have been imprisoned for their activism or abducted for voicing their beliefs, while others face years in prison for their human rights work.",
-    "Authoritarian practices are becoming increasingly common worldwide, with governments and authorities silencing dissent, weakening the rule of law and restricting the freedoms that allow people to live with dignity. Some people are imprisoned simply for expressing their views. Others are targeted because of who they are or who they love, or criminalized just because they were in the wrong place at the wrong time. As wars rage on, journalists are killed, witnesses are silenced and protesters punished.",
-    "Write for Rights continues to gather support for those whose rights have been violated, with the backing of millions of people around the world.",
-    "These are the nine people featured in this year’s campaign, who have all faced reprisals for standing up against injustice:",
-    "For 25 years, millions of Amnesty supporters have come together with a simple but powerful belief: that words can change lives. By writing letters, signing petitions and sending messages of hope, people around the world have helped transform the lives of others whose human rights have been violated.",
-    "Since Write for Rights started in 2001, supporters have taken more than 50 million actions, in the form of letters, emails, cards, petition signatures, social media posts and more. Participants in the campaign have written letters both to those whose rights are being violated, and to the authorities who can make change happen.",
-    "“Our supporters have taken action because they believe hope can win over fear,” said Agnès Callamard. “As a result, more than 100 people featured in our Write for Rights campaign have seen positive outcomes in their cases. People unlawfully detained have been released, families have been reunited and justice has been delivered. We are determined to build on this and deliver more success stories for the next 25 years and beyond.”"
-   ],
-   "lede": "With human rights under threat from the global rise of authoritarian practices, and predators who are intent on attacking accountability and the rule of law, Amnesty International is marking the 25th anniversary of…"
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/12/albania-police-punish-protesters-with-reckless-use-of-rubber-bullets-tear-gas-and-water-cannons/",
-   "title": "Albania: Police punish protesters with reckless use of rubber bullets, tear gas and water cannons",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-12-09T23:45:31+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "description": "Albanian police have subjected protesters to unjustified, excessive and dangerous force including by repeatedly firing rubber bullets at their upper bodies from close range, firing tear gas grenades directly at protesters or deploying them from drones and directing high-pressure water cannons at peaceful crowds, Amnesty International said in briefing today. “Noone heard us”: Albania’s brutal…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/12/GettyImages-2283107290.jpg",
-   "paragraphs": [
-    "“Noone heard us”: Albania’s brutal crackdown on youth protests also documents instances in which masked police officers and plainclothes police severely beat protesters who had already been restrained, were lying on the ground or otherwise posed no threat during months of anti-government protests. Such treatment may amount to torture.",
-    "“Instead of engaging with protesters’ legitimate concerns authorities deliberately attempted to clip the wings of the Flamingo protest movement. Rather than upholding people’s right to freedom of expression and assembly, Albanian police have deployed excessive and unnecessary force, resulting in serious injuries, and numerous human rights violations,” said Stephen Cockburn, Amnesty International’s Europe Director.",
-    "Instead of engaging with protesters’ legitimate concerns authorities deliberately attempted to clip the wings of the Flamingo protest movement",
-    "“The authorities must immediately end punitive and repressive policing, and ensure all violations are promptly, thoroughly and independently investigated, with those responsible, including senior officers, held to account.”",
-    "More than 300 people, including children, were arrested and more than 600 charged in Albania during months of protests. The demonstrations began as a peaceful campaign against plans to build a luxury resort near a protected wetland by a company linked to U.S. President Donald Trump’s son-in-law, Jared Kushner, before turning into increasingly fierce protests against corruption, inequality and a lack of opportunities. While the vast majority of protesters have remained peaceful throughout, some individuals turned to violence. Hundreds of people, both protesters and police, have been injured.",
-    "Amnesty International interviewed 23 people, including 13 victims of police violence, seven activists and representatives of civil society and human rights organizations, and three lawyers. Researchers also reviewed medical certificates, criminal complaints and other official documents and verified 63 videos and images showing serious abuse by police, including beatings, the unlawful use of kinetic impact projectiles, such as rubber bullets, and water cannon, as well as the unnecessary or excessive use of tear gas.",
-    "During protests in the capital Tirana in October and November, Albanian police repeatedly fired rubber bullets and other kinetic impact projectiles at the face, head and chest of demonstrators and journalists covering the events. This is in violation of international standards that require police officers to only target individuals engaged in serious violence against persons and to aim at the lower body only."
-   ],
-   "lede": "“Noone heard us”: Albania’s brutal crackdown on youth protests also documents instances in which masked police officers and plainclothes police severely beat protesters who had already been restrained, were lying on the…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTm5FaE1NRng0UG5qNXh3VEc5N2VPRTZqX0tYSlF6cFFfSEYwUHNHaXJIUUVqeW1WRlU5Zlc0YmtacTQ1WGV2c2lDZkNoOFpuU3lGT3loNmtKX2lqQnBCS3gxYU9qNkZWOHp1WEVaejRmNHIzZWlUM1BpZWFTOFhialIwdXpHTk0?oc=5",
-   "title": "What About Myanmar’s Digital Genocide?",
-   "source": "Foreign Policy",
-   "desk": "courts",
-   "published": "2026-12-09T20:59:25+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/12/09/south-korean-bill-extends-working-lives",
-   "title": "South Korean Bill Extends Working Lives",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-12-09T20:55:40+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "description": "Members of South Korea's ruling Democratic Party on December 3 proposed a law to gradually raise the minimum mandatory retirement age from 60 to 65.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2025/06/202506asia_southkorea_olderworkers_jobfair.jpg?h=44b66c65&itok=Xa97MCqy",
-   "paragraphs": [
-    "Members of South Korea's ruling Democratic Party on December 3 proposed a law to gradually raise the minimum mandatory retirement age from 60 to 65. This is an important step in addressing age discrimination in South Korea, but without broader reforms it may only postpone discrimination rather than end it.",
-    "Under the current system, older workers forced to retire at 60 can face a gap of up to five years before becoming fully eligible for their National Old Age Pension. Many older workers find other work to make ends meet. Some take lower paid work, become self-employed, or return to their former employers on less favorable terms. Government employment programs compound this problem by steering people age 50 and older toward a limited range of low-paid, insecure jobs.",
-    "The bill would close the gap between mandatory retirement and eligibility for the pension by gradually raising the mandatory retirement age to 65 by 2037.",
-    "However, this proposal also risks deepening existing age discrimination. South Korea’s mandatory retirement system is exempt from the country’s prohibition of age discrimination. This means employers do not have to justify forcing employees to retire when they reach the mandatory retirement age. Although workers have legal avenues to challenge unfair dismissals for other reasons, the exemption denies workers protection against forced retirement.",
-    "Any increase in the mandatory retirement age should be accompanied by provisions allowing workers to challenge forced retirement.",
-    "Based on a stereotype that older workers’ productivity declines with age, older workers also face discrimination under a “peak wage” system, which allows employers to cut their wages in the three to five years before mandatory retirement; the bill does nothing to abolish this discriminatory system. The proposed legislation would also reduce older workers’ legal protections against detrimental changes to their wages and working conditions in new contracts under which they would be reemployed until their higher mandatory retirement age.",
-    "The government should abolish the peak wage system and maintain older workers’ legal protection against harmful changes to their wages and working conditions.",
-    "Raising the mandatory retirement age is an important step toward its eventual abolition. But it is not enough. South Korea should also dismantle other discriminatory age-based employment policies that are preventing older workers from enjoying their rights."
-   ],
-   "lede": "Members of South Korea's ruling Democratic Party on December 3 proposed a law to gradually raise the minimum mandatory retirement age from 60 to 65."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWnFxNE5OVE41UEx2Sm51TnhOWExRNzFnci1hY0R5WHJWS3dlcXotYzFCZHQtVk9XaHV0Zl8zd0NBbDV2Znp6c0Vzdno3MzB2WmtlUFE2eHVvT2VkRTF0dkhKcm9XQkFHOFRFbDNhbkk5a01Bb0c2TjluUWhhbHRzTUFmMVJ5VUZZOE1ldHVGRFpUQUFlZ2pvOGFYN2lrUQ?oc=5",
-   "title": "Rohingya Crisis: Justice Must Go Beyond The Courtroom",
-   "source": "Eurasia Review",
-   "desk": "courts",
-   "published": "2026-12-09T20:46:54+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.irmct.org/en/news/president-gatti-santana-briefs-un-security-council-progress-mechanism-work-4",
-   "title": "President Gatti Santana briefs the UN Security Council on progress of Mechanism work",
-   "source": "UN Residual Mechanism (IRMCT)",
-   "desk": "courts",
-   "published": "2026-12-09T20:28:47+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "description": "Today, the President of the International Residual Mechanism for Criminal Tribunals (Mechanism), Judge Graciela Gatti Santana, presented the Mechanism’s twenty‑ninth progress report to the United Nations Security Council (Council).",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.irmct.org/sites/default/files/images/articles/2026/WhatsApp%20Image%202026-12-09%20at%2021.37.05%20%281%29.jpeg",
-   "paragraphs": [
-    "At the outset, President Gatti Santana expressed her sincere appreciation to the Council and recognized the outgoing members – Denmark, Greece, Pakistan, Panama and Somalia – for their partnership and support during the past two years, which has been pivotal to the Mechanism’s efforts to move to an ever smaller and more efficient institution commensurate with the Council’s vision.",
-    "The President then noted that the Council’s bold action more than 30 years ago to restore justice in the wake of mass atrocities in Rwanda and the former Yugoslavia continues to be the foundation stone for confronting genocide today. She highlighted, in this regard, that the jurisprudence of the ad hoc Tribunals and the Mechanism continues to serve as authoritative legal precedent, as recently demonstrated by the International Court of Justice’s reliance on it in the Gambia v. Myanmar judgement. She further emphasised that the Mechanism’s ongoing work, which includes supervising the sentences of 37 convicted persons in eight enforcement States, ensuring the judicial protection of thousands of victims and witnesses, assisting national authorities in the search and prosecution of fugitives, and managing its own archives and those of its predecessor Tribunals, remains vital to the responsible conclusion of the justice cycle for Rwanda and the former Yugoslavia.",
-    "Moreover, President Gatti Santana recalled the Mechanism’s Strategic Plan, which was previously shared with the Council and provides a comprehensive, time-bound roadmap for the responsible conclusion of the Mechanism’s work, building on recommendations from the Secretary General and the Office of Internal Oversight Services. She affirmed that the Mechanism stands ready to implement any Council resolution that enacts this radical, yet just, transformation.",
-    "The President further explained that, while awaiting a resolution, the Mechanism continues to execute all of its mandated activities at both branches. This included the issuance of nearly 80 decisions and orders during the sixth-month reporting period. At the same time, the Mechanism achieved efficiency gains in the adjudication of applications related to both early release and the variation of protective measures afforded to witnesses, reaffirming that these functions should remain within an impartial and independent international judiciary. The President also referred to the ongoing support provided by the Office of the Prosecutor to national prosecutions and the important work of preserving the archives and preparing for their anticipated transfer to the United Nations Secretariat.",
-    "In this regard, President Gatti Santana took the opportunity to extend her profound gratitude the Mechanism’s staff. She noted that their “excellence is reflected throughout the achievements listed in the progress report” and that “[t]heir continued dedication and willingness to faithfully fulfill the obligations the Council has entrusted the Mechanism, notwithstanding their uncertain future, deserves our recognition and praise”."
-   ],
-   "lede": "Today, the President of the International Residual Mechanism for Criminal Tribunals (Mechanism), Judge Graciela Gatti Santana, presented the Mechanism’s twenty‑ninth progress report to the United Nations Security…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQmR5U2V6ZXB1YnQ2bC1KVnFwSDdIZE93aWQ0NmRucUN2MDU0UmVCR3hFaDJOR25IdF92M0dObVdzcERBR2hTclhUX3JUalFTamJ2MlU0cEx4NUxNRVpiUUpfb2NNV0V3ZnA1REtIaDlNclpWQU9meDVmWE13VTJtUjhGdUpTRHRQUGk4VHRWd3JGZnpFbXBqX3A3OUVCNWJIU2FDRWVXcGlWQ1NLVWRrd0V2NFQxNkEzWmN1MDBRVQ?oc=5",
-   "title": "Venezuela warns Guyana against resuming exploration in offshore oil block",
-   "source": "Reuters",
-   "desk": "courts",
-   "published": "2026-12-09T20:23:31+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ09WMFd2ZlhubzBKUUNoTnhzbjU5LWl1SUpVUnJNMGpHQlpYbXVKaEhabmkzU0hJMnAxSHl2SUdGa3lBU0RvaXg2bFlhekk5ZTNlbHJOTjQ1bzJnLWFaUmttQWxmNzFKY2JfcFp3cUhBZW04SlRtM1F5bGQ2U2dLbjFVaS0tNVBKcEVxOF80OWg1V0dMd3lKUnZ6c08taUXSAZ8BQVVfeXFMT1lMZEExcHhnbHZETFBJNVRweVA3Y3RVMWZvNldJSDc4Z1pqRmN6N05WdlRqUC1jcmlpVkw5Rm94Z0QyQW9sb09UMXUyeHdjaEJqemRYQmlZcC1ydjFtUVlZOE40NWFDWV8wZElzWVZjTFExcTJpc2hoeEUxa2VZaGlTTnJrbHRMcGs3aUs3R3VULTV2UW5NX0hHZGg1TVpv?oc=5",
-   "title": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
-   "source": "DW.com",
-   "desk": "courts",
-   "published": "2026-12-09T18:00:00+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.justsecurity.org/177844/army-major-9th-panel-member-uss-cole-case/?utm_source=rss&utm_medium=rss&utm_campaign=army-major-9th-panel-member-uss-cole-case",
-   "title": "Guantanamo Dispatches: Army Major Chosen as 9th Panel Member in USS Cole Case",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-09T17:35:20+00:00",
-   "seen": "2026-12-10T06:49:57+00:00",
-   "cats": [
-    "Armed Conflict",
-    "Civil Liberties",
-    "Counterterrorism",
-    "Courts & Litigation",
-    "Executive Branch",
-    "GTMO",
-    "Military",
-    "Military Commissions"
-   ],
-   "description": "The judge in the USS Cole bombing trial accepted as a ninth juror on Tuesday an Army major who twice served in Afghanistan.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/7Dec2026-3.jpg",
-   "paragraphs": [
-    "This piece was updated after its initial publication to include the judge’s decision to excuse the Army 1st lieutenant on Wednesday.",
-    "The judge in the USS Cole bombing trial accepted as a ninth juror on Tuesday an Army major who twice served in Afghanistan as a logistics officer at a battalion headquarters, but never lost troops wounded or killed in those deployments.",
-    "The officer was a preteen at the time of the suicide bombing attack on the warship in Yemen that killed 17 U.S. sailors on Oct. 12, 2000. He said during questioning that he believed the Global War on Terrorism began in 2003. The jury will have to decide in the course of the trial if the United States was in an armed conflict when the USS Cole sailed into the port of Aden on a routine refueling visit and was struck by an explosives-laden skiff with two al-Qaeda members on board.",
-    "Defense lawyers opposed the officer’s selection. They argued he appeared to tailor his answers to questions posed by both sides to what he thought they wanted to hear. It has been a frequent defense refrain in the course of jury selection, which began in November and has so far accepted nine officers as panel members. Twenty-one have been excused.",
-    "As of Tuesday, the panel had four officers from the Army, three from the Air Force and two from the Navy, the first eight chosen before a Thanksgiving recess. The court is selecting 20 panel members – 12 jurors, six alternates and two of whom can be excused for no reason in what is called a peremptory challenge.",
-    "While being questioned, the Army major softened his views toward capital punishment. But he said he considered it unimaginable that a defendant could be sentenced only to time served for a Cole-like attack scenario.",
-    "Last week, a Navy commander was excused from the panel after declaring himself unwilling to consider imposing the death penalty in the Cole bombing case. He had filled out a court questionnaire earlier this year saying he would consider it. Then, Defense Secretary Pete Hegseth announced plans to live-stream the firing squad execution of Nidal Hasan, a former Army psychiatrist who killed 13 people in a mass shooting at Fort Hood, Texas in 2009.",
-    "President Donald Trump overruled Hegseth’s plan. But the Navy officer said the possibility of a live stream turned him into an opponent of the death penalty. “Even a discussion of the possibility of a livestreamed execution is not how the United States should be,” he said. “It’s not who we are.”",
-    "To be accepted to the panel, Army Col. Matthew Fitzgerald, the judge, has to believe that an officer will be able to consider the four possible sentences if the jury unanimously convicts Abd al-Rahim al-Nashiri, 61, of war crimes that qualify for the death penalty. They are: –Death by military execution in a method to be decided by the secretary of defense.",
-    "No time could essentially amount to time served because al-Nashiri, a Saudi national, has been held by the United States since 2002, the first four years in secret CIA prisons. Defense lawyers have told the judge that, if there’s a conviction, they will seek no time in consideration of his torture in CIA custody, which included beatings, rectal abuse, and waterboarding. Even with no prison sentence, however, he could theoretically be indefinitely detained by the United States as an enemy combatant, his current status."
-   ],
-   "lede": "The judge in the USS Cole bombing trial accepted as a ninth juror on Tuesday an Army major who twice served in Afghanistan."
-  },
-  {
-   "url": "https://www.justsecurity.org/177111/singapore-investigation-alice-huang-megaspeed/?utm_source=rss&utm_medium=rss&utm_campaign=singapore-investigation-alice-huang-megaspeed",
-   "title": "Why Didn’t the U.S. Government Assist Singapore’s Criminal Investigation into Alice Huang and Megaspeed?",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-09T16:29:35+00:00",
-   "seen": "2026-12-09T16:32:42+00:00",
-   "cats": [
-    "AI & Emerging Technology",
-    "Artificial Intelligence (AI)",
-    "Congress",
-    "Democracy & Rule of Law",
-    "Executive Branch",
-    "Law Enforcement",
-    "Rule of Law",
-    "AI chips"
-   ],
-   "description": "Top expert discusses Trump administration giving little assistance to Singapore's Megaspeed investigations despite repeated requests.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/GettyImages-2303986898.jpg",
-   "paragraphs": [
-    "Singapore has publicly asserted that — despite numerous requests — the U.S. Government failed to provide Singapore the evidence it needed to fully investigate possible diversion of Nvidia chips by Alice Huang and Megaspeed. This is an extraordinary statement for a close law enforcement partner of the United States to make.",
-    "During my 25 years serving as the Department of Justice’s Deputy Assistant Attorney General and Counselor for International Affairs, one of our highest priorities was to provide mutual legal assistance to trusted foreign counterparts conducting criminal investigations, particularly when our partners were investigating matters that touched on the national security of the United States. The question for Congress is: why did the United States not respond to Singapore’s requests in this matter?",
-    "Singapore began this diversion investigation in February 2025 — that is, almost two years ago. The investigation was based on an anonymous tip to Singapore that servers with embedded chips — including, Singapore authorities publicly assessed, Nvidia chips — were being imported through Singapore to Malaysia, but were then allegedly being sent from Malaysia to third countries. Such a diversion would apparently violate both U.S. export control laws and Singapore’s anti-fraud statutes.",
-    "Singapore’s diversion investigation was not a secret. Singapore conducted a raid and arrested three individuals on February 26, 2025. On March 3, 2025, Singapore’s Minister for Home Affairs and for Law, K. Shanmugam, held a press conference with major international media outlets regarding the arrests, in which he laid out the investigation into the possible diversion of servers and embedded chips.",
-    "Minister Shanmugam emphasized two points in his press conference: first, Singapore began this investigation on its own, not at the request of the United States or any other country; and second, since the servers in question had been supplied to the Singapore-based companies by two U.S. companies —Dell and Supermicro (sometimes known as Super Micro) — Singapore “will need information and documents from the United States.”",
-    "Megaspeed International and its controllers — including Alice Huang, its CEO — were among the subjects of Singapore’s investigation. Accordingly, one would have presumed that the assistance requested by Minister Shanmugam in March 2025 from the United States would have been readily forthcoming, since the Commerce Department had opened its own investigation into Megaspeed in 2024.",
-    "But, according to Singapore’s Ministry of Home Affairs, the first time that Singapore became aware that the United States was interested in Megaspeed and Alice Huang was more than four months after Singapore’s investigation began, on June 24, 2025, when the Commerce Department’s Bureau of Industry and Security (BIS) conducted a Post-Shipment Verification check at Megaspeed, in Alice Huang’s presence. On the same day, the Singapore Police Force (SPF) interviewed Huang, and then impounded her passport, in order to secure her presence in Singapore for purpose of the ongoing investigation into Megaspeed. On June 24, BIS agents also interviewed Alice Huang."
-   ],
-   "lede": "Top expert discusses Trump administration giving little assistance to Singapore's Megaspeed investigations despite repeated requests."
   }
  ],
  "dropped": [
