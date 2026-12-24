@@ -1,21 +1,33 @@
 {
- "updated": "2026-12-24T06:14:43+00:00",
+ "updated": "2026-12-24T13:53:51+00:00",
  "briefing": {
-  "headline": "Ukraine, the ICC and arrest warrants",
-  "period": "Dec 17–23",
-  "made": "2026-12-23T13:40:58+00:00",
+  "headline": "The ICC, Ukraine and the Central African Republic",
+  "period": "Dec 18–24",
+  "made": "2026-12-24T13:53:51+00:00",
   "bullets": [
-   {
-    "text": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF)…",
-    "source": "UN News",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-    "theme": "Ukraine"
-   },
    {
     "text": "On 1 December 2026, in the fourth round of voting, the Assembly of States Parties elected Justice Njoki Ndung’u of Kenya’s Supreme Court to the last of six vacant seats on the International Criminal Court, by 82 votes…",
     "source": "Opinio Juris",
     "url": "https://opiniojuris.org/2026/12/23/electing-a-judge-is-the-easy-part-what-justice-ndungus-election-asks-of-kenya/",
     "theme": "the ICC"
+   },
+   {
+    "text": "The establishment of the Special Tribunal for the Crime of Aggression against Ukraine marks a significant development in the international community’s response to Russia’s use of force against Ukraine.",
+    "source": "EJIL:Talk!",
+    "url": "https://www.ejiltalk.org/the-strasbourg-courts-relevance-for-the-special-tribunal-for-the-crime-of-aggression-against-ukraine/",
+    "theme": "Ukraine"
+   },
+   {
+    "text": "Deux mois après leur arrestation, les cinq leaders de la société civile centrafricaine sont toujours détenus.",
+    "source": "Radio Ndeke Luka",
+    "url": "https://www.radiondekeluka.org/110286-dossier-du-jour-un-elan-de-solidarite-en-faveur-des-cinq-leaders-de-la-societe-civile-detenus",
+    "theme": "the Central African Republic"
+   },
+   {
+    "text": "The French Republic, a State Party to the Rome Statute of the International Criminal Court (ICC) since 2000, has made a voluntary contribution of EUR 100,000 to the Trust Fund for Victims (TFV), reaffirming its…",
+    "source": "International Criminal Court",
+    "url": "https://www.icc-cpi.int/news/france-makes-voluntary-contribution-eur-100000-trust-fund-victims-icc",
+    "theme": "victims and reparations"
    },
    {
     "text": "Yielding to U.S. demands would severely curtail the Court's ability to bring cases while shielding war criminals based on their nationality.",
@@ -24,22 +36,10 @@
     "theme": "arrest warrants"
    },
    {
-    "text": "Le Président de la République, Faustin-Archange Touadéra, a annoncé la construction d’une nouvelle université dénommée « Université de Bangui 2 », accompagnée d’une cité universitaire d’une capacité d’accueil de 10 000…",
-    "source": "Oubangui Médias",
-    "url": "https://oubanguimedias.com/2026/12/23/centrafrique-touadera-annonce-la-construction-de-luniversite-bangui-2-un-projet-ambitieux-de-10-000-places-pour-2027/",
-    "theme": "the Central African Republic"
-   },
-   {
-    "text": "International Criminal Court judges on December 17, 2026 unsealed two arrest warrants arising out of the court’s investigation in Venezuela.",
-    "source": "Human Rights Watch",
-    "url": "https://www.hrw.org/news/2026/12/18/icc-unseals-venezuela-arrest-warrants",
-    "theme": "Venezuela"
-   },
-   {
-    "text": "TUR 002 / 1226 / OBS 66 Arbitrary detention / Judicial harassment / Obstacles to freedom of expression and association / Degrading treatment in (…)",
+    "text": "À l’occasion de la Journée internationale des personnes migrantes, l’Organisation mondiale contre la torture (OMCT) et la Fédération (…)",
     "source": "FIDH",
-    "url": "https://www.fidh.org/en/issues/human-rights-defenders/turkey-four-kaos-gl-members-and-a-journalist-face-trial-after-100",
-    "theme": "press freedom"
+    "url": "https://www.fidh.org/fr/themes/defenseurs-des-droits-humains/rdc-des-besoins-urgents-de-protection-des-defenseur-es-des-droits",
+    "theme": "migrants and refugees"
    }
   ]
  },
@@ -66,6 +66,139 @@
     "Advocates have repeatedly urged the government to strengthen measures by establishing an independent body, including through joint letters and public comments submitted during the development of national sports policy. Recommendations from civil society organizations and experts calling for stronger safeguarding measures, including in earlier consultations on the Sport Basic Plan, were ultimately not reflected in the new plan."
    ],
    "lede": "Japan’s newly adopted Fourth Sport Basic Plan fails to include an independent Safe Sport Center, the Japan Safe Sport Project (JSSP), Sport for Creating Pathways Japan (S.C.P."
+  },
+  {
+   "url": "https://www.radiondekeluka.org/110286-dossier-du-jour-un-elan-de-solidarite-en-faveur-des-cinq-leaders-de-la-societe-civile-detenus",
+   "title": "Dossier du jour: un élan de solidarité en faveur des cinq leaders de la société civile",
+   "source": "Radio Ndeke Luka",
+   "desk": "car",
+   "published": "2026-12-24T13:19:59+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
+   "cats": [
+    "Politique",
+    "Société",
+    "centrafrique",
+    "Le Reste de l'Actu"
+   ],
+   "lang": "fr",
+   "description": "Fr : Sa : Deux mois après leur arrestation, les cinq leaders de la société civile centrafricaine sont toujours détenus. Accusés d’avoir lancé un mot d’ordre de « ville morte » pour protester contre la hausse du coût de la vie, ils bénéficient désormais d’un mouvement de solidarité lancé à l’échelle nationale. Dans ce dossier…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.radiondekeluka.org/wp-content/uploads/2025/09/Mag-1.jpg",
+   "paragraphs": [
+    "Deux mois après leur arrestation, les cinq leaders de la société civile centrafricaine sont toujours détenus. Accusés d’avoir lancé un mot d’ordre de « ville morte » pour protester contre la hausse du coût de la vie, ils bénéficient désormais d’un mouvement de solidarité lancé à l’échelle nationale. Dans ce dossier du jour, Armando Yanguendji reçoit Amandine Ousna Sabé, initiatrice de cette cagnotte de soutien."
+   ],
+   "lede": "Deux mois après leur arrestation, les cinq leaders de la société civile centrafricaine sont toujours détenus.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.icc-cpi.int/vacancy/cyber-forensic-investigator-p-3-0",
+   "title": "Cyber Forensic Investigator (P-3)",
+   "source": "International Criminal Court",
+   "desk": "courts",
+   "published": "2026-12-24T13:17:52+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
+   "tags": [
+    "icc"
+   ],
+   "description": "Cyber Forensic Investigator (P-3) Inna.Yunusova@… Thu, 12/24/2026 - 14:17 Duty Station The Hague - NL VAN 24585 Vacancy Category Professional Date Sun, 01/10/2027 - 23:59 Link https://career5.successfactors.eu/career?career%5fns=job%5flisting&company=1657261P&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fGB&career_job_req_id=24585&selected_lang=en_GB&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=Europe/Berlin&_s.crb=qxCznJgMjhZaGLQdEt%2f7D1q2P4qpdMMiF%2bVHT%2fGzDO8%3d",
+   "ftries": 1,
+   "fetched": true,
+   "lede": "Cyber Forensic Investigator (P-3) Inna.Yunusova@… Thu, 12/24/2026 - 14:17 Duty Station The Hague - NL VAN 24585 Vacancy Category Professional Date Sun, 01/10/2027 - 23:59 Link…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZW95VFdsM1ducno0czJVaE85Nmt3bjF3RlRpNFBYbnVEdENGb3VSUTV5X3lXdFllanhHUmhIdHRwdmR2THkweDhaV25CSU82elNXOWFSR3ppRzQ0R0NZVTg5RTUxRkJOU0JOZHRZakdZVi1Ca1NtT280cHpTdWdTQTRUOGJ5Vm1QODRtT3ZrajZ2anB1OU5oc1RTOWtXM0tadjBMZ0NSa1U?oc=5",
+   "title": "Why Myanmar Won’t Comply With World Court’s Genocide Orders",
+   "source": "The Irrawaddy",
+   "desk": "courts",
+   "published": "2026-12-24T10:38:59+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/armel-sayo-justice-centrafrique/",
+   "title": "La subordination du pouvoir judiciaire au pouvoir exécutif, les notions d’atteinte à la sûreté de l’État, de comploteur, de terroriste, de criminel en RCA… des qualifications à géométrie variable au service du pouvoir",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-24T10:00:00+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
+   "cats": [
+    "Actualités internationales",
+    "Twitter",
+    "GroupesArmés",
+    "Touadéra",
+    "Wagner"
+   ],
+   "lang": "fr",
+   "description": "Affaire Armel Sayo en Centrafrique : pressions sur les magistrats, poursuites contre les avocats et silence de la France. Ce que révèle l'enquête de Joël",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2025/09/sayo.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Depuis le 21 décembre 2026, des quotidiens indépendants centrafricains évoquent une nouvelle affaire judiciaire en République centrafricaine au travers du prisme de l’affaire Armel Sayo:",
+    "Ce sont désormais des avocats, dont la mission est de défendre les prévenus, qui sont accusés des pires crimes de l’humanité en République centrafricaine:",
+    "À lire aussi: Pollution de la rivière Ouham à Bozoum et Bossangoa: Alain Touaboy et le PAP demandent au Gouvernement de déclarer les zones affectées sinistrées",
+    "À lire aussi: Centrafrique: Sista Ngola Ramadan dénonce l’ingratitude de Touadéra et met en garde le MCU contre toute présence à ses obsèques",
+    "Cette affaire d’audition de trois Avocats dans l’affaire Armel Sayo est jugée très grave, car elle tend à démontrer la réalité des pressions de la chancellerie sur les magistrats instructeurs et ceux du siège (et infine sur les avocats), elle-même soumise à la Présidence de la République, malgré toutes les dénégations de l’autocrate Faustin Archange Touadéra.",
+    "Zéphyrin Yassengba, le Doyen des juges d’instruction près le TGI de Bangui, le même qui instruit à charge dans le dossier du Dr Dominique Désiré Erenon, aux ordres du président autocrate Touadéra est SAISI D’UNE FRÉNÉSIE ACCUSATOIRE, téléguidée!",
+    "En République centrafricaine, il voit des comploteurs, des criminels et des terroristes partout: chez les leaders politiques, chez les leaders de la société civile, chez les avocats qui les défendent, chez les retraités et anciens hauts fonctionnaires …",
+    "Dans ce pays,la définition de comploteur, de criminel et ou de terroriste n’est pas la même que dans les démocraties occidentales.",
+    "Elle s’applique, par exemple, au simple fait de détenir dans son répertoire téléphonique les coordonnées d’une personne considérée comme complotiste, criminelle et ou terroriste (ce qui reste d’ailleurs à prouver), quand bien même, il n’y aurait aucun échange criticable ou douteux, quand bien même l’inscription de ce contact dans votre répertoire téléphonique serait antérieure à un éventuel reproche audit contact, qui de plus aurait même pu occuper les plus hautes fonctions d’un État, comme celle de Président d’un Conseil national de la Transition ou d’une Assemblée nationale!",
+    "C’est pour le moment, le seul « motif d’accusation » trouvé factuellement, c’est à dire sans construction d’un scénario d’accusation artificiel a posteriori, contre le Dr Dominique Désiré Erenon."
+   ],
+   "lede": "Depuis le 21 décembre 2026, des quotidiens indépendants centrafricains évoquent une nouvelle affaire judiciaire en République centrafricaine au travers du prisme de l’affaire Armel Sayo:",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/viol-15-ans-don-bosco-damala-justice-libere-stagiaire/",
+   "title": "Violée à 15 ans par un prêtre stagiaire camerounais dans son établissement scolaire Don Bosco à Damala, la justice libère discrètement de la prison de Ngaragba le violeur et prépare en coulisse sa fuite du pays",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-24T08:00:00+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
+   "cats": [
+    "Crimes et Justice",
+    "Twitter",
+    "Corruption"
+   ],
+   "lang": "fr",
+   "description": "À Bangui, un stagiaire salésien de Don Bosco Damala avoue avoir violé une élève de 15 ans, puis disparaît après 5 millions FCFA. Découvrez l'enquête du",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/12/le-magistrat-president-de-la-session-criminelle-2026-de-la-cour-d-appel-bangui-photo-cnc.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Un stagiaire salésien, de nationalité camerounaise, reconnaît devant la police judiciaire centrafricaine avoir abusé d’une élève mineure au centre Don Bosco de Damala. Quelques semaines plus tard, il est libre, sans que la famille en soit informée. Selon nos informations, cinq millions de francs CFA auraient scellé son sort.",
+    "Le 19 octobre 2026, à la maison d’arrêt de Ngaragba, à Bangui, une porte s’est ouverte: celle de la cellule d’un homme qui avait avoué, devant les enquêteurs puis devant un tribunal, avoir eu des rapports sexuels avec une adolescente de 15 ans. Personne n’a prévenu la famille de la victime. Elle l’a appris après coup.",
+    "Divine a grandi dans l’ombre de l’Église. De la maternelle au lycée, elle n’a connu que les écoles catholiques de la paroisse Saint-Jean de Galabadja au centre de Don Bosco de Damala, dans le 8e arrondissement de Bangui. Quand un stagiaire camerounais, Vincent Joël Ebala, installé auprès des Salésiens de Don Bosco, est nommé accompagnateur des élèves du lycée de Damala, ses parents ne voient rien d’inquiétant.",
+    "À lire aussi: Bradage des permis miniers: nouvel octroi de cinq permis d’exploitation minière pour l’or à la société Gold Minerals",
+    "Il s’intéresse à Divine avec insistance. Il appelle lui-même ses parents, régulièrement, pour demander la permission de la faire sortir: retraites à Boali, récollections et séances de prière.",
+    "À lire aussi: Mauvaise foi: le régime dictatorial de l’empereur Touadéra reproche à la radio Ndèkè-Luka de dire la vérité sur la faim, le manque d’enseignants, l’absence de tables-bancs",
+    "Un accompagnateur sérieux informe tous les parents à la fois, par un groupe de messagerie. Lui préfère l’appel individuel, le contact direct, l’autorisation arrachée famille par famille. Les « retraites » mènent en réalité à des motels, jusqu’à 18 heures, avant que l’enfant soit ramenée à la maison.",
+    "Divine est trop jeune pour comprendre pour comprendre le jeu de son bourreau. Il lui promet le mariage. Il lui offre un téléphone, que ses parents lui avaient refusé parce qu’elle était trop jeune.",
+    "C’est cette lueur, un soir, dans la chambre de Divine, qui fait tout basculer. Sa mère saisit le téléphone. Cecilia refuse de dire d’où il vient. Il faut des menaces pour qu’elle lâche le nom de Joël. Dans les messages, les parents lisent le reste: l’homme y met en garde la jeune fille sur ce que diraient ses parents s’ils apprenaient qu’elle avait commencé à avoir des rapports sexuels.",
+    "La famille, paniquée, se rend au tribunal de grande instance de Bégoua. Le procureur, M. Destin Donatien BAZENE FAMBETI la renvoie vers l’UMIR. De l’UMIR, elle est dirigée vers MSF Tongolo. Après examen, le médecin certifie que Divine a bien été violée et en précise les dates. Le certificat est transmis à l’UMIR, où Joël E. est entendu: il reconnaît avoir couché avec la jeune fille. Le procès-verbal est dressé. Le procès devait suivre."
+   ],
+   "lede": "Un stagiaire salésien, de nationalité camerounaise, reconnaît devant la police judiciaire centrafricaine avoir abusé d’une élève mineure au centre Don Bosco de Damala.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTdjRUlCcEdpSEVvN1gyVE5OVG9lOXMxdWtva3cwdldLaUV1cHVoc0hZWkNaRUFaZUVFQXJaYjJLQUNEUk9taHFaSWVNbUZMcjJJZUZ6UnNYTDFtLUItbV9CWDUyNnlsMlppSHdJaElYQ3B0RUd1ZXBZbzhVZUZqT2hTTG1FZjFBbWlmSURYMkNtSndZXzkxekxILTFJZGNrbERvakU4ZnQ0Tng3LTFQaVBn0gG3AUFVX3lxTE1GX0ZjNjJvd3pOWUlMYWpmV2o1THdzdnNyY3g5X2ptV1pjeFVPR1dra3ZyaWJJMS1qUGJyV081YW5YTDNlc3B2ODNHSHFVVG1ET0ZCUjFVcTJkdFNhVndyNTN2OE5kMFVLb2RFX1lLdGNrdHdZTnVPdWlpaUdVQk9lSEx3eW1kR3F6NEwtNWdTZW5rYU1UbkpYYU91UEl2VlVGSDN5T2RDOVdUYU9wNzM3Vy1fVlNKNA?oc=5",
+   "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+   "source": "Al Jazeera",
+   "desk": "courts",
+   "published": "2026-12-24T07:38:30+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://corbeaunews-centrafrique.org/gobongo-bangui-cambriolage-tenue-garde/",
@@ -107,6 +240,17 @@
    "desk": "courts",
    "published": "2026-12-23T23:11:44+00:00",
    "seen": "2026-12-24T00:17:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUjN0bjAxWi1DM3pMZmE2MTFUai05LXN3WWQ5VU5sdW5VbzV3NWM1S3V0ek9DVFFWRkVWS2lJeVMzbE5CQU5oazhHTGNJWVo2QXlVUkVKZllXaUhsSEZfcExxYzFudkdBanItYnhJaG43SE1pdVJIRUJab1JNUGFNT1Z0Mk1ZTHVBclJWcndsQUJwblBoYlgtZFRBWU5xVlpMbDBUdTJkVHY2YUprQWpXVEtwR0N3S0dXUnl5TVlZSzZqM1JoY2c?oc=5",
+   "title": "Belize expects ICJ judgment on Guatemala’s territorial claim by late 2027 or 2028",
+   "source": "Belize News and Opinion on www.breakingbelizenews.com",
+   "desk": "courts",
+   "published": "2026-12-23T21:40:37+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -170,6 +314,17 @@
    "desk": "courts",
    "published": "2026-12-23T15:07:25+00:00",
    "seen": "2026-12-23T19:56:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZHRsbzRHSGJLbG91dlpFRVFGN3lQbGVQdzNMYVRqWkVjd01XZmhubS0xVzA0dDBWOGl4alNCbGZWUGZwZTg2RENNZ3RrQ0FYWFRKWHFCdS1zWFNmakJkMmZQNkZsN1NvVldaZlAtMGt5OHg5d1dVUzdOY29jVVdoN24zQWxTcHlabWxPeEtvN19JdGxaUFN6NUIwV1ktQ3EtcURucURsX2lsYV8yUjhXVVYzTER5VlMwcngza1kybGcyTHd5?oc=5",
+   "title": "The Strasbourg Court’s Relevance for the Special Tribunal for the Crime of Aggression against Ukraine",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-23T14:36:57+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -633,6 +788,17 @@
    "tags": [
     "car"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMG9zRGRsY0xjR1NIVXd4MWhfMHM4ZzNYbTZMN0U4RW9pXzFCakp4REFPWFd5R0h1TXJEUmNkU1V6WmhQeDhiWVFFdFZUZFduN2VPRk14c2RMYmQ3dzhwVHBjOS1nd0pjUmMzbUdPY1ZOUHBJb19SdHktQzBiU0xWWDA4dDl5NzhnOGc3Vl9pUHVFYnZTRnFkREF6aG1XUXFLQXdCVjdIQjcwcG1ZQUFsc2ZNNnBZdWRwQjY0c01LZnFvTTdxUkdaNlpYQ3RXbDdkYnc?oc=5",
+   "title": "When geopolitics trumps human rights: instrumentalization and the making of the European Court of States’ Rights",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-22T14:38:23+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.ejiltalk.org/when-geopolitics-trumps-human-rights-instrumentalization-and-the-making-of-the-european-court-of-states-rights/",
@@ -3383,6 +3549,17 @@
    "lede": "FIFA, the world soccer federation, has not put in place adequate systems to monitor human rights risks and remedy abuses two years after it awarded the 2034 World Cup to Saudi Arabia, even as construction is well under way."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mOER1WWZrV1lVVDNINE9rellXYlMwU0JQV3pWVjYzYjFpWFdHd1JnLWhiek9tUkJDTjRIUUtjWkRSZDlIdDFUNUN1WWtYME1jOG5CdmFiZmVYRGxyOFB5LXhqUQ?oc=5",
+   "title": "Historic ICJ judgment provides strong ground for Rohingya repatriation: State Minister",
+   "source": "Daily Bonik Barta",
+   "desk": "courts",
+   "published": "2026-12-17T22:03:16+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.amnesty.org/en/latest/news/2026/12/el-salvador-el-gobierno-de-bukele-debe-poner-fin-al-regimen-de-excepcion-que-perpetua-las-detenciones-arbitrarias-y-un-sistema-de-justicia-sin-garantias/",
    "title": "El Salvador: The Bukele administration must end the state of exception that perpetuates arbitrary detentions and a justice system without safeguards",
    "source": "Amnesty International",
@@ -5792,6 +5969,17 @@
     "While there are numerous calls to address serious AI concerns under the banner of “AI safety” or to manage them in alignment with “human values” or with “human-centered” guardrails, often the concept of “human rights” is omitted from such initiatives. For example, this month the UK’s King Charles and AI tech titans launched the Dumfries House Principles, a five-page document to commemorate a “ human-centered” approach to AI and safety issues that omits reference of human rights (it comes closest in stating “AI must obey” the laws of war). When the Security Council hosted an urgent high level meeting on AI in September, France (the Council’s Chair), a Co-Chair of the UN’s Independent International Scientific Panel on Artificial Intelligence, and the CEOs of Anthropic, OpenAI, and Hugging Face each delivered opening remarks, expressing concerns about the future of humankind but without reference to human rights. Also in September, Norway and Finland launched A Call for Control of Frontier AI Models on the margins of the UN General Assembly that highlights grave concerns for the future of humanity. This initiative now has over 35 countries and the EU as signatories, but neglects to mention human rights (though there is a broad reference to international law)."
    ],
    "lede": "Advocates must continue pressing for governments, companies, and others to include human rights standards in discussions of AI."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZbGotYWptcXpaMjhtLW9Tc0FDRFo5RVJ6cHpNQml4SXRoanpmcThSMTBfdkxPaEFrUEx5SFI2VlF3R1BXZnFNZUN2VjZqXzI4TjNMSXM3SEhSbGVFMDAyajVQZmxJV1liSGM4UGJ0Z2I1emt6NzE0?oc=5",
+   "title": "Immediately implement the ICJ ruling: OIC",
+   "source": "New Age BD",
+   "desk": "courts",
+   "published": "2026-12-15T19:13:00+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQclVaTUtVeXlacV9rekJKNWlYejVIVjNtbTlLRC1kZFYxVDhHZ1FucXRkZlVsY2Uyd0xsTjVtN19HODlWUjNiTU9NUTJrWTRBcF8xcFZmdnNKakd6SzFpaFRqWG1LazZudTQzaDNKcWNCcUNtYlVLbWhsV0ZnMG1mejUzZThMMnVtYUdJUjYzWWx5eDVxWUpMR1p1S2lxbE5jSkhVTDRPVVNaTzN6WFdyamdFVTlSODA?oc=5",
@@ -9162,6 +9350,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42YzB5R3pjdGtDZDZoU0V0dm9PZVVkMXQwU2tGYWFNN0M0bmYxN1dXX1NVQ1R6Z0JpVmdVMTktNkFxLV93TFFnQ0lWRjdmZEVWQktTRjRNN0pqUDBqeE04XzdJSVNoQ3dFeUtWRlgwczdjcUtMTE94UUdB?oc=5",
+   "title": "Myanmar rejects UN push to enforce ICJ ruling as ‘Propaganda’",
+   "source": "New Age BD",
+   "desk": "courts",
+   "published": "2026-12-11T09:03:00+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YOTV5Rk14WXpNRU1VZkg5RFlHNzZsR3VGQ1ZWOXlSNjF3bWpFR2t6ZXN0MzdZZnFNZDN6UnZ1bnQ4SThtTF9tYWRjOUk0WDN0bllQX0h6WW84bTFybTVZVGoxdFVGVDI5UXpfYmcyMmJpelp6S2c?oc=5",
    "title": "Myanmar rejects UN push to enforce ICJ ruling as ‘Propaganda’",
    "source": "New Age BD",
@@ -9273,6 +9472,17 @@
     "In the Latvian case ( HMM) there were 26 applicants, all Iraqi Kurds. The ECtHR established Article 3 violations in respect of 19 of them (all 19 due to the inhumane conditions at the border zone and in 12 cases also for refoulement to Belarus), as well as Article 5 violations (arbitrary detention and lack of court review) in respect of four out of the same 19 individuals. Most of the victims were children or their family members. The case against Lithuania was brought by four Cuban nationals who, after being pushed back and forth six times across the Belarusian border were ultimately granted refugee status in Lithuania ( COCG para 119). By eleven votes against six, the ECtHR concluded that despite the pushbacks, Article 3 had not been violated. A violation of Article 5 was nevertheless established in respect of all four applicants due to arbitrary detention, failure to give reasons for the detention, and lack of court review. There were 32 Afghan applicants in the Polish case in which a central factual contention related to the question whether individuals within a makeshift camp at the Polish-Belarusian border guarded by both Polish and Belarusian officials had been within the jurisdiction of Poland. By the time the case reached the Grand Chamber, contact had been lost with most of the applicants (see, AR para 200) and only two of them remained. ECtHR established a breach of ECHR Article 34 (interim measures) in respect of both, but on the facts a majority of twelve judges held that only one of the two had been within Poland’s jurisdiction, and only on one single day, and was therefore on the merits a victim of an Article 3 violation by refoulemen t to Belarus."
    ],
    "lede": "On 24 November 2026, the 17-member Grand Chamber of the European Court of Human Rights (ECtHR) issued its long-awaited judgments concerning the treatment of asylum-seekers by three neighbouring states of Belarus from 2021-2022."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWXZVRkNzOW9DUGVLT2hlTlJqX0RYMjZrY1VMeEVSZG1lZncwT1Z6aDU2WlJHTjJCSzF6NmdmLVV0R1Z4R2tnWlQ0X2tXbzIyZXVOdXJWM19MbS1rWldjR1FkQmlJTEJFeEY0ZmtSbFc2Rk9pYVRfWTljQWtJa01tSVJObmMzTkk?oc=5",
+   "title": "UN Adviser Warns of New Genocide Risks, Urges Investment",
+   "source": "Mirage News",
+   "desk": "courts",
+   "published": "2026-12-11T08:00:00+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQXgtMU91OEpTNDBVc2lfbjVVM01CWXQyV1pDa3JyNnpzbWpURndaU2lQVEFDdE9uc3BkVWF1NWxBY3lYaW5Wb1JYX1JncUlONnN4aDlPOWM2N3pMMHpPc0syMndJNUY5N2hXMTA3M3BQNWVLX0dLbHNybFcyQWh1TGpXLXlmVzlmXzFHNGttUVppTVpxck1heHVPakdOcjlHRlphSm9IakJPN0xVeFFFSnJ5bmtSWU1TcWREN0lvbkVXWTVXTE41bXBhUQ?oc=5",
@@ -9819,6 +10029,17 @@
    "lede": "Associate Investigator (P-2) Nthenya.Nguta@… Thu, 12/10/2026 - 15:02 Vacancy Title Associate Investigator (P-2) Duty Station The Hague - NL VAN 24641 Vacancy Category Professional Date Thu, 12/24/2026 - 23:59 Link…"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbWw3RU4tN1VhaU9MNkN6LWhVcWtjWnZhR2ZMd0xwM0oxZmdJdm05bkl1eDhBZmREMmdEMXFQTF9LT2YtYnVsb3lyeXVMeWZTSUxoMENHUVhEckpQbGRFZm5JRVc4WDRneHUtdEJuTGRvQk9nZFJhWWJsZ09iVklKM0U2eU43YzdOdkxhMFRqOGxfWm1BUWNiRi1wMUZrcmFaOEVjSkdzTEw3UDFYSVB5aUo0TTl5cEUzREFtU2hCVy1uSkU1Vmp3NDQ1Q3R3bTE1ZGc?oc=5",
+   "title": "Nobel laureate Pillay hopes new Israeli govt will respect international law",
+   "source": "https://independentonsaturday.co.za/",
+   "desk": "courts",
+   "published": "2026-12-10T14:01:12+00:00",
+   "seen": "2026-12-24T13:53:51+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.icc-cpi.int/news/statement-icc-president-judge-tomoko-akane-occasion-human-rights-day-0",
    "title": "Statement of ICC President Judge Tomoko Akane on the Occasion of Human Rights Day",
    "source": "International Criminal Court",
@@ -9981,258 +10202,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "http://www.scp-ks.org/en/blogs/live-update-court/ksc-weekly-press-briefing-10-december-2026-transcript",
-   "title": "KSC Weekly Press Briefing on 10 December 2026: transcript",
-   "source": "Kosovo Specialist Chambers",
-   "desk": "courts",
-   "published": "2026-12-10T12:31:47+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "description": "The transcript of the KSC Weekly Press Briefing",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "the archive of all previous press briefings is available on this page and the video files can be found on our youtube channel"
-   ],
-   "lede": "the archive of all previous press briefings is available on this page and the video files can be found on our youtube channel"
-  },
-  {
-   "url": "http://www.scp-ks.org/en/ksc-press-briefing-1430-234",
-   "title": "KSC Press Briefing",
-   "source": "Kosovo Specialist Chambers",
-   "desk": "courts",
-   "published": "2026-12-10T12:18:31+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "description": "Pre-registration is required to attend each briefing. To pre-register, please send an email with name and affiliation to: mediaKSC@scp-ks.org. Deadline for pre-registration is every Thursday at 12:00. The Zoom details will be shared following pre-registration. Recordings of the update provided during the Weekly Press Briefings will be made available on the KSC YouTube Channel.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://scp-ks.org/themes/custom/ksc_spo/images/default-images/default-in-focus.jpg",
-   "lede": "Pre-registration is required to attend each briefing. To pre-register, please send an email with name and affiliation to: mediaKSC@scp-ks.org."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zQVRwS0JNSHhPYm5PU2ZrZG1sV1hWYllKVzN1eUt5dmk1UmVRX1RTaC1RWEQxS2NhYlBqYklrYVBRaXgwZ1ozT3ZiU18xb3NsLTZ6cmZtbEk2ZFhobUNuZWlrRVFuX1JUN0VLODBxeTk?oc=5",
-   "title": "How UN's top court recognised genocide by a state for first time and why the ruling matters for Ukraine",
-   "source": "Європейська правда",
-   "desk": "courts",
-   "published": "2026-12-10T12:00:39+00:00",
-   "seen": "2026-12-11T14:58:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
-   "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-   "source": "UN News",
-   "desk": "rights",
-   "published": "2026-12-10T12:00:00+00:00",
-   "seen": "2026-12-12T07:41:33+00:00",
-   "description": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows the collapse of six structures since last evening, including three war-damaged buildings.",
-   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNDP-Gaza-collapse.jpg/image560x340cropped.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Palestinian Civil Defence reported that since Wednesday night, four people – two women and two children – were killed and 14 injured in building collapses in different parts of Gaza city. Other residents were either evacuated in time or pulled out from under the rubble.",
-    "The UN and its partners have visited all six sites and provided relocation assistance, including tents, tarpaulins and bedding kits, to 16 displaced families.",
-    "Speaking to journalists during his daily briefing at UN Headquarters in New York, UN Spokesperson Stéphane Dujarric said that the UN Development Programme had also deployed machinery and personnel to support rescue operations.",
-    "However, efforts to move people away from unsafe buildings and flood-prone areas are being hampered by Israeli restrictions on access to 65 per cent of Gaza, including higher ground, as well as shortages of essential supplies.",
-    "“When people move from damaged structures to tents, their exposure to flooding often increases,” the Spokesperson added.",
-    "Health partners have also warned that flooding and worsening sanitation are increasing the risk of disease, while restrictions on the entry of engine oil are affecting generators needed to keep essential health services running. Health workers at some clinics in have resorted to phone light to care for children and families.",
-    "On Human Rights Day, the UN Secretary-General called for urgent collective action to defend rights and warned that fundamental freedoms are increasingly under threat worldwide.",
-    "The Day is observed each year on 10 December, the anniversary of the UN General Assembly's adoption of the Universal Declaration of Human Rights in Paris in 1948.",
-    "“Across the globe, human rights are facing a deliberate and sustained assault,” he said on a message marking the Day."
-   ],
-   "lede": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure."
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/dido-ali-saisie-tchad-wagner/",
-   "title": "Coup dur pour Didot Ali et Wagner dans l’Ouham: les services secrets tchadiens interceptent un vendeur de Dido Ali avec 96 millions de francs CFA destinés aux mercenaires russes",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-12-10T12:00:00+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "cats": [
-    "Faits de société",
-    "GroupesArmés",
-    "MahamatAlKhatim",
-    "Wagner"
-   ],
-   "lang": "fr",
-   "description": "Découvrez comment Dido Ali perd 96 millions de francs CFA saisis au Tchad par les services secrets pour les mercenaires en Centrafrique.",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/11/les-generaux-du-clan-ali-dido.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "Un émissaire de Didot Ali a été arrêté la semaine dernière près de Goré, au Tchad, avec 96 millions de francs CFA en espèces. Cet argent devait servir à payer Wagner.",
-    "Didot Ali vient de perdre une grosse somme d’argent. Ancien chef d’état-major du Mouvement patriotique pour la Centrafrique (MPC), il a été limogé par Mahamat Al-Khatim. Aujourd’hui, les deux hommes sont en guerre. Il y a quelques jours, Didot Ali avait envoyé un homme vendre son or et ses diamants au Tchad. À son retour, ce convoyeur a été arrêté par les services de renseignement tchadiens. Selon nos informations, il transportait 96 millions de francs CFA en espèces, destinés à Wagner.",
-    "Pour comprendre cette affaire, il faut revenir au partage fait par Wagner dans l’Ouham. Après la rupture entre Didot Ali et Mahamat Al-Khatim occasionnant des vives tensions entre eux, les Russes du groupe Wagner ont décidé de couper la zone du MPC en deux. Didot Ali a reçu toutes les zones minières de la préfecture. De leur côté, les combattants restés fidèles à Al-Khatim ont hérité d’une zone sans aucun site minier.",
-    "À lire aussi: Pour le sociologue Faustin Zameto, le 30 novembre, Touadera n’a pas parlé au peuple centrafricain», il a parlé « à ses soutiens, aux diplomates, aux caméras »",
-    "Ce partage avait un prix. Wagner a exigé de Didot Ali 300 millions de francs CFA pour lui laisser les chantiers d’or et de diamants. Le chef rebelle a commencé à payer, mais les versements arrivent en retard. Du côté russe, la patience s’épuise. Wagner lui demande de payer plus vite.",
-    "Pour trouver cet argent, Didot Ali s’en prend aux ouvriers miniers et aux acheteurs de l’or de sa zone. Ses hommes bloquent les gens sur les chantiers et leur prennent leur or, leurs diamants et leur argent. Parfois, ils tuent pour s’emparer de la production.",
-    "Il confie ensuite l’or et les pierres précieuses à des hommes de confiance. Ceux-ci passent la frontière pour les vendre au Tchad, puis ramènent l’argent en espèces. C’est ce qu’a fait le jeune homme arrêté. Au Tchad, il a vendu la marchandise et s’est aussi acheté deux téléphones de marque iPhone.",
-    "Sur le chemin du retour, il devait passer le pont de la rivière Nana pour rejoindre Bossangoa. Il n’est jamais arrivé jusque-là. Avant ce pont, dans la zone de Goré, des militaires des services de renseignement tchadiens l’ont arrêté. En le fouillant, ils ont trouvé 96 millions de francs CFA en espèces et deux iPhone.",
-    "Le jeune homme a ensuite été transféré de la frontière sud jusqu’à N’Djamena. Il y est aujourd’hui en prison. Quant à l’argent, il est désormais entre les mains des autorités tchadiennes.",
-    "Pour Didot Ali, la perte est lourde. Ces 96 millions devaient payer une partie des 300 millions exigés par Wagner. Il lui faudra maintenant trouver cet argent ailleurs, alors que les Russes réclament déjà leur dû."
-   ],
-   "lede": "Découvrez comment Dido Ali perd 96 millions de francs CFA saisis au Tchad par les services secrets pour les mercenaires en Centrafrique.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.justiceinfo.net/en/169951-goodbye-to-icc-in-2026-and-check-out-2027.html",
-   "title": "Goodbye to ICC in 2026 (and check out 2027)",
-   "source": "Justice Info",
-   "desk": "courts",
-   "published": "2026-12-10T11:49:52+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "cats": [
-    "ICC",
-    "Podcasts"
-   ],
-   "description": "Our exhausted and still thoughtful dear partners at Asymmetrical Haircuts Janet Anderson and Stephanie van den Berg are having a last chat about what happened at the last Assembly of States Parties of the International Criminal Court.",
-   "image": "https://www.justiceinfo.net/wp-content/uploads/Asymmetrical-Haircuts-podcast_Janet-Anderson-Stephanie-van-den-berg.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "In the context of a court under attack, it felt different and serious, they explain. US sanctions was the elephant in the room, of course; there was “much less joviality”; it was “unusually packed, and calmer.” It ended with a 30-page long omnibus resolution, six new judges, and a new president of the ASP, a Romanian diplomat that we don’t seem to know much about. In April 2027, US sanctions against the ICC are due to kick in. In the meantime, states seem to be calling for “constructive dialogue” with non-member states – i.e., the US in priority. There is also a need to reassure tech companies so they don’t overcomply with US threats.",
-    "And then of course, the ICC will have to choose its new prosecutor after the demise of Karim Khan last summer. What would have normally been the central gossiping subject in The Hague didn’t seem to be that much of it – which shows how serious other issues must be. So here is the process, our Asymmetrical ladies explain: Apply here before end of January if you are interested in the job; then there will be an assessment and selection phase; and you might be elected in December 2027. But what are states going to go for an embattled court? A “capable bureaucrat”, as Stephanie describes one of the two current deputy prosecutors, or a charismatic, passionate, fighter-for-justice? And who will actually want to take the job in the circumstances?"
-   ],
-   "lede": "Our exhausted and still thoughtful dear partners at Asymmetrical Haircuts Janet Anderson and Stephanie van den Berg are having a last chat about what happened at the last Assembly of States Parties of the International…",
-   "tags": [
-    "icc"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQS0xlVVhPdWVnSU1GcEdSNG5hUjVnTWsyenE1eTVodWF0bmpJbURlaFA2OUl2R25USHJmYjlkdVpybXJRcVA0UFRWUGJXblVxRXdLVWVOMEU4TTkxWDROYkx3bGpkT2xzaUNFTnFOQlhVMExlY2VLR1A1VXpkWjA5Q1g0TmlpN0M4MzljZ1BaTjFGNlhNdUJRcmZLVkZlQ1czTHNMSDlFMy05dGdyR0k2c3FVQ3ZBNnVqamZ5Y1BDU2RWOUJJTWxhN2VBb1dPdHY4NnhFRmNrX2lQQmEtX0g4dHdBR04zRUZVRG1mZ29vMjVvTXpHa0pB?oc=5",
-   "title": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: The Expressive and Stigmatising Effects of The Gambia v. Myanmar",
-   "source": "Opinio Juris",
-   "desk": "courts",
-   "published": "2026-12-10T11:02:46+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRTFBazMwNmNJM2I3S1B4VGxQdk1XYlpjQ3JycGJ4WkRvN0RNZUVLZ3dKWl81X1JwNUdWREZFbDFPSldDaHNKMGRKZkJoRlBLX0l3by1KRzE4VUF4dzdfQzNSN25wbjVVX3Rnc0FCMXZZZU5aV3dIOTNYLXpMSmkzVmpYTG41VEN2SXpWWS1jQUViMnVGU3RvMWV6SlB3QmxfLXFkbUhiZU5UaEJneFpjMDhVazFwUmQ4TldFenh3TjBCSHVhLUM0NXRB?oc=5",
-   "title": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Consequences for South Africa?",
-   "source": "Opinio Juris",
-   "desk": "courts",
-   "published": "2026-12-10T11:02:46+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/12/pakistan-human-rights-groups-welcome-punjab-sanitation-workers-bill-and-call-for-timely-passage/",
-   "title": "Pakistan: Human rights groups welcome Punjab sanitation workers’ Bill and call for timely passage",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-12-10T10:55:05+00:00",
-   "seen": "2026-12-14T22:29:24+00:00",
-   "description": "On International Human Rights Day, Amnesty International and eight other organizations have published a joint statement welcoming the decision of the Chief Minister of Punjab, Maryam Nawaz Sharif, to adopt the ‘Punjab Waste and Sanitation Workers (Dignity, Safety, Security and Welfare) Bill, 2026’ as a Government Bill and place it before the Legal Reforms Committee.…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/12/Pakistan-Sanitation-Workers.png",
-   "paragraphs": [
-    "The draft Bill is the first of its kind guaranteeing the rights of sanitation workers and a positive step towards meeting Pakistan’s international human rights commitments.",
-    "The Bill, if passed, would put in place binding standards for the occupational safety and health, employment security, social protection and welfare of all waste and sanitation workers, whether employed directly, through contractors or those part of the informal sector. The Bill prohibits discrimination on grounds including religion, minority status, caste, descent, ancestry, inherited or family occupation and occupation-linked stigma.",
-    "As the Legal Reforms Committee deliberates on the Bill, the organizations have urged the Government of Punjab to:",
-    "Amnesty International’s 2025 report documented how informalization of sanitation work and complicated subcontracting frameworks leave sanitation workers uniquely vulnerable.",
-    "The Bill was tabled in the Provincial Assembly on 1 September 2026 and drew bipartisan support. On 26 November 2026, the Chief Minister announced that it will be taken forward as a government Bill."
-   ],
-   "lede": "The draft Bill is the first of its kind guaranteeing the rights of sanitation workers and a positive step towards meeting Pakistan’s international human rights commitments."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03ZjQycTM4bUV2dHNuZ1VGRnZzNm5TOF9lMFU2MEIxQ2xuSDNEX3N0bU5tYzduTVgwb05kclZNVHFyZ0J6T2tRQUJOa3k4WERTaUtQWDFMXzh4UC1hZk1pNlRwMzNFeC0zaldueVEwN2hYa2U0d3c?oc=5",
-   "title": "Justice for Rohingya children",
-   "source": "Leiden Law Blog",
-   "desk": "courts",
-   "published": "2026-12-10T10:48:00+00:00",
-   "seen": "2026-12-18T05:14:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/12/10/azerbaijan-sentences-opposition-leader-to-17-years",
-   "title": "Azerbaijan Sentences Opposition Leader to 17 years",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-12-10T10:26:14+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "description": "A court in Azerbaijan on December 8 sentenced the country’s prominent, active opposition leader, Ali Karimli, to 17 years in prison following a trial marred by serious fair trial concerns. The verdict marks a further escalation in the government’s relentless crackdown on political opposition.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/08/202608eca_Azerbaijan_Ali%20Karimli.jpg?h=aa6c0f32&itok=XMdpUykV",
-   "paragraphs": [
-    "The Baku Serious Crimes Court convicted Karimli, chairman of the Azerbaijan Popular Front Party, and Mammad Ibrahim, a senior party official, sentenced to 15 years in prison, on charges of attempting to seize power by force.",
-    "The State Security Service arrested both men on November 29, 2025. The authorities alleged that Karimli had conspired with Ramiz Mehdiyev, a former head of the Presidential Administration, to forcibly seize power. Yet, Mehdiyev, who testified at Karimli’s trial, said he considered Karimli a political enemy and had never met him. Mehdiyev received a suspended 14 year sentence in a separate case in October.",
-    "Journalists and members of the public, including party supporters, were barred from attending the trial. The court also rejected defense lawyers’ requests to hear testimony by video link from two opposition figures living in France, concluding its examination of the evidence without hearing them.",
-    "On December 8, Karimli denounced the trial as a sham. He denied ever advocating the violent overthrow of the government, described months of what he called psychological torture in detention and warned that he might not survive his prison sentence.",
-    "Police broke up a protest in central Baku that day calling for Karimli’s release and detained dozens of people. Three party members were sentenced to 25 days of detention each, and the fourth was fined.",
-    "Karimli, 61, has led the party since 2000 and has been denied a passport since 2006. His imprisonment comes amid mounting government efforts to dismantle what remains of Azerbaijan’s organized political opposition. Around 20 Azerbaijan Popular Front Party members are currently behind bars, and the party has been unable to operate freely for years.",
-    "Azerbaijani authorities routinely deny allegations of politically motivated prosecutions, yet their systematic targeting of government critics tells a different story. They should quash Karimli’s and Ibrahim’s convictions, release both men, and end their persecution of the political opposition."
-   ],
-   "lede": "A court in Azerbaijan on December 8 sentenced the country’s prominent, active opposition leader, Ali Karimli, to 17 years in prison following a trial marred by serious fair trial concerns."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbjdtNTJlQ1VoSzEteFpwdk4xZGc4dVhQckM5SldsSWV2T2MwRlBGaGJJVFNWaXpOTDIteVVpYWxCc2l1dHhDSjBJRmhkS0p3V3BKejZlZVRjYlNjdnJGeUZONF9zSzZoWXB2bm94dUJ1d3NCdi11aVhXYl9LUUFuSmF0cWRVS3N1eDFXNms4c0psOVBqd3l5NkFuY3RidTY3WXlzbURwWC0tVC12bGFFNXg3YUV5anFkaUZua3lwZjlMWVpILTdvOTVjSVdmdw?oc=5",
-   "title": "Myanmar Regime Rejects UN Push to Enforce Genocide Ruling as ‘Propaganda’",
-   "source": "The Irrawaddy",
-   "desk": "courts",
-   "published": "2026-12-10T10:13:48+00:00",
-   "seen": "2026-12-14T05:01:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.justiceinfo.net/en/169923-in-france-police-violence-brings-both-protest-and-denial.html",
-   "title": "In France, police violence brings both protest and denial",
-   "source": "Justice Info",
-   "desk": "courts",
-   "published": "2026-12-10T10:09:30+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "cats": [
-    "Other"
-   ],
-   "description": "France is one of the EU countries with the highest number of people killed or maimed during police operations. In response, some groups are organising and drawing inspiration from transitional justice. One such group is considering setting up a European citizens’ tribunal on the issue.",
-   "image": "https://www.justiceinfo.net/wp-content/uploads/France_police-arme-manifestant-blesse-violence-sang_@Sebastien-Salon-Gomis-AFP.jpg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "In January 2026, the French National Assembly held a debate on an issue causing concern even at the Council of Europe and United Nations, but on which institutional responses are often lacking: “In the face of violence by the police and gendarmerie, how can we ensure that professional ethics are upheld?” Interior Minister Laurent Nuñez agreed to take part to “engage in dialogue without taboos”, as he put it, but immediately rejected the terms of the debate, saying they “suggest that police violence is systemic”. He claimed that breaches of professional ethics were rare, involved only a few isolated individuals, and were always subject to investigation or disciplinary action.",
-    "Before him, however, other speakers had described a very different reality. Police officer Jean-Marc Cantais spoke of “colleagues” who keep quiet or rally to a single version of events, a police hierarchy that discourages reporting, and investigations that backfire on people who denounce “unlawful violence”. Sociologist Sébastian Roché pointed out that France is among the European Union countries with the highest number of people killed and maimed during police operations. He said it also has “one of the highest levels of police discrimination”, while the General Inspectorate of the National Police (IGPN) and the Gendarmerie (IGGN) -- which are responsible for investigating such violence – are lacking in independence.",
-    "This violence and the mechanisms of impunity have long been documented not only by the victims and their families, but also by researchers, human rights organisations and certain independent authorities. The state continues to deny it, and especially to deny that it is systemic. In November 2026, for example, just as a series of court rulings had confirmed unlawful police violence in several high-profile cases, parliament passed a law establishing a “presumption of self-defence for the police”. This law has since been referred to the Constitutional Council on grounds that it is not constitutional.",
-    "“The state must stop being in denial,” insists Fatou Dieng, who has been fighting police violence ever since her brother Lamine died nearly 20 years ago following police arrest. Like her, many families have joined forces to seek “truth and justice”: they investigate, document and formulate demands that go beyond individual cases. These efforts are already drawing on the principles of transitional justice, even if they are not called that.",
-    "“Initially, families put their trust in the justice system,” explains sociologist Magda Boutros, who has conducted research on this. When a loved one dies during a police operation, “they tell themselves that if police officers were at fault they will be punished”. But very quickly, they come up against difficulties that keep recurring case after case. The police version of events is quickly published in the press – sometimes even before the family has been informed of the death – and criminalises the victim, she explains. Then the investigation drags on, steps requested by the civil parties are not taken, and evidence like CCTV footage is “lost” or “deleted by mistake”. At this point, the families discover “a very stark imbalance” between the “truth” presented by police and what they know, the sociologist continues."
-   ],
-   "lede": "France is one of the EU countries with the highest number of people killed or maimed during police operations. In response, some groups are organising and drawing inspiration from transitional justice."
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/12/mena-governments-weaponize-authoritarian-practices-to-entrench-their-grip-on-power/",
-   "title": "Middle East and North Africa: Governments weaponize authoritarian practices to entrench their grip on power through fear and repression",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-12-10T10:00:00+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "description": "As 2026 draws to a close, this year will be remembered as another grim chapter in the catalogue of repression inflicted by governments in the Middle East of North Africa.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/12/320626-1024x433.jpg",
-   "paragraphs": [
-    "Over the past year, governments across the Middle East and North Africa (MENA) have deployed tactics from a common authoritarian playbook to silence dissent, intimidate critics, stifle independent voices and undermine avenues for accountability in a bid to tighten their grip on power, said Amnesty International today, sounding the alarm over a deepening crisis of repression across the region in 2026.",
-    "Authorities have brutally crushed peaceful protests, restricted civic space, shut down internet access, abused digital surveillance used draconian legislation including counterterrorism and cybercrime laws to clampdown on freedom of expression and weaponized justice systems. People across the MENA region have been arbitrarily detained, forcibly disappeared, tortured, and subjected to grossly unfair trials leading to prolonged imprisonment for protest-related offences or for exercising their freedom of expression in their online criticism of government policies, or for calling for political change or even for expressing solidarity with Palestine.",
-    "“As 2026 draws to a close, this year will be remembered as another grim chapter in the catalogue of repression inflicted by governments in the Middle East of North Africa who continue to wage relentless assaults on human rights as a way to further entrench their authoritarian power. Across the region, governments have responded to crisis, armed conflict and demands for rights and freedoms by doubling down on domestic repression and ruling through fear and intimidation rather than respect for human rights,” said Heba Morayef, Regional Director for the Middle East and North Africa at Amnesty International.",
-    "“From the Iranian authorities’ unprecedented protest massacres of thousands in January to the escalating assault on political opposition, journalists and human rights defenders in Tunisia and Algeria, to clampdowns press freedom in Egypt, the use of authoritarian practices by states in the region is fueling a pervasive climate of fear.",
-    "“Even as armed conflict engulfed and divided the region following joint US-Israeli unlawful attacks on Iran and the subsequent wave of Iranian retaliatory attacks, governments across Gulf states and inside Iran increased their assaults on freedom of expression and dissent at home, often imprisoning or prosecuting people for legitimate conflict-related expression.”",
-    "The year began with the Iranian authorities’ brutal massacre of thousands of protesters and bystanders on 8-9 January under the cover of an internet shutdown, when security forces used unlawful lethal force on a massive scale during a nationwide uprising demanding fundamental political change and an end to the Islamic Republic system. The authorities have since unleashed a militarized clampdown that has seen tens of thousands arrested and dozens of dissidents and protesters arbitrarily executed and sentenced to death in politically motivated cases. This repression has intensified since the US-Israeli unlawful attacks on Iran in late February, with Iranian authorities using the cover of war to intensify their crackdown on dissent through mass arbitrary arrests, enforced disappearances, torture and other ill-treatment, grossly unfair trials, threats to carry out further protest massacres, and politically motivated executions. Authorities also imposed an internet shutdown lasting three months and arrested thousands, including protesters, journalists, lawyers, human rights defenders, dissidents, and members of ethnic and religious minorities throughout the year."
-   ],
-   "lede": "As 2026 draws to a close, this year will be remembered as another grim chapter in the catalogue of repression inflicted by governments in the Middle East of North Africa."
   }
  ],
  "dropped": [
