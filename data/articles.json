@@ -1,16 +1,10 @@
 {
- "updated": "2026-12-25T05:55:07+00:00",
+ "updated": "2026-12-25T13:39:40+00:00",
  "briefing": {
-  "headline": "The ICC, Ukraine and the Central African Republic",
-  "period": "Dec 18–24",
-  "made": "2026-12-24T13:53:51+00:00",
+  "headline": "Ukraine, the Central African Republic and the ICC",
+  "period": "Dec 19–25",
+  "made": "2026-12-25T13:39:40+00:00",
   "bullets": [
-   {
-    "text": "On 1 December 2026, in the fourth round of voting, the Assembly of States Parties elected Justice Njoki Ndung’u of Kenya’s Supreme Court to the last of six vacant seats on the International Criminal Court, by 82 votes…",
-    "source": "Opinio Juris",
-    "url": "https://opiniojuris.org/2026/12/23/electing-a-judge-is-the-easy-part-what-justice-ndungus-election-asks-of-kenya/",
-    "theme": "the ICC"
-   },
    {
     "text": "The establishment of the Special Tribunal for the Crime of Aggression against Ukraine marks a significant development in the international community’s response to Russia’s use of force against Ukraine.",
     "source": "EJIL:Talk!",
@@ -18,32 +12,67 @@
     "theme": "Ukraine"
    },
    {
-    "text": "Deux mois après leur arrestation, les cinq leaders de la société civile centrafricaine sont toujours détenus.",
-    "source": "Radio Ndeke Luka",
-    "url": "https://www.radiondekeluka.org/110286-dossier-du-jour-un-elan-de-solidarite-en-faveur-des-cinq-leaders-de-la-societe-civile-detenus",
+    "text": "En cette Journée internationale des droits de l’homme, célébrée le 10 décembre, la Ligue centrafricaine des droits de l’Homme livre un constat accablant sur la situation des droits humains en République centrafricaine.",
+    "source": "Corbeau News Centrafrique",
+    "url": "https://corbeaunews-centrafrique.org/les-conditions-de-vie-des-prisonniers-dans-nos-prisons-ne-sont-plus-de-nature-a-garantir-quils-sortiront-vivants-joseph-bindoumi-le-systeme-carceral-de-la-septieme-republique-entre-tuberculose-e/",
     "theme": "the Central African Republic"
    },
    {
-    "text": "The French Republic, a State Party to the Rome Statute of the International Criminal Court (ICC) since 2000, has made a voluntary contribution of EUR 100,000 to the Trust Fund for Victims (TFV), reaffirming its…",
-    "source": "International Criminal Court",
-    "url": "https://www.icc-cpi.int/news/france-makes-voluntary-contribution-eur-100000-trust-fund-victims-icc",
-    "theme": "victims and reparations"
-   },
-   {
-    "text": "Yielding to U.S. demands would severely curtail the Court's ability to bring cases while shielding war criminals based on their nationality.",
-    "source": "Just Security",
-    "url": "https://www.justsecurity.org/179229/rubios-end-state-icc-damaging/?utm_source=rss&utm_medium=rss&utm_campaign=rubios-end-state-icc-damaging",
-    "theme": "arrest warrants"
+    "text": "On 1 December 2026, in the fourth round of voting, the Assembly of States Parties elected Justice Njoki Ndung’u of Kenya’s Supreme Court to the last of six vacant seats on the International Criminal Court, by 82 votes…",
+    "source": "Opinio Juris",
+    "url": "https://opiniojuris.org/2026/12/23/electing-a-judge-is-the-easy-part-what-justice-ndungus-election-asks-of-kenya/",
+    "theme": "the ICC"
    },
    {
     "text": "À l’occasion de la Journée internationale des personnes migrantes, l’Organisation mondiale contre la torture (OMCT) et la Fédération (…)",
     "source": "FIDH",
     "url": "https://www.fidh.org/fr/themes/defenseurs-des-droits-humains/rdc-des-besoins-urgents-de-protection-des-defenseur-es-des-droits",
     "theme": "migrants and refugees"
+   },
+   {
+    "text": "Congress should reform the International Emergency Economic Powers Act to strengthen humanitarian protections and guard against corruption.",
+    "source": "Just Security",
+    "url": "https://www.justsecurity.org/166983/reinvention-blueprint-no-8-sanctions-authority/?utm_source=rss&utm_medium=rss&utm_campaign=reinvention-blueprint-no-8-sanctions-authority",
+    "theme": "sanctions"
+   },
+   {
+    "text": "The French Republic, a State Party to the Rome Statute of the International Criminal Court (ICC) since 2000, has made a voluntary contribution of EUR 100,000 to the Trust Fund for Victims (TFV), reaffirming its…",
+    "source": "International Criminal Court",
+    "url": "https://www.icc-cpi.int/news/france-makes-voluntary-contribution-eur-100000-trust-fund-victims-icc",
+    "theme": "victims and reparations"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://corbeaunews-centrafrique.org/les-conditions-de-vie-des-prisonniers-dans-nos-prisons-ne-sont-plus-de-nature-a-garantir-quils-sortiront-vivants-joseph-bindoumi-le-systeme-carceral-de-la-septieme-republique-entre-tuberculose-e/",
+   "title": "Les conditions de vie des prisonniers dans nos prisons ne sont plus de nature à garantir qu’ils sortiront vivants: Joseph Bindoumi, le système carcéral de la septième République, entre tuberculose et surpopulation à Ngaragba, est devenu une machine à tuer.",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-25T11:00:00+00:00",
+   "seen": "2026-12-25T13:39:40+00:00",
+   "cats": [
+    "Droits de l'homme"
+   ],
+   "lang": "fr",
+   "description": "En cette Journée internationale des droits de l'homme, célébrée le 10 décembre, la Ligue centrafricaine des droits de l'Homme livre un constat accablant",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/Joseph-Bindoumi-President-de-la-ligue-centrafricaine-de-droit-de-lhomme.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "En cette Journée internationale des droits de l’homme, célébrée le 10 décembre, la Ligue centrafricaine des droits de l’Homme livre un constat accablant sur la situation des droits humains en République centrafricaine. Son président, Joseph Bindoumi, cite parmi les défis majeurs auxquels le gouvernement reste confronté les libertés d’aller et venir, d’opinion et d’association, mais surtout le respect des droits des détenus à la maison d’arrêt de Ngaragba.",
+    "Invité à dresser la liste des violations enregistrées cette année par son organisation, Joseph Bindoumi n’hésite pas: le premier scandale, ce sont les conditions de détention. « Ce que nous avons principalement constaté, ce sont des conditions de détention des citoyens. Nous avons remarqué que les conditions de vie des prisonniers dans nos prisons ne sont plus de nature à garantir qu’ils sortiront vivants », affirme-t-il. Et de préciser que de graves maladies, comme la tuberculose, peuvent évoluer dans les grandes prisons, à l’image de Ngaragba et du camp du Roux. Pour lui, la prison a cessé d’être un lieu de rééducation: « Nous croyons que la prison ne soit plus un endroit où les gens peuvent aller et puis être rééduqués pour devenir des citoyens de demain. »",
+    "Le président de la LCDH pointe ensuite une autre dérive: des citoyens sont aujourd’hui incarcérés pour avoir simplement manifesté leur droit à exercer leur association. Liberté d’association, liberté de communiquer, liberté d’aller et venir: autant de droits bafoués, selon lui. Il concède au gouvernement un effort, celui d’avoir autorisé la marche de l’opposition comme celle de la majorité, mais exige que les associations, à commencer par la Ligue centrafricaine des droits de l’homme, puissent exercer librement leur mission de parler de la vie humaine.",
+    "Se définissant comme un collaborateur de l’État et une veille citoyenne, Joseph Bindoumi formule ses recommandations avec gravité. Il demande au gouvernement de faire attention aux droits de la vie, quelles que soient les conditions, afin que le citoyen, dès qu’il sera sûr que son pays le protège, ait envie de rester et de vivre dans ce pays-là. Il avertit: il faut faire attention à ce que le Centrafricain ne soit pas un jour amené à quitter son pays parce qu’il ne réussit pas à trouver à manger, parce que ses enfants ne réussissent pas à partir correctement à l’école, parce que, quand il est malade, il ne peut pas se soigner correctement. Le gouvernement, conclut-il, doit entrer dans la protection des droits humains et prendre les gardes nécessaires pour améliorer ces situations.",
+    "À lire aussi: « Ils se sont mis à danser. Sur quel rythme? »: pour Oumar Ousmane, le gouvernement qui danse pendant que le peuple crève de faim, c’est l’indécence érigée en art de gouverner",
+    "À lire aussi: Alcool frelaté au bureau et dérives comportementales: Le profil inquiétant du médecin-chef de Ngakobo",
+    "Note: les deux premiers groupes sont réservés uniquement aux publications officielles du CNC"
+   ],
+   "lede": "En cette Journée internationale des droits de l’homme, célébrée le 10 décembre, la Ligue centrafricaine des droits de l’Homme livre un constat accablant sur la situation des droits humains en République centrafricaine.",
+   "tags": [
+    "car"
+   ]
+  },
   {
    "url": "https://corbeaunews-centrafrique.org/les-tracasseries-et-prelevements-illicites-persistent-sur-les-axes-le-dictateur-touadera-avoue-que-ses-propres-agents-ranconnent-les-centrafricains-mais-ne-sanctionne-personne/",
    "title": "« Les tracasseries et prélèvements illicites persistent sur les axes »: le dictateur Touadéra avoue que ses propres agents rançonnent les Centrafricains, mais ne sanctionne personne",
@@ -5914,6 +5943,20 @@
    "lede": "When Tonga’s only international submarine cable failed in January 2022, the country was cut off from the global internet for five weeks."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Z1h5bGhLenRHUkdDbjVXQmx3enVYS2dINHlNTWxZd0pKb0NUMzhNUlo5alpZbUVrVldNQkNyT3BxdHpvZGNfYkxrVFoxN3AtRWxSMWFhcW5nMlk?oc=5",
+   "title": "Central African Republic: Landmark Convictions in Central African Republic",
+   "source": "allAfrica.com",
+   "desk": "car",
+   "published": "2026-12-16T08:00:00+00:00",
+   "seen": "2026-12-25T13:39:40+00:00",
+   "tags": [
+    "car"
+   ],
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3Qk96SkYyREpYTUl4Q0t2clptQUJmTEptd3FiM1p1TmpCcTltWlZGR05LUWNjdnUzaGV0b19WZlcwZWpFYU1KbzFCQUpwSjROeXA4bnBRTkxQOXhWYVM0aGlFa3h3VTdEOUc2ci1GTFZyY1RoUTAzVWtycWY2YUE?oc=5",
    "title": "In Depth: The Yesha Council",
    "source": "NewsCord",
@@ -6871,6 +6914,17 @@
     "À cette heure, le juge ne les avait pas encore entendus. Les leaders sont arrivés au tribunal vers 14 heures. Leur audition a duré de 16 heures à 20 heures environ."
    ],
    "lede": "Arrestation, transfert, mandat de dépôt: l’affaire des cinq leaders de la société civile est politique. Le juge Moralie Ananias Rebendji en a exécuté la partie judiciaire, sur commande."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTmNRUmpZc2xKQmtDb0hCUk9JbXBTTVdoNEFfaXNEeXJMcHhNdUx6dEVzMzJfbjlndHVjZWlGR04xcjd2aVd4bV96RUdhV1ZvMGR6eFpTUHFaZWtQSVJYVTVZQTFRbkV2ZTMzZmFCZWtGNkNTZGR4c1lrUk4xUEZDOXdlVXBDeEMz?oc=5",
+   "title": "Germany says ICJ genocide ruling prejudices its case regarding Gaza",
+   "source": "Gossip Lanka News",
+   "desk": "courts",
+   "published": "2026-12-15T09:30:00+00:00",
+   "seen": "2026-12-25T13:39:40+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://opiniojuris.org/2026/12/15/symposium-on-propaganda-for-war-reflections-on-war-propaganda-and-free-expression-standards/",
@@ -8278,6 +8332,17 @@
    "lede": "The Kenyan Supreme Court recently heard arguments in the case of Sagaray & 3 others v. Republic, following the Court of Appeal’s decision of 7 March 2025."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONWpjRGMwWU9UNVFsUDNVdDJiQURiU1REa2tIeUl5dmNmQi1lNXNYTnFWbFVsNHBjOWkwWDZXS1JZaElmdjA1eVBMWnhMMmZ2Ym9PNFFHYmh1ZDM1Z1B2WVM1a1dhNWNlS2VFYmg1Rm13aXE2OHZsMjY0VWNrSEZMR0pMcjFDdlNHR3RMYjhmVjlLYjc0ZjU0YlRTYWc3VVlpdVZoY1B3QjRUYmFKZFBnTzVKM0k?oc=5",
+   "title": "UN Ruling on Myanmar's Rohingya Genocide Requires Immediate Action: House",
+   "source": "RRI.co.id",
+   "desk": "courts",
+   "published": "2026-12-14T08:00:00+00:00",
+   "seen": "2026-12-25T13:39:40+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3RYSnRKSTREZHF5MC1oa1NZTDVEN3MycldoWjc5ZFRpYnVFeExndENpaVM0VE9vZXpWSEt4cmFIa1ZDSTh3Rk5BeVVtT3Z2MTdNT01KaG9JMlJlbEJ2NDZKYXFwNVJTUjNGZTAtQjFGV0VJZVd3dThTTzFNWUkzUnkxenp5NjZOV1FOUjZldDdqRTV0NllpTV9va1pDelB5T2NJMEpIcDFhQQ?oc=5",
    "title": "UN probe detects hate speech spike since Myanmar genocide ruling",
    "source": "The Straits Times",
@@ -8760,6 +8825,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHNkcDhpZ3p2anBtUzRMb2R1WjBFcjdXUjFUaDVqRGltbHdlMWluR0lPeGNkVVh0c1pkZHFHTHVPU2hLNWtHUXRqU2J2Q2xhSVhKaGZvR2RKanNLQkUwdVk1S2lJSnFsTDlVU2VjSWVpUTJHYWl5MS0xZEdINExPMVc4NGJTZTdYNlRGa1Z5NnNtc3J1ZkR2RkZHM0pnOWR6cUHSAacBQVVfeXFMTkdZU0h3LUQ5MlZOdUV3SWl2LUdfWXdMR0NPS0Uwdk1qN0pCdWVZMVRhMzJTY1hpTTZIMngtX2Z1RmtSczNLZkMyNDNQTWF0TFlDUHNzdWhGYi11dndjclliQWEzWlJiRXNSSjhpd2s4NGpfUnczZHJNRldPVEJmVndqSkY5Sk5jMm9zN3dNMTR0VWJGdDZMMHZuQmdDWVpGazdfOC1jeUU?oc=5",
+   "title": "Myanmar genocide ruling exposes limits of international law",
+   "source": "Inquirer.net",
+   "desk": "courts",
+   "published": "2026-12-13T06:59:00+00:00",
+   "seen": "2026-12-25T13:39:40+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://corbeaunews-centrafrique.org/centrafrique-un-minibus-de-la-compagnie-pacifique-accidente-a-zawa-un-autre-accident-frappe-le-vehicule-transportant-les-passagers-blesses/",
    "title": "Centrafrique: un minibus de la compagnie Pacifique accidenté à Zawa, un autre accident frappe le véhicule transportant les passagers blessés",
    "source": "Corbeau News Centrafrique",
@@ -8835,6 +8911,17 @@
    "desk": "courts",
    "published": "2026-12-12T13:33:47+00:00",
    "seen": "2026-12-23T13:40:58+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGlwMk5mWE5QUW1jc2ExRXB4X2N0WmpYZDVDWjZKZDA5RmxEMzU2THZKak4ybW9WdzFlbmV0bEUtUUlXMmZjRGJXR0dhUDh1UklubThVTTEzTmQyOFBoaTJ6QW1qOXFrRGg0MkRYNmJEUEJHRXpZc3RJMktuSDdiYUpPQ0tmUXNQZVloQVY2RUZHaVhNLWdRRXJWTWlkQktIOUxiWnByY0FDOTFRM29DWTJZQ29WMmJoQXYtcXM2OEgwUldzaHZN?oc=5",
+   "title": "Kurti: ICJ opinion puts an end to claims against Kosovo's statehood",
+   "source": "Bota Sot",
+   "desk": "courts",
+   "published": "2026-12-12T13:32:34+00:00",
+   "seen": "2026-12-25T13:39:40+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -9991,133 +10078,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/12/10/china-new-xinjiang-rules-entrench-ideological-control",
-   "title": "China: New Xinjiang Rules Entrench Ideological Control",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-12-10T22:00:00+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "description": "The Chinese government’s new regulations in Xinjiang codify policies that seek to erode Uyghur and other ethnic cultural and religious identities in everyday life.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612asia_china_Peyzawat%20Bilingual%20High%20School%20.jpg?h=9eb0d413&itok=z2GU35FM",
-   "paragraphs": [
-    "(Tokyo) – The Chinese government’s new regulations in Xinjiang codify policies that seek to erode Uyghur and other ethnic cultural and religious identities in everyday life, Human Rights Watch said today. The Family Education and Promotion Regulation took effect on December 1, 2026, while the revised Regulation on Spoken and Written Language Work will take effect on January 1, 2027.",
-    "These regional regulations follow on the national Law on Promoting Ethnic Unity and Progress, which became effective in July. This law, promoted by Chinese President Xi Jinping, provides a broad legal framework to justify longstanding repression and forced assimilation of the country’s ethnic and religious minorities.",
-    "“The Chinese government is codifying policies in Xinjiang that further marginalize the practice of Islam and Turkic language use in public spaces and even at home,” said Yalkun Uluyol, China researcher at Human Rights Watch. “The next generation of Uyghurs will be denied their right to learn their language, heritage, and religion when organizations, schools, and even parents are required to promote Han Chinese culture.”",
-    "Xinjiang officials at a November 12 news conference said the Family Education and Promotion Regulation turns education at home from a “family matter” into a “state matter.” While the regulation includes legitimate child protection measures such as those against sexual abuse, it also extends government ideological control, surveillance, and forced assimilation.",
-    "The regulation requires “identification with the great motherland” in family education (article 3). It mobilizes not only public offices and education departments but also parents and society toward this goal by “working together to educate and guide minors to love the Communist Party… [and] learn and use the national common language [Mandarin]” (article 20). The same article also requires providing children with “education of atheism and anti-separatism.” It also bans any organization or individual from “organizing, inducing, coercing, or forcing minors to believe in religion or participate in religious activities.”",
-    "The regulation also requires schools to monitor children’s “ideological attitude and psychological well-being” (article 13) and local organizations to conduct “regular visits and comprehensive screening” of families, deliver “guidance,” and report findings to the government (articles 18 and 24). Parents or guardians who “fail to fulfill or improperly fulfill” their family education responsibilities may face “criticism, education, or admonition” from local authorities (article 30).",
-    "Xinjiang authorities have enforced regulations prohibiting parents from providing religious education to children at home as early as 2005. However, the new rules’ imposition of atheist education, prohibition on raising children with religious beliefs, and instructions on state surveillance of families all go beyond the national 2022 Family Education Promotion Law and escalate the assault on religious freedom in Xinjiang, Human Rights Watch said. The regulation also deprives Uyghur, Kazakh, and other Turkic children of their cultural, linguistic, and religious heritage."
-   ],
-   "lede": "The Chinese government’s new regulations in Xinjiang codify policies that seek to erode Uyghur and other ethnic cultural and religious identities in everyday life."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04Z0FXZ0dENzlGX3VvZ0kzdDlFQVEwZ3JzeVAyUHRZbEpqMWdBZlEyWGVXTElleGN0MWxxUWNUbnZ0Y2ptaGJRLXJlR0IzTWpha0Z3cGFhSQ?oc=5",
-   "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-   "source": "UN News",
-   "desk": "courts",
-   "published": "2026-12-10T20:36:38+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.justsecurity.org/81789/russias-eliminationist-rhetoric-against-ukraine-a-collection/?utm_source=rss&utm_medium=rss&utm_campaign=russias-eliminationist-rhetoric-against-ukraine-a-collection",
-   "title": "Tracking Russia’s Eliminationist Rhetoric Against Ukraine",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-10T19:48:02+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "cats": [
-    "Armed Conflict",
-    "Atrocities",
-    "Human Rights",
-    "International Justice",
-    "International Law",
-    "Law of Armed Conflict/IHL",
-    "Russia-Ukraine",
-    "Trackers"
-   ],
-   "description": "Updating a tracker of persistent rhetoric by Russian leaders and their associates that may constitute evidence of genocidal intent.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2022/06/GettyImages-1239718685-1-e1654371849703.jpg",
-   "paragraphs": [
-    "Legal and policy experts and historians for the U.S. Congressional Research Service, the Raoul Wallenberg Centre for Human Rights with New Lines Institute for Strategy and Policy, Ukraine’s National University of Kyiv-Mohyla Academy, and Harvard Law School’s International Human Rights Clinic with the International Partnership for Human Rights – all have noted a pattern since Russia’s February 2022 invasion of Ukraine: persistent rhetoric by Russian leaders and their associates that goes far beyond the ordinary bounds of verbal hostilities towards a wartime enemy, and may constitute evidence of genocidal intent.",
-    "A number of such reports and briefs have cited Just Security’s chart below, which documents more than 500 examples of eliminationist rhetoric against Ukraine by Russian government officials, media commentators, and other public figures close to the Kremlin since the February 2022 invasion. The resource records genocidal, dehumanizing themes appearing to express an intent to eliminate the Ukrainian nation. The invective occurs in addresses, news articles, and social media posts issued by no less than Russian President Vladimir Putin, Deputy Chairman of Russia’s Security Council Dmitry Medvedev (a former Russian president and prime minister), and Minister of Foreign Affairs Sergey Lavrov, as well as Patriarch and Russian Orthodox Bishop Kirill of Moscow, Russian State TV presenter Vladimir Solovyov, and Zakhar Vinogradov, editor-in-chief of the state-owned publication Ukraina.ru, among others.",
-    "Alongside the intensifying bombardments across Ukraine in more than three years of full-scale war, the clear and pervasive Russian rhetoric “compels us to conclude that the Russian Federation has not only continued but escalated its efforts to commit genocide,” wrote Kennesaw State University Professor Kristina Hook and four legal advisers in a July 2023 report for New Lines and the Wallenberg Centre, updating an analysis they issued in May 2022.",
-    "A legal memorandum to Ukraine’s Office of the Prosecutor General from Harvard’s International Human Rights Clinic (IHRC) and the International Partnership for Human Rights (IPHR) stated, “Russian officials’ declared intent is to target the Ukrainian nation, both physically and ideologically, and eliminate any manifestation of its collective identity.”",
-    "Long before the February 2022 invasion and even prior to Putin’s 2014 capture of Ukraine’s Crimean Peninsula, analysts had noted the threatening rhetoric against Ukraine by the Russian president and figures within his control. Dating at least to 2008 or 2009, increasingly hostile language laid the groundwork for rejecting Ukraine’s existence as a state, a national group, and a culture.",
-    "In May 2022, Beth Van Schaack, then-U.S. ambassador-at-large for global criminal justice, observed to the Senate Foreign Relations Committee in response to a question about the Russian atrocities coming to light in Ukraine, “Some of the genocidal rhetoric that we’re hearing out of Russia is extremely worrying.”"
-   ],
-   "lede": "Updating a tracker of persistent rhetoric by Russian leaders and their associates that may constitute evidence of genocidal intent."
-  },
-  {
-   "url": "https://www.fidh.org/es/temas/defensores-de-derechos-humanos/guatemala-persecucion-penal-contra-la-defensora-indigena-maya",
-   "title": "Guatemala: Persecución penal contra la defensora indígena maya kaqchikel Nanci Sinto",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-12-10T18:12:29+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "description": "Ginebra-París, 10 de diciembre de 2026. El Observatorio para la Protección de las Personas Defensoras (OMCT-FIDH) expresa su profunda preocupación (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/generique__justice_sitefidh-955a9.png?1796926233",
-   "paragraphs": [
-    "Ginebra-París, 10 de diciembre de 2026. El Observatorio para la Protección de las Personas Defensoras (OMCT-FIDH) expresa su profunda preocupación por la persecución penal contra Nanci Sinto, mujer indígena maya kaqchikel y defensora de derechos humanos. Ante la proximidad de la sentencia y la solicitud del Ministerio Público de imponerle seis años de prisión, el Observatorio advierte sobre los riesgos de utilizar el aparato judicial como mecanismo de criminalización, intimidación y castigo contra quienes ejercen su derecho a la protesta social.",
-    "Nanci Sinto es una mujer maya kaqchikel y defensora de derechos humanos en Guatemala que fue criminalizada por su participación en las protestas del 21 de noviembre de 2020 contra el Gobierno. Se le acusa del delito de depredación de bienes culturales, por una supuesta pinta realizada en el Congreso de la República.",
-    "Aunque en junio de 2022 se decretó el sobreseimiento del caso por falta de pruebas suficientes, en agosto de ese mismo año se revocó esta decisión. En marzo de 2023 se ordenó la apertura a juicio; sin embargo, la tramitación de diversos recursos y acciones de amparo presentados por la defensa retrasó su celebración durante más de tres años. Finalmente, el juicio oral contra la defensora comenzó en septiembre de 2026, casi seis años después de los hechos. La Fiscalía y la representación del Congreso han solicitado seis años de prisión. Al 10 de diciembre de 2026, el proceso se encuentra en su fase final, pendiente de sentencia y su defensa presentará sus alegatos finales el 14 de diciembre de 2026.",
-    "La prolongada persecución penal contra la defensora indígena maya kaqchikel evidencia los riesgos de utilizar el sistema de justicia como mecanismo de castigo, intimidación y restricción del derecho a la protesta social. Desde el Observatorio denunciamos que el caso podría constituir una forma de criminalización de la protesta social y de la libertad de expresión.",
-    "El Observatorio señala que la criminalización no comienza con una condena. Los procesos penales prolongados pueden convertirse, por sí mismos, en mecanismos de castigo y violencia institucional. Durante años, Nanci Sinto ha enfrentado la incertidumbre, el desgaste y la amenaza de privación de libertad derivados de un proceso judicial que ha suscitado serios cuestionamientos sobre el respeto de sus garantías fundamentales. Estas prácticas no solo afectan a las personas procesadas, sino que generan un efecto intimidatorio sobre comunidades y movimientos sociales, desalentando la participación ciudadana y debilitando el ejercicio colectivo de la defensa de los derechos humanos.",
-    "El Observatorio subraya que la criminalización de Nanci Sinto debe analizarse también desde una perspectiva de género e interseccionalidad. Como mujer indígena maya kaqchikel, enfrenta condiciones de discriminación histórica y racismo estructural que agravan los impactos de la persecución penal. En un contexto de restricciones al espacio cívico en Guatemala, su caso refleja los riesgos particulares que enfrentan las mujeres indígenas que cuestionan el poder y defienden los derechos de sus comunidades."
-   ],
-   "lede": "Ginebra-París, 10 de diciembre de 2026. El Observatorio para la Protección de las Personas Defensoras (OMCT-FIDH) expresa su profunda preocupación (…)"
-  },
-  {
-   "url": "https://www.fidh.org/fr/themes/defenseurs-des-droits-humains/tunisie-liberez-saadia-mosbah-la-solidarite-n-est-pas-un-crime",
-   "title": "Tunisie: Libérez Saâdia Mosbah, la solidarité n'est pas un crime",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-12-10T17:27:01+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "description": "DÉCLARATION CONJOINTE – JOURNÉE INTERNATIONALE DES DROITS HUMAINS – 10 décembre 2026 Nous, organisations soussignées, exprimons notre solidarité (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/tunisia_saadiah_mosbah_sitefidh-65894.png?1796923595",
-   "paragraphs": [
-    "Nous, organisations soussignées, exprimons notre solidarité avec Saâdia Mosbah et sa famille et demandons sa libération immédiate et inconditionnelle. Sa détention est emblématique d’une répression plus large visant les ONG humanitaires, les défenseur·e·s des droits humains et les organisations de la société civile en Tunisie, marquée par des arrestations, des détentions arbitraires et des poursuites judiciaires qui criminalisent la solidarité, l’action humanitaire et la lutte contre le racisme.",
-    "Saâdia Mosbah, fondatrice de l’ONG tunisienne M’nemty, est détenue depuis plus de deux ans et condamnée à huit ans de prison. Elle a consacré sa vie à la lutte contre le racisme et les discriminations raciales, ainsi qu’à la défense des droits et de la dignité des personnes en situation de vulnérabilité. Sa condamnation et son maintien en détention envoient un signal alarmant à toutes celles et tous ceux qui œuvrent en faveur de l’égalité, de la non-discrimination et des droits fondamentaux.",
-    "Le 2 septembre 2026, le Groupe de travail des Nations Unies sur la détention arbitraire (GTDA) a conclu que la détention de Saâdia Mosbah était arbitraire au regard de quatre des cinq catégories de son cadre juridique d’évaluation de la détention arbitraire. Cette conclusion confirme la gravité des violations qui sous-tendent son maintien en détention et souligne la nécessité de sa libération immédiate.",
-    "La solidarité doit être protégée, et non persécutée. « J’ai fait honneur à mon pays, même derrière les barreaux. Je plaide coupable d’être humaine! » – Saâdia Mosbah, dans une lettre écrite depuis sa prison.",
-    "Nous appelons les autorités tunisiennes à la libérer immédiatement et sans condition, et à garantir le plein respect de ses droits fondamentaux. Le maintien en détention de Saâdia Mosbah reflète la dégradation plus générale de l’espace civique en Tunisie. Nous exhortons les autorités tunisiennes à mettre fin à la criminalisation des activités humanitaires et de défense des droits humains légitimes, à annuler les condamnations visant les acteurs de la société civile, à libérer toutes les personnes détenues arbitrairement et à garantir les libertés d’association et d’expression.",
-    "La Tunisie doit respecter ses obligations au titre des cadres internationaux et régionaux relatifs aux droits humains, notamment le Pacte international relatif aux droits civils et politiques, la Charte africaine des droits humains et des peuples et la Convention internationale sur l’élimination de toutes les formes de discrimination raciale. Son adhésion à la Déclaration pour la protection du personnel humanitaire doit se traduire par des mesures nationales concrètes visant à protéger les travailleurs et travailleuses humanitaires.",
-    "L’Union européenne et ses États membres doivent également agir. En tant que partenaires clés de la Tunisie, ils ont à la fois la responsabilité et les moyens d’engager une action diplomatique coordonnée et soutenue afin d’obtenir la libération immédiate de Saâdia Mosbah, de mettre fin aux poursuites judiciaires et d’annuler les condamnations visant des activités humanitaires et de défense des droits humains légitimes. La coopération entre l’Union européenne et la Tunisie doit être fermement fondée sur le respect des obligations internationales en matière de droits humains et de l’article 2 de l’accord d’association UE-Tunisie."
-   ],
-   "lede": "DÉCLARATION CONJOINTE – JOURNÉE INTERNATIONALE DES DROITS HUMAINS – 10 décembre 2026 Nous, organisations soussignées, exprimons notre solidarité (…)"
-  },
-  {
-   "url": "https://www.fidh.org/en/issues/human-rights-defenders/shrinking-space-for-civil-society/report-the-human-and-psychosocial-cost-of-defending-human-rights-in",
-   "title": "[Report] The Human and Psychosocial Cost of Defending Human Rights in Latin America",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-12-10T16:41:44+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "description": "According to a new report by the Observatory (OMCT and FIDH), the shrinking of civic space is profoundly affecting the health and relationships of (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/michelle_guimaraes_-_pexels_com-2-394b9.png?1796920877",
-   "paragraphs": [
-    "According to a new report by the Observatory (OMCT and FIDH), the shrinking of civic space is profoundly affecting the health and relationships of human rights defenders and their organisations.",
-    "Geneva and Paris, December 10, 2026. The World Organisation Against Torture (OMCT) and the International Federation for Human Rights (FIDH), within the framework of the Observatory for the Protection of Human Rights Defenders, today release their new report, Under Siege, Democratic Backsliding: The Closure of Civic Space and the Cost of Defending Human Rights. Drawing on interviews, focus groups and workshops with human rights defenders, victims and organisations in countries including Guatemala, El Salvador, Ecuador, Peru, Mexico and Nicaragua, as well as reflections, experiences and contributions from human rights defenders in Colombia, Venezuela, Honduras and Chile, the report documents how democratic backsliding and the shrinking of civic space are profoundly affecting the lives, health and collective efforts of those defending human rights across the region.",
-    "“When human rights defenders are targeted, the harm never stops with the individual: it extends to their families and communities. Fear is deliberately wielded as a tool of control, but this report shows that collective care and solidarity remain powerful forces that no authoritarian regime has managed to extinguish”, says Stéphanie David, OMCT Secretary General.",
-    "The report adopts a psychosocial perspective that goes beyond mental health and physical security to shed light on the broader impact of violence. Attacks are intended not only to harm individuals but also to fracture community ties, weaken organisations, and instil fear as a form of social control. Data from the report itself, together with findings from partner organisations’ platforms and reports cited in its pages, illustrate the scale of this phenomenon:",
-    "– From 2024 to 2026, the Observatory has issued more than 250 alerts and urgent statements regarding situations of risk faced by human rights defenders in Latin America. – In Argentina, the criminalisation of protest, the targeting of social organisations and attacks on judicial independence are escalating, undermining civic space and human rights protections. – In El Salvador, the closure of civic space is deepening through the criminalisation of human rights defenders and new restrictions on civil society, forcing at least 130 human rights defenders and journalists into exile in 2025. – In Ecuador, the criminalisation of human rights work, attacks against defenders and restrictions on civic space have intensified amid growing militarisation and the erosion of the rule of law. – In Guatemala, nearly 110 Guatemalan justice operators, lawyers and women human rights defenders have been forced into exile since 2021. – In Mexico, searching for a disappeared loved one or defending land and the rights of Indigenous Peoples can cost people their freedom or even their lives. – In Peru, organisations face restrictions on their ability to litigate cases, with potential fines of up to USD 200,000."
-   ],
-   "lede": "According to a new report by the Observatory (OMCT and FIDH), the shrinking of civic space is profoundly affecting the health and relationships of (…)"
   }
  ],
  "dropped": [
