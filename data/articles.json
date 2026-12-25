@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:58:11+00:00",
+ "updated": "2026-12-25T00:12:01+00:00",
  "briefing": {
   "headline": "The ICC, Ukraine and the Central African Republic",
   "period": "Dec 18–24",
@@ -120,6 +120,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42X0dEc01sWGZFd3lablR6d0JaYXFBQXU1UHpwb1cxY21UajJSajNlaDQ3V0JOc0RveFdQNWh1YVVRT1ctTk5GZEdmU3lkbVIxNW9lNWRjZHhNdHR0bmZMMU0ybzZVeG92UWM0WVg0VThzVnp2Z0tWSXpPb1duUEE?oc=5",
+   "title": "Andy Burnham told Israel to address the 'dire humanitarian situation in Gaza' in first phone call with new PM",
+   "source": "NewsCord",
+   "desk": "courts",
+   "published": "2026-12-24T10:13:23+00:00",
+   "seen": "2026-12-25T00:12:01+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://corbeaunews-centrafrique.org/armel-sayo-justice-centrafrique/",
    "title": "La subordination du pouvoir judiciaire au pouvoir exécutif, les notions d’atteinte à la sûreté de l’État, de comploteur, de terroriste, de criminel en RCA… des qualifications à géométrie variable au service du pouvoir",
    "source": "Corbeau News Centrafrique",
@@ -154,6 +165,38 @@
    "tags": [
     "car"
    ]
+  },
+  {
+   "url": "https://www.ejiltalk.org/lesson-learnt-some-preliminary-thoughts-on-the-legality-of-the-proposed-rwanda-return-partnership/",
+   "title": "Lesson Learnt? Some Preliminary Thoughts on the Legality of the Proposed Rwanda ‘Return’ Partnership",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-24T08:00:03+00:00",
+   "seen": "2026-12-25T00:12:01+00:00",
+   "cats": [
+    "Borders",
+    "European Union",
+    "Human Rights",
+    "International Organizations",
+    "Refugee Law",
+    "Rwanda",
+    "EU-Rwanda agreement on migrant return hub",
+    "Migration and Economic Development Partnership"
+   ],
+   "description": "On 16-17 November 2026, the Vienna Migration Conference was held, organised by the International Centre for Migration Policy Development. Five European Union (‘EU’) Member States, Germany, Denmark,…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.ejiltalk.org/wp-content/uploads/2020/04/eu_flagss_0.jpg",
+   "paragraphs": [
+    "On 16-17 November 2026, the Vienna Migration Conference was held, organised by the International Centre for Migration Policy Development. Five European Union (‘EU’) Member States, Germany, Denmark, Greece, Austria, and the Netherlands, announced on 16 November that they are currently undertaking negotiations with Rwanda with a view of establishing a ‘return hub’ in the latter state. The arrangement will concern illegally staying third-country nationals who have not been successful in their efforts to gain international protection in one of the five participating EU Member States in Rwanda.",
+    "According to the Minister of Interior of Rwanda, this arrangement will allow transferred migrants to either return to their home-countries, remain in Rwanda, or relocate to a third state. The EU Member States, on the other hand, regard this partnership as a means to fight against migrant smuggling, prevent irregular migration, and protect the EU’s external borders.",
+    "Human rights organisations appear to have an antithetical approach to the proposed partnership, reflecting similar concerns expressed when in 2023 the United Kingdom (‘UK’) and Rwanda entered into a treaty according to which asylum seekers located in the UK would be transferred to Rwanda to undergo asylum determination procedures.",
+    "This blog post offers some preliminary thoughts on the legality of the proposed Rwanda partnership, its differences to the UK-Rwanda one, and its significance vis-à-vis transnational initiatives to prevent irregular migration, manage migratory movements, and promote responsibility-sharing mechanisms.",
+    "In 2022, the UK and Rwanda communicated a new Migration and Economic Development Partnership—renamed the ‘UK-Rwanda Asylum Partnership’ when in 2023 a binding agreement was signed—with a view of addressing irregular migration and fixing the imbalance between illegal and legal migration routes. The arrangement provided for the relocation of asylum seekers entering the UK irregularly to Rwanda under whose jurisdiction their asylum claims would be processed. It aspired to provide adequate protection to refugees, disrupt migrant smuggling, and promote economic growth in the region.",
+    "The UK is not the first nor the last state to enter in asylum cooperation arrangements with third states. Since 2013, Australia has maintained a regional processing arrangement with Naoero, providing for the transfer of ‘unauthorised maritime arrivals’ to an offshore location in Naoero, with the latter processing any asylum claims filed by the transferees. Critics have observed the parallels between the UK-Rwanda and Australia-Naoero arrangements, emphasising that such externalisation policies ought to be approached with caution by governments seeking to pursue similar cooperation-based initiatives.",
+    "The United Nations High Commissioner for Refugees (‘UNHCR’) commented on the legality and appropriateness of the UK-Rwanda agreement. It held first that asylum seekers ought to be processed within the territory of the state of arrival. By all means, the preamble of the 1951 Convention Relating to the Status of Refugees (‘Convention’) acknowledges that ‘the grant of asylum may place unduly heavy burdens on certain counties’ and provides that adequate refugee protection cannot be achieved without international cooperation. Be that as it may, asylum cooperation arrangements should not be pursued with a view of shifting refugee protection responsibilities from one state to another, with the transferring state denying or limiting its jurisdiction under international human rights law over the transferees. On the contrary, they should aim at strengthening burden- and responsibility-sharing, ensuring that the transferees’ rights are respected by all participating states."
+   ],
+   "lede": "On 16-17 November 2026, the Vienna Migration Conference was held, organised by the International Centre for Migration Policy Development."
   },
   {
    "url": "https://corbeaunews-centrafrique.org/viol-15-ans-don-bosco-damala-justice-libere-stagiaire/",
@@ -624,6 +667,17 @@
     "Just Security ( Bluesky - Facebook - LinkedIn - Threads) is a forum on law, rights, and U.S. national security."
    ],
    "lede": "Catch up on the news of the year in law, security, and democracy, with a variety of Just Security collections, trackers and timelines, and other resources."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkJydmZfWUxCWGg5di1MT1p1V3hCc0VTVXNPSXdhay16a0dtYk1QazhSQ2FucXh3bkRZcXMzZHliQnRhSUJrbXVNM0t3M0dVRndCNDlMeVNSVF8yVEdmYURNbkptX2ZqcVBOVlo3dExEelE5aExCMlZ6SWh1RTRXMFFITVVDUEdxLXNFNnMyTWxTZU5BMzNXM0owcUNhbVppeDhFWnA3Wk0yTXlUSjZ0MU9BdnMzSEpwdXc?oc=5",
+   "title": "ICJ found Kosovo's independence declaration lawful in 2010",
+   "source": "Nacionale",
+   "desk": "courts",
+   "published": "2026-12-22T22:42:18+00:00",
+   "seen": "2026-12-25T00:12:01+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.justsecurity.org/149055/revamping-consolidated-umbrella-agency/?utm_source=rss&utm_medium=rss&utm_campaign=revamping-consolidated-umbrella-agency",
@@ -3925,6 +3979,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53RnB2QTYwOWNUNE5uLWMxWV84a3ZOVXJmb2NXeXkwUi1qbjBGdEwzX1QtT2lUWXVkbUhkejhmcEVldVVLUGNJeHVydlRqUzhUVjJzeFByVUV2ZW9vV01aQWZCR2g3cHdJQmU3ZEZUVHpvNkxWN2Q2dmFn?oc=5",
+   "title": "Rohingya council urges NUG to act on ICJ genocide ruling",
+   "source": "New Age BD",
+   "desk": "courts",
+   "published": "2026-12-17T14:23:00+00:00",
+   "seen": "2026-12-25T00:12:01+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2kxa0JWUEthY0NTNUVDd1JsSXRwY25YV1pRWGdmQmctRDQ1N3BoUmRDMXJocmNORzlrQTdDNXJGbkRrZ1pEd2dPRUJ5Z0l5SGxLQ2ZhVjJweVdZUGpMYWItUWw0QW9mNmJWY0ItSjMybFR1c25BQUd2TFlSRjNwX19iaEEwOG9sdnRCN0JvRHlBdE50T3JoSUZLVUgwNnc?oc=5",
    "title": "Rohingya council urges NUG to act on ICJ genocide ruling",
    "source": "New Age BD",
@@ -6046,6 +6111,17 @@
     "While there are numerous calls to address serious AI concerns under the banner of “AI safety” or to manage them in alignment with “human values” or with “human-centered” guardrails, often the concept of “human rights” is omitted from such initiatives. For example, this month the UK’s King Charles and AI tech titans launched the Dumfries House Principles, a five-page document to commemorate a “ human-centered” approach to AI and safety issues that omits reference of human rights (it comes closest in stating “AI must obey” the laws of war). When the Security Council hosted an urgent high level meeting on AI in September, France (the Council’s Chair), a Co-Chair of the UN’s Independent International Scientific Panel on Artificial Intelligence, and the CEOs of Anthropic, OpenAI, and Hugging Face each delivered opening remarks, expressing concerns about the future of humankind but without reference to human rights. Also in September, Norway and Finland launched A Call for Control of Frontier AI Models on the margins of the UN General Assembly that highlights grave concerns for the future of humanity. This initiative now has over 35 countries and the EU as signatories, but neglects to mention human rights (though there is a broad reference to international law)."
    ],
    "lede": "Advocates must continue pressing for governments, companies, and others to include human rights standards in discussions of AI."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZeUYyM0xSWlBYNVBfbDNzdVd2a3Z1YUg4SGRsdU9hXzdLZDJlLWVyZ3k3ZjRBWEZOWktwOFVkRjY5NGk0c0NTZTRGclU5c1VlNGxiSUNUb3BOUjd4OUpVQ2RQZERRUGJtTWdEYkdzdXBJZlJhMXZj?oc=5",
+   "title": "Immediately implement the ICJ ruling: OIC",
+   "source": "New Age BD",
+   "desk": "courts",
+   "published": "2026-12-15T19:13:00+00:00",
+   "seen": "2026-12-25T00:12:01+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZbGotYWptcXpaMjhtLW9Tc0FDRFo5RVJ6cHpNQml4SXRoanpmcThSMTBfdkxPaEFrUEx5SFI2VlF3R1BXZnFNZUN2VjZqXzI4TjNMSXM3SEhSbGVFMDAyajVQZmxJV1liSGM4UGJ0Z2I1emt6NzE0?oc=5",
@@ -8577,6 +8653,17 @@
    "lede": "Workshop on General Principles of Law: Following the International Law Commission’s adoption on second reading of its twelve draft conclusions on general principles of law in 2026, the Chinese Journal of International…"
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OSUlfaGxVbkM0RnF4cmdfRGhlUHVKQ3JucVhiYnZXcjhXUjY5bVRoUFBYTXZTSUJpYjJVM1hKX20xLThXeHpEUUdhWDJjM205TTlXYWZR?oc=5",
+   "title": "THE ILLUSION OF COMPLIANCE: How Myanmar’s Junta is Playing Both Sides on the ICJ Ruling",
+   "source": "Shan Herald Agency for News",
+   "desk": "courts",
+   "published": "2026-12-13T08:00:00+00:00",
+   "seen": "2026-12-25T00:12:01+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpXzBSRVRETTYtSUFXVFFyTlFhYWVxV1FPd2M5SDFCcXFaMVkxX0t1UEs2U3J3NGc4V3pzYzVhakNnMm5kNTd6RDB1Y2YyUGl3aUQ5N2Z4RlpYd1lwX0JBeXlPalJkUVA2VUJr?oc=5",
    "title": "Announcements and Events",
    "source": "EJIL:Talk!",
@@ -10021,122 +10108,6 @@
     "En septembre 2024, la présidente de la Commission européenne, Ursula von der Leyen, a chargé la cheffe de la diplomatie européenne, Kaja Kallas, d’élaborer une approche renouvelée pour le Sahel. L’UE a nommé l’ancien ministre des Affaires étrangères portugais, João Cravinho, au poste de Représentant spécial pour le Sahel afin de contribuer à l’élaboration de cette stratégie. L’approche qui en a résulté comportait un langage ferme en matière de droits humains, mais des orientations opérationnelles vagues; la stratégie n’est pas encore mise en œuvre, en raison de désaccords entre les États membres de l’UE quant à l’opportunité de reprendre la coopération avec les États du Sahel ou non, et dans quels secteurs. En septembre, la diplomate danoise Birgitte Nygaard Markussen a remplacé João Cravinho au poste de Représentante spéciale de l’UE pour le Sahel."
    ],
    "lede": "Neuf États membres de l’Union européenne ont appelé la Commission européenne à reprendre la coopération avec les autorités militaires du Burkina (…)"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM1pScjVMZU1SR1p0R3NCVmxXNVpNSXdRSjFLT2Z1NGpxTVV0RzJ6aUJMMzM1ZklzMnE0cG9tNFNUZWw3eFJpTlpKYVJHc25xSzViZHBzYTk4bjRUQ19nVlpEU2djcWlZYWtjdlA3em1jTXhBeDhOV0h2Uk52OUt2U1BEbDk?oc=5",
-   "title": "Exclusive: UN Special Rapporteur Warns Impeachment Over Rulings May Violate International Law",
-   "source": "조선일보",
-   "desk": "courts",
-   "published": "2026-12-10T15:00:04+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.radiondekeluka.org/109592-bangui-une-femme-poignardee-a-mort-par-son-ex-conjoint",
-   "title": "Bangui: une femme poignardée à mort par son ex-conjoint",
-   "source": "Radio Ndeke Luka",
-   "desk": "car",
-   "published": "2026-12-10T14:24:45+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "cats": [
-    "Justice",
-    "Société",
-    "centrafrique",
-    "Le Reste de l'Actu"
-   ],
-   "lang": "fr",
-   "description": "Fr : Sa : Pendant que le monde célèbre ce jeudi 10 décembre la Journée internationale des droits de l’Homme, une jeune femme a été assassinée la veille. La nommée Jordanie Ashley Bassim, a été poignardée par son ex-conjoint, dans la soirée du 9 décembre à Fouh dans le 4ème arrondissement de Bangui. Selon les…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.radiondekeluka.org/wp-content/uploads/2024/02/Bangui-2.jpg",
-   "paragraphs": [
-    "Pendant que le monde célèbre ce jeudi 10 décembre la Journée internationale des droits de l’Homme, une jeune femme a été assassinée la veille. La nommée Jordanie Ashley Bassim, a été poignardée par son ex-conjoint, dans la soirée du 9 décembre à Fouh dans le 4 ème arrondissement de Bangui. Selon les témoignages, Hyppolite, l’ex-conjoint de la victime, n’a pas supporté leur séparation. Alors que l’auteur du drame a pris la fuite, des voix appellent les Forces de sécurité intérieure à tout mettre en œuvre pour l’arrêter et le traduire devant la justice. Claudia Bassim, la grande sœur de la victime, est au micro de Hugues Florentin Namkoïssé."
-   ],
-   "lede": "Pendant que le monde célèbre ce jeudi 10 décembre la Journée internationale des droits de l’Homme, une jeune femme a été assassinée la veille.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.fidh.org/en/region/europe-central-asia/human-rights-and-finance-european-states-must-face-up-to-their",
-   "title": "Human rights and finance: European States must face up to their responsibilities",
-   "source": "FIDH",
-   "desk": "rights",
-   "published": "2026-12-10T14:10:07+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "description": "The International Federation for Human Rights (FIDH) publishes its 2026 non-financial assessment of the 27 European Union member states. The (…)",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/_c_nicolas_tucat_afp-2-8bcb4.jpg?1796911863",
-   "paragraphs": [
-    "The International Federation for Human Rights (FIDH) publishes its 2026 non-financial assessment of the 27 European Union member states. The report reveals worrying setbacks in human rights and international cooperation, and calls on financial actors to fully integrate these issues into their investment decisions.",
-    "Paris, 10 December 2026 As environmental, social and governance (ESG) criteria become widespread in the financial sector, human rights are still insufficiently taken into account. In its new non-financial assessment of the 27 European Union Member States, the International Federation for Human Rights (FIDH) proposes a ranking based on 13 criteria covering human rights, international commitments and environmental protection. The 2026 edition highlights the setbacks undermining fundamental rights in Europe and underscores investors’ responsibility in protecting them.",
-    "In this latest edition, Sweden ranks first overall, followed by Denmark and the Netherlands. Bulgaria comes last, behind Romania and Cyprus. France ranks eighth, while Belgium sits in thirteenth place. However, these overall results mask significant disparities across the areas assessed.",
-    "The study documents several worrying trends: a shrinking civic space, mounting pressure on freedoms of assembly and information, the rise of anti-rights movements, deepening socio-economic inequalities, and states’ declining commitment to international cooperation.",
-    "The cut in official development assistance (ODA) is a particularly telling example of this disengagement. In 2025, aid saw its steepest drop on record. France reduced its aid by 11%, while its budget for this policy has fallen by more than two billion euros in two years.",
-    "Since 2001, FIDH has drawn on its human rights expertise to develop a methodology for assessing states’ policies against international standards. This work is part of a long-standing partnership with La Banque Postale Asset Management on the SRI Human Rights fund.",
-    "The aim is to give investors tools to assess states’ practices beyond purely financial and economic indicators. The report notes in particular the limits of current ESG methodologies, which do not sufficiently account for certain fundamental issues and are at times lacking in transparency.",
-    "\" Human rights cannot be an adjustment variable for economic and financial strategies \", said Alexis Deswaef, President of FIDH. \" Investors have a responsibility: not to support, through their choices, states that flout their international obligations. Integrating human rights into investment decisions also means helping to ensure that governments honour the commitments they have made to their populations. \"",
-    "By publishing this new assessment, FIDH seeks to strengthen dialogue between financial actors and civil society organisations, and to make the protection of human rights a genuine criterion of responsible investment."
-   ],
-   "lede": "The International Federation for Human Rights (FIDH) publishes its 2026 non-financial assessment of the 27 European Union member states."
-  },
-  {
-   "url": "https://www.justsecurity.org/163665/company-pillaged-nationalization-enterprises-occupied-territory/?utm_source=rss&utm_medium=rss&utm_campaign=company-pillaged-nationalization-enterprises-occupied-territory",
-   "title": "Can a Company Be Pillaged? Nationalization of Enterprises in Occupied Territory and the Updated ICRC Commentary",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-10T14:06:35+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "cats": [
-    "Armed Conflict",
-    "International Criminal Law",
-    "International Human Rights Law",
-    "International Law",
-    "Russia-Ukraine",
-    "Crimea",
-    "GC IV Commentary Series",
-    "Geneva Conventions"
-   ],
-   "description": "International humanitarian law expert examines what the ICRC's updated commentary says about the pillage of companies.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/11/gettyimages-1645159213-594x594-1.jpg",
-   "paragraphs": [
-    "Pillage is usually associated with soldiers looting homes and shops. In the territories of Ukraine occupied by the Russian Federation, however, the most valuable property has been taken via paper. Since 2014, the occupying Russian authorities have declared Ukrainian enterprises to be their property, placed them under their own management, registered them anew under Russian law, and, in many cases, sold them. The practice is well documented. In Crimea, according to the National Resistance Center of Ukraine, about 700 enterprises were “nationalized” and put up for sale between the end of 2022 and May 2023. An investigation by Novaya Gazeta Europe found more than 1,100 companies from five occupied cities in the Donetsk, Luhansk, and Zaporizhzhia regions registered under Russian law, most of which also appear in the Ukrainian register. The same investigation describes how, in June 2022, an occupation “military administration” in the Zaporizhzhia region nationalized the businesses left by Ukrainians, most of whom had been forced to abandon their assets as Russian troops arrived. Under the decree, the real estate, land, and equipment of companies that refused to register with the Russian tax authorities were recorded as “derelict property” and then transferred to the State administration or to new owners.",
-    "In the Kherson region, the occupation authorities set up a “Property Fund” and a commission on “ownerless” property to take over the businesses of owners who had left or refused Russian citizenship, while grain elevators owned by Ukrainian companies in the Luhansk and Zaporizhzhia regions have been seized and incorporated into Russian State or municipal unitary enterprises.",
-    "Two examples show how this works in practice. In Crimea, the occupying authorities declared the Massandra winery to be their property in 2014 and, in December 2020, sold all of its shares to a subsidiary of Bank Rossiya. In October 2022, a Russian presidential decree declared the facilities of the Zaporizhzhia nuclear power plant federal property and instructed the government to create a federal State unitary enterprise to operate the plant, a takeover of the facility and of the town of Enerhodar that Truth Hounds has documented. Nothing was physically removed from these enterprises, yet their owners lost title, control, and revenues.",
-    "The legal framework for assessing these takings is clear. Under common Article 2 of the Geneva Conventions, the Conventions apply to all cases of partial or total occupation, “even if the said occupation meets with no armed resistance,” as was largely the case in Crimea in 2014. For the parts of the Donetsk and Luhansk regions held by Russian-backed armed groups before 2022, the same result follows if, as the ICRC accepts, an occupation can be exercised through armed groups under the overall control of a foreign State. Nor does the purported annexation of Crimea in 2014, and of the Donetsk, Luhansk, Zaporizhzhia, and Kherson regions in 2022, alter this classification. Article 47 of the Fourth Geneva Convention was adopted precisely to ensure that annexation has no effect on the protection of the population, and the Commentary confirms that areas purportedly annexed by the occupying power continue to qualify as occupied territory, to which the Convention applies as a whole ( Art. 47 Commentary, para. 3128). The Commentary also notes that annexation would subject the territory to the legislation of the annexing State, beyond the limited legislative competence of an occupant (para. 3127). This is exactly what occurs when Ukrainian enterprises are “nationalized” and registered anew under Russian law. Finally, the Hague Regulations, which reflect customary law, apply alongside the Convention, which supplements them under Article 154 ( Art. 154 Commentary, paras. 6932 and 6933). The takings described above must therefore be assessed under the law of occupation, whatever label Russian law attaches to them."
-   ],
-   "lede": "International humanitarian law expert examines what the ICRC's updated commentary says about the pillage of companies."
-  },
-  {
-   "url": "https://www.icc-cpi.int/vacancy/associate-investigator-p-2-5",
-   "title": "Associate Investigator (P-2)",
-   "source": "International Criminal Court",
-   "desk": "courts",
-   "published": "2026-12-10T14:02:05+00:00",
-   "seen": "2026-12-11T00:05:00+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Associate Investigator (P-2) Nthenya.Nguta@… Thu, 12/10/2026 - 15:02 Vacancy Title Associate Investigator (P-2) Duty Station The Hague - NL VAN 24641 Vacancy Category Professional Date Thu, 12/24/2026 - 23:59 Link https://career5.successfactors.eu/sfcareer/jobreqcareer?jobId=24641&company=1657261P",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Associate Investigator (P-2) Nthenya.Nguta@… Thu, 12/10/2026 - 15:02 Vacancy Title Associate Investigator (P-2) Duty Station The Hague - NL VAN 24641 Vacancy Category Professional Date Thu, 12/24/2026 - 23:59 Link…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbWw3RU4tN1VhaU9MNkN6LWhVcWtjWnZhR2ZMd0xwM0oxZmdJdm05bkl1eDhBZmREMmdEMXFQTF9LT2YtYnVsb3lyeXVMeWZTSUxoMENHUVhEckpQbGRFZm5JRVc4WDRneHUtdEJuTGRvQk9nZFJhWWJsZ09iVklKM0U2eU43YzdOdkxhMFRqOGxfWm1BUWNiRi1wMUZrcmFaOEVjSkdzTEw3UDFYSVB5aUo0TTl5cEUzREFtU2hCVy1uSkU1Vmp3NDQ1Q3R3bTE1ZGc?oc=5",
-   "title": "Nobel laureate Pillay hopes new Israeli govt will respect international law",
-   "source": "https://independentonsaturday.co.za/",
-   "desk": "courts",
-   "published": "2026-12-10T14:01:12+00:00",
-   "seen": "2026-12-24T13:53:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [
