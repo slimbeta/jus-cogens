@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T05:47:37+00:00",
+ "updated": "2026-12-26T12:56:19+00:00",
  "briefing": {
-  "headline": "Ukraine, the Central African Republic and the ICC",
-  "period": "Dec 19–25",
-  "made": "2026-12-25T13:39:40+00:00",
+  "headline": "Ukraine, the Central African Republic and migrants and refugees",
+  "period": "Dec 20–26",
+  "made": "2026-12-26T12:56:19+00:00",
   "bullets": [
    {
     "text": "The establishment of the Special Tribunal for the Crime of Aggression against Ukraine marks a significant development in the international community’s response to Russia’s use of force against Ukraine.",
@@ -18,28 +18,28 @@
     "theme": "the Central African Republic"
    },
    {
-    "text": "On 1 December 2026, in the fourth round of voting, the Assembly of States Parties elected Justice Njoki Ndung’u of Kenya’s Supreme Court to the last of six vacant seats on the International Criminal Court, by 82 votes…",
-    "source": "Opinio Juris",
-    "url": "https://opiniojuris.org/2026/12/23/electing-a-judge-is-the-easy-part-what-justice-ndungus-election-asks-of-kenya/",
-    "theme": "the ICC"
-   },
-   {
     "text": "À l’occasion de la Journée internationale des personnes migrantes, l’Organisation mondiale contre la torture (OMCT) et la Fédération (…)",
     "source": "FIDH",
     "url": "https://www.fidh.org/fr/themes/defenseurs-des-droits-humains/rdc-des-besoins-urgents-de-protection-des-defenseur-es-des-droits",
     "theme": "migrants and refugees"
    },
    {
-    "text": "Congress should reform the International Emergency Economic Powers Act to strengthen humanitarian protections and guard against corruption.",
-    "source": "Just Security",
-    "url": "https://www.justsecurity.org/166983/reinvention-blueprint-no-8-sanctions-authority/?utm_source=rss&utm_medium=rss&utm_campaign=reinvention-blueprint-no-8-sanctions-authority",
-    "theme": "sanctions"
+    "text": "On 1 December 2026, in the fourth round of voting, the Assembly of States Parties elected Justice Njoki Ndung’u of Kenya’s Supreme Court to the last of six vacant seats on the International Criminal Court, by 82 votes…",
+    "source": "Opinio Juris",
+    "url": "https://opiniojuris.org/2026/12/23/electing-a-judge-is-the-easy-part-what-justice-ndungus-election-asks-of-kenya/",
+    "theme": "the ICC"
    },
    {
     "text": "The French Republic, a State Party to the Rome Statute of the International Criminal Court (ICC) since 2000, has made a voluntary contribution of EUR 100,000 to the Trust Fund for Victims (TFV), reaffirming its…",
     "source": "International Criminal Court",
     "url": "https://www.icc-cpi.int/news/france-makes-voluntary-contribution-eur-100000-trust-fund-victims-icc",
     "theme": "victims and reparations"
+   },
+   {
+    "text": "Congress should reform the International Emergency Economic Powers Act to strengthen humanitarian protections and guard against corruption.",
+    "source": "Just Security",
+    "url": "https://www.justsecurity.org/166983/reinvention-blueprint-no-8-sanctions-authority/?utm_source=rss&utm_medium=rss&utm_campaign=reinvention-blueprint-no-8-sanctions-authority",
+    "theme": "sanctions"
    }
   ]
  },
