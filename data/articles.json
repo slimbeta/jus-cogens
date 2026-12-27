@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:07:30+00:00",
+ "updated": "2026-12-27T20:39:11+00:00",
  "briefing": {
   "headline": "Ukraine, the Central African Republic and migrants and refugees",
   "period": "Dec 21–27",
@@ -45,6 +45,47 @@
  },
  "articles": [
   {
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MZDQxQVFDUFRaTTloYmlGQ2h1cm92MVk5MzlPU2VnVk9DRUx3akNrOGtiNjBzdUZCZldXSDJiVi1HX3V5ZnRhZnJjT18?oc=5",
+   "title": "OIC Dispatches Secretary-General's Special Envoy on Myanmar to Bangladesh to Discuss the Implications of the International Court of Justice Judgment and Strengthen the Humanitarian Response",
+   "source": "Organisation of Islamic Cooperation — OIC",
+   "desk": "courts",
+   "published": "2026-12-27T18:19:22+00:00",
+   "seen": "2026-12-27T20:39:11+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.ejiltalk.org/two-weeks-in-review-14-25-december-2026/",
+   "title": "Two Weeks in Review: 14—25 December 2026",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-27T12:00:35+00:00",
+   "seen": "2026-12-27T20:39:11+00:00",
+   "cats": [
+    "Two Weeks in Review",
+    "artificial intelligence",
+    "asset freezes",
+    "citizenship",
+    "collective expulsion",
+    "colonialism",
+    "countermeasures",
+    "crime of aggression"
+   ],
+   "description": "In her 2012 memoir, Jeanette Winterson recalls that while most kids grow up leaving something out for Father Christmas, she used to make presents for the Four Horsemen of the Apocalypse. I wonder h…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.ejiltalk.org/wp-content/uploads/2020/03/eui-salvati.jpg",
+   "paragraphs": [
+    "In her 2012 memoir, Jeanette Winterson recalls that while most kids grow up leaving something out for Father Christmas, she used to make presents for the Four Horsemen of the Apocalypse. I wonder how many international lawyers can sympathise this season. As the year moves towards its close, the last weeks of December have brought another rich array of reflections to carry us into the winter break: from diplomats in distress and the instrumentalisation of migration in the EU, to Russian cyber operations, colonial possession and legal title in the Malvinas/Falklands, and the threat of investment arbitration following EU sanctions. Commentary has also turned to General Comment No.38 on Freedom of Association, the resilience of international telecommunications in times of sabotage, and the implications of vast water consumption by AI data centres. Not to mention continued discussion of The Gambia v. Myanmar, including public incitement to genocide and Myanmar’s discriminatory citizenship regime.",
+    "Moisés Montiel criticises the treatment of diplomatic immunity by Kenyan courts in criminal proceedings against the former First Secretary at the Venezuelan Embassy in Nairobi for his alleged involvement in the murder of Ambassador Olga Fonseca Jiménez in July 2012. The termination of diplomatic functions must be distinguished from the cessation of immunity under Article 39 of the Vienna Convention on Diplomatic Relations—silence cannot satisfy Article 32’s requirement of an express waiver. He cautions against retrospectively validating infringements of diplomatic inviolability through subsequent conduct by the sending State.",
+    "Meanwhile Bernhard Knoll-Tudor turns to Kosovo’s declaration of two UNMIK officials and a Russian liaison officer as personae non gratae. The legal framework established under Security Council Resolution 1244 does not afford Kosovo the authority to take such measures unilaterally. The episode illustrates the continuing tension between Kosovo’s consolidation of its sovereignty and the enduring legal authority of the international administration.",
+    "Vincent Chetail criticises the ECtHR’s recent Grand Chamber judgments concerning the instrumentalisation of migration at the Belarusian border for creating an exceptional legal regime outside the derogation framework of Article 15 ECHR. The Court effectively relativises the prohibition of refoulement under Article 3 and deprives the prohibition of collective expulsion under Article 4 of Protocol No. 4 of its independent significance. In highlighting the resulting divergence between Strasbourg jurisprudence, EU law, and universal human rights standards, he advocates greater reliance on the protections afforded by the Refugee Convention, ICCPR, and Convention against Torture.",
+    "Turning from non-refoulement to return, Bernadette Lumbela examines the proliferation of bilateral migration arrangements between EU Member States and third countries, including agreements envisaging the establishment of return hubs. These arrangements sit within the division of competences between the EU and its Member States, highlighting the tension between national migration interests and the harmonisation of European migration policy. They point to an imbalance between concrete readmission commitments and frequently indeterminate commitments concerning legal migration pathways and migrants’ rights."
+   ],
+   "lede": "In her 2012 memoir, Jeanette Winterson recalls that while most kids grow up leaving something out for Father Christmas, she used to make presents for the Four Horsemen of the Apocalypse."
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbThRaVdTVTF4eDhsdFhoQ0laMWZHQ1hjUVNyNEhXa3R3b0xtM0Mzc2xzN1F0T0Q5R3diM2FoMmJHSk5QNmJSd1ZQZ3A2d29VUjBVT0R4Qld6QnNRWGZzRmVWeGFFZmFvQW5zVS1Ec09JTVlfT0ZxdUZFN1pKemhvVWNFYk9FWGZvM1JycEtzVGM5ZGxjczVjV3AzRUdRMmdQbFlwanZsMU40eHdJQTBQMA?oc=5",
    "title": "Will Israel lose its genocide case at the ICJ? Lawyer for Palestine and The Gambia explains",
    "source": "Middle East Eye",
@@ -62,6 +103,17 @@
    "desk": "courts",
    "published": "2026-12-27T02:21:47+00:00",
    "seen": "2026-12-27T16:07:30+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTBZN1Y5T3ZJY3pvc0QzRnQwQzFDWFZlNE1jSTdDdFVtUm9MQkp3THkzYmlCaDBldVQ4XzQ2em1QX2JfaDIwTnFUcXlVeXJOcFNUWmxjbmtUdnpCbnNTRW5SclNDdEZnaU8zU1VfN0gwU24wcEFKWndqd1VGcmJnYWw5dGtrWEx4UWxHM0hUQ2k3SjV6SFE?oc=5",
+   "title": "81st session of UN General Assembly begins",
+   "source": "وكالة الانباء الاردنية",
+   "desk": "courts",
+   "published": "2026-12-27T01:42:50+00:00",
+   "seen": "2026-12-27T20:39:11+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -9890,39 +9942,6 @@
    "desk": "courts",
    "published": "2026-12-11T09:03:00+00:00",
    "seen": "2026-12-24T13:53:51+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YOTV5Rk14WXpNRU1VZkg5RFlHNzZsR3VGQ1ZWOXlSNjF3bWpFR2t6ZXN0MzdZZnFNZDN6UnZ1bnQ4SThtTF9tYWRjOUk0WDN0bllQX0h6WW84bTFybTVZVGoxdFVGVDI5UXpfYmcyMmJpelp6S2c?oc=5",
-   "title": "Myanmar rejects UN push to enforce ICJ ruling as ‘Propaganda’",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-11T09:03:00+00:00",
-   "seen": "2026-12-23T19:56:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NdkdvZS0zc3RJSXAtTDBWTHJFSDlTWFA4RnZONHhrUWpYNVRiMEg5U3ZCNXdHUkMxcVNyQmhOdUltWHY4MzJ1ZTVwcGxZT015ekJVQzBfTENrTUlZZ3hOTmpaNGFMRXZk?oc=5",
-   "title": "Myanmar rejects UN push to enforce ICJ ruling as ‘Propaganda’",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-11T09:03:00+00:00",
-   "seen": "2026-12-19T01:15:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uSGxFc1dxc0dZdm5yNnJQeWtlUWRRbGhobEEtTGZYZWd1SWlNWkZaeFc0ZElsaHU0T094eC14WG5CREt6bVVFR053dXB3dGRrUHhFNXBzSEJJa1hGXzRQZTlUOElpSURqRDA4S3N3QnBlSHlYV3c?oc=5",
-   "title": "Myanmar rejects UN push to enforce ICJ ruling as ‘Propaganda’",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-11T09:03:00+00:00",
-   "seen": "2026-12-16T08:01:37+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
