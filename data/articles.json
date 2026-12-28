@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-28T08:03:23+00:00",
+ "updated": "2026-12-28T18:58:22+00:00",
  "briefing": {
-  "headline": "Ukraine, the Central African Republic and migrants and refugees",
-  "period": "Dec 21–27",
-  "made": "2026-12-27T16:07:30+00:00",
+  "headline": "Victims and reparations, the Central African Republic and Ukraine",
+  "period": "Dec 22–28",
+  "made": "2026-12-28T18:58:22+00:00",
   "bullets": [
+   {
+    "text": "La République centrafricaine renforce son dispositif de préparation et de riposte contre la maladie à virus Ebola.",
+    "source": "Oubangui Médias",
+    "url": "https://oubanguimedias.com/2026/12/28/ebola-le-cerf-et-lunicef-renforcent-les-capacites-de-preparation-de-la-centrafrique/",
+    "theme": "victims and reparations"
+   },
+   {
+    "text": "De violents combats opposent depuis 6 heures du matin ce lundi les mercenaires russes du groupe Wagner, appuyés par leurs supplétifs centrafricains, aux éléments des groupes armés des coalitions FPRC-PRNC-MDRPC, dans la…",
+    "source": "Corbeau News Centrafrique",
+    "url": "https://corbeaunews-centrafrique.org/combats-wagner-fprc-prnc-mdrpc/",
+    "theme": "the Central African Republic"
+   },
    {
     "text": "The establishment of the Special Tribunal for the Crime of Aggression against Ukraine marks a significant development in the international community’s response to Russia’s use of force against Ukraine.",
     "source": "EJIL:Talk!",
@@ -12,38 +24,293 @@
     "theme": "Ukraine"
    },
    {
-    "text": "En cette Journée internationale des droits de l’homme, célébrée le 10 décembre, la Ligue centrafricaine des droits de l’Homme livre un constat accablant sur la situation des droits humains en République centrafricaine.",
-    "source": "Corbeau News Centrafrique",
-    "url": "https://corbeaunews-centrafrique.org/les-conditions-de-vie-des-prisonniers-dans-nos-prisons-ne-sont-plus-de-nature-a-garantir-quils-sortiront-vivants-joseph-bindoumi-le-systeme-carceral-de-la-septieme-republique-entre-tuberculose-e/",
-    "theme": "the Central African Republic"
-   },
-   {
-    "text": "À l’occasion de la Journée internationale des personnes migrantes, l’Organisation mondiale contre la torture (OMCT) et la Fédération (…)",
-    "source": "FIDH",
-    "url": "https://www.fidh.org/fr/themes/defenseurs-des-droits-humains/rdc-des-besoins-urgents-de-protection-des-defenseur-es-des-droits",
-    "theme": "migrants and refugees"
-   },
-   {
-    "text": "On 1 December 2026, in the fourth round of voting, the Assembly of States Parties elected Justice Njoki Ndung’u of Kenya’s Supreme Court to the last of six vacant seats on the International Criminal Court, by 82 votes…",
-    "source": "Opinio Juris",
-    "url": "https://opiniojuris.org/2026/12/23/electing-a-judge-is-the-easy-part-what-justice-ndungus-election-asks-of-kenya/",
-    "theme": "the ICC"
-   },
-   {
-    "text": "The French Republic, a State Party to the Rome Statute of the International Criminal Court (ICC) since 2000, has made a voluntary contribution of EUR 100,000 to the Trust Fund for Victims (TFV), reaffirming its…",
-    "source": "International Criminal Court",
-    "url": "https://www.icc-cpi.int/news/france-makes-voluntary-contribution-eur-100000-trust-fund-victims-icc",
-    "theme": "victims and reparations"
+    "text": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be…",
+    "source": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+    "theme": "Israel and Palestine"
    },
    {
     "text": "Congress should reform the International Emergency Economic Powers Act to strengthen humanitarian protections and guard against corruption.",
     "source": "Just Security",
     "url": "https://www.justsecurity.org/166983/reinvention-blueprint-no-8-sanctions-authority/?utm_source=rss&utm_medium=rss&utm_campaign=reinvention-blueprint-no-8-sanctions-authority",
     "theme": "sanctions"
+   },
+   {
+    "text": "À l’occasion de la Journée internationale des personnes migrantes, l’Organisation mondiale contre la torture (OMCT) et la Fédération (…)",
+    "source": "FIDH",
+    "url": "https://www.fidh.org/fr/themes/defenseurs-des-droits-humains/rdc-des-besoins-urgents-de-protection-des-defenseur-es-des-droits",
+    "theme": "migrants and refugees"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
+   "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-28T18:38:07+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "cats": [
+    "Featured Articles",
+    "International Law",
+    "Law of Armed Conflict/IHL",
+    "Use of Force",
+    "Aggression",
+    "Anticipatory self-defense",
+    "armed attack",
+    "blockade"
+   ],
+   "description": "Expert backgrounder on international law and current and potential U.S. military operations against Cuba.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-10.00.41-AM.png",
+   "paragraphs": [
+    "The United States has attacked Cuba, in violation of domestic and international law, with no plausible legal justification for its actions. The two countries are now in a state of armed conflict, and both must follow the law of armed conflict in any hostilities that may follow, even though the United States was the aggressor. Many in the international community have quickly condemned the U.S. attacks as a flagrant violation of the bedrock rules of the international order. We agree. In this Q&A, we examine the international law issues raised by the strikes, the pressure campaign that preceded them, and the operations that may follow.",
+    "In the early hours of Dec. 28, U.S. aircraft struck a naval shipyard in the Port of Havana. President Donald Trump announced that the attack was meant to eliminate Cuba’s “offensive drone and missile program” and that the target had been used to develop drones that “could directly threaten the United States.” According to U.S. officials, F-35s firing from outside Cuban airspace hit four warehouses in which drones were stored. Cuba’s president reported one injury, denied that Cuba has weapons meant for use against the United States, and warned that Cuban forces stand ready to repel any aggression. Although Trump initially indicated that he did not expect further strikes, he has since warned that “there could be more” and “we may go all the way,” suggesting he was waiting to see first if the Cuban government “collapses.” He also cautioned that if Cuba “makes any offensive moves,” it will face “a much more powerful and severe attack.”",
+    "The operation came after days of reports that it was under consideration. On Dec. 22, the New York Times reported that the United States is ramping up planning for traditional military or covert operations against Cuba and that hundreds of additional U.S. Marines and special operations forces would be deploying to Naval Station Guantanamo Bay, the U.S. military installation in Cuba. Reportedly, they might be there to conduct “a raid rehearsal meant to rattle Cuban officials.” The next day, the Wall Street Journal provided an account of the options then under discussion, which ranged from kill or capture raids against senior Cuban leaders to strikes on Cuban weapon systems. On Christmas Eve, a U.S. warship was seen off Cuba’s northern coast, and more than a dozen Air Force refueling aircraft have since flown to Florida.",
+    "Threats against Cuba had been mounting since January, when U.S. forces launched operations in Venezuela and seized President Nicolás Maduro and his wife, taking them to New York to stand trial. In March, for instance, Trump declared, “Cuba is next.” Two months later, CIA Director John Ratcliffe flew to Havana and, as he later put it, told Cuban officials, “Don’t let what happened to Maduro happen to you.” In the weeks before the strikes, the administration urged Cuba’s leaders to accept exile abroad, reportedly in Turkey.",
+    "The threats have been accompanied by mounting economic pressure that has been condemned for giving rise to widespread suffering in Cuba. Although the United States has maintained a trade embargo on Cuba for more than six decades, it is now acting to deprive Cuba of oil. Venezuela, Cuba’s primary supplier, halted shipments after Maduro’s capture, and in late January, Executive Order 14380 threatened tariffs on goods from any country that provided Cuba with oil, a step that led Mexico, for instance, to suspend sales to Cuba. Although a Supreme Court decision has weakened the tariff regime, foreign companies doing business with Cuba’s energy sector remain exposed to sanctions, and the Coast Guard has interdicted ships transporting oil to Cuba. According to the New York Times, the campaign has deepened the “worst humanitarian crisis since the 1959 revolution,” including “widespread blackouts” and “food shortages.”"
+   ],
+   "lede": "Expert backgrounder on international law and current and potential U.S. military operations against Cuba."
+  },
+  {
+   "url": "https://www.fidh.org/es/region/americas/cuba/cuba-el-ataque-de-estados-unidos-constituye-una-grave-violacion-del",
+   "title": "Cuba: el ataque de Estados Unidos constituye una grave violación del derecho internacional",
+   "source": "FIDH",
+   "desk": "rights",
+   "published": "2026-12-28T15:45:04+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "description": "En la noche del 27 al 28 de diciembre de 2026, Cuba fue blanco de bombardeos estadounidenses, lanzados en total violación del derecho (…)",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/photo_by_adalberto_roque___afp-2-2-72dbe.jpg?1798472738",
+   "paragraphs": [
+    "París, 28 de diciembre de 2026. En la noche del 27 al 28 de diciembre de 2026, aviones de combate estadounidenses bombardearon instalaciones militares y un astillero naval del puerto de La Habana. Para justificar estos ataques, el presidente estadounidense, Donald Trump, invocó la \"amenaza\" que representarían unos drones cubanos.",
+    "Estos ataques, al igual que su justificación, constituyen una grave violación del derecho internacional, en total contradicción con la Carta de las Naciones Unidas, que prohíbe la amenaza o el uso de la fuerza contra la integridad territorial o la independencia política de cualquier Estado.",
+    "\" El derecho internacional no autoriza a los Estados a bombardear a sus vecinos sobre la base de una sospecha. Estados Unidos debe cesar de inmediato esta agresión \", declaró Soraya Gutiérrez Argüello, secretaria general de la FIDH.",
+    "\" Al desentenderse una vez más de la Carta de las Naciones Unidas, Estados Unidos recurre a la ley del más fuerte para volver a amenazar a todo un pueblo con la desestabilización y la invasión militar. Los Estados miembros de las Naciones Unidas no pueden quedarse sin reaccionar \", declaró Alexis Deswaef, presidente de la FIDH.",
+    "Este ataque se inscribe en un contexto de tensión marcado por el bloqueo petrolero impuesto por Estados Unidos contra Cuba y por una concentración de fuerzas estadounidenses en el Caribe desde hace varios días. Donald Trump también amenazó a Cuba con un ataque \"mucho más potente\" en caso de represalias.",
+    "La FIDH insta a Estados Unidos a cesar de inmediato todo ataque y toda amenaza contra Cuba. Pide una reunión urgente del Consejo de Seguridad y exhorta a todos los Estados a condenar este ataque y a no prestarle apoyo alguno."
+   ],
+   "lede": "En la noche del 27 al 28 de diciembre de 2026, Cuba fue blanco de bombardeos estadounidenses, lanzados en total violación del derecho (…)"
+  },
+  {
+   "url": "https://www.fidh.org/en/region/americas/cuba/cuba-u-s-attack-is-a-serious-violation-of-international-law",
+   "title": "Cuba: U.S. attack is a serious violation of international law",
+   "source": "FIDH",
+   "desk": "rights",
+   "published": "2026-12-28T15:43:19+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "description": "On the night of 27 to 28 December 2026, Cuba was the target of U.S. bombings, launched in total violation of international law. This escalation (…)",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/photo_by_adalberto_roque___afp-2-1067b.jpg?1798472642",
+   "paragraphs": [
+    "Paris, 28 December 2026. On the night of 27 to 28 December 2026, U.S. fighter jets bombed military facilities and a naval shipyard in the Port of Havana. To justify these attacks, U.S. President Donald Trump cited the \" threat \" posed by Cuban drones.",
+    "These attacks, like the justification given for them, are a serious violation of international law. They are in complete contradiction with the United Nations Charter, which prohibits the threat or use of force against the territorial integrity or political independence of any State.",
+    "\" International law does not authorise States to bomb their neighbours on the basis of a suspicion. The United States must immediately cease this aggression, \" said Soraya Gutiérrez Argüello, Secretary General of FIDH.",
+    "\" By disregarding the United Nations Charter yet again, the United States is using the law of the strongest to threaten an entire people, once more, with destabilisation and military invasion. United Nations Member States cannot stand by without reacting, \" said Alexis Deswaef, President of FIDH.",
+    "This attack comes in a context of tension marked by an oil blockade imposed by the United States on Cuba and a build-up of U.S. forces in the Caribbean over the past several days. Donald Trump also threatened Cuba with a \"much more powerful\" attack in the event of retaliation.",
+    "FIDH calls on the United States to immediately cease all attacks and threats against Cuba. It calls for an urgent meeting of the Security Council and urges all States to condemn this attack and to refrain from providing any support for it."
+   ],
+   "lede": "On the night of 27 to 28 December 2026, Cuba was the target of U.S. bombings, launched in total violation of international law."
+  },
+  {
+   "url": "https://www.fidh.org/fr/regions/ameriques/cuba/cuba-l-attaque-etasunienne-est-une-violation-grave-du-droit",
+   "title": "Cuba: l'attaque des États-Unis est une violation grave du droit international",
+   "source": "FIDH",
+   "desk": "rights",
+   "published": "2026-12-28T15:32:35+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "description": "Dans la nuit du 27 au 28 décembre 2026, Cuba a été la cible de bombardements étasuniens, lancés en totale violation du droit international. Cette (…)",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.fidh.org/local/cache-vignettes/L1280xH457/photo_by_adalberto_roque___afp-b7680.jpg?1798471958",
+   "paragraphs": [
+    "Paris, le 28 décembre 2026. Dans la nuit du 27 au 28 décembre 2026, des avions de chasse étasuniens ont bombardé des installations militaires et un chantier naval du port de La Havane. Pour justifier ces attaques, le Président étasunien Donald Trump a fait état de la « menace » posée par des drones cubains.",
+    "Ces attaques, tout comme leur justification, sont une violation grave du droit international, en totale contradiction avec la Charte des Nations unies qui interdit la menace ou l’emploi de la force contre l’intégrité territoriale ou l’indépendance politique de tout État.",
+    "« Le droit international n’autorise pas les États à bombarder leurs voisins sur la base d’un soupçon. Les États-Unis doivent cesser immédiatement cette agression », a déclaré Soraya Gutiérrez Argüello, secrétaire générale de la FIDH.",
+    "« En s’affranchissant une nouvelle fois de la Charte des Nations unies, les États-Unis usent de la loi du plus fort pour menacer à nouveau un peuple entier de déstabilisation et d’invasion militaire. Les États membres des Nations unies ne peuvent rester sans réagir », a déclaré Alexis Deswaef, Président de la FIDH.",
+    "Cette attaque s’inscrit dans un contexte de tension marqué par un blocus pétrolier imposé par les États-Unis contre Cuba et une concentration de forces étasuniennes dans les Caraïbes depuis plusieurs jours. Donald Trump a aussi menacé Cuba d’une attaque « bien plus puissante » en cas de riposte.",
+    "La FIDH appelle les États-Unis à cesser immédiatement toute attaque et toute menace contre Cuba. Elle demande une réunion urgente du Conseil de sécurité et enjoint à tous les États de condamner cette attaque et de n’y apporter aucun soutien."
+   ],
+   "lede": "Dans la nuit du 27 au 28 décembre 2026, Cuba a été la cible de bombardements étasuniens, lancés en totale violation du droit international."
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/combats-wagner-fprc-prnc-mdrpc/",
+   "title": "Flash info: Violents combats en cours entre les mercenaires russes du groupe Wagner et les éléments des coalitions FPRC-PRNC- MDRPC près du village Aouk, non loin de Boromata, dans la Vakaga",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-28T13:05:00+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "cats": [
+    "Groupes armés et Rebelles",
+    "GroupesArmés",
+    "Wagner"
+   ],
+   "lang": "fr",
+   "description": "Des combats violents opposent les mercenaires russes de Wagner, appuyés par leurs supplétifs, aux coalitions FPRC-PRNC-MDRPC près d'Aouk, dans la Vakaga",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/10/les-mercenaires-russes-et-leurs-suppletifs-russes-noirs-lors-de-l-operation-dans-la-vakaga.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "De violents combats opposent depuis 6 heures du matin ce lundi les mercenaires russes du groupe Wagner, appuyés par leurs supplétifs centrafricains, aux éléments des groupes armés des coalitions FPRC-PRNC-MDRPC, dans la préfecture de la Vakaga, à proximité du village Aouk, non loin de Boromata.",
+    "D'après les premières informations recueillies par la rédaction du CNC, les mercenaires russes du groupe Wagner avaient mobilisé de nombreux hommes et occupé plusieurs positions dans le secteur en préparation d'une offensive contre les groupes armés. Informés de cette opération, les combattants des coalitions FPRC-PRNC- MDRPC se seraient positionnés à environ 15 kilomètres de leur base et auraient tendu une embuscade aux forces russes.",
+    "Les mercenaires russes du groupe Wagner, arrivés notamment à moto, sont tombés dans cette embuscade. Les affrontements sont particulièrement violents. Un hélicoptère a également été déployé dans le secteur, alors que les combats se poursuivent au moment de la rédaction de ce flash.",
+    "Les affrontements se déroulent dans la préfecture de la Vakaga, près de Boromata, où les mercenaires de Wagner ont engagé des combats avec les groupes armés centrafricains. Un hélicoptère a été déployé dans le secteur pendant que les combats se poursuivent.",
+    "À lire aussi: Centrafrique: après son départ humiliant de l’ACFPE, l’ancienne Directrice générale par intérim Renée Bimbo revient réclamer son salaire et repart encore à moto-taxi de manière spectaculaire",
+    "Le combat est toujours en cours. La rédaction du CNC suit l'évolution des événements. Davantage de détails dans nos prochains articles sur Corbeau News Centrafrique.",
+    "À lire aussi: Centrafrique: à Zawa, les policiers tirent en l’air et interrompent les festivités de Noël des enfants",
+    "Pour entrer dans les différents groupes WhatsApp du CNC, écrivez-nous sur WhatsApp: +236 70 16 44 65"
+   ],
+   "lede": "De violents combats opposent depuis 6 heures du matin ce lundi les mercenaires russes du groupe Wagner, appuyés par leurs supplétifs centrafricains, aux éléments des groupes armés des coalitions FPRC-PRNC-MDRPC, dans la…",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
+   "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+   "source": "UN News",
+   "desk": "rights",
+   "published": "2026-12-28T12:00:00+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "description": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/25-10-2023-UN-News-rainbow-crossing-01.jpg/image560x340cropped.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Volker Türk decried escalating attacks, hatred and discrimination against the LGBTIQ+ community, including arbitrary arrests, restrictive laws and political campaigns fuelled by hatred.",
+    "“As history has shown, when hate and discrimination against one minority are normalised in society, it is often a precursor to an assault on other minorities, on democracy and the rule of law,” he warned.",
+    "Available data indicate that violence and harassment against LGBTIQ+ people remain widespread and are increasing in some places, according to the High Commissioner’s office, OHCHR.",
+    "Lesbian, bisexual, queer and trans women face disproportionate violence, including sexual violence while transgender people, particularly trans women, encounter hate and exclusion. Intersex people, particularly children, continue to be subjected to harmful practices in medical settings.",
+    "Moreover, hundreds of LGBTIQ+ people, in particular transgender women and gay men, have been killed around the world in recent years because of their gender identity and sexual orientation, according to research by the civil society organisations Outright International and Trans Europe and Central Asia.",
+    "In Senegal, authorities have detained several hundred people since February. In Türkiye, hundreds of LGBTQ+ people and activists have been arrested, and authorities are prosecuting and seeking to close multiple civil society organisations.",
+    "LGBTQ+ people and human rights defenders also have been targeted, arrested or faced new restrictions in the past 12 months in Belarus, Burkina Faso, Cameroon, Kazakhstan, Indonesia, Morocco, Niger, Russian and Tunisia.",
+    "In some countries, laws criminalizing people based on their identity or consensual same-sex conduct have been expanded while other nations have imposed restrictions on freedom of expression, association peaceful assembly.",
+    "In Ghana, parliament passed a bill that would impose sweeping restrictions on LGBTQ+ people and allies. It is currently before the president for consideration."
+   ],
+   "lede": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday."
+  },
+  {
+   "url": "https://oubanguimedias.com/2026/12/28/ebola-le-cerf-et-lunicef-renforcent-les-capacites-de-preparation-de-la-centrafrique/",
+   "title": "Ebola: le CERF et l’UNICEF renforcent les capacités de préparation de la Centrafrique",
+   "source": "Oubangui Médias",
+   "desk": "car",
+   "published": "2026-12-28T11:43:50+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "cats": [
+    "Société",
+    "Bangui",
+    "Centrafrique",
+    "Minusca",
+    "RCA"
+   ],
+   "lang": "fr",
+   "description": "La République centrafricaine renforce son dispositif de préparation et de riposte contre la maladie à virus Ebola. Dans le cadre du projet de préparation et de réponse à une éventuelle épidémie, le Fonds central d’intervention d’urgence humanitaire (CERF), à travers l’UNICEF, a remis jeudi 24 décembre 2026, un important lot d’équipements de protection et de…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://oubanguimedias.com/wp-content/uploads/2026/12/Remise-dequipements-de-protection-et-de-materiels-sanitaires-au-ministere-de-la-Sante.-Photo-Freddy-Tanga-.jpg",
+   "lede": "La République centrafricaine renforce son dispositif de préparation et de riposte contre la maladie à virus Ebola.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.radiondekeluka.org/110345-cvjrr-notre-procedure-est-couverte-par-le-secret-sandrine-koirokpi",
+   "title": "CVJRR: « Notre procédure est couverte par le secret », Sandrine Koïrokpi",
+   "source": "Radio Ndeke Luka",
+   "desk": "car",
+   "published": "2026-12-28T10:58:20+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "cats": [
+    "Justice",
+    "Société",
+    "centrafrique",
+    "L'Invité"
+   ],
+   "lang": "fr",
+   "description": "Fr : Sa : 1ère vice-présidente de la Commission vérité, justice, réparation et réconciliation (CVJRR), Sandrine Koïrokpi revient sur les séries de rencontres organisées en décembre par ladite commission dans la ville de Bossangoa, secouée ces dernières années par des conflits armés.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.radiondekeluka.org/wp-content/uploads/2026/12/Invite-3.jpg",
+   "paragraphs": [
+    "1 ère vice-présidente de la Commission vérité, justice, réparation et réconciliation (CVJRR), Sandrine Koïrokpi revient sur les séries de rencontres organisées en décembre par ladite commission dans la ville de Bossangoa, secouée ces dernières années par des conflits armés."
+   ],
+   "lede": "Fr: Sa: 1ère vice-présidente de la Commission vérité, justice, réparation et réconciliation (CVJRR), Sandrine Koïrokpi revient sur les séries de rencontres organisées en décembre par ladite commission dans la ville de…",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/independance-centrafrique-ue-minusca-wagner/",
+   "title": "En Centrafrique, pourquoi parle-t-on encore de l’indépendance lorsqu’on est incapable de prendre en charge nous-mêmes? Économie, Union européenne. Justice, Union européenne. Social, Union européenne. Infrastructure, Minusca. Massacre et pillage des pauvres centrafricains, Wagner?",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-28T10:00:00+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "cats": [
+    "Faits de société",
+    "Twitter",
+    "Gouvernement",
+    "MINUSCA",
+    "Wagner"
+   ],
+   "lang": "fr",
+   "description": "Économie, justice, infrastructures : Bangui dépend de l'UE, de la MINUSCA et du PNUD. Pourquoi l'indépendance centrafricaine reste-t-elle une cérémonie ?",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2025/03/La-rencontre-entre-le-President-centrafricain-Touadera-et-Diego-Escalona-PATUREL-Ambassadeur-de-lUnion-europeenne-en-poste-a-Bangui.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Depuis plus de 60 ans, la Centrafrique proclame son indépendance, mais son économie dépend des institutions financières internationales et de l’ Union européenne, sa justice est financée par l’Union européenne, ses infrastructures sont construites par la MINUSCA, ses projets sociaux sont payés par le PNUD et l’Union européenne. Pendant ce temps, la Russie et Wagner ne construisent rien, ne financent rien, ne soignent personne: ils pillent les mines et protègent le régime. La session criminelle de Bouar de décembre 2026 en est l’illustration: la MINUSCA assure la logistique, le PNUD prend en charge les victimes, l’Union européenne finance l’ensemble de la session. La Russie, de son côté, prend l’or et les diamants sans que Bangui ait les moyens de dire non.",
+    "La capacité de mobilisation des recettes intérieures de la Centrafrique est inférieure à 10 % du PIB, tandis que la masse salariale absorbe jusqu’à 73 % des ressources publiques. L’État n’a presque aucune marge pour investir. La Banque mondiale indique que la Centrafrique dépend de manière persistante de l’aide extérieure et que ses investissements dans le capital humain sont gravement insuffisants. Environ sept personnes sur dix vivaient sous le seuil international de pauvreté en 2025.",
+    "Le FMI maintient un programme de facilité élargie de crédit en Centrafrique, avec un encours de prêts de 168,51 millions de DTS, soit 151,26 % du quota. Un pays dont le budget dépend des négociations avec le FMI n’a pas grand-chose à voir avec l’indépendance.",
+    "À lire aussi: Salaires impayés et paiements à moitié: la détresse des contractants individuels et journaliers de l’UNOPS en Centrafrique",
+    "L’Union européenne finance directement des projets sociaux et économiques. En février 2026, le PNUD a lancé le projet NGANGÛ WALI pour l’autonomisation économique des femmes, financé par l’Union européenne à hauteur de 3,75 millions d’euros, soit environ 2,5 milliards de francs CFA. Le partenariat UE-Centrafrique couvre la santé, la gouvernance, la justice, l’agroalimentaire, l’environnement, l’éducation, la croissance économique et les migrations. L’Union européenne est partout.",
+    "À lire aussi: Des milliers de Centrafricains ont marché 3,5 km sous la pluie, malgré les menaces et les intimidations: Martin Ziguélé salue un peuple qui a répondu présent lors de la marche du 13 novembre contre la vie chère et pour la libération des cinq jeunes, et prévient qu’aucune pluie, aucune menace ne fera taire un peuple qui a décidé de ne plus mourir en silence.",
+    "Pendant ce temps, la Russie pille les mines. Depuis 2018, les mercenaires russes de Wagner ont pris le contrôle du pays sous couvert de lutte anti-rebelle. Cette présence militaire cache une mainmise économique totale: Dmitri Sytyi contrôle les circuits d’exportation des mines d’or de Ndassima, y compris celui de Yidéré, et supervise l’exploitation des gisements diamantifères de Boda. Le contrat exigé de Touadéra par Africa Corps coûte 15 millions de dollars par mois au trésor public centrafricain, soit près de 10 milliards de francs CFA par an, une facture annuelle de 180 millions de dollars qui dépasse largement les capacités d’un État dont le budget national atteint péniblement 300 millions."
+   ],
+   "lede": "Économie, justice, infrastructures: Bangui dépend de l'UE, de la MINUSCA et du PNUD. Pourquoi l'indépendance centrafricaine reste-t-elle une cérémonie?",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.amnesty.org/en/latest/news/2026/12/japan-cruel-executions-ignore-lessons-of-past-injustice/",
+   "title": "Japan: Cruel executions ignore lessons of past injustice",
+   "source": "Amnesty International",
+   "desk": "rights",
+   "published": "2026-12-28T09:00:40+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "description": "Responding to the execution of two men in Japan, Chiara Sangiorgio, Death Penalty Advisor at Amnesty International, said: “No matter how horrific the crime, the death penalty perpetuates the cycle of violence and is always a violation of human rights. The execution of these two men is a chilling reminder that Japan continues to cling…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.amnesty.org/en/wp-content/uploads/2021/06/148084_noose-34-scaled.jpg",
+   "paragraphs": [
+    "“No matter how horrific the crime, the death penalty perpetuates the cycle of violence and is always a violation of human rights. The execution of these two men is a chilling reminder that Japan continues to cling to a cruel, secretive and inhumane punishment that does not make us safer, risks irrevocable error and perpetuates suffering for both those on death row and their families.",
+    "“This decision comes at a moment when Japan should be reflecting on the profound failures of its criminal justice system, exposed most starkly by the 2024 court decision overturning the conviction of Hakamada Iwao, following unfair proceedings, after he had spent decades on death row where he developed a severe mental disability. That case should have marked a turning point. Instead, the authorities are pressing ahead with irreversible punishment, ignoring the lessons of past injustice.",
+    "“Japan is increasingly isolated on the global stage. The vast majority of countries have turned away from executions, recognizing that the death penalty has no place in a justice system rooted in human dignity and rights. Yet Japan continues to move in the opposite direction.",
+    "“We once again urge the Japanese authorities to establish a moratorium on all executions and take concrete steps toward full abolition of the death penalty.”",
+    "According to Japan’s Ministry of Justice, the executions of Satoshi Uematsu and Shozo Nishiyama were carried out on 28 December 2026.",
+    "These are the second and third executions under Prime Minister Sanae Takaichi, who came to power in October 2025.",
+    "The last execution was carried out in August 2026, when Sunao Takami, who was convicted of carrying out an arson attack in 2009 that killed five people and injured others, was executed.",
+    "Executions in Japan are shrouded in secrecy, with prisoners typically given only a few hours’ notice and their families usually notified about the execution only after it has taken place.",
+    "Japan is one of a small group of countries that has carried out executions in recent years. Amnesty International recorded 2,707 executions in 2025 (excluding the thousands believed to have been carried out in China), an increase by 78% from the 1,518 recorded in 2024 largely driven by a spike in executions in Iran."
+   ],
+   "lede": "“No matter how horrific the crime, the death penalty perpetuates the cycle of violence and is always a violation of human rights."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUnBJZXdrSGhBUjNzWW1KdTJRQm5VN3pFdDRhcEtUS2tibkN4MWc1Qjd3c2xMVFItaEdySjJxMFBQS2xyYjFwX3JsZWRhUTBEZFRwSnFNSktBaFBJcnlkYkxfSWpnd0RVYnFsa19mSmpNYldtczhNMGZVc0VCNjdLWkJka0hLcFNFSV9ESlhQZDdyaDZsOU5OeU5Hc3I4V2FRQ1NjdjVFR3RVNXM2MzhlVA?oc=5",
+   "title": "The Gambia v. Myanmar: Sexual and Gender-based Violence as an Integral Part of Genocide",
+   "source": "EJIL: Talk!",
+   "desk": "courts",
+   "published": "2026-12-28T08:07:18+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://corbeaunews-centrafrique.org/cest-au-chef-de-letat-de-decider-sil-prend-ou-non-nos-recommandations-roland-achille-bangue-betangai-revele-que-la-haute-autorite-nest-plus-quun-producteur-de-rapports-que-le/",
    "title": "« C’est au chef de l’État de décider s’il prend ou non nos recommandations »: Roland Achille Bangué-Bétangaï révèle que la Haute Autorité de bonne gouvernance n’est plus qu’un producteur de rapports que le pouvoir peut ignorer en toute impunité.",
@@ -271,6 +538,30 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+   "title": "Christmas in Gaza: Wishes of peace and justice for all",
+   "source": "UN News",
+   "desk": "rights",
+   "published": "2026-12-25T12:00:00+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "description": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+   "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026_UNNews_Gaza_Christmas_Eve_03.jpg/image560x340cropped.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Despite the limited celebrations, the parishioners exchanged greetings, while the children participated in the festive atmosphere and took pictures with Santa Claus.",
+    "In the church courtyard, people hung decorations on Christmas Eve, with a tree and festive lights.",
+    "Father Gabriele Romanelli, parish priest of the Holy Family, said that Christmas prayers carry a message of peace and justice for all.",
+    "“We pray for everyone and we ask the Lord Almighty for the grace of peace and the grace of justice because we are certain that peace is a result of justice,” he said.",
+    "Father Romanelli said prayers included all those who lost their lives as a result of the war, both Christians and Muslims, expressing his hope that this would be the last Christmas that the people of Gaza celebrate under the shadow of war.",
+    "In Mousa Ayad’s family home in Gaza City, the children were busy decorating the Christmas tree in an attempt to preserve the holiday traditions despite the difficult living conditions.",
+    "Young Faiqa Ayad said her family’s celebrations this year were very simple and limited, noting the continued suffering and difficulty in obtaining the necessary supplies for the celebration.",
+    "The devastating two-year war left much of Gaza in ruins. More than 1.4 million Palestinians are still living in tents and other makeshift shelters amid growing humanitarian needs despite the October 2025 Hamas-Israel ceasefire agreement that ended the conflict.",
+    "UN agencies are reporting that continued Israeli restrictions are causing delays in the entry of lifesaving aid and essential goods. Israel also continues to expand its presence in Gaza and has conducted deadly strikes and attacks over the last year."
+   ],
+   "lede": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be…"
   },
   {
    "url": "https://corbeaunews-centrafrique.org/les-conditions-de-vie-des-prisonniers-dans-nos-prisons-ne-sont-plus-de-nature-a-garantir-quils-sortiront-vivants-joseph-bindoumi-le-systeme-carceral-de-la-septieme-republique-entre-tuberculose-e/",
@@ -6402,6 +6693,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZjBsMXdkNmRHVE1nTndqSlVXOXVHeFhTcXRhUl9XRW4ybzhaLUJQTnNfSHZJSGt0STBsZDFGZ3U3Zkp3RmdfaV9uZ0c3d2YzaGVIV2FMZ3pxNWYwZHl4aTBtU2FraTRvOXNYVE9wMUFBQ3FVWDFHcTdJUEZmVWdFTUNMekN6YTYzbzN2WDItZmtXMU5JNE1Cd054SmpPZTJESHY0cXJ1MVRFS3dfOEVjQQ?oc=5",
+   "title": "How one judge perceives the great public policy issue of our time",
+   "source": "Rule of Law Institute of Australia",
+   "desk": "courts",
+   "published": "2026-12-16T05:32:57+00:00",
+   "seen": "2026-12-28T18:58:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.hrw.org/news/2026/12/16/ethiopian-migrants-abused-at-every-border",
    "title": "Ethiopian Migrants Abused at Every Border",
    "source": "Human Rights Watch",
@@ -9660,256 +9962,6 @@
     "Whether the target is the Viasat or Starlink network, or one of the several other commercial capabilities providing satellite services to Ukrainian forces, the contribution of foreign satellite services to Ukrainian military operations tests the boundaries of the law of neutrality and the 1967 Outer Space Treaty. The former might be assumed to preserve the neutrality of States in spite of the actions of their private space actors, while the latter appears to hold nation States directly responsible for private space activities. This issue is examined briefly by Duncan Blake and Stefan Musaki in a later post and has been examined in more depth on Articles of War here and here."
    ],
    "lede": "The Ukraine case study raises questions about adequacy of legal frameworks applicable to coercive and hostile space activities."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84Z3VSU0toby1CQUR6emNmX1dsMzF1clFKV3hOcDBLT2RkNVJlZXBJX0hkWEczU2I4SnZSVzRxVWVRd0FoWnIxanRpcDlSZmhmbG1DaS1Ydi0zTGRZdGpuZVlnaWJoX2Q2ZWVUclYycw?oc=5",
-   "title": "Junta Forms Steering Committee to Analyze ICJ Rulings",
-   "source": "Narinjara News",
-   "desk": "courts",
-   "published": "2026-12-11T19:31:35+00:00",
-   "seen": "2026-12-18T05:14:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUlNaZWx2eVBRZUZrQzVzSDY3ckhtT3hLdElCNTY2V1lsODRHSmZnVnMzMFZsUS1HcGVtT2VTcG1xMHY1b3Frd3NkVzdicF94TTdFYV9MT1BTR3FpSURKUlJsa1hvWjBqQ3kxclduZnF1Sl94YWlnei1ONlRaaXJTSkZBRE5mV3VrOG4xZ0RhVFgyNWZHRXY4eEtvbFI0bGtxWlBjNXBXclFmTVJXTGZ6MkMxcEZMSE15QmtXN05ldERXUk9hZ0pRX0x0b0lTdm8?oc=5",
-   "title": "Bi-Weekly News Review – Issue 210 “Junta Airstrikes Make a Mockery of the ICJ Judgment”",
-   "source": "Myanmar Peace Monitor",
-   "desk": "courts",
-   "published": "2026-12-11T18:13:31+00:00",
-   "seen": "2026-12-13T13:22:04+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/12/greecepredator-spyware-investigation-must-be-reopened-in-the-wake-of-explosive-allegations/",
-   "title": "Greece:Predator spyware investigation must be reopened in the wake of explosive allegations",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-12-11T17:12:13+00:00",
-   "seen": "2026-12-12T07:41:33+00:00",
-   "description": "Reacting to allegations made by Intellexa owner Tal Dilian during his testimony before an Athens appeals court today, that the Greek National Secret Services had purchased and was the sole operator of the Predator spyware system, Esther Major, Amnesty International’s Deputy Regional Director for Europe, said: “These serious allegations highlight the urgent need for the…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2023/10/Predator-banner-5.jpg",
-   "paragraphs": [
-    "“These serious allegations highlight the urgent need for the role of the Greek government to be investigated. Investigations into the Greek authorities’ alleged involvement into the use of Predator spyware that have been closed must be reopened and any investigation must be prompt, impartial and thorough.",
-    "“Amnesty International has previously documented evidence of sales of Intellexa’s spyware to governments around the world and how these products have been used to mount brazen attacks against journalists, activists, academics and politicians.",
-    "Investigations into the Greek authorities’ alleged involvement into the use of Predator spyware that have been closed must be reopened",
-    "“Transparency is a crucial part of accountability, as is remedy for the many victims of the human rights violations brought about by the unlawful use of this technology. Both governments and companies that enable human rights abuses through the use of spyware must be held to account.”",
-    "The ‘Predatorgate’ scandal surfaced in April 2022 when journalist Thanasis Koukakis discovered that his phone had been infected with the highly invasive spyware, Predator and that he had been wiretapped by the Greek National Intelligence Service. Four months later, Nikos Androulakis, leader of the opposition party PASOK-KINAL, also discovered his phone had been targeted with Predator while serving as a Member of the European Parliament.",
-    "In February 2026, a landmark ruling by an Athens court found four individuals linked to spyware maker Intellexa, including its founder Tal Dilian, guilty of unlawful access to private communication systems and data, and of violating privacy and data protection laws. The court also requested further investigations into possible espionage offences and the involvement of additional individuals.",
-    "Tal Dilian made the statement as he and three other defendants faced an appeal trial over their convictions.",
-    "In April 2026, the Athens Bar Association, political parties and victims of surveillance criticized the decision by Konstantinos Tzavellas, the then Supreme Court Prosecutor, not to reopen aspects of the Predator spyware investigation and argued that it created an institutional conflict. In August and November, the current Supreme Court Prosecutor rejected calls to reopen the investigation. Following the Dilian’s testimony today, the Supreme Court Prosecutor reportedly ordered that a Deputy Supreme Court Prosecutor examine the possibility of reviewing investigations into Predator use that have been archived."
-   ],
-   "lede": "“These serious allegations highlight the urgent need for the role of the Greek government to be investigated."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUkl5MlNJWjE3M2FrZmQxWEs0Q25nZVNOeV8wVlFWQjVUVkNUamhPZVQ3QUtaUkotYVN6bjY5Z0hTOWVCOXpmWGZaWFpTZmF2QWU4V3ctS3VYWjhsdjdkRzNDY1p6MnR0Wk1vVHlkV1FhMDhUQmZ1SmFEREVfWGJ6NWRHT3ZGdTJZVmVpQlNCYmtzSFNyU1ZyTzY5bnIwMVBmS0VOQk01TQ?oc=5",
-   "title": "President Ali urges respect of outcome as ICJ ruling on border case nears",
-   "source": "News Source Guyana",
-   "desk": "courts",
-   "published": "2026-12-11T16:37:18+00:00",
-   "seen": "2026-12-13T13:22:04+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.justsecurity.org/160761/guantanamo-dispatches/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches",
-   "title": "Guantanamo Dispatches",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-11T16:03:53+00:00",
-   "seen": "2026-12-12T07:41:33+00:00",
-   "cats": [
-    "Armed Conflict",
-    "Civil Liberties",
-    "Courts & Litigation",
-    "Executive Branch",
-    "GTMO",
-    "Human Rights",
-    "International and Foreign",
-    "Middle East Wars"
-   ],
-   "description": "Veteran journalist Carol Rosenberg reports from on the ground in Guantanamo Bay, Cuba to cover the USS Cole and 9/11 military trials.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-12.34.15-PM-1024x759.png",
-   "paragraphs": [
-    "Carol Rosenberg has been reporting about the Pentagon’s offshore prison at Guantanamo Bay since before the first wartime detainees were brought there from Afghanistan in January 2002, first for The Miami Herald and since 2019 for The New York Times bureau in Washington D.C."
-   ],
-   "lede": "Veteran journalist Carol Rosenberg reports from on the ground in Guantanamo Bay, Cuba to cover the USS Cole and 9/11 military trials."
-  },
-  {
-   "url": "https://www.justsecurity.org/178178/secretary-general-woman-latin-america-caribbean/?utm_source=rss&utm_medium=rss&utm_campaign=secretary-general-woman-latin-america-caribbean",
-   "title": "For the U.N.’s Legitimacy, Selecting a Woman from Latin America and the Caribbean as Secretary-General is Essential",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-11T15:54:29+00:00",
-   "seen": "2026-12-12T07:41:33+00:00",
-   "cats": [
-    "Diplomacy",
-    "Human Rights",
-    "International and Foreign",
-    "UN Charter",
-    "United Nations",
-    "Antonio Guterres",
-    "Central and Eastern Europe",
-    "diversity"
-   ],
-   "description": "Appointing a woman from Latin America or the Caribbean as U.N. secretary-general would bolster the organization's collective legitimacy.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/UN71137071.jpg",
-   "paragraphs": [
-    "Last year, as part of Mexico’s delegation to the United Nations, I negotiated General Assembly resolution 79/327, establishing the steps for the selection and appointment of the next secretary-general. The fact that this process is addressed within a resolution titled “Revitalization of the Work of the General Assembly” is no coincidence. It reflects a decades-long struggle by the General Assembly to make a selection process that has been dominated historically by the Security Council more transparent, inclusive, and legitimate. Over time, the General Assembly has made gradual but meaningful strides towards this goal, incrementally reclaiming its rightful agency in choosing the organization’s steward.",
-    "Yet the five permanent members of the Security Council (the P5: China, France, Russia, the United Kingdom, and the United States) continue to effectively dictate the secretary-general selection. Although the deadline for appointment is Dec. 31, when the term of current Secretary-General António Guterres ends, the Council postponed another informal straw poll this week due to apparent paralysis, making timely selection less likely. As the process drags on, certain Council members are pressing for a candidate who emerged late in the process, who does not have the support of the necessary nine Council members, and whose selection would contravene two key principles the General Assembly has historically fought to establish: rotating secretaries-general among regions of the world and finally appointing a woman. In doing so, they are undermining decades of work by the General Assembly to influence the decision-making process and thus weakening the U.N.’s own legitimacy.",
-    "The authority for the selection process derives from Article 97 of the U.N. Charter, which empowers the Security Council to recommend a candidate to the General Assembly for appointment. Yet the Council’s longstanding dominance over the process, and the opacity surrounding it, stem from a restrictive interpretation of the Charter as a whole. A particularly consequential example is Article 24, which establishes the Security Council’s mandate and provides that:",
-    "In order to ensure prompt and effective action by the United Nations, its members confer on the Security Council primary responsibility for the maintenance of international peace and security, and agree that in carrying out its duties under this responsibility the Security Council acts on their behalf.",
-    "If the Security Council acts on behalf of the entire membership in matters of international peace and security, then the decision on who leads the organization established to safeguard those very principles should reflect the will of the full membership, as represented in the General Assembly. Yet, for the past 81 years, the five permanent members of the Security Council, who are the sole owners of veto power, have sought to systematically constrain the Assembly’s influence and meaningful participation in the selection process. Retaining effective control over the appointment of the world’s top diplomat is perhaps the one issue that continues to unite these five countries. Their shared commitment to this restrictive interpretation of the Charter allows them to preserve disproportionate influence over the organization and, by extension, the course of international relations."
-   ],
-   "lede": "Appointing a woman from Latin America or the Caribbean as U.N. secretary-general would bolster the organization's collective legitimacy."
-  },
-  {
-   "url": "https://lieber.westpoint.edu/attribution-non-kinetic-operations-state-non-state-actors-part-ii/",
-   "title": "Attribution of Non-Kinetic Operations to State and Non-State Actors",
-   "source": "Articles of War",
-   "desk": "analysis",
-   "published": "2026-12-11T15:03:01+00:00",
-   "seen": "2026-12-12T07:41:33+00:00",
-   "cats": [
-    "Accountability",
-    "AoW Posts",
-    "Blog",
-    "Cyber",
-    "State Responsibility",
-    "accountability",
-    "armed attack",
-    "ARSIWA"
-   ],
-   "byline": "Lieber Institute",
-   "description": "This is the 2nd entry surveying legal considerations applicable to non-kinetic operations by non-State actors and attribution.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://lieber.westpoint.edu/wp-content/uploads/2026/12/kevin-horvat-Pyjp2zmxuLk-unsplash.jpg",
-   "paragraphs": [
-    "Editors’ note: This is the second entry in a two-part post surveying international legal considerations applicable to non-kinetic operations by non-State actors potentially attributable to States.",
-    "Under the International Law Commission’s Articles on State Responsibility (ARSIWA), a State is responsible for an internationally wrongful act when conduct is attributable to the State and breaches an international legal obligation. As explained in the first post, there is no general test for attribution, which means that State responses are limited by the nature of the right violated and the criteria for the desired response. As non-kinetic operations such as cyber operations commonly fall below many of these legal thresholds, practical difficulties in attribution and legal classification can hamper States’ ability to respond. This has led to increased discussions concerning the implications of international legal concepts such as State sovereignty, intervention and use of force. Adding to this complexity, those responsible for the non-kinetic operations will in many cases appear to be non-State actors, which is the focus of this second entry.",
-    "This post will analyze the legal threshold for holding States accountable for the conduct of non-State actors and question whether it is so high that States are forced to look to alternative forms for responses, both legal and non-legal.",
-    "As explained in the first post, attribution is a prerequisite to attaching responsibility for legal breaches to and often to undertaking responses against another State. The determination of an international wrongful act presupposes an international legal obligation, which primarily is binding upon States. Furthermore, actions directed against non-State actors on the territory of another State, without that State’s consent, would in most cases violate State sovereignty.",
-    "The attribution of an internationally wrongful act to a State is first and foremost a question of evidence. Attribution of non-kinetic incidents is commonly difficult, and intentionally so, even when the originator is a State. The causality between the involvement of the other State and the act, and the international wrongfulness of the act, must be proved to the standard of evidence required for the relevant legal forum. Attribution is further complicated when States use non-State actors to hide their own involvement. International courts battling with this challenge have developed two tests for determining State responsibility: the effective control test; and the overall control test.",
-    "The effective control test originates from the ICJ Paramilitary Activities case, and sets out that a State is responsible if it had “effective control” over the specific operation that violated international law (para. 115). A less stringent test requiring “overall control” over the actions of the group, including financing, organizing, and equipping, was later set out by the ICTY in the Tadic case, though for the purpose of conflict classification under LOAC rather than for attribution purposes (para. 145). For some, this raised questions whether the overall control test replaced the effective control test, however, the ICJ has later reaffirmed the Paramilitary Activities standard, in the Bosnian Genocide case (para. 399-407). This standard is also reflected in ARSIWA Article 8."
-   ],
-   "lede": "This is the 2nd entry surveying legal considerations applicable to non-kinetic operations by non-State actors and attribution."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcllzcVYxTDltbEF0VkV0dVZ0ZXUtMllRSmYwV0tQZFNUQ29uQzVhQTNTT2VFTUtzeEhLbkNVeFZBUnhoRXBKc3Y4WVV5cFdQMUNib25fVjAxSXNjMkNfVGNlaEFYTFVqdkVKN2N3WXJ1TDNPZE9jbWhoajg2Z25pdy1hOElkNkJ1bks4TVlaSktVbDJBZXVSMWMxMGdDYS1VMGJSa25ka21PU0hLN3p1SXRnUnNMMGJXSU5uUnlDVHU2aEU?oc=5",
-   "title": "McDonagh asks if Britain could follow The Gambia on Tamil genocide case",
-   "source": "Tamil Guardian",
-   "desk": "courts",
-   "published": "2026-12-11T14:26:52+00:00",
-   "seen": "2026-12-20T14:29:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQkdYbUdvWS00N1pTM1JIMWhmeDBUbFl1NlBiYVVtbjhxSC0xMXo5MlNBcWpPRkcwUzJkaV9NYTd2NEtXQ0I2YjR1ckwxQW9vLTdRN3o5NzBlRkhxeFBFYlpyeXpDOHdqMkkwX0pxU2dLTkhkQWVXOFExY3VqX3kwakZaM1c?oc=5",
-   "title": "Deprivation and Genocide: Article II(c) in The Gambia v. Myanmar",
-   "source": "Just Security",
-   "desk": "courts",
-   "published": "2026-12-11T14:17:50+00:00",
-   "seen": "2026-12-11T14:58:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.justsecurity.org/167318/civilian-harm-mitigation-response-congress-questions/?utm_source=rss&utm_medium=rss&utm_campaign=civilian-harm-mitigation-response-congress-questions",
-   "title": "Questions for Congress on Civilian Harm Mitigation and Response",
-   "source": "Just Security",
-   "desk": "analysis",
-   "published": "2026-12-11T13:49:33+00:00",
-   "seen": "2026-12-11T14:58:30+00:00",
-   "cats": [
-    "Armed Conflict",
-    "Atrocities",
-    "Civilian Harm",
-    "Congress",
-    "Democracy & Rule of Law",
-    "Diplomacy",
-    "Featured Articles",
-    "Human Rights"
-   ],
-   "description": "Experts suggest questions for Congress members to ask the Defense Department about U.S. civilian harm policies and their human impacts.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/gettyimages-2212034263-594x594-1.jpg",
-   "paragraphs": [
-    "After two decades of the U.S. military causing devastating civilian harm across Afghanistan, Iraq, Libya, Pakistan, Somalia, Syria, and Yemen, Congress and the Department of Defense in recent years embarked on a series of reforms to overhaul its civilian harm policies. These included the Civilian Harm Mitigation and Response Action Plan (CHMR-AP), which ended in 2025, and DOD Instruction (DOD-I) 3000.17 on Civilian Harm Mitigation and Response, the Department’s first comprehensive civilian harm policy. The Defense Department (DOD) also established a Civilian Protection Center of Excellence (CPCOE) – also codified by Congress – developed civilian harm trainings and exercises, updated joint doctrine, and by the end of 2024 had hired more than 160 personnel dedicated to civilian harm mitigation and response (CHMR) across the department.",
-    "This momentum has been largely reversed under Secretary of Defense Pete Hegseth. CHMR staff and offices across DOD, including at combatant commands and the CPCOE, have been slashed by an estimated 90 percent. As a result, key functions such as reviewing civilian harm reports and advising commanders on civilian harm risks are no longer fully staffed. The DOD Inspector General found that these cuts mean the department is not meeting its statutory obligations to implement DOD Instruction 3000.17 or meeting the statutory purposes of the CPCOE.",
-    "These cuts have come amid significant reports of civilian harm from U.S. operations in places like Iran and Yemen – and reports that the department now seems to lack the necessary resources, staff, and political will to investigate and learn from such incidents.",
-    "Military leaders have expressed concerns about these reductions, emphasizing that CHMR capabilities are critical for military effectiveness. When polled by Hegseth, every single combatant commander opted to maintain CHMR capabilities as much as possible; Hegseth proceeded with the cuts against their advice.",
-    "The following are questions that Congress and reporters should be asking DOD about U.S. civilian harm policies and their human impacts.",
-    "U.S. and Israeli operations in Iran have caused devastating harm to civilians and civilian infrastructure. Between Feb. 28 and April 8, Human Rights Activists in Iran (HRA), a non-governmental monitoring group, documented at least 3,636 fatalities, of which 1,703 are documented civilian deaths. This number includes more than 100 children killed at an elementary school in Minab on the first day of the war, the largest reported civilian death toll of any single U.S. military attack since 1991.",
-    "DO D’s annual report to Congress on civilian casualties in 2025 acknowledged nearly 400 civilian casualties – 153 deaths and 243 injuries – from just three incidents during its Operation Rough Rider (ORR): a strike in Sanaa on April 6, 2025, a strike on the Ras Isa Port on April 17, and a strike on a migrant detention center in Saada, Yemen on April 28. These are astoundingly high numbers of civilian casualties, yet the report does not provide further information about how or why this harm occurred. Civil society reporting also suggests that the true human toll of Operation Rough Rider is even higher. DOD’s annual report stated that CENTCOM was still assessing 15 incidents more than a year after the operation concluded, while Airwars documented an additional 30 incidents during ORR – not including strikes the watchdog assesses as “contested” – leaving at least 15 incidents completely unaccounted for."
-   ],
-   "lede": "Experts suggest questions for Congress members to ask the Defense Department about U.S. civilian harm policies and their human impacts."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNDE2MzRrTllKTDc4SUFJQ1Y5YUxPdERlVVVoWkY1a2dKZ1hVTzJDOXpSVVpDMWNIM2R1M2M3ZkJVMDJwWjJBSHZkVElsTWg5TXNQUWdnUEtFUUpsejZoU1lIWng2Z0tkVDJxTUR0d2MyLVBZSW9CYkZ0ZjMxRjEzeldKbU5BQWpORWQwR1hWZjhJVHlTU3o00gGXAUFVX3lxTE11MnJvNVhsQ3JUZGJXcFlnR3hMVmhHekUxN2RMUnBZbERXUk8xWGluMy1VX29KWEFXa1Q4UHlUaHJhOUdHTWoxMnhoVFMwem95Z0Y1Mk9PUHJybXBkVW5Xa0xKUjQ0MXJaQ0RzQmRQNkwxU0RlNWUwV0hNaDRsUWpPdElWb3c0UjJ3QXJMcEZpQzRTNEVFaDg?oc=5",
-   "title": "Myanmar genocide ruling exposes limits of international law",
-   "source": "DW.com",
-   "desk": "courts",
-   "published": "2026-12-11T13:44:43+00:00",
-   "seen": "2026-12-11T14:58:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOZWtRUFctTGRjUzBuVkJrMk03dE5LaUc1VEZZeVM0Z3BCXy1keUVGcm5meFdObHNnUVQyMGFxaUROajBpOVBLOTlZUW1Ed2VXY25haXp6UlJDOURYRGVSdlIxc1VHcnZyUE1ldUJFQlgyaUstY3haSkQ0anhtNlJORkJVcWk0X2ZDUFV2b0IwRFkxSjhZVkgyZDJJYkZ6Z1UtUEh4M2VfQmlaLXhGYldRX2VobVd1aHJjQnNYSzFwcEwyNkdZQnUtd3lKVVVnVnBKUHJPMHNnYm9DYlJodlIwU3Y1aUxGT3FvVjlheld5TVVhTE4tNTJFd2FaamswNTNCRW4xQy1HSm1IdnN4clo1aW1nUFp6UDZqLUpxMDdoTQ?oc=5",
-   "title": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Beyond State Responsibility - What the ICJ Myanmar Judgment Means for Business and Human Rights",
-   "source": "Opinio Juris",
-   "desk": "courts",
-   "published": "2026-12-11T13:04:09+00:00",
-   "seen": "2026-12-11T14:58:30+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://opiniojuris.org/2026/12/11/symposium-reflecting-on-the-icj-judgment-in-the-gambia-v-myanmar-beyond-state-responsibility-what-the-icj-myanmar-judgment-means-for-business-and-human-rights/",
-   "title": "Symposium Reflecting on the ICJ Judgment in The Gambia v. Myanmar: Beyond State Responsibility – What the ICJ Myanmar Judgment Means for Business and Human Rights",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-12-11T13:00:00+00:00",
-   "seen": "2026-12-11T14:58:30+00:00",
-   "cats": [
-    "Business & Human Rights",
-    "Featured",
-    "General",
-    "International Criminal Law",
-    "International Humanitarian Law",
-    "Public International Law",
-    "Symposia",
-    "Themes"
-   ],
-   "description": "[Sebastiaan Verelst was legal advisor for the Independent International Fact-Finding Mission on Myanmar and is currently a member of the Business and Human Rights Section of the Office of the Unite…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/5600705753_892952171d_b.jpg?fit=1024%2C818&ssl=1",
-   "paragraphs": [
-    "[ Sebastiaan Verelst was legal advisor for the Independent International Fact-Finding Mission on Myanmar and is currently a member of the Business and Human Rights Section of the Office of the United Nations High Commissioner for Human Rights. The views expressed in this post are those of the author and do not necessarily reflect the views of the United Nations.]",
-    "The International Court of Justice’s judgment in The Gambia v. Myanmar is, first and foremost, a judgment on State responsibility under the Genocide Convention. It is not a case about corporate accountability. The Court did not determine Meta’s responsibility for Facebook’s role in the spread of anti-Rohingya hate speech; whether Telenor exercised adequate human rights due diligence when divesting from Myanmar and transferring sensitive customer data; or whether joint ventures between foreign companies such as Kirin Holdings and military-owned enterprises helped sustain the economic power of Myanmar’s military. Nor did it address the responsibilities of investors, banks and arms suppliers as Myanmar’s human rights crisis deepened.",
-    "From a business and human rights (BHR) perspective, the judgment nevertheless offers more than a landmark finding of State responsibility. It gives us an opportunity to revisit fifteen years of efforts to operationalize the UN Guiding Principles on Business and Human Rights (UNGPs) and pursue a BHR agenda in one of the most challenging operating environments imaginable, against a now judicially endorsed account of the facts, risks, warning signs, and patterns of conduct that have driven BHR debates in Myanmar. It also refocuses attention on the place of corporate accountability within a broader framework of prevention and accountability. This post offers a few observations to start that conversation while recognizing that it necessarily is selective in the themes and practices it highlights.",
-    "Myanmar’s recent history presents a remarkable trajectory, from democratic opening and economic liberalization to armed conflict, atrocity crimes and a return to military rule. Each phase posed new challenges for businesses. An initial focus on responsible investment and human rights impact assessments gradually evolved into debates about heightened human rights due diligence, complexity of business involvement in severe human rights abuses, investor leverage, responsible disengagement and corporate accountability. Similar questions emerged elsewhere, but Myanmar became one of the clearest settings in which a wide range of BHR issues played out in a short period, testing the implementation of the UNGPs.",
-    "Myanmar’s political opening in 2011 coincided almost exactly with the Human Rights Council’s endorsement of the UNGPs. Optimism suggested that Myanmar’s economic reform agenda could align with international human rights standards. The Myanmar Centre for Responsible Business was created in 2013, helping to operationalize the UNGPs across key sectors such as mining and tourism through sector-wide assessments. OECD initiatives likewise promoted governance, transparency and responsible business conduct. But even during this period of optimism, Tomás Ojea Quintana, then Special Rapporteur on Myanmar, raised concerns about land disputes, resource extraction, and large-scale development projects, and called on investors and businesses to abide by the UNGPs and conduct human rights impact assessments. As conditions deteriorated, the issue became no longer responsible investment but how to operate responsibly in a context of sustained discrimination, military influence and escalating violence. Quintana’s successor, Yanghee Lee, began advocating conflict-sensitive investment, scrutiny of business relationships, increased due diligence, and, where necessary, suspending projects whose risks could not be mitigated."
-   ],
-   "lede": "The International Court of Justice’s judgment in The Gambia v. Myanmar is, first and foremost, a judgment on State responsibility under the Genocide Convention."
   }
  ],
  "dropped": [
