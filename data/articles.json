@@ -1,43 +1,295 @@
 {
- "updated": "2026-12-30T07:53:03+00:00",
+ "updated": "2026-12-30T16:03:00+00:00",
  "briefing": {
-  "headline": "The Central African Republic, victims and reparations and Ukraine",
-  "period": "Dec 23–29",
-  "made": "2026-12-29T10:52:39+00:00",
+  "headline": "Victims and reparations, the Central African Republic and Israel and Palestine",
+  "period": "Dec 24–30",
+  "made": "2026-12-30T16:03:00+00:00",
   "bullets": [
    {
-    "text": "Dans son discours de fin d'année, Gaston Nguerekata dénonce le bilan de Touadéra et appelle les Centrafricains à la mobilisation pour 2027 en Centrafrique.",
+    "text": "À Ouanda-Djallé, deux adolescentes de 13 et 14 ans auraient subi un viol sur mineur durant Noël.",
     "source": "Corbeau News Centrafrique",
-    "url": "https://corbeaunews-centrafrique.org/gaston-nguerekata-mobilisation-touadera/",
-    "theme": "the Central African Republic"
-   },
-   {
-    "text": "La République centrafricaine renforce son dispositif de préparation et de riposte contre la maladie à virus Ebola.",
-    "source": "Oubangui Médias",
-    "url": "https://oubanguimedias.com/2026/12/28/ebola-le-cerf-et-lunicef-renforcent-les-capacites-de-preparation-de-la-centrafrique/",
+    "url": "https://corbeaunews-centrafrique.org/viol-mineures-ouanda-djalle-justice/",
     "theme": "victims and reparations"
    },
    {
-    "text": "The establishment of the Special Tribunal for the Crime of Aggression against Ukraine marks a significant development in the international community’s response to Russia’s use of force against Ukraine.",
+    "text": "Le ministre de la Santé et de la Population met en garde le personnel soignant ainsi que les parents des malades contre certaines pratiques jugées déloyales observées dans les hôpitaux de Bangui et de ses environs.",
+    "source": "Radio Ndeke Luka",
+    "url": "https://www.radiondekeluka.org/110474-dossier-du-jour-dr-pierre-somse-rappel-a-lordre-le-personnel-soignant-a-lapproche-du-nouvel-an",
+    "theme": "the Central African Republic"
+   },
+   {
+    "text": "As a member of both the Executive Board and the Gaza Executive Board of the Board of Peace (BoP), Jared Kushner is supposed to help steer the transitional administration of Gaza endorsed by UN Security Council (UNSC)…",
     "source": "EJIL:Talk!",
-    "url": "https://www.ejiltalk.org/the-strasbourg-courts-relevance-for-the-special-tribunal-for-the-crime-of-aggression-against-ukraine/",
-    "theme": "Ukraine"
-   },
-   {
-    "text": "Congress should reform the International Emergency Economic Powers Act to strengthen humanitarian protections and guard against corruption.",
-    "source": "Just Security",
-    "url": "https://www.justsecurity.org/166983/reinvention-blueprint-no-8-sanctions-authority/?utm_source=rss&utm_medium=rss&utm_campaign=reinvention-blueprint-no-8-sanctions-authority",
-    "theme": "sanctions"
-   },
-   {
-    "text": "On 1 December 2026, in the fourth round of voting, the Assembly of States Parties elected Justice Njoki Ndung’u of Kenya’s Supreme Court to the last of six vacant seats on the International Criminal Court, by 82 votes…",
-    "source": "Opinio Juris",
-    "url": "https://opiniojuris.org/2026/12/23/electing-a-judge-is-the-easy-part-what-justice-ndungus-election-asks-of-kenya/",
-    "theme": "the ICC"
+    "url": "https://www.ejiltalk.org/what-jared-kushners-conflict-of-interest-reveals-about-the-board-of-peace/",
+    "theme": "Israel and Palestine"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.radiondekeluka.org/110478-session-criminelle-extraordinaire-les-audiences-prennent-fin-par-un-acquittement-au-benefice-du-doute",
+   "title": "Session criminelle extraordinaire: les audiences prennent fin par un acquittement au bénéfice du doute",
+   "source": "Radio Ndeke Luka",
+   "desk": "car",
+   "published": "2026-12-30T14:26:50+00:00",
+   "seen": "2026-12-30T16:03:00+00:00",
+   "cats": [
+    "Justice",
+    "centrafrique",
+    "Le Reste de l'Actu"
+   ],
+   "lang": "fr",
+   "description": "Débutée le 7 décembre dernier, la session criminelle extraordinaire de la Cour d’appel de Bangui a pris fin ce mardi 29 décembre. Au total, 27 affaires ont été jugées, sur les 28 programmées. Clôturant cette session, la Cour a examiné un seul dossier de meurtre, impliquant l’accusée Jennifer Païda, laquelle a finalement été acquittée au…",
+   "image": "https://www.radiondekeluka.org/wp-content/uploads/2026/12/Cour-1024x772.jpeg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Pour clôturer cette session extraordinaire, les juges ont examiné l’affaire de la nommée Jennifer Païda, poursuivie initialement pour meurtre. Selon les faits de la procédure, le drame s’est produit en mai 2025 lorsque l’accusée avait confié la garde de son bébé de 6 mois à une amie. Cependant en rentrant à 3h du matin, elle a constaté que l’enfant ne respirait plus. C’est en se rendant à l’hôpital qu’on l’informera que l’enfant était déjà décédé. Pour le ministère public, c’est l’irresponsabilité de l’accusée qui a causé la mort de l’enfant.",
+    "« Monsieur le président, c’est un ensemble de manque de précaution, de négligence et d’inattention. Si au niveau correctionnel, on élargissait les comportements de cette dame, on pourrait même parler de délaissement de mineur. C’est pourquoi je demanderais à votre cour de requalifier l’infraction de meurtre en homicide involontaire, prévu et réprimé par la disposition de l’article 83, et en répression, la condamner à deux ans ferme, tel que prévoit la loi » a sollicité Jean-Vidal Damas, procureur général près de la Cour d’appel de Bangui.",
+    "Les avocats de la défense ont pointé du doigt la responsabilité de la personne à qui l’enfant avait été confié, et qui ne s’est pas présenté devant les juges.",
+    "« Lorsque vous confiez votre enfant à une personne adulte et que vous revenez constater qu’il y a un souci. C’est vous qui devez indexer ou bien c’est la personne à qui vous aviez confié la garde de l’enfant? Même en cas d’homicide involontaire, cela doit être au-delà de tout doute raisonnable. On ne doit pas laisser de place au moindre doute. Non seulement parce qu’on m’a dit que le meurtre ne tient pas, il faut l’acquitter en ce qui concerne l’homicide involontaire », a rétorqué Me Donavi Esther Issapa, l’une des avocats de la défense.",
+    "« Sur la culpabilité, la cour acquitte l’accusé Païda Jennifer des faits qui lui sont reprochés au bénéfice de doute, met les dépens pas à la charge du Trésor public », a martelé Thierry Joachim Pessiré, 1 er président de la Cour d’appel de Bangui.",
+    "Rappelons que cette session criminelle extraordinaire de la Cour d’appel de Bangui s’est tenue après l’organisation de deux autres sessions au cours de cette année 2026.",
+    "-Lire aussi: Centrafrique: un ancien Dg de l’ONASEM condamné à 20 ans de travaux forcés pour détournement de deniers publics"
+   ],
+   "lede": "Pour clôturer cette session extraordinaire, les juges ont examiné l’affaire de la nommée Jennifer Païda, poursuivie initialement pour meurtre.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.radiondekeluka.org/110474-dossier-du-jour-dr-pierre-somse-rappel-a-lordre-le-personnel-soignant-a-lapproche-du-nouvel-an",
+   "title": "Dossier du jour: Dr Pierre Somsé rappel à l’ordre le personnel soignant à l’approche du Nouvel An",
+   "source": "Radio Ndeke Luka",
+   "desk": "car",
+   "published": "2026-12-30T14:18:31+00:00",
+   "seen": "2026-12-30T16:03:00+00:00",
+   "cats": [
+    "Politique",
+    "Santé",
+    "Société",
+    "Le Reste de l'Actu"
+   ],
+   "lang": "fr",
+   "description": "Fr : Sa : Le ministre de la Santé et de la Population met en garde le personnel soignant ainsi que les parents des malades contre certaines pratiques jugées déloyales observées dans les hôpitaux de Bangui et de ses environs. Selon Dr Pierre Somsé, des mesures correctives sont mises en place afin de sanctionner toute…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.radiondekeluka.org/wp-content/uploads/2025/02/Communautaire.jpg",
+   "paragraphs": [
+    "Le ministre de la Santé et de la Population met en garde le personnel soignant ainsi que les parents des malades contre certaines pratiques jugées déloyales observées dans les hôpitaux de Bangui et de ses environs. Selon Dr Pierre Somsé, des mesures correctives sont mises en place afin de sanctionner toute personne qui ne respecterait pas les dispositions prises. Il l’a fait savoir lors d’une réunion d’urgence tenue, le 25 décembre dernier à Bangui, avec les responsables des hôpitaux de Bangui, Bimbo et Bégoua. Un dossier du jour signé, Edouard Rogossé."
+   ],
+   "lede": "Le ministre de la Santé et de la Population met en garde le personnel soignant ainsi que les parents des malades contre certaines pratiques jugées déloyales observées dans les hôpitaux de Bangui et de ses environs.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.ejiltalk.org/what-jared-kushners-conflict-of-interest-reveals-about-the-board-of-peace/",
+   "title": "What Jared Kushner’s Conflict of Interest Reveals about the Board of Peace",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-30T14:00:27+00:00",
+   "seen": "2026-12-30T16:03:00+00:00",
+   "cats": [
+    "Armed Conflict",
+    "EJIL Analysis",
+    "International Organizations",
+    "Israel",
+    "Use of Force",
+    "Board of Peace",
+    "conflict of interests",
+    "ethics of the international civil service"
+   ],
+   "description": "As a member of both the Executive Board and the Gaza Executive Board of the Board of Peace (BoP), Jared Kushner is supposed to help steer the transitional administration of Gaza endorsed by UN Secu…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.ejiltalk.org/wp-content/uploads/2026/07/3.-Board-of-peace.jpg",
+   "paragraphs": [
+    "As a member of both the Executive Board and the Gaza Executive Board of the Board of Peace (BoP), Jared Kushner is supposed to help steer the transitional administration of Gaza endorsed by UN Security Council (UNSC) Resolution 2803 (2025). At the same time, he is the sole owner of the private equity firm Affinity Partners, the largest shareholder of Phoenix Financial, an Israeli group investing in suppliers of the Israeli military, and financing construction projects in Israeli settlements in the West Bank.",
+    "This contribution argues, first, that despite the denials of Kushner, Affinity and the BoP, this situation amounts to a conflict of interest, and second, that it reveals an accountability gap arising from the exercise of international public authority over Gaza by an organization seemingly unbound by traditional safeguards, such as ethics rules and financial disclosure. By pulling this one thread – the appropriateness of the conduct of one of BoP’s leaders – the piece demonstrates that the BoP’s status as an international organization does not stand closer scrutiny.",
+    "Since January 2026, Kushner has held two seats at the BoP, in addition to being US Special Envoy for Peace at the domestic level. On the Executive Board, he is one of the “leaders of global stature” selected by the Chairman, his father-in-law Donald Trump ( BoP Charter, Article 4), and on the Gaza Executive Board, he helps “ support effective governance” in the Strip.",
+    "This reflects the BoP’s unclear dual origin. While the Board was first authorized on 17 November 2025 by UNSC Resolution 2803 as a “transitional administration” for “the redevelopment of Gaza” (para. 2), its Charter, signed two months later in Davos, never mentions the UN, Resolution 2803 or even Gaza… Instead, the BoP is designed as a direct rival to the UN (see BoP Charter, preamble and Article 1) where all powers lie in the hands of the Chairman (see Articles 2.1, 3.1(e), 3.2, 3.3, 4.1(e), and 7).",
+    "Affinity and the BoP both deny any conflict of interest, putting forward, essentially, that no decision of the Board has been shown to be influenced by Kushner’s private interests.",
+    "This type of defense misreads the notion. The Standards of Conduct for the International Civil Service, for instance, describe conflicts of interest as situations that “may occur when international civil servants’ personal interests interfere with the performance of their official duties”, including when they “directly or indirectly, may benefit improperly, or allow a third party to benefit improperly, from their association with their organization” (para. 29, emphasis added). The test hence concerns potential, not proven, influence (see also, in instruments addressing national officials, UNGA’s International Code of Conduct for Public Officials, para. 5, or OECD’s Guidelines for Managing Conflict of Interest in the Public Sector, para. 10).",
+    "These soft law instruments are relied upon here only to define the notion, which seems to fit Kushner’s situation as a member of two organs of the BoP. The case then appears hard to dispute: a member of the international body tasked with bringing peace to Gaza also owns a firm with a billion-dollar stake in the Israeli economy related to war and land settlement in the OPT, financed largely by sovereign funds of BoP member States."
+   ],
+   "lede": "As a member of both the Executive Board and the Gaza Executive Board of the Board of Peace (BoP), Jared Kushner is supposed to help steer the transitional administration of Gaza endorsed by UN Security Council (UNSC)…"
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/gina-lawson-roosalem-ministere-tourisme/",
+   "title": "Enquête exclusive au cœur du ministère des Arts, de la Culture et du Tourisme, où la ministre Gina Lawson Roosalem, toujours ivre, plonge son cabinet dans la terreur",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-30T12:00:00+00:00",
+   "seen": "2026-12-30T16:03:00+00:00",
+   "cats": [
+    "Faits de société",
+    "Gouvernement",
+    "MCU"
+   ],
+   "lang": "fr",
+   "description": "Gina Lawson Roosalem plonge le ministère des Arts, de la Culture et du Tourisme dans la peur : cris, dossiers bloqués et alcool au bureau. Notre enquête",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/10/gina-lawson-roosalem-ministre-des-arts-et-de-culture.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Huit mois après le remaniement gouvernemental et le départ de la ministre sortante Sista Ngola Ramadan, décrite par nos sources comme gravement manipulée par certains de ses collègues au ministère, notre équipe est retournée au ministère des Arts, de la Culture et du Tourisme pour évaluer si la nomination de Mme Gina Lawson Roosalem avait pu modifier la dynamique de cette institution. Le constat est une surprise générale. Toute notre équipe a été étonnée. Ce que nous avons découvert est plus que grave. S’il existait un mot supérieur à plus grave, nous l’aurions utilisé.",
+    "La première impression, quand on arrive dans ce ministère, c’est le grondement. La ministre Gina Lawson Roosalem semble être en colère à tout moment. Dès qu’on arrive, la première chose que l’on découvre, avant même de dire quoi que ce soit, c’est sa colère. Quand elle est dans son bureau, on l’entend parler de l’extérieur. On ne sait pas avec qui elle parle, mais elle parle fort. On dirait qu’il y a une bagarre dans le bureau. Nous voulons poser une question. Silence. Nous posons la question à un agent. Silence. Nous demandons à tout le monde. Silence. Nous nous disons: mais c’est quoi? C’est la peur qui règne.",
+    "Petit à petit, après deux jours, trois jours, les gens commencent à se détendre et à parler. Ce que nous avons constaté au début continue le lendemain, et cela continue chaque jour. Ses collaborateurs commencent alors à dire qu’elle est toujours comme ça. Elle ne parle pas doucement, elle parle toujours fort. Quand elle appelle au téléphone l’un de ses collaborateurs, par exemple son directeur de cabinet, un chargé de mission, un directeur ou un agent, c’est toujours la même chose. Dans son bureau, elle gronde fortement son collègue. Elle le minimise, elle tente de le rabaisser.",
+    "Tout le monde y passe. Quand tu entres dans son bureau avec le sourire, tu en sors avec la peur, en colère ou triste. On voit même des pères de famille, de grandes personnes en veste, courir dans tous les sens, à gauche et à droite. Dès qu’elle appelle un de ses collaborateurs, c’est la peur qui règne. On n’est plus dans le travail, on est dans le terrorisme.",
+    "Comme nous l’avons dit au début, quand elle est dans son bureau en audience avec quelqu’un et qu’elle parle, tout le monde écoute, même ceux qui sont à l’extérieur. Elle parle toujours avec une voix qui n’est pas la voix d’une ministre. C’est comme des enfants qui parlent dans le quartier. Même quand tu restes dans le bureau de son protocole ou dans celui de son secrétaire particulier, tu l’entends parfaitement, avec beaucoup de bruit.",
+    "La deuxième chose que nous avons constatée, c’est que chez elle, les dossiers n’avancent pas. Le dossier ne bouge pas. Quand un dossier arrive sur son bureau, elle peut le corriger quatre fois, cinq fois, six fois. Elle doit le corriger à sa façon et à sa manière. Pourtant, les gens qui travaillent là-bas sont des techniciens, des gens formés pour travailler dans ce ministère. Ils ont leur langage technique, conforme à leur travail. Ils travaillent là depuis dix ans, vingt ans, trente ans. Mais pour elle, c’est zéro. Il y a un langage dans le domaine du tourisme."
+   ],
+   "lede": "Huit mois après le remaniement gouvernemental et le départ de la ministre sortante Sista Ngola Ramadan, décrite par nos sources comme gravement manipulée par certains de ses collègues au ministère, notre équipe est…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZmZ0aFk2VVJfX25Da3dOb29HWDNOUFZ2WGZPWm5VNEc4UjNfTFlsTnN4UUlhZll3NmtSSkdmMzE0UnpUNTl1UFN2NnZyMDBISDBKVkZtX0x2R1RNd28xMnJrby1fbWx5YWpOUlo1QXlrVmhoRUdFOTdJdVdsZHJvOVZaNU5xVzRMWmhqdlNVSQ?oc=5",
+   "title": "Guyana looks to January for word from World Court on Essequibo",
+   "source": "Antigua News",
+   "desk": "courts",
+   "published": "2026-12-30T11:17:32+00:00",
+   "seen": "2026-12-30T16:03:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/wagner-centrafrique-routes-or/",
+   "title": "Qu’ont réellement réalisé les Russes en Centrafrique? Pourquoi Touadéra n’en parle-t-il pas dans son discours si ces réalisations sont aussi importantes que le prétend Dimitri Sitiy?",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-30T11:00:00+00:00",
+   "seen": "2026-12-30T16:03:00+00:00",
+   "cats": [
+    "Groupes armés et Rebelles",
+    "Twitter",
+    "MINUSCA",
+    "Touadéra",
+    "Wagner"
+   ],
+   "lang": "fr",
+   "description": "Sitiy vante les chantiers de Wagner en Centrafrique, mais pourquoi Touadéra n'en a-t-il pas dit un mot dans son discours sur l'état de la Nation ?",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/les-chefs-des-mercenaires-russes-en-Centrafrique-lors-de-la-ceremonie-a-la-presidence-de-la-Republiq.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "À écouter Dimitri Sitiy, Wagner construit la Centrafrique: des routes, des ponts, du carburant, de la géologie. À écouter le dictateur Touadéra, personne n’a rien vu.",
+    "Le chef du groupe Wagner en Centrafrique a donné une longue interview à la radio Ndèkè-Luka, publiée le 21 décembre. Selon lui, les Russes réparent des routes chaque année, aménagent des ponts, cherchent des minerais et livrent du carburant. Le lendemain, Faustin Archange Touadéra prononçait son discours sur l’état de la Nation. Il n’a repris aucun de ces prétendus acquis. Si ces travaux comptaient autant que Sitiy le dit, pourquoi le chef de l’État les aurait-il oubliés en une seule nuit?",
+    "Interrogé sur les projets routiers discutés à Moscou, Sitiy commence par tourner autour du pot. « Ce n’est pas seulement ça », dit-il. « Il y a plusieurs feuilles de route. » « Il faut d’abord faire les études. » Le journaliste veut savoir où en sont les 100 kilomètres de routes promis. Sitiy change alors de sujet. D’après lui, « la mission russe fait déjà le travail routier » sur les axes Sibut-Grimari, Grimari-Bambari et Bambari-Bria. Puis il lâche cette phrase: « Ça veut dire qu’on est ensemble, mais on prend des différents lots de ce travail. »",
+    "À lire aussi: Centrafrique: la hausse des salaires et des recrutements creuse un déficit budgétaire devenu difficilement soutenable",
+    "« Ensemble » fait croire à une coopération avec la MINUSCA. Mais avec des « lots » différents, chacun travaille dans son coin. Des chantiers parallèles ne font pas un chantier commun. Sitiy essaie donc de faire passer quelques travaux de Wagner pour un grand projet partagé avec les Nations unies.",
+    "À lire aussi: Maître Crépin Mboli-Goumba: « Si on dansait moins et qu’on travaillait plus avec des compétents, les choses seraient différentes », un gouvernement de compétences proposé pour sortir la Centrafrique de ses difficultés",
+    "D’ailleurs, l’axe qu’il cite n’est pas un bon exemple. En octobre 2025, la radio Ndèkè-Luka a trouvé des camions embourbés entre Sibut et Grimari. Trois d’entre eux ont bloqué toute la circulation pendant plusieurs jours, près du village de Zangouza. Où était la mission russe, qui travaille soi-disant là « chaque année »?",
+    "Sur les mines, il devient encore plus flou. Le journaliste demande quelles sociétés exploitent l’or et le diamant, et combien de taxes elles ont payées. « Il y a des milliers de sociétés, pas seulement russes », répond Sitiy. L’autre insiste: « Pour votre cas, comment ça se passe? » Réponse: « Tout est en règle », « avec des retombées financières ». Aucun nom ne sort, aucun montant non plus.",
+    "Ensuite, il se réfugie chez Rosgeologia, l’organisme russe de recherche géologique. « Leur mission, c’est de faire la recherche et de remettre les résultats à l’État centrafricain », explique-t-il. Très bien. Sauf que chercher n’est pas exploiter. Rosgeologia a dressé des cartes entre 2021 et 2023, puis elle a commencé à prospecter l’or. Elle en est là, selon son propre responsable à l’étranger.",
+    "Sitiy en fait pourtant un résultat déjà obtenu. Il confond exprès une étude et une recette."
+   ],
+   "lede": "Sitiy vante les chantiers de Wagner en Centrafrique, mais pourquoi Touadéra n'en a-t-il pas dit un mot dans son discours sur l'état de la Nation?",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/armee-republicaine-touadera-wagner/",
+   "title": "Touadera, vous avez dit « Je veux une Armée républicaine, multiethnique, professionnelle et respectueuse des droits humains ». Mais les Centrafricains, eux, entendent: « Je veux une Armée de rebelles, de braqueurs et de criminels, irrespectueuse des droits humains, commandée par Wagner »",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-30T10:00:00+00:00",
+   "seen": "2026-12-30T16:03:00+00:00",
+   "cats": [
+    "Sécurité en Centrafrique",
+    "FACA",
+    "Touadéra",
+    "Wagner"
+   ],
+   "lang": "fr",
+   "description": "Armée républicaine en Centrafrique : sous Touadéra, des mercenaires Wagner commandent les FACA, pillent le carburant et tuent des civils. Découvrez les",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/patrouille-des-soldats-FACA-appuyes-par-les-mercenaires-de-Wagner-et-les-gendarmes-au-marche-du-PK5-dans-le-troisieme-arrondissement-de-Bangui.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Le dictateur Faustin Archange Touadéra promet une armée républicaine en Centrafrique. Mais sur le terrain, ce sont des mercenaires russes qui commandent, et ce sont des civils qui meurent.",
+    "Le 22 décembre 2026, Touadéra parle devant l’Assemblée nationale. Il lance aux députés: « Je veux une Armée républicaine, multiethnique, professionnelle et respectueuse des droits humains. » La phrase est belle, elle est même émouvante. Mais quand on regarde ce que cette armée fait dans les villages, elle devient la blague la plus sinistre de l’année 2026.",
+    "Car l’armée de Touadéra ne protège pas les Centrafricains. Elle laisse piller, violer et tuer. De plus, ses vrais chefs ne sont pas des officiers centrafricains, mais des mercenaires russes.",
+    "Le 19 avril 2025, à N’Djamena, le pouvoir signe un accord avec deux groupes armés, les 3R et l’UPC. Ce texte prévoit l’entrée de leurs combattants dans les Forces armées centrafricaines.",
+    "Qui sont ces hommes? Les 3R d’Oumar Abdelkader et l’UPC d’Ali Darassa sont accusés depuis des années d’exactions contre les civils. Souvent, leurs éléments ont de meilleures armes que les soldats réguliers. Or une armée qui les avale en bloc risque de devenir un assemblage de factions, et non une force unie.",
+    "Autrement dit, Touadéra ouvre la porte de la caserne à des hommes accusés d’avoir brûlé des villages, violé des femmes et volé du bétail. Et il appelle cela « une Armée républicaine ».",
+    "Dans son discours, il se vante aussi de ses chiffres. Il annonce le désarmement de plus de 7 750 anciens combattants, dont plus de 1 300 membres de l’UPC et des 3R depuis juillet 2025. L’armée, elle, compterait plus de 30 000 hommes et femmes.",
+    "Pourtant, l’Expert indépendant des Nations unies sur les droits de l’homme en Centrafrique dit autre chose. Selon son rapport, des groupes signataires de l’accord commettent toujours de graves violations. En juin 2025, par exemple, des factions rivales des 3R se sont battues dans l’Ouham-Pendé. Au même moment, d’autres membres du groupe rendaient leurs armes. D’un côté, ils désarment. De l’autre, ils attaquent. Et Touadéra appelle cela « la paix ».",
+    "Touadéra parle d’une armée « professionnelle ». Mais qui la forme? Qui la commande? Qui décide des opérations? Ce sont les mercenaires russes du groupe Wagner.",
+    "Le 8 octobre 2025, le groupe des « 12 Apôtres » et son avocat, Maître Philippe Larochelle, ont saisi la Cour pénale internationale. Leur document accuse le régime Touadéra et ses alliés russes. D’après eux, la Centrafrique est devenue depuis 2018 un vaste terrain de chasse, où des civils sont traqués, massacrés, violés et pillés."
+   ],
+   "lede": "Le dictateur Faustin Archange Touadéra promet une armée républicaine en Centrafrique. Mais sur le terrain, ce sont des mercenaires russes qui commandent, et ce sont des civils qui meurent.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/wagner-vakaga-offensive-renforts/",
+   "title": "Vakaga: après la décapitation des quatre mercenaires russes, Wagner mobilise des renforts pour préparer un nouvel assaut contre les positions de la coalition FPRC-PRNC-MDRPC",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-30T09:00:00+00:00",
+   "seen": "2026-12-30T16:03:00+00:00",
+   "cats": [
+    "Sécurité en Centrafrique",
+    "GroupesArmés",
+    "Wagner"
+   ],
+   "lang": "fr",
+   "description": "Après la mort de quatre mercenaires Wagner à Aouk, en Vakaga, des renforts russes convergent vers Boromata. Découvrez où se joue la prochaine offensive",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/les-soldats-Faca-en-position-de-tirs-IMG_3876-4.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Après les affrontements qui ont opposé ce lundi les mercenaires russes du groupe Wagner aux combattants des coalitions FPRC, PRNC et MRDPC, près du village Aouk, non loin de Boromata, dans la Vakaga, les forces russes préparent une nouvelle offensive contre les positions des groupes armés. La situation sécuritaire devient de plus en plus tendue dans cette préfecture de la Vakaga.",
+    "D’après les informations recueillies par la rédaction du CNC, les combats de ce lundi ont débuté aux environs de 6 heures du matin et se sont poursuivis jusqu’à midi. L’opération a mobilisé deux hélicoptères des mercenaires russes du groupe Wagner. Les forces russes étaient également accompagnées de leurs supplétifs centrafricains, communément appelés « Wagner noirs ».",
+    "Les combattants des coalitions FPRC, PRNC et MRDPC, conduits sur le terrain par des éléments placés sous le commandement de Nourd Gregaza, avaient été informés de l’offensive en préparation. Ils avaient pris position à environ 15 kilomètres de leur base et tendu une embuscade aux forces russes.",
+    "Les mercenaires, arrivés notamment à moto, ont été surpris par cette attaque. Les affrontements ont été particulièrement violents. Le bilan communiqué à la rédaction du CNC fait état de quatre mercenaires russes tués, de deux Wagner noirs décapités et de plusieurs autres blessés. Cinq supplétifs centrafricains de Wagner ont également été blessés. Ces derniers ont été évacués vers Birao avant leur transfert annoncé à Bangui pour recevoir des soins.",
+    "À lire aussi: Martin Ziguélé: « Nous allons vers une aggravation de la situation du pays »",
+    "Après ces pertes, les mercenaires russes du groupe Wagner mobilisent d’importants renforts pour préparer une nouvelle opération militaire contre les positions des groupes armés.",
+    "À lire aussi: « Comment ces gens sont passés de chef de guerre à ministre sans être jugés »: Carole Papeniah Bende, porte-parole d’URCA, fustige une justice à deux vitesses où les anciens rebelles sont promus et les militants emprisonnés",
+    "Les combats se sont déroulés près d’Aouk, non loin de Boromata, où des renforts russes du groupe Wagner convergent désormais. La coalition FPRC, PRNC et MDRPC se retrouve face à cette nouvelle offensive annoncée comme imminente.",
+    "Toujours d’après les informations recueillies par le CNC, des combattants russes en provenance de Sam-Ouandja, Ouanda-Djallé, Birao, Ndélé et Kaga-Bandoro convergent vers le secteur de Boromata et Sikikédé. Ces mouvements de renforts visent à regrouper des effectifs supplémentaires avant un nouvel assaut contre les positions des coalitions FPRC, PRNC et MRDPC.",
+    "L’objectif de cette nouvelle mobilisation serait de reprendre l’initiative après les affrontements de ce lundi et de lancer une nouvelle offensive contre les positions des combattants d’Arda Kouma."
+   ],
+   "lede": "Après les affrontements qui ont opposé ce lundi les mercenaires russes du groupe Wagner aux combattants des coalitions FPRC, PRNC et MRDPC, près du village Aouk, non loin de Boromata, dans la Vakaga, les forces russes…",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.ejiltalk.org/27282-2/",
+   "title": "Quantum Queries and Techniques for the Compensation Phase in Gambia v. Myanmar: Lessons from the ICJ’s Armed Activities Reparations Case",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-30T08:00:19+00:00",
+   "seen": "2026-12-30T16:03:00+00:00",
+   "cats": [
+    "EJIL Analysis",
+    "Genocide",
+    "International Court of Justice",
+    "International Criminal Law",
+    "Myanmar",
+    "access to evidence",
+    "Armed Activities",
+    "Avena Judgment"
+   ],
+   "description": "Introduction The landmark judgment in The Gambia v. Myanmar has for the first time held a State accountable for committing Genocide, and, remarkably so, by invocation of rights of non-injured State…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.ejiltalk.org/wp-content/uploads/2023/06/1599px-Peace_Palace_The_Hague_9264238542-scaled.jpeg",
+   "paragraphs": [
+    "The landmark judgment in The Gambia v. Myanmar has for the first time held a State accountable for committing Genocide, and, remarkably so, by invocation of rights of non-injured States through obligations erga omnes partes ( Article VIII, Genocide Convention). True justice for the victims – notwithstanding other means of reparations – can only be championed when just compensation is received by the beneficiaries. Scholars ( here, here, here, here, and here) and individual judges (see Opinions of President Iwasawa ¶ 18-20, Judges Aurescu ¶ 2-10 and Tomka ¶ 58) have discussed the modality of who should claim and how. However, just compensation also hinges on two further critical aspects: quantum queries to be addressed and techniques to be developed for the next phase; and relatedly, pre-emptive pro-activeness in gathering evidence (which will facilitate just compensation). This post will chiefly discuss the first issue, while making a reference to second.",
+    "To refresh the reader’s memory, The Gambia didn’t ask the Court to ascribe a specific compensation amount (¶ 62, Myanmar ): this is to be decided in a subsequent phase ‘failing agreement between the Parties.’ The Court, for its part, specified that ‘[…] compensation, is indispensable to effectively repairing the trauma suffered […] by surviving Rohingya’ (¶ 605). It also made clear that while The Gambia may claim as a non-injured State (¶ 609), it should claim for ‘individual victims, […] the beneficiaries […]’ (¶ 610).",
+    "‘[…] Myanmar shall, within […] two years […] transmit […] a report setting out […] the amount and modalities of compensation. Thereafter […] the Court will make such orders […] for the further […] proceedings […] to determin[e] the nature, form and amount of compensation […]’ (¶ 625).",
+    "The imminent concern ahead of the next phase, besides the need for development of quantum techniques and addressing quantum queries, is that there is much in the ‘custody’ and ‘control’ of Myanmar. This may produce one-sided evidence that could leave the Applicant and the Court wanting at the end of these two years.",
+    "There are reasons behind this outcome in Armed Activities. Understanding these quantum queries will facilitate the creation of bespoke quantum techniques. I mirror five facets of Armed Activities relevant for Myanmar below to suggest forward-looking solutions:",
+    "(1) Evidentiary gaps due to time lapses: lower standard of proof & evidentiary discount factors",
+    "In Armed Activities, there was an almost twenty-year gap between the wrongful acts and the reparations judgment. As a result, much of the evidence was weak, lost or not available (¶ 124, Armed Activities). Accordingly, the Court proposed a lower flexible standard of proof. Looking at Myanmar, the clearance operations of Myanmar Army were in 2017 and it is likely that the reparations phase will not commence before 2028-2029. Also noteworthy with regard to standard of proof is that the enquiry at merits follows a higher standard of proof, (¶ 80, Myanmar) than at the reparations stager, where a lower standard may be applied pursuant to the establishment of the wrongful act."
+   ],
+   "lede": "The landmark judgment in The Gambia v."
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV0N3ZGxlTWl3NVNacnNnMmtfX2FCS29XQXE4QjIxQm1ZYzJGckxzVTJGalc4cEFTTGRHMmd2YVlGTUQySUFCQXdYMVZyMjdmck1xNEFUa29KUkdkejZtcDlVYTNYMUpQY0ozSDVyejlKdkw0TmNiYTBTY2x2dERnUXVyYWlfeFMxaHh0ZnFHYS13Y1pXWU50MnpudDZZZzZJOGFKd3pfbw?oc=5",
    "title": "ICJ's genocide ruling pushes Myanmar away from return to ASEAN",
@@ -10002,130 +10254,6 @@
    "desk": "courts",
    "published": "2026-12-13T11:28:40+00:00",
    "seen": "2026-12-21T15:05:11+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUE1BNWY0YkZpbzlpREZoVmVyeTBMQ2dhQ1lkR3VJQXB1b25Jcl9WbHdPWTdGV2gydl9VMFF3WkFNRERUN3R6VS1NNDNQYkEyMEVIS1YtVGFkbTgzWUR3b3BYTjVtX2wzQmpLaXdBQWRvb2VSY2tZWUpib2pyVFR2RnBCQQ?oc=5",
-   "title": "First ever genocide by preventing birth ruling could open door for others, say experts",
-   "source": "Yahoo News New Zealand",
-   "desk": "courts",
-   "published": "2026-12-13T11:28:40+00:00",
-   "seen": "2026-12-15T16:45:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOC1qYjctTHNhbldtaEJTRkxvVTNzdnNRTTBONnNIWkZxS0M2Z296TXkxb2tJZVpIUEdUUHRoRjJKWXp5N0RuRGsyV1FBT2ZTUXZSbEU5S0h1bC1kdUpoN2JaRFFPaG9QWlpVY2F0V25LQnV2QjlGV2RrU1EyMDBfbFNOV3RNTGloUEN6N2JSSnhObDdGVGRlY3NPb2xWc3Z5UEdZMQ?oc=5",
-   "title": "First ever genocide by preventing birth ruling could open door for others, say experts",
-   "source": "The Independent",
-   "desk": "courts",
-   "published": "2026-12-13T11:28:00+00:00",
-   "seen": "2026-12-13T13:22:04+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQdWlQM254Z0tpOW9MTlJGcmpYYlZVbU80ZlFIcUZfc29BWU85cjFYSUM2YUlqcXluSGtZdkRBcDJvZC1TZmhLbVBoVk9ORVJqR20xaXRUbndad0ZZZHg5UTZnZXdwUnUxaUpXclpaXzBJR1k2X0JVbFdha29UaEdjWTdMVnUzVWw1TWE3cFIyWi0xM0JlZTVidmNpUGJDSWpBNjY0SEU4T3NFa2lNTDRfdVUyRDhrWTJ6V0hRUmw5b29Ca2RSbFdjMlFJYUVRQnJvbnJCaU1kdWkzbHRrUFV0OW5HeUVRY3VXLVprUUJZMUszbjJ1enB3TThOTURqMTV2Nmx2NlVNY3huZkpiQlMteHU4bFl4MkRwell4TmRLR0dobEZwZm9OdzNsRFBJYW14cEY2RVRia3liN1EyRVdRRGx3?oc=5",
-   "title": "Announcements: CfP General Principles of Law; CfP European Yearbook on Human Rights; Genocide against the Rohingya Discussion; CfP Different Regions, Different Responses to a Changing World; CfP AjV-DGIR Conference; CfS ICJ Judgment in The G",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-12-13T10:08:20+00:00",
-   "seen": "2026-12-17T07:14:19+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.ejiltalk.org/announcements-cfp-general-principles-of-law-cfp-european-yearbook-on-human-rights-genocide-against-the-rohingya-discussion-cfp-different-regions-different-responses-to-a-changing-world-cfp-ajv-d/",
-   "title": "Announcements: CfP General Principles of Law; CfP European Yearbook on Human Rights; Genocide against the Rohingya Discussion; CfP Different Regions, Different Responses to a Changing World; CfP AjV-DGIR Conference; CfS ICJ Judgment in The Gambia v. Myanmar; CfC Challenges of High-Tech Warfare; BIICL Research Fellow Vacancy",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-12-13T10:00:28+00:00",
-   "seen": "2026-12-14T22:29:24+00:00",
-   "cats": [
-    "Announcements and Events",
-    "announcements"
-   ],
-   "description": "1. Call for Papers: Workshop on General Principles of Law. Following the International Law Commission’s adoption on second reading of its twelve draft conclusions on general principles of law in 20…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.ejiltalk.org/wp-content/uploads/2020/03/eui.jpg",
-   "paragraphs": [
-    "1. Call for Papers: Workshop on General Principles of Law. Following the International Law Commission’s adoption on second reading of its twelve draft conclusions on general principles of law in 2026, the Chinese Journal of International Law, the Chinese Institute of International Law at China Foreign Affairs University and the University of Bristol Law School are organizing a workshop to critically assess the Commission’s work and its implications for future practice. The workshop will take place at China Foreign Affairs University in Beijing on 31 May 2027. Interested scholars are invited to submit a working title, an abstract of no more than 500 words and a CV to sienho {at} chinesejil(.)org, copying xuan.shao {at} bristol.ac(.)uk, headlined ‘General Principles Workshop’, by 1 February 2027. Selected participants will submit essays of 3,000–5,000 words by 1 May 2027. Two nights’ accommodation will be provided for participants from outside Beijing. Selected essays may be considered for publication in the Chinese Journal of International Law. Read the full call here.",
-    "2. Call for Papers: European Yearbook on Human Rights. The European Yearbook on Human Rights (EYHR) 2027 seeks to provide a forum for critical reflection on these current developments, as well as on the most pressing challenges affecting the protection of human rights, democracy, and the rule of law in Europe and beyond. It aims to publish timely, in-depth, and analytically rigorous contributions addressing both institutional developments and broader cross-cutting issues that shape the contemporary human rights and democratic landscape. For this edition, they particularly welcome contributions that reflect, inter alia, on recent democratic developments, political participation, and democratic transitions in Europe and beyond from a human rights and rule of law perspective. Submissions addressing other topical human rights developments in Europe, particularly related to recent jurisdictional developments will also be taken into consideration. Authors will be invited to submit full contributions based on an abstract (max 500 words) that should be send by 17 December 2026. Abstracts should be submitted with a short bio to lisa.heschl {at} uni-graz(.)at. The deadline for submitting the full papers is end of March 2027. For further information or questions, email lisa.heschl {at} uni-graz(.)at.",
-    "3. Online Discussion: Genocide against the Rohingya – Context, Reasoning, and Consequences of the ICJ Judgment: 17 December 2026, 11:30-13:30 CET. The event will discuss the ICJ’s judgment in The Gambia v. Myanmar both from a legal perspective and with a view to its broader context and implications. Participants: Nay San Lwin, Jens T. Theilen, Nahed Samour, Sué González Hauck, and Isabel Feichtner; moderated by Teresa Koloma Beck. The event is hosted by KriSol (Alliance for Critical Scholarship in Solidarity) in cooperation with ICON*S Germany. More information and registration here.",
-    "4. Call for Papers: ESIL Interest Group on Social Sciences and International Law Online Workshop – Different Regions, Different Responses to a Changing World? Comparing Regional Organisations from an International Law and Social Science Perspective. The Interest Group on Social Sciences and International Law is organizing a workshop for early-career scholars in the context of the 2027 ESIL Research Forum. The workshop will take place online on Monday, 19 April 2027. It takes a comparative and interdisciplinary approach to the overarching theme of the Research Forum. Bringing together perspectives from international law and the social sciences, the workshop seeks to foster an interdisciplinary dialogue on how regional organisations respond to contemporary political, social and technological transformations. It welcomes contributions that conduct empirical or theoretical research in, or engage with findings from, political science, sociology, (behavioural) economics, anthropology, psychology and related disciplines. The primary focus is on regional organisations in Africa, the Americas and the Asia-Pacific region, encompassing both pan-regional and sub-regional organisations. Contributions adopting a comparative perspective that also includes European organisations are equally welcome. More information here."
-   ],
-   "lede": "Call for Papers: Workshop on General Principles of Law."
-  },
-  {
-   "url": "https://opiniojuris.org/2026/12/13/events-and-announcements-13-december-2026/",
-   "title": "Events and Announcements: 13 December 2026",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-12-13T08:00:23+00:00",
-   "seen": "2026-12-13T13:22:04+00:00",
-   "cats": [
-    "Announcements",
-    "Calls for Papers",
-    "Events",
-    "General"
-   ],
-   "description": "To have your event or announcement featured in next week’s post, please send a link and a brief description (1-2 paragraphs) to ojeventsandannouncements@gmail.com. Calls for Papers Workshop on Gene…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/cropped-OJ_Favicon_400px.jpg?fit=512%2C512&ssl=1",
-   "paragraphs": [
-    "Workshop on General Principles of Law: Following the International Law Commission’s adoption on second reading of its twelve draft conclusions on general principles of law in 2026, the Chinese Journal of International Law, the Chinese Institute of International Law at China Foreign Affairs University and the University of Bristol Law School are organizing a workshop to critically assess the Commission’s work and its implications for future practice. The workshop will take place at China Foreign Affairs University in Beijing on 31 May 2027. Interested scholars are invited to submit a working title, an abstract of no more than 500 words and a CV to sienho@chinesejil.org, copying xuan.shao@bristol.ac.uk, headlined ‘General Principles Workshop’, by 1 February 2027. Selected participants will submit essays of 3,000–5,000 words by 1 May 2027. Two nights’ accommodation will be provided for participants from outside Beijing. Selected essays may be considered for publication in the Chinese Journal of International Law. Read the full call here.",
-    "Conference – Silence and International Law: The Association of Young International Law Scholars (AjV) and the German Society of International Law (DGIR), together with the University of Cologne, invite early career researchers to submit abstracts for their joint 2027 conference to take place on 30 September and 1 October 2027 at the University of Cologne. The conference – themed “Unspoken, Unwritten, Unheard: Silence and International Law” – intends to explore different perspectives on the relationship between silence and international law as they relate to the making, interpretation, application and enforcement of international law, as well as its academic treatment. It aims to examine the causes of different forms of silence, be they accidental, structural or intentional, as well as their risks or potential for international law. The conference is open to all theoretical and methodological approaches and to all fields of international law. The Call for Papers is available here. We invite PhD candidates, postdoctoral researchers and other early career scholars to submit an anonymised abstract in English (max. 500 words) by 1 February 2027 via this form.",
-    "Canadian Yearbook of International Law: The Canadian Yearbook of International Law, Canada’s leading peer-reviewed international legal journal published by CUP, invites submissions of articles, notes and comments, in English or in French, that advance critical thinking in all areas of public or private international law. Submissions for each annual volume are encouraged by 31 January, though manuscripts are considered on a rolling basis. All submissions are subject to double-blind peer review and must be submitted electronically via ScholarOne. The full call for papers is available here. Queries may be directed to the Editorial Office at CYIL-editor@uottawa.ca."
-   ],
-   "lede": "Workshop on General Principles of Law: Following the International Law Commission’s adoption on second reading of its twelve draft conclusions on general principles of law in 2026, the Chinese Journal of International…"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OSUlfaGxVbkM0RnF4cmdfRGhlUHVKQ3JucVhiYnZXcjhXUjY5bVRoUFBYTXZTSUJpYjJVM1hKX20xLThXeHpEUUdhWDJjM205TTlXYWZR?oc=5",
-   "title": "THE ILLUSION OF COMPLIANCE: How Myanmar’s Junta is Playing Both Sides on the ICJ Ruling",
-   "source": "Shan Herald Agency for News",
-   "desk": "courts",
-   "published": "2026-12-13T08:00:00+00:00",
-   "seen": "2026-12-25T00:12:01+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpXzBSRVRETTYtSUFXVFFyTlFhYWVxV1FPd2M5SDFCcXFaMVkxX0t1UEs2U3J3NGc4V3pzYzVhakNnMm5kNTd6RDB1Y2YyUGl3aUQ5N2Z4RlpYd1lwX0JBeXlPalJkUVA2VUJr?oc=5",
-   "title": "Announcements and Events",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-12-13T08:00:00+00:00",
-   "seen": "2026-12-18T05:14:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1lTSHctRDkyVk51RXdJaXYtR19Zd0xHQ09LRTB2TWo3SkJ1ZVkxVGEzMlNjWGlNNkgyeC1fZnVGa1JzM0tmQzI0M1BNYXRMWUNQc3N1aEZiLXV2d2NyWWJBYTNaUmJFc1JKOGl3azg0al9SdzNkck1GV09UQmZWd2pKRjlKTmMyb3M3d00xNHRVYkZ0Nkwwdm5CZ0NZWkZrN184LWN5RdIBpwFBVV95cUxOR1lTSHctRDkyVk51RXdJaXYtR19Zd0xHQ09LRTB2TWo3SkJ1ZVkxVGEzMlNjWGlNNkgyeC1fZnVGa1JzM0tmQzI0M1BNYXRMWUNQc3N1aEZiLXV2d2NyWWJBYTNaUmJFc1JKOGl3azg0al9SdzNkck1GV09UQmZWd2pKRjlKTmMyb3M3d00xNHRVYkZ0Nkwwdm5CZ0NZWkZrN184LWN5RQ?oc=5",
-   "title": "Myanmar genocide ruling exposes limits of international law",
-   "source": "Inquirer.net",
-   "desk": "courts",
-   "published": "2026-12-13T07:02:45+00:00",
-   "seen": "2026-12-13T13:22:04+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHNkcDhpZ3p2anBtUzRMb2R1WjBFcjdXUjFUaDVqRGltbHdlMWluR0lPeGNkVVh0c1pkZHFHTHVPU2hLNWtHUXRqU2J2Q2xhSVhKaGZvR2RKanNLQkUwdVk1S2lJSnFsTDlVU2VjSWVpUTJHYWl5MS0xZEdINExPMVc4NGJTZTdYNlRGa1Z5NnNtc3J1ZkR2RkZHM0pnOWR6cUHSAacBQVVfeXFMTkdZU0h3LUQ5MlZOdUV3SWl2LUdfWXdMR0NPS0Uwdk1qN0pCdWVZMVRhMzJTY1hpTTZIMngtX2Z1RmtSczNLZkMyNDNQTWF0TFlDUHNzdWhGYi11dndjclliQWEzWlJiRXNSSjhpd2s4NGpfUnczZHJNRldPVEJmVndqSkY5Sk5jMm9zN3dNMTR0VWJGdDZMMHZuQmdDWVpGazdfOC1jeUU?oc=5",
-   "title": "Myanmar genocide ruling exposes limits of international law",
-   "source": "Inquirer.net",
-   "desk": "courts",
-   "published": "2026-12-13T06:59:00+00:00",
-   "seen": "2026-12-25T13:39:40+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
