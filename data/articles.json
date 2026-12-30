@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:03:00+00:00",
+ "updated": "2026-12-30T22:03:14+00:00",
  "briefing": {
   "headline": "Victims and reparations, the Central African Republic and Israel and Palestine",
   "period": "Dec 24–30",
@@ -300,6 +300,39 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://www.justsecurity.org/180800/the-irrelevant-1962-cuba-resolution/?utm_source=rss&utm_medium=rss&utm_campaign=the-irrelevant-1962-cuba-resolution",
+   "title": "The Irrelevant 1962 Cuba Resolution",
+   "source": "Just Security",
+   "desk": "analysis",
+   "published": "2026-12-29T23:59:47+00:00",
+   "seen": "2026-12-30T22:03:14+00:00",
+   "cats": [
+    "International Law",
+    "Law of Armed Conflict/IHL",
+    "Use of Force",
+    "Authorization for Use of Military Force (AUMF)",
+    "Cuba",
+    "self-defense",
+    "Trump administration second term",
+    "War Powers Resolution"
+   ],
+   "description": "The 1962 Cuba Resolution (Public Law 87-733) is, beyond doubt, no authorization for a president to use military force.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.justsecurity.org/wp-content/uploads/2026/12/GettyImages-2308770000.jpg",
+   "paragraphs": [
+    "This essay was updated to include a sentence on the White House’s Dec. 29, 2026 war powers report, which became public on Dec. 30, 2026.",
+    "The question arises whether the U.S. military strikes against Cuba on December 28 were authorized by a joint resolution enacted by Congress on October 3, 1962, the so-called Cuba Resolution ( Public Law 87-733 ). The resolution does not, despite what casual observers of the legislation might think. Whatever authority that measure may originally have conferred to use armed force was terminated by the War Powers Resolution in 1973, a termination confirmed by another law enacted in 1982. No reference to the Cuba Resolution appears in the Dec. 29, 2026 report submitted by President Trump under the War Powers Resolution.",
+    "The Cuba Resolution was enacted eleven days before the onset of the Cuban Missile Crisis. It provided that the “United States is determined … to prevent by whatever means may be necessary … including the use of arms … the Marxist-Leninist regime in Cuba from extending, by force or the threat of force, its aggressive or subversive activities to any part of this hemisphere.” It further proclaimed the United States’ determination “to prevent in Cuba the creation or use of an externally supported military capability endangering the security of the United States.” There is evidence that Congress as well as officials within the Kennedy administration believed that this language constituted formal authorization under U.S. domestic law to use armed force against Cuba.",
+    "The Cuba Resolution does not provide authorization for the December 28, 2026 strikes against Cuba, however, because that law was affected by subsequent legislation—twice.",
+    "In 1973, the enactment of the War Powers Resolution precluded any inference of authority from the 1962 resolution (or the other “area resolutions” on the books concerning the Middle East or Formosa). Section 8(a)(1) provides as follows:",
+    "Authority to introduce United States Armed Forces into hostilities or into situations wherein involvement in hostilities is clearly indicated by the circumstances shall not be inferred … from any provision of law (whether or not in effect before the date of the enactment of this joint resolution), including any provision contained in any appropriation Act, unless such provision specifically authorizes the introduction of United States Armed Forces into hostilities or into such situations and stating that it is intended to constitute specific statutory authorization within the meaning of this joint resolution.",
+    "No provision of the Cuba Resolution states that it is intended to constitute specific statutory authorization within the meaning of the War Powers Resolution.",
+    "In 1982, Congress enacted a supplemental appropriations act, P.L. 97-257, in which it reaffirmed the policy of the Cuba Resolution and incorporated its text—but added immediately thereafter two caveats. First, the 1982 law provided that nothing in it “shall be deemed to change or otherwise affect the standards and procedures provided in … the War Powers Resolution.” Second, it provided that “[t]his Act does not constitute the statutory authorization for introduction of the United States Armed Forces contemplated by the War Powers Resolution.”"
+   ],
+   "lede": "The 1962 Cuba Resolution (Public Law 87-733) is, beyond doubt, no authorization for a president to use military force."
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFpmLXVzVzczd2J1WXF0OWZUbmFLa2pfN0tnd0hRdkRZZU9qYi1HdUlkSFo2VVBVYU9vSGZPMXpkTUZQdkpRR1BzWkJsUENZRWJuVzJqQ0Fjb3Nka2M0UTFnXzJpWjRuZ25SMEszcFg0T2ZlaUwyS243VGF2RFNDX0JCNGp2ZXVidGtTaWxROVRaR1gzR0RrREFhZjBJNmlIejA0?oc=5",
@@ -10246,17 +10279,6 @@
    "tags": [
     "car"
    ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1U5NEsya3lmeGVyQnktTUMxZHN3TVZMMzFnUXBvRGhGZnlObGdLUHU1OTkwdTJQeVdMNVk2d1FoTzRHOGxGMmoyUlBvOW5USGhlcXNGUmstMUdpaHM4NUlMMXd0Y1RuRUIxMk44UkdEZkd4cTU2ZWxCLWdLVG00WTUwTGZkWmE0S2ZJTlFKUkdaR3RIT3VaVDZLVzdjU2cybVFMbHFzaDZHYnMzY2FhaUxWOHBwQTA?oc=5",
-   "title": "First ever genocide by preventing birth ruling could open door for others, say experts",
-   "source": "Newswav",
-   "desk": "courts",
-   "published": "2026-12-13T11:28:40+00:00",
-   "seen": "2026-12-21T15:05:11+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [
