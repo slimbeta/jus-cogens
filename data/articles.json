@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-31T02:37:30+00:00",
+ "updated": "2026-12-31T10:45:49+00:00",
  "briefing": {
-  "headline": "Victims and reparations, the Central African Republic and Israel and Palestine",
-  "period": "Dec 24–30",
-  "made": "2026-12-30T16:03:00+00:00",
+  "headline": "The Central African Republic, victims and reparations and Israel and Palestine",
+  "period": "Dec 25–31",
+  "made": "2026-12-31T10:45:49+00:00",
   "bullets": [
+   {
+    "text": "À l’approche de la nouvelle année 2027, le ministre de l’Intérieur et de la Sécurité publique, l’Inspecteur général de 1er grade Bienvenu Zokoué, a accordé une audience au Représentant spécial du Secrétaire général des…",
+    "source": "Oubangui Médias",
+    "url": "https://oubanguimedias.com/2026/12/31/centrafrique-la-minusca-et-le-ministere-de-la-securite-publique-renforcent-leur-partenariat-face-aux-defis-securitaires/",
+    "theme": "the Central African Republic"
+   },
    {
     "text": "À Ouanda-Djallé, deux adolescentes de 13 et 14 ans auraient subi un viol sur mineur durant Noël.",
     "source": "Corbeau News Centrafrique",
     "url": "https://corbeaunews-centrafrique.org/viol-mineures-ouanda-djalle-justice/",
     "theme": "victims and reparations"
-   },
-   {
-    "text": "Le ministre de la Santé et de la Population met en garde le personnel soignant ainsi que les parents des malades contre certaines pratiques jugées déloyales observées dans les hôpitaux de Bangui et de ses environs.",
-    "source": "Radio Ndeke Luka",
-    "url": "https://www.radiondekeluka.org/110474-dossier-du-jour-dr-pierre-somse-rappel-a-lordre-le-personnel-soignant-a-lapproche-du-nouvel-an",
-    "theme": "the Central African Republic"
    },
    {
     "text": "As a member of both the Executive Board and the Gaza Executive Board of the Board of Peace (BoP), Jared Kushner is supposed to help steer the transitional administration of Gaza endorsed by UN Security Council (UNSC)…",
@@ -26,6 +26,150 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://oubanguimedias.com/2026/12/31/centrafrique-la-minusca-et-le-ministere-de-la-securite-publique-renforcent-leur-partenariat-face-aux-defis-securitaires/",
+   "title": "Centrafrique: la MINUSCA et le ministère de la Sécurité publique renforcent leur partenariat face aux défis sécuritaires",
+   "source": "Oubangui Médias",
+   "desk": "car",
+   "published": "2026-12-31T09:34:19+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "cats": [
+    "Politique",
+    "Bangui",
+    "Bienvenu Zokoué",
+    "Centrafrique",
+    "RCA"
+   ],
+   "lang": "fr",
+   "description": "À l’approche de la nouvelle année 2027, le ministre de l’Intérieur et de la Sécurité publique, l’Inspecteur général de 1er grade Bienvenu Zokoué, a accordé une audience au Représentant spécial du Secrétaire général des Nations unies et chef de la MINUSCA, Mohamed Ag Ayoya. Une rencontre placée sous le signe du renforcement de la coopération…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://oubanguimedias.com/wp-content/uploads/2026/12/Rentre-entre-le-Chef-de-la-Minusca-et-le-ministre-de-la-Securite-publique.-Photo-DR.jpg",
+   "lede": "À l’approche de la nouvelle année 2027, le ministre de l’Intérieur et de la Sécurité publique, l’Inspecteur général de 1er grade Bienvenu Zokoué, a accordé une audience au Représentant spécial du Secrétaire général des…",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://oubanguimedias.com/2026/12/31/centrafrique-le-gouvernement-renforce-sa-strategie-de-lutte-contre-les-violences-sexuelles-liees-aux-conflits-a-lhorizon-2030/",
+   "title": "Centrafrique: le gouvernement renforce sa stratégie de lutte contre les violences sexuelles liées aux conflits à l’horizon 2030",
+   "source": "Oubangui Médias",
+   "desk": "car",
+   "published": "2026-12-31T09:27:39+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "cats": [
+    "Justice",
+    "Bangui",
+    "Centrafrique",
+    "humanitaire",
+    "Minusca"
+   ],
+   "lang": "fr",
+   "description": "Le gouvernement centrafricain, avec l’appui du Programme des Nations Unies, a organisé, ce mardi 29 décembre 2026 à Bangui, une réunion du Comité stratégique consacrée à la lutte contre les violences sexuelles et basées sur le genre liées aux conflits. Cette rencontre vise à évaluer les progrès accomplis, à identifier les défis persistants et à…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://oubanguimedias.com/wp-content/uploads/2026/12/Reunion-du-Comite-strategique-sur-la-lutte-contre-les-VBG-liees-aux-conflits.-Photo-Kabou.jpg",
+   "lede": "Le gouvernement centrafricain, avec l’appui du Programme des Nations Unies, a organisé, ce mardi 29 décembre 2026 à Bangui, une réunion du Comité stratégique consacrée à la lutte contre les violences sexuelles et basées…",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/nicolas-tiangaye-vivait-droit/",
+   "title": "Nicolas Tiangaye ne pratiquait pas le droit: il vivait le droit, et il voulait que les Centrafricains vivent le droit: Martin Ziguélé rappelle qu’un État, c’est d’abord la justice et l’égalité des citoyens devant leurs droits et leurs devoirs, et désigne ceux qui bafouent ce droit chaque jour comme les premiers responsables de la catastrophe nationale.",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-31T07:00:00+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "cats": [
+    "Justice",
+    "Twitter",
+    "BRDC",
+    "Tiangaye",
+    "zigu"
+   ],
+   "lang": "fr",
+   "description": "Martin Ziguélé rend hommage à Nicolas Tiangaye, mort à Bangui, et désigne ceux qui piétinent chaque jour le droit comme responsables de la crise en",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/nicolas-tiangaye.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Nicolas Tiangaye a passé sa vie à défendre le droit, devant les tribunaux comme en politique. Martin Ziguélé lui rend hommage et vise ceux qui piétinent son combat.",
+    "Les deux hommes ont été Premiers ministres, et tous deux militaient au BRDC. Devant la Fondation Jean-Jaurès, à Paris, Martin Ziguélé a d’abord parlé de la formation de son compagnon. « Il est avocat, il a été formé à Bordeaux, il a étudié à Orléans, en commençant d’abord en Centrafrique, il est juriste dans l’âme », rappelle-t-il.",
+    "Ancien bâtonnier de l’Ordre des avocats, Nicolas Tiangaye était aussi un défenseur des droits humains. Pour son ami, cela ne suffit pas à le décrire. « Il y a des gens qui ont étudié le droit ou qui pratiquent le droit, mais lui, il vit le droit et il veut que la majorité des Centrafricains vivent le droit », dit-il.",
+    "Martin Ziguélé parle de lui au présent, alors que l’avocat est mort le 16 novembre à Bangui. Pour Nicolas Tiangaye, en tout cas, le droit n’était pas réservé aux juges et aux avocats. Le vendeur du marché et le paysan devaient pouvoir s’en servir eux aussi.",
+    "Cette idée commandait toute sa vision du pays. « Un État, c’est d’abord le droit, c’est d’abord la justice », explique Martin Ziguélé. « C’est l’égalité des citoyens devant leurs droits et devant les devoirs. C’est ça, l’État de droit. »",
+    "La définition tient en quelques mots, et elle suffit à juger le régime actuel. En Centrafrique, un militant peut se retrouver en prison pour un appel à rester chez soi. Au même moment, des mercenaires russes du groupe Wagner échappent à tout contrôle. Les citoyens ne sont donc pas égaux devant la loi.",
+    "L’ancien Premier ministre vise les responsables de cette situation. Ce sont ceux qui arrêtent des jeunes pour avoir protesté. Ce sont aussi ceux qui bloquent des radios libres et livrent le pays à des intouchables. À ses yeux, ils sont les premiers coupables de la catastrophe nationale.",
+    "Nicolas Tiangaye est mort trois jours après la marche de l’opposition contre la vie chère. Jusqu’à la fin, il sera resté dans le camp de ceux qui refusent l’arbitraire. Le dictateur Faustin Archange Touadéra, lui, a fait changer la Constitution pour rester au pouvoir.",
+    "Le porte-parole du BRDC relie cet héritage à la vie des gens. « C’est un peuple qui a besoin vraiment d’attention pour vivre comme des êtres humains », dit-il. Il juge « proprement scandaleux » ce qui se passe dans le pays.",
+    "Martin Ziguélé, ancien Premier ministre et compagnon de route du BRDC, rappelle que l’État de droit en Centrafrique suppose l’égalité des citoyens devant leurs droits et leurs devoirs. Il accuse ceux qui arrêtent des jeunes pour avoir protesté de bafouer ce principe."
+   ],
+   "lede": "Nicolas Tiangaye a passé sa vie à défendre le droit, devant les tribunaux comme en politique. Martin Ziguélé lui rend hommage et vise ceux qui piétinent son combat.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://www.rfi.fr/fr/afrique/20261231-centrafrique-%C3%A0-bangui-la-population-attendait-beaucoup-de-la-minusca-d%C3%A9ploy%C3%A9e-depuis-12-ans",
+   "title": "Centrafrique: à Bangui, la population «attendait beaucoup» de la Minusca déployée depuis 12 ans",
+   "source": "RFI Afrique",
+   "desk": "car",
+   "published": "2026-12-31T06:02:28+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "cats": [
+    "Afrique"
+   ],
+   "lang": "fr",
+   "description": "Installée en République centrafricaine depuis septembre 2014, la Mission des Nations unies pour la stabilisation en Centrafrique (Minusca) totalise plus de 12 années de présence dans le pays. Initialement…",
+   "image": "https://s.rfi.fr/media/display/b4acd58a-dbc9-11f1-abdd-1beafce15fea/w:1024/p:16x9/000-88RM3XZ.jpg",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Installée en République centrafricaine depuis septembre 2014, la Mission des Nations unies pour la stabilisation en Centrafrique (Minusca) totalise plus de 12 années de présence dans le pays. Initialement accueillie avec beaucoup d'espoir, la mission onusienne suscite désormais des appréciations contrastées. Entre attentes déçues, critiques sur son efficacité et reconnaissance de certaines de ses interventions, les Centrafricains dressent un bilan partagé.",
+    "À Bangui, Moustapha Baba, étudiant en médecine, fait partie de ceux qui estiment que la présence de la force onusienne reste importante: « La Minusca a réussi à apaiser certaines situations et la réhabilitation de certains bâtiments. Des fonctionnaires sont déployés dans l'arrière-pays là où l'accès est limité par voie routière. Depuis les trois dernières élections, l'engouement de la Minusca pour la sécurisation des bureaux de vote, l'acheminement de matériaux électoraux. »",
+    "Aurélien, cultivateur, ne cache pas sa déception. Selon lui, malgré les moyens déployés et des années de présence, les résultats en matière de protection des civils et de sécurité restent insuffisants.",
+    "« Cela fait plus de dix ans qu’ils sont là. Mais est-ce que nous avons réellement retrouvé la paix? Dans certaines régions, les populations continuent de vivre dans la peur. Nous attendions beaucoup plus de cette mission. On se demande parfois si elle est réellement capable d’anticiper les violences et d’intervenir à temps lorsque les populations sont en danger. Il nous arrive même de nous demander si la Minusca n’est pas parfois de connivence avec les rebelles. »",
+    "De son côté, le gouvernement dresse un bilan positif des actions de la Minusca en faveur de la paix, des droits de l’homme, du désarmement et du rétablissement de l’autorité de l’État. Mais confrontée à des difficultés budgétaires, la mission a dû fermer plusieurs de ses bases et réduire ses effectifs militaires et civils en 2026.",
+    "À lire aussi Centrafrique: la cheffe de la Minusca met en garde contre un retrait trop rapide des casques bleus"
+   ],
+   "lede": "Installée en République centrafricaine depuis septembre 2014, la Mission des Nations unies pour la stabilisation en Centrafrique (Minusca) totalise plus de 12 années de présence dans le pays.",
+   "tags": [
+    "car"
+   ]
+  },
+  {
+   "url": "https://corbeaunews-centrafrique.org/yves-sanghamy-quand-on-voit-les-routes-quand-on-voit-les-femmes-se-plaindre-au-marche-on-comprend-que-la-crise-sociale-et-economique-sinstallent-desormais-au-coeur-de-la-vie/",
+   "title": "Yves Sanghamy: « Quand on voit les routes, quand on voit les femmes se plaindre au marché », on comprend que la crise sociale et économique s’installent désormais au cœur de la vie des centrafricains",
+   "source": "Corbeau News Centrafrique",
+   "desk": "car",
+   "published": "2026-12-31T03:00:00+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "cats": [
+    "Opposition"
+   ],
+   "lang": "fr",
+   "description": "Selon Yves Sanghamy, l'état des routes et les plaintes des femmes au marché de Bangui traduisent une crise sociale en Centrafrique.",
+   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/07/yves-sanghamy-porte-parole-de-l-opposant-anicet-georges-dologuele.webp",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "Yves Sanghamy décrit une situation sociale et économique qu’il juge particulièrement préoccupante en République centrafricaine. Il s’appuie notamment sur l’état des routes et les difficultés exprimées par les femmes dans les marchés de Bangui.",
+    "« Quand on voit les routes, quand on voit les femmes se plaindre au marché », déclare Yves Sanghamy, en évoquant deux réalités qu’il considère comme révélatrices des difficultés quotidiennes de la population. Pour l’opposition, ces témoignages traduisent les conséquences concrètes de la crise économique et sociale.",
+    "L’état des routes constitue l’un des points soulevés par Yves Sanghamy. Les infrastructures routières jouent un rôle essentiel dans les déplacements des personnes et l’acheminement des marchandises. Leur dégradation complique les échanges et augmente les difficultés rencontrées par les populations.",
+    "À lire aussi: Crise des hydrocarbures en RCA: Pour Martin Ziguélé, l’État gère une pénurie artificielle et favorise le marché noir en République Centrafricaine",
+    "Dans les marchés de Bangui, les plaintes des femmes évoquées par l’opposant renvoient directement aux difficultés économiques des ménages. Les commerçantes et vendeuses dépendent de leurs activités quotidiennes pour assurer leurs revenus et subvenir aux besoins de leurs familles.",
+    "À lire aussi: Centrafrique: La menace du gouvernement de déchoir un député de son mandat a t-elle des chances pour aboutir?",
+    "Pour Yves Sanghamy, ces réalités ne doivent pas être séparées de la situation économique générale du pays. L’état des infrastructures et les difficultés exprimées dans les marchés constituent, selon lui, des signes visibles d’une crise qui touche directement la population.",
+    "À lire aussi: À l’hôpital préfectoral de Birao, un infirmier dénonce des insultes, des menaces et des propos discriminatoires",
+    "L’opposition estime ainsi que l’action du gouvernement doit être évaluée à partir des conditions de vie réelles des Centrafricains. Les difficultés rencontrées sur les routes et dans les marchés représentent, pour elle, des indicateurs concrets de la situation sociale et économique du pays.",
+    "La déclaration de Yves Sanghamy ramène donc le débat politique aux réalités quotidiennes. Plutôt que de se limiter aux annonces et aux chiffres officiels, l’opposition invite à regarder les routes et à écouter les plaintes exprimées dans les marchés de Bangui."
+   ],
+   "lede": "Selon Yves Sanghamy, l'état des routes et les plaintes des femmes au marché de Bangui traduisent une crise sociale en Centrafrique.",
+   "tags": [
+    "car"
+   ]
+  },
   {
    "url": "https://www.radiondekeluka.org/110478-session-criminelle-extraordinaire-les-audiences-prennent-fin-par-un-acquittement-au-benefice-du-doute",
    "title": "Session criminelle extraordinaire: les audiences prennent fin par un acquittement au bénéfice du doute",
@@ -84,6 +228,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFNWVWpRTnBSN3VPWGVzV0h0dGxNNHNkSDJNcS1YWjY3Z2otUUkxdkhHN2lERFVDWjlaV2F5OHZtQmd3X01FSHZMY1ZQbFh5bFBhV2tfUUY5S0U2aS1VTkpPeHZ2cDVRYlhWeW1fdzVvM2hHVldfcFdGazZ6anJZY2lhVDFiSjJuclRqQURTa0RvY0tNQVpSTHozZmV3VjBj?oc=5",
+   "title": "What Jared Kushner’s Conflict of Interest Reveals about the Board of Peace",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-30T14:09:34+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.ejiltalk.org/what-jared-kushners-conflict-of-interest-reveals-about-the-board-of-peace/",
    "title": "What Jared Kushner’s Conflict of Interest Reveals about the Board of Peace",
    "source": "EJIL:Talk!",
@@ -114,6 +269,17 @@
     "These soft law instruments are relied upon here only to define the notion, which seems to fit Kushner’s situation as a member of two organs of the BoP. The case then appears hard to dispute: a member of the international body tasked with bringing peace to Gaza also owns a firm with a billion-dollar stake in the Israeli economy related to war and land settlement in the OPT, financed largely by sovereign funds of BoP member States."
    ],
    "lede": "As a member of both the Executive Board and the Gaza Executive Board of the Board of Peace (BoP), Jared Kushner is supposed to help steer the transitional administration of Gaza endorsed by UN Security Council (UNSC)…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNjIwOUt2ZnoyUnFHSFFPNkZjeFJ5d2U3eTF0LXZMbEc3X2wzcTdoWXJHRC1VRGt1clZSTWYxSGt3WmRHczZjMWlISzZDZFFOM1NVYjhLYVBld21abnNGbWtaVUJTYW1CSEVmbHNuWk04OUNGYldDcXA3VVR0Q1VicVE4NlkxVDM0dVlicHgzX2ZSaUswV0kzUEFEemVobmVmMUQ2RThhTDF0ajYyUzh1Q3RoMlYxSkxpVkthQUMwUEdXRFpSV2x6ekZJSUxjVmgwN19jUVZvVUxTcno3?oc=5",
+   "title": "India's rapid build-up of renewable energy a significant climate story: Professor Margaretha Wewerinke-Singh",
+   "source": "India Legal",
+   "desk": "courts",
+   "published": "2026-12-30T12:29:49+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://corbeaunews-centrafrique.org/gina-lawson-roosalem-ministere-tourisme/",
@@ -257,6 +423,17 @@
    "tags": [
     "car"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sb0JDSHpFV19BTTFJZ1BVZTYyZHZfelMxbE9JekdUNFVsRjU2TU5CV0tzM1FnMDg1bHVqOVVPSEg3ZjhCZk44ZQ?oc=5",
+   "title": "Quantum Queries and Techniques for the Compensation Phase in Gambia v. Myanmar: Lessons from the ICJ’s Armed Activities Reparations Case",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-30T08:06:34+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.ejiltalk.org/27282-2/",
@@ -574,6 +751,17 @@
    "desk": "courts",
    "published": "2026-12-29T08:49:33+00:00",
    "seen": "2026-12-29T10:52:39+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN1NWTVQ2Q0tHSTgwaENmVkdSWUVzZ3VOUDZPR2g4STNZU3hpOWZtRG1MdTByVDljUVphOXRTd002S3R5N1pDeXRYeDRoZXRHSGE1dGIzRVRTdS1BUlNJWUJ5ZHFlWG5TeVpzQUtJeHZVTlFHX0Q3cDg4Z2VWNEIxZTFfeDhodWVJOWNnWEgwWlNya3hCblpSQndKVHBSRFFObW9VdUtyRmJfLWcyQzRvd0JjUXFBZTRrMmVMcUE3RjN5YUhQQi1hWDRicl9uYVZPbmlzTmhXaE41RTZp?oc=5",
+   "title": "A Public Limitation on a Private Power: Public Pension Funds and Climate Due Diligence After Elliott Associates v. Korea",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-29T08:16:09+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1218,6 +1406,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JVzhqZjg3Slp4UXN2UWNpQWU5eTNkcTBreXo2VERKYTNjajVVakJ3LXhSdk01OUViSXBIZFlFMkZ2RXVBZllacjZkSWpDXzVmaG1pUmlXYVVKTWROREdJejkycnlEbnpVUkc3NHhHUUlNSVU?oc=5",
+   "title": "Two Weeks in Review: 14—25 December 2026",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-27T12:07:02+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.ejiltalk.org/two-weeks-in-review-14-25-december-2026/",
    "title": "Two Weeks in Review: 14—25 December 2026",
    "source": "EJIL:Talk!",
@@ -1292,6 +1491,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUGRkY3lDRVBnNHFxSWJXMXhnMUN1b2lGWnVOaEJ1bkd0dnBtN2sxSXhVcU1LbUlNUkRYOVJ6aXN1QUdWWW11V003Rzdnc1RDYU42ME11VjF3Y0h4SkRBeUR1bklHOWFVMVRZYzVnOVVTZG9QX0k1NmZnaVNIcU5jRUlyQ3NjeXhuWFNaS2Fn?oc=5",
+   "title": "81st session of UN General Assembly begins",
+   "source": "وكالة الانباء الاردنية",
+   "desk": "courts",
+   "published": "2026-12-27T01:52:53+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTBZN1Y5T3ZJY3pvc0QzRnQwQzFDWFZlNE1jSTdDdFVtUm9MQkp3THkzYmlCaDBldVQ4XzQ2em1QX2JfaDIwTnFUcXlVeXJOcFNUWmxjbmtUdnpCbnNTRW5SclNDdEZnaU8zU1VfN0gwU24wcEFKWndqd1VGcmJnYWw5dGtrWEx4UWxHM0hUQ2k3SjV6SFE?oc=5",
    "title": "81st session of UN General Assembly begins",
    "source": "وكالة الانباء الاردنية",
@@ -1314,12 +1524,34 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNakhXT2lER1RNb3BCUG5DbTdIUUFEazFVY3QtZlZaeklLbWN2TXRtckYxc3ZFQ2tna3ZZVDVnMG1KYlZzV1BPRmZlQXFURmRUTzRoNW12cnkyV0JKZ3pwbjhoV21VT3M0ZVp3YVJ1YURNUU9tenhlWk0xd2NBMFVQcG53VWJyZU5YWGhHbF8wMUY5eHMxSEI0T3VwVkc1allMaW84?oc=5",
+   "title": "Watch List 5/2027: Myanmar Regime Impunity and Resistance Debility",
+   "source": "Security Risks Asia",
+   "desk": "courts",
+   "published": "2026-12-26T10:20:32+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nWVVfOENNYW1rSGd5bkxnM1MzbzQ0bVR0OUgySS10MHNxelVWX3ZLU0NzSmJTZFZrR05ETHN2ZURfRTgwWVlFdUxGblBzLTdrT0dyS0JGY0g1TnFRQjFjSXpiQUlEdi11cGVJbmNrOXlxUHYz?oc=5",
    "title": "Nigeria",
    "source": "Britannica",
    "desk": "courts",
    "published": "2026-12-26T08:00:00+00:00",
    "seen": "2026-12-29T02:23:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV21TZV9uRkxlR0ZWQnZCRy1vUm1QOGRhcDVyMnZ6Y2hWS2xSTFRkWTJEVHEtakZMaXZ5Tm9QR3E3YmxieTJRd2R5WHhnZmswU09lWEFBZkJYN0Z2akNkRlJrYnBmSnJ6MlVZR2JYcExvLS1XbEZXRkZ1YkphZHVKUE9nOEs4OE9tNDE3emlEYzU5RVdEVUhZTXY3a2ExYzNfNG5zbnBuZHoydWdGcnY0Nnd4UEJSYU1YREhPRHlXM2RId0NLUGUxbTNobUR3R0VNTnU3Tmo5d1prS1BPMTFEVEw5ejNTdVFwY2VB?oc=5",
+   "title": "\"Every people has the right to declare independence\", Putin again uses Kosovo as a precedent for Russian claims in Ukraine",
+   "source": "Gazeta Express",
+   "desk": "courts",
+   "published": "2026-12-25T13:42:00+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1484,6 +1716,17 @@
     "Advocates have repeatedly urged the government to strengthen measures by establishing an independent body, including through joint letters and public comments submitted during the development of national sports policy. Recommendations from civil society organizations and experts calling for stronger safeguarding measures, including in earlier consultations on the Sport Basic Plan, were ultimately not reflected in the new plan."
    ],
    "lede": "Japan’s newly adopted Fourth Sport Basic Plan fails to include an independent Safe Sport Center, the Japan Safe Sport Project (JSSP), Sport for Creating Pathways Japan (S.C.P."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFNPSlRKUC1kSktvU2kzN1dTdlV0RlVaZm1wZUs0Rm5FSTB5YnhMejMwSV9aMW5OdG5uLW1kZUlvTUNhTUlzTkRxYW1ZcE9lNEFidzR6aDZiRTBEbGRMeThPdnprTlZ5dEJuWmdQUFJBWTdUTlJpSWc5SHN1bFVfakJyT0RYZTFpOThXbklCMDVyVUVoRjUzNnJQTDY3LVlLQW12YzhWdl9QYVNIQWwyanpVRGVYSFg3SlpLRnJybUZOdjBxRUhz0gHHAUFVX3lxTFA0U09KVEpQLWRKS29TaTM3V1N2VXRGVVpmbXBlSzRGbkVJMHlieEx6MzBJX1oxbk50bm4tbWRlSW9NQ2FNSXNORHFhbVlwT2U0QWJ3NHpoNmJFMERsZEx5OE92emtOVnl0Qm5aZ1BQUkFZN1ROUmlJZzlIc3VsVV9qQnJPRFhlMWk5OFduSUIwNXJVRWhGNTM2clBMNjctWUtBbXZjOFZ2X1BhU0hBbDJqelVEZVhIWDdKWktGcnJtRk52MHFFSHM?oc=5",
+   "title": "Montenegrin PEN Center requests postponement of decision on EPCG contract with Mega Or Holdings",
+   "source": "vijesti.me",
+   "desk": "courts",
+   "published": "2026-12-24T14:37:16+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.radiondekeluka.org/110286-dossier-du-jour-un-elan-de-solidarite-en-faveur-des-cinq-leaders-de-la-societe-civile-detenus",
@@ -4232,6 +4475,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQU9fbEZnX3ZKYWRxang4azRDYU9GejhHUy0xbUtMRV9Pb01pTXNBUUxyZENBYUNEcEl3a3lHbzkyYXNvRVdnMWU2N2F2MG5mQlB4YW1PUGlQclg5ZUdIRzQyVGZtbE1ZVlE4SWdIT1c3RzNEaXBVMjJ2Rzd3RDVLYUJ5WDNwcjlYY1N5UVVIVm5Eem1Ha241NjdjOXcxRlVZTXVpVFBmajBMYjIzR1pPSjVtSEFJLVY3SU1Bbm5NQVg3VDBRZnc?oc=5",
+   "title": "Arakan Army links with armed groups complicate Bangladesh's border security: Home Minister",
+   "source": "The Borderlens",
+   "desk": "courts",
+   "published": "2026-12-19T08:00:00+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVOC1CV3RBdHQ4dUJhdjI5MXN2VTdqZ0Z0WVdYQTlxcUVCWWJtSDVzUlVqOGxkNXhCMnJzcWl5X2MxbFVuS3FGWmlVcWNEWXJJNkNaUkhqbjZNaTFO?oc=5",
    "title": "EJIL Analysis",
    "source": "EJIL:Talk!",
@@ -4282,6 +4536,17 @@
     "This essay examines that position and explains why, in an era of hybrid warfare, it has become a serious liability. We have long argued that sovereignty is a primary rule of international law (e.g., here, here, here, and here ). Russia’s campaign against the United Kingdom and its allies has made accepting it urgent, in and outside the cyber context. For reasons set forth below, we urge Prime Minister Burnham’s new government to embrace sovereignty as a primary international law rule applicable to cyber operations."
    ],
    "lede": "On 14 December, the UK government announced that Russia’s Federal Security Service (FSB) had “almost certainly carried out an offensive cyber-attack against a target in Britain’s energy sector” in June."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONjZ5Mjg0b0dzRm8xeDZYM0xQcG04U3Z3a09PRW5vNkxqYThHVUZRQlJ2dC0xODhONkFwTVMwUzlMdnpFTG5VcHFtVUI1YjFxTWtyZmk5X1VxMkQxeUpFY3NSbGNRY21BaXFsNW9zTUliZFRCVFV0OVJ3N0NXQ21Wdm5hWTU1Zw?oc=5",
+   "title": "OAS Will Need New Mandate to Continue Role After ICJ Ruling",
+   "source": "Love FM Belize",
+   "desk": "courts",
+   "published": "2026-12-19T03:09:28+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNanVoeDdCSExpbzZDaml6eEhlcEY3RnVObngxWGpXUnppRUJWQkN3b25ZeWR2NmlLOUNJdHU0eklGa2FnNkdvam55WGFEd2tqUTlMM2JPVnpwVVNYNFVyQTZhek54QUpZWVlUTlYycDkybmo1Nk9mZHd2NE5DTjFrSDJkc01hQnVTNkV4LUNXNU9mMmE4TXlLajNzVzNOcnIyR3c4emlBWlNwWkIwaGpnUFRTeGx0MTBZUXZEOUVZdTNhckg1T3BBQ2Y4ZU45b0xOM2lhQzduRjFSM2xfTE1MNFdnNWktVWNQeHJpZWFrSVg4VzR2OWhwbVZMSFFjd3VsNkM0b2hSN2Q5ak0?oc=5",
@@ -5056,6 +5321,20 @@
    "lede": "Charles Talingano exige que Fidèle Gouandjika vive longtemps pour répondre des crimes et des détournements commis en Centrafrique.",
    "tags": [
     "car"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQWZHVjlSYzlsUzZyTURPYXR4QzhOUno5Z3F0NkFnbzZ4Y0FwN1A1RS02TjE0b3NOMVlaZ2wyUGdFQzNmaUtEZWttZk8tNUZYeE5Id3RWUjZDMFYxX3VRV28zS0N0aV9GUTFLWVRnWWFVZDNfYjBuU1J6aGtZTlE0LTJBQnk1Tk1UcERVbV9wRE42ZjRwM0E3c1pTcU1RZldaSkE1QThnbnJUV3FTUkxmMWV4UGZDdzJTLWNSaFRBT0p3dXBVbXRtSjN2amU3UEpa?oc=5",
+   "title": "The Rohingya after the The Hague ruling: experts call for sanctions, use of frozen assets",
+   "source": "Agencia de noticias",
+   "desk": "courts",
+   "published": "2026-12-18T08:24:15+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "icc"
    ]
   },
   {
@@ -6227,6 +6506,28 @@
     "Kosovo’s diplomatic architecture is unusual. States that recognise Kosovo maintain conventional diplomatic missions within the framework of diplomatic relations with the Republic. States that do not recognise Kosovo may instead be represented through Liaison Missions established under UNMIK Regulation 2000/42. The Russian Liaison Mission belongs to this latter category, operating under the UNMIK framework rather than the 1961 Vienna Cconvention on Diplomatic Relations. Although Kosovo’s domestic legislation also regulates aspects of the status and privileges of Liaison Missions and their personnel, their position remains anchored in UNMIK Regulation 2000/42."
    ],
    "lede": "On 2 December 2026, Kosovo’s Minister of Foreign Affairs declared three officials personae non gratae: an official of the Russian Liaison Office in Prishtina and two staff of the United Nations Interim Administration…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NUjNrNXpMZG9CRUYyWFhXS1h5QmU5dVE1VXZCR1ZSMlBCVEV0aTNZWmhQT1QyTGlYeFV4WVFsY2p4X055aF9hVDI3S3Y1dnAxWVJMSzdVeVV1QUlfSVA4Zi1PM3pEcHVjd1BMLUZRRWxZa2FHZVpWaEx1TjY?oc=5",
+   "title": "Pavlović and the Two Grammars of Vulnerability",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-17T08:00:00+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CS2lvaVhPMGJKZ0hNcmJnaWt1b3lzN2FiSnBwNDIxMXJUVmhER3ZMNnFLb1Q2MlRBaUk1ZXhuQkV1RnhtR2JHRUpNLUNwZDFUY2pV?oc=5",
+   "title": "Boutier Indira",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-17T08:00:00+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fZU5PWExrS291M1QtZ3Y3cUk2Z1M4cFEyMWpHQlFqVGJJdXN6eHJzbmw2b2tXR2hITmZ6OWpDRnpUdGtIQ29NSWd3eU83emYyS0VJZkw3TjdOZzdfbmZod25aaGNZeVV0LXc?oc=5",
@@ -9285,6 +9586,17 @@
    "lede": "A public redacted version of the trial judgment, pronounced on 16 September 2026 in the Thaçi et al."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42M0hyMks3dnJyMHlSaDhJU0x5TmxyWEQta1g2Y29POXpOMHNNQ3I3bWl3OWFWZ3IzWUtJbHVIQjlxMldFaDBmVkFXd0tKZ2I5Z3BPazFfU0R3Ym1ZU0FJ?oc=5",
+   "title": "Bernadette Lumbela",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-14T14:06:11+00:00",
+   "seen": "2026-12-31T10:45:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFk3MGxFRmE1REhUSmpzeXZCZlZPZHZMdlRrQkRhRjV0X0JUTDUtV1dIY3FNRUtvMXZaYlFDalFqa24zVWJEcnB2dFk4aHMwbDQ2ME5Jb0Y4VnpXcWdPR2RhMmN5T3ZhNlp5Y21Ob2kxUXRmY1YweW1Ta1dHMEdRUHdnUlB2LW0xbDAta1NhbjV4X2lhWTJBdjdZTUstX2ZPWXNVdS1CZExvQWtrWlFaUktrMVJGQnZhT1E?oc=5",
    "title": "From Return Hubs to Comprehensive Migration Partnerships: New Forms of Migration Bilateralism",
    "source": "EJIL:Talk!",
@@ -9940,320 +10252,6 @@
    "desk": "courts",
    "published": "2026-12-14T08:00:00+00:00",
    "seen": "2026-12-25T13:39:40+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3RYSnRKSTREZHF5MC1oa1NZTDVEN3MycldoWjc5ZFRpYnVFeExndENpaVM0VE9vZXpWSEt4cmFIa1ZDSTh3Rk5BeVVtT3Z2MTdNT01KaG9JMlJlbEJ2NDZKYXFwNVJTUjNGZTAtQjFGV0VJZVd3dThTTzFNWUkzUnkxenp5NjZOV1FOUjZldDdqRTV0NllpTV9va1pDelB5T2NJMEpIcDFhQQ?oc=5",
-   "title": "UN probe detects hate speech spike since Myanmar genocide ruling",
-   "source": "The Straits Times",
-   "desk": "courts",
-   "published": "2026-12-14T08:00:00+00:00",
-   "seen": "2026-12-23T19:56:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.icc-cpi.int/vacancy/associate-programme-officer-p-2-5",
-   "title": "Associate Programme Officer (P-2)",
-   "source": "International Criminal Court",
-   "desk": "courts",
-   "published": "2026-12-14T07:07:48+00:00",
-   "seen": "2026-12-14T22:29:24+00:00",
-   "tags": [
-    "icc"
-   ],
-   "description": "Associate Programme Officer (P-2) makrem.bensale… Mon, 12/14/2026 - 08:07 Vacancy Title Associate Programme Officer (P-2) (24642) Duty Station The Hague, NL VAN 24642 Vacancy Category Professional Date Tue, 12/22/2026 - 23:59 Link https://career5.successfactors.eu/sfcareer/jobreqcareer?jobId=24642&company=1657261P",
-   "ftries": 1,
-   "fetched": true,
-   "lede": "Associate Programme Officer (P-2) makrem.bensale… Mon, 12/14/2026 - 08:07 Vacancy Title Associate Programme Officer (P-2) (24642) Duty Station The Hague, NL VAN 24642 Vacancy Category Professional Date Tue, 12/22/2026 …"
-  },
-  {
-   "url": "https://corbeaunews-centrafrique.org/en-democratie-le-bureau-du-peuple-cest-la-rue-oumar-ousmane-accuse-le-regime-de-touadera-de-confisquer-la-rue-ouverte-a-ses-amis-et-fermee-a-ceux-qui-le-contestent/",
-   "title": "« En démocratie, le bureau du peuple, c’est la rue »: Oumar Ousmane accuse le régime de Touadéra de confisquer la rue, ouverte à ses amis et fermée à ceux qui le contestent",
-   "source": "Corbeau News Centrafrique",
-   "desk": "car",
-   "published": "2026-12-14T06:00:00+00:00",
-   "seen": "2026-12-14T22:29:24+00:00",
-   "cats": [
-    "Droits de l'homme"
-   ],
-   "lang": "fr",
-   "description": "Écouter l'articleTélécharger À Bangui, une manifestation contre le pouvoir peut finir en prison, une marche pour lui passe sans souci. Oumar Ousmane",
-   "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/11/tete-du-cortege-de-la-marche-pacifique-des-leaders-de-l-opposition-democratique-du-brdc-avec-le-depute-de-7e-arrondissement-de-la-ville-de-bangui.webp",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "À Bangui, une manifestation contre le pouvoir peut finir en prison, une marche pour lui passe sans souci. Oumar Ousmane rappelle que la rue appartient au peuple, pas au régime.",
-    "Sur Radio Ndeke Luka, le débat avait déjà tout passé en revue: les marches, les arrestations, la danse des ministres. Oumar Ousmane l’a alors résumé en une phrase. « En démocratie, le bureau du peuple, c’est la rue », a déclaré le juriste.",
-    "Pour lui, la rue n’est ni un lieu de désordre ni une menace pour la République. C’est là que le peuple parle et demande des comptes à ceux qui le gouvernent. Voilà justement pourquoi le pouvoir veut la contrôler.",
-    "Manifester est un droit fondamental. La Constitution centrafricaine le garantit, tout comme les textes internationaux signés par le pays. Il ne s’agit ni d’un privilège ni d’une faveur du gouvernement.",
-    "Oumar Ousmane le rappelle en juriste. « Dans un État de droit, toute personne peut demander à faire une marche ou à manifester. Ce n’est pas interdit, c’est autorisé », souligne-t-il. Selon lui, l’autorité doit traiter toutes les demandes de la même façon.",
-    "À Bangui, la pratique est tout autre. Organisée avec des proches du pouvoir, la marche du 28 novembre a été autorisée sans difficulté. Des ministres y ont même dansé au croisement des Martyrs.",
-    "La ville morte de la société civile, elle, s’est terminée en garde à vue pour ses organisateurs. Cinq responsables ont été arrêtés alors qu’ils s’apprêtaient à parler à la presse. La rue appartient donc à ceux qui marchent dans le sens du régime.",
-    "En triant les marches, le pouvoir ne limite pas seulement un droit. Il envoie un message à tous les Centrafricains: la rue n’est pas à vous, elle est à nous. Ce message décourage, intimide et fait taire.",
-    "Où le peuple peut-il encore parler? Pas à l’Assemblée nationale, aux ordres de l’exécutif. Pas dans les médias publics, contrôlés par le pouvoir. Il reste la rue. Si on la lui confisque aussi, le peuple n’a plus de voix.",
-    "Dans le débat, ni Karl-Mikhail Kikobé ni Ben Wilson-Gassan n’ont répondu sur ce point. Leur camp sait pourtant ce que vaut la rue, puisqu’il vient d’y organiser sa propre marche."
-   ],
-   "lede": "À Bangui, une manifestation contre le pouvoir peut finir en prison, une marche pour lui passe sans souci. Oumar Ousmane rappelle que la rue appartient au peuple, pas au régime.",
-   "tags": [
-    "car"
-   ]
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/12/14/armenia-mandatory-phone-registration-bill-threatens-privacy",
-   "title": "Armenia: Mandatory Phone Registration Bill Threatens Privacy",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-12-14T05:30:59+00:00",
-   "seen": "2026-12-14T22:29:24+00:00",
-   "description": "Armenia’s parliament should not adopt proposed legislation requiring mandatory registration of mobile phones without substantially revising it to protect privacy rights and ensure access to communications, Human Rights Watch said today.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612eca_armenia_parliament%20Committee%20on%20Economic%20Affairs%20.jpeg?h=2b219692&itok=_ioIjeI1",
-   "paragraphs": [
-    "(Berlin, December 14, 2026) – Armenia’s parliament should not adopt proposed legislation requiring mandatory registration of mobile phones without substantially revising it to protect privacy rights and ensure access to communications, Human Rights Watch said today.",
-    "A package of legislative amendments, added to the National Assembly’s agenda on December 8, 2026, seeks to establish a centralized database of International Mobile Equipment Identity (IMEI) numbers of mobile phones connecting to Armenian networks using Armenian SIM cards. IMEI numbers are unique and persistent device identifiers, and every mobile phone has one that remains the same, even if the SIM card is changed. The proposed system creates significant risks to privacy, data protection, and cybersecurity, and lacks adequate safeguards against unnecessary or disproportionate collection, access to, and use of data.",
-    "“Armenia’s government has legitimate reasons to combat phone theft, fraud, and illegal imports, but it has not demonstrated why registering every mobile phone is necessary to achieve these objectives,” said Giorgi Gogia, deputy Europe and Central Asia director at Human Rights Watch. “Parliament should reject the proposed system and consider other measures available that would be both effective and respect people’s rights.”",
-    "The Armenian government approved the legislative package on June 25, but on October 2, the parliamentary Committee on Economic Affairs postponed considering it for two months, citing the need for revisions. However, on December 2, the committee approved the package in its original form, while promising further amendments during its second reading, including on personal data protection.",
-    "Despite earlier commitments, lawmakers did not meaningfully consult civil society or independent experts before advancing the legislation. The government had previously acknowledged technical problems that prevented some members of the public from submitting comments on the draft.",
-    "In September, Human Rights Watch and eight Armenian civil society organizations wrote to the authorities, outlining their concerns and urging them not to proceed with the legislation in its current form.",
-    "Following public criticism, government representatives repeatedly said that the centralized database would contain only the 15-digit IMEI number and no additional personal data. Yet, the draft explicitly provides for processing personal data without specifying which categories of data may be processed. It also envisages combining this data with data from other databases, including customs records, mobile operators’ activation records, international registries, and the state’s electronic border management system.",
-    "During parliamentary discussions in the committee, the bill’s authors said that individuals would be notified when government agencies accessed their data for civil purposes. While such notifications could enhance transparency, they are no substitute for clear legal restrictions on access and use, and effective independent oversight."
-   ],
-   "lede": "Armenia’s parliament should not adopt proposed legislation requiring mandatory registration of mobile phones without substantially revising it to protect privacy rights and ensure access to communications, Human Rights…"
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/12/14/yemen-authorities-curb-information-during-conflict",
-   "title": "Yemen: Authorities Curb Information During Conflict",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-12-14T05:00:00+00:00",
-   "seen": "2026-12-14T05:01:59+00:00",
-   "description": "Restrictions on information during Yemen’s current conflict, especially by the Houthis, violate people’s right to freedom of expression.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2025/08/202509mena_yemen_taizz_reporter.JPG?h=56ff8108&itok=gNes50JQ",
-   "paragraphs": [
-    "(Beirut) – Restrictions on information during Yemen’s current conflict, especially by the Houthis, violate people’s right to freedom of expression, Human Rights Watch said today.",
-    "“As warring parties escalate their attacks, they’re simultaneously escalating their repression of free speech,” said Niku Jafarnia, Yemen and Bahrain researcher at Human Rights Watch. “Times of crisis and conflict are when people most need to reliable information and good journalism, and yet authorities are making people fear they could be arrested if they report attacks.”",
-    "Human Rights Watch spoke to ten people about the restrictions, including seven journalists and three people working in civil society. Researchers also reviewed messages from the Houthis’ attacks and statements from the Yemeni government describing guidelines for sharing information related to military and security operations. Human Rights Watch also wrote to the Houthis and the Yemeni government on December 8, 2026, to ask about the restrictions they have imposed on journalists and others trying to access information. They did not respond.",
-    "Those interviewed said that while it is generally hard to get information, it is especially difficult in Houthi-controlled areas. Nabil al-Osaidi, the head of the Yemeni Journalists Syndicate, said: “Fear of arrest, enforced disappearance, or being summoned for interrogation [by Houthi authorities] pushes many journalists to self-censor or stop field reporting altogether.”",
-    "Bassam Ghaber, a media trainer and journalist living in Taizz, said that abuses against journalists were “very numerous,” especially in Houthi-controlled territories, leading journalists to live in “constant fear” of “arrests, threats, and incitement that may extend to their families and children… Journalists hold back from seeking information, contacting sources, or doing their work, even though journalism is fundamentally built on information.”",
-    "Another journalist working with an Arab news outlet said that Houthi authorities “treat a journalist as an enemy no less than a fighter on the front line.” Even when the Houthis allow journalists to work, he said, they are “bound by [the Houthis’] agenda.” Those journalists are “summoned by a phone call and [told to] carry out what they are told… If you go near certain information or publish [unauthorized information] while living in their areas, you are risking your life, your future and your job,” he said.",
-    "Human Rights Watch reviewed several messages that the Houthis’ Interior Ministry had sent to people saying that taking photos and filming attack sites amounted to being “an informant,” and that the ministry was “taking measures against those who provide a service to the enemy, and those who film bombing sites.”",
-    "On July 25, the Houthis’ Interior Ministry published a statement calling on people to refrain from photographing or publishing any footage of attack sites and saying that documenting the damage caused by attacks is the responsibility of the relevant authorities."
-   ],
-   "lede": "Restrictions on information during Yemen’s current conflict, especially by the Houthis, violate people’s right to freedom of expression."
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/12/14/hungary-european-parliament-scrutiny-remains-vital",
-   "title": "Hungary: European Parliament Scrutiny Remains Vital",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-12-14T05:00:00+00:00",
-   "seen": "2026-12-14T05:01:59+00:00",
-   "description": "The centrist political groups in the European Parliament should cooperate and put forward a joint proposal to preserve the Article 7 rule-of-law scrutiny of Hungary, Human Rights Watch said today.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612eca_hungary_Roberta%20Metsola_and_Pe%CC%81ter%20Magyar.jpg?h=790be497&itok=_wterZMN",
-   "paragraphs": [
-    "(Brussels, December 14, 2026) – The centrist political groups in the European Parliament should cooperate and put forward a joint proposal to preserve the Article 7 rule-of-law scrutiny of Hungary, Human Rights Watch said today.",
-    "Hungary’s government has taken meaningful steps to restore the rule of law since taking office in May 2026. But concerns remain in several of the 12 areas that the European Parliament identified when it opened the procedure in 2018 during the previous Fidesz government, and European Union institutions and member states should continue to scrutinize how Hungary addresses them.",
-    "“Hungary’s new government has made progress, but the EU Article 7 scrutiny remains a crucial safeguard for reform,” said Iskra Kirova, Europe and Central Asia advocacy director at Human Rights Watch. “The EU should keep the procedure in place until Hungary fully addresses the European Parliament’s concerns in all 12 areas.”",
-    "The Article 7 procedure of the Treaty on European Union allows the EU to deal with serious breaches of its founding values, including democracy and fundamental rights.",
-    "The current Hungarian government ended the general state of danger that had enabled years of rule by decree, abolished the Sovereignty Protection Office, and opened more space for civil society to shape reforms. Hungary also joined the European Public Prosecutor’s Office, rejoined the International Criminal Court, rolled back several restrictions on LGBT-related content, and pledged to ratify the Istanbul Convention on violence against women and domestic violence.",
-    "While Hungary’s new government has been undertaking ambitious reforms, the EU retains an important role to play in ensuring that they are carried out in full and through processes that respect the rule of law and due process. The decision on whether this scrutiny is maintained lies with the political groups in the European Parliament. They should assume this important responsibility, regardless of party affiliation, and maintain the procedure until all reforms are delivered, Human Rights Watch said.",
-    "Poland’s experience shows why the EU should require evidence of effective reforms before ending Article 7 scrutiny, Human Rights Watch said. More than two years after the European Commission closed the procedure against Poland, key judicial concerns remain, although in part because presidential vetoes have blocked needed reforms. With respect to Hungary, EU institutions and member states should seek clear deadlines for remaining reforms, assess whether the undertaken changes are working, and consult throughout with independent Hungarian civil society.",
-    "“The EU still has a responsibility to press for reforms that protect people’s rights in Hungary,” Kirova said. “It should ask whether the safeguards Hungary puts in place today would hold if a future government tried to bring the courts or public media back under political control.”"
-   ],
-   "lede": "The centrist political groups in the European Parliament should cooperate and put forward a joint proposal to preserve the Article 7 rule-of-law scrutiny of Hungary, Human Rights Watch said today."
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/",
-   "title": "Global: Amnesty exposes US and UK firms for fuelling spyware supply chains tied to human rights abuses",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-12-14T04:43:54+00:00",
-   "seen": "2026-12-14T05:01:59+00:00",
-   "description": "An Amnesty International investigation exposes how US and UK firms are fuelling spyware supply chains tied to human rights abuses worldwide.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2026/12/dissolve-blacklight.png",
-   "paragraphs": [
-    "An Amnesty International investigation produced in partnership with Lighthouse Reports, Inside Story, Haaretz and Mother Jones reveals how US and UK companies involved in the supply chain for commercial spyware are linked to unlawful surveillance, and therefore, significant human rights abuses worldwide.",
-    "The “ Hidden Exploits” investigation identifies Kryptos Logic, a US cybersecurity company as a key supplier of zero-day exploits (the essential component that enable spyware to remotely break into a target’s phone) to Intellexa, a mercenary spyware company linked to numerous cases of human rights abuses in various countries. The investigation also reveals that a UK-based company, Claritas Insight Services, marketed “ToughBrass”, a sophisticated zero-day exploit to Intellexa in early 2024.",
-    "“By analyzing these two companies, this report offers an insight into a wider ecosystem of often unknown commercial surveillance actors that continue to operate with limited transparency and accountability,” said Donncha Ó Cearbhaill, Head of Amnesty International’s Security Lab.",
-    "“We hope this is a starting point for the wider cybersecurity industry to investigate and identify key suppliers and supply chains that power the mercenary spyware industry and the downstream harms they cause to journalists and human rights defenders and others unlawfully surveilled by the operators of spyware.”",
-    "“By analyzing these two companies, this report offers an insight into a wider ecosystem of often unknown commercial surveillance actors that continue to operate with limited transparency and accountability,",
-    "Zero-day exploits are the essential component that enable spyware like Intellexa’s Predator to remotely and covertly break into a target’s phone or device. They take advantage of software vulnerabilities to take control of a device. Spyware, such as Predator, is the software installed once the device has been compromised. The ‘Hidden Exploits’ investigation sheds new light on the role of exploit development companies in the supply chain for spyware, based on testimony from industry insiders with knowledge of Intellexa’s activities, leaked documentation, public court records and technical analysis of material shared by trusted partners. It also draws on information published by Google’s Threat Analysis Group.",
-    "The investigation reveals publicly for the first time Kryptos Logic’s critical role in the global market for zero-day exploits, including acting as a key supplier for Intellexa and how it continued to supply it even after it was added to the US Bureau of Industry and Security Entity List in July 2023.",
-    "Amnesty International’s forensic analysis indicates that Kryptos Logic exploits were used in attacks targeting journalists and opposition political figures in various countries, including Greek journalist Thanasis Koukasis, Egyptian political activist Ahmed Eltantawy and Angolan journalist Teixeira Candido.",
-    "Whilst the Kryptos Logic denied all knowledge of deployment in the context, further evidence also shows that Intellexa used DarkSword zero-day exploits built on source code or material linked to Kryptos Logic iOS exploit tools. DarkSword was first publicly identified as actively in use in March 2026 by Google’s Threat Intelligence Group. In November 2025, Google found versions of DarkSword being used to target users in Saudi Arabia, and by a Turkish commercial surveillance vendor, PARS Defense."
-   ],
-   "lede": "An Amnesty International investigation exposes how US and UK firms are fuelling spyware supply chains tied to human rights abuses worldwide."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjlPV1FBdkkxdDBYV1J6RFpvT3M0NU50MW51NUVSOEhlMGRTNmowdzB2TUp6WEVmeEhadWJPMlUzWExsYmdJT0E1VUhnWGxYcEI1RGhjQVM3bTNIandMVXg3VVViQm5wNjUtdE5ZLWJXOUJ6UnBPcEl2eHNIT3hOV2N3Z2J4Uk5zdEc4NE10NWRVb3dZM181RlM1RGNRZzlWUVE?oc=5",
-   "title": "Myanmar’s Rohingya Genocide Sadly Cloaked in Jargon and Polite Words - The Diplomat – Asia-Pacific Current Affairs Magazine",
-   "source": "Google News",
-   "desk": "courts",
-   "published": "2026-12-14T03:15:56+00:00",
-   "seen": "2026-12-14T22:29:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWZkQzBHbVI1WEE3ejhBekMyQ1VuREk2N1BsZUYxVGU2R1otVTB4YnlQaFpmUkdnYTNYaVdXYVI3aHZkTlotaWhHUUtJdE9nQnYyd3FBd2pwRWVZZkY3Wm91WHNUU2RZNzd0b0RvbXN2T1N0LWZjYnNiZHltRWhBU2t4UlZBOXRtYkdQTG52RmE5LUQ4OUs3NUQzUW1WX0dUUmxQZmw3S2kyYm0tN1FER0JQMGhsQzB2QlJr?oc=5",
-   "title": "ICJ ruling in the Gambia v Myanmar: Legal implications and next steps for Malaysia",
-   "source": "Awani International",
-   "desk": "courts",
-   "published": "2026-12-14T01:23:07+00:00",
-   "seen": "2026-12-21T15:05:11+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVWM5R2F2QXdYWUZUSVJmdGVkZWFIUDdTOEw0TndGVlJ0V2hqVzdjYm5yU29LWS01R3plbGV0cWFGTFhzWTQtQUIwSHR3OHVWbTdBaUswNnlYc1BfeS1YUzRLbHJrT1FZckh5ejJXRlJVMUVHc2xHZHM0ajRaX1N6cFdUZWVFRTY0Qk8ycGF4MmpzRU5ySDNycHQ1TWdBM3RmT20wRXJ2dEJSazVF?oc=5",
-   "title": "When It Rains, It Pours: The ICJ Judgment And Myanmar’s Reckoning",
-   "source": "Eurasia Review",
-   "desk": "courts",
-   "published": "2026-12-14T01:17:05+00:00",
-   "seen": "2026-12-14T05:01:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmhqUTZhMmltSFU5TXY0VnBLZEhlSVhIZzNUYTF0TUkzbDB1ZkZvR2ZjQ0ZTeEw1RTYtVDNxaUx2WXFOdW8ybW1zM1d5SElrMHVDTlhERE5CMC1QY0o4QkNLZW9EQjJEaUs4N3FFUU4xbk9wWlRQRFZNa19jX1ByOVBlNnhncklya0VlcDd3VThuSFlxbzdTRFB6QUp3V2lkbWpabHEwQ0NiVlFHQzNF?oc=5",
-   "title": "Guyana expects early 2027 ICJ ruling on Essequibo border dispute",
-   "source": "Caribbean National Weekly",
-   "desk": "courts",
-   "published": "2026-12-14T01:01:37+00:00",
-   "seen": "2026-12-14T05:01:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/12/13/bangladesh-end-retaliation-against-garment-worker-organizing",
-   "title": "Bangladesh: End Retaliation Against Garment Worker Organizing",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-12-14T00:00:00+00:00",
-   "seen": "2026-12-14T05:01:59+00:00",
-   "description": "The Bangladesh Chapter of the International Accord on Health and Safety, an agreement between international clothing brands and global union federations, should urgently implement the newly expanded grievance mechanism, which was confirmed on December 10, 2026 as part of a deal reached to renew the Accord’s operations in Bangladesh.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612asia_bangladesh_garment_workers.jpg?h=2992ba0a&itok=ESp1h0c0",
-   "paragraphs": [
-    "(London) – A proposed new grievance mechanism for Bangladeshi garment workers producing for factories supplying some global brands has the potential to support their right to freedom of association and collective bargaining, Human Rights Watch said today. The Bangladesh Chapter of the International Accord on Health and Safety, an agreement between international clothing brands and global union federations, should urgently implement the newly expanded grievance mechanism, which was confirmed on December 10, 2026, as part of a deal reached to renew the Accord’s operations in Bangladesh.",
-    "On November 19, Human Rights Watch wrote to the International Accord Steering Committee, ahead of its final rounds of negotiations to renew the Bangladesh Accord chapter, urging the Accord to introduce a range of measures to bolster workers’ rights to freedom of association and collective bargaining. The agreement to expand the Accord’s complaints mechanism comes at a crucial time, when labor organizers and workers are under heightened threat of retaliation because of protests demanding fair minimum wages.",
-    "“Workers should be able to freely organize and demand better wages without putting their jobs or freedom at risk,” said Elaine Pearson, Asia director at Human Rights Watch. “Brands may speak the language of rights, but should support, not impair, workers’ ability to negotiate fair wages with fair purchasing practices.",
-    "Following the renewed deal, Human Rights Watch learned that the Accord’s signatory brands attended webinars on December 9 and 10 to learn about the renewed deal. Joris Oldenziel, the executive director of the International Accord, confirmed to Human Rights Watch that the latest deal includes a commitment to reform the Accord’s grievance mechanism “covering the fundamental principles and rights at work and the most common types of complaints.” Additional details on how the new grievance mechanism will be implemented are expected to be announced in the coming weeks.",
-    "As part of a larger ongoing research project, Human Rights Watch has been interviewing garment workers in Bangladesh since early June. As of December 10, it had spoken with 59 workers from 16 factories producing garments for global brands. Ten of the 16 factories produce for global brands that include Accord members.",
-    "Workers’ ability to organize, collectively bargain for higher wages, and raise complaints when they experience wage delays or other labor abuses are key to driving improvements in working conditions across the garment industry. Yet barriers to workers’ rights continue to impede progress, including in factories producing for global brands, Human Rights Watch found.",
-    "Expanding the Accord’s grievance mechanism is an urgent step in the right direction, but brands should do more to ensure workers’ rights to freedom of association and collective bargaining are protected, Human Rights Watch said. At present, global brands that purport to be concerned with workers’ rights at supplier factories often rely too heavily on poor-quality social audits without producing accurate information. They should complement audits with more direct support for workers facing retaliation for activities that should be protected, such as organizing co-workers and collective bargaining."
-   ],
-   "lede": "The Bangladesh Chapter of the International Accord on Health and Safety, an agreement between international clothing brands and global union federations, should urgently implement the newly expanded grievance mechanism…"
-  },
-  {
-   "url": "https://www.hrw.org/news/2026/12/13/one-year-anniversary-of-bondi-attack-on-australias-jewish-community",
-   "title": "One Year Anniversary of Bondi Attack on Australia’s Jewish Community",
-   "source": "Human Rights Watch",
-   "desk": "rights",
-   "published": "2026-12-13T19:00:00+00:00",
-   "seen": "2026-12-14T05:01:59+00:00",
-   "description": "December 14 marks one year since two gunmen opened fire on people celebrating the Jewish festival of Hanukkah at Bondi beach in Sydney.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612asia_australia_bondi%20beach.JPG?h=df38303d&itok=aFPICylN",
-   "paragraphs": [
-    "December 14 marks one year since two gunmen opened fire on people celebrating the Jewish festival of Hanukkah at Bondi beach in Sydney. In accordance with the Jewish calendar, the community held multiple commemorative events 10 days earlier at the start of Hanukkah.",
-    "During the 2025 attack, the assailants killed 15 people and injured at least 42 others. A 90-year-old Holocaust survivor recently died in the hospital from complications related to gunshot wounds she sustained during the attack.",
-    "The Bondi attack, the deadliest mass shooting in Australia in three decades, followed a spate of hate crimes targeting Jewish people in Australia in 2024 and 2025. In the Sydney area alone, there was an arson attack and antisemitic graffiti on a childcare center near a Jewish school and synagogue, two synagogues were defaced with swastikas, and the former home of a prominent Jewish community leader was set ablaze and four cars were destroyed.",
-    "Following the Bondi attack, the government established the Royal Commission on Antisemitism and Social Cohesion. Human Rights Watch, in its submission to the Royal Commission, recommended that the government legislate a national Human Rights Act and create a national anti-racism framework. This would ensure that legislative responses to antisemitism—and all forms of structural discrimination, including racism and hatred—are consistently grounded in international human rights law. The Royal Commission’s final report is due December 18.",
-    "Rights-respecting police work and intelligence are key to protecting people from hate crimes. But tackling the motivations underlying such crimes requires much more. The Australian government should strengthen community-based anti-racism initiatives and continue investing in education and community dialogue to counter racism, antisemitism, and other forms of intolerance."
-   ],
-   "lede": "December 14 marks one year since two gunmen opened fire on people celebrating the Jewish festival of Hanukkah at Bondi beach in Sydney."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WTVlVMjlxeE5tSjY5c2Z2X0RiLWVfRUlEcThNSk9XUG42c29Lck5xZHNCVGcxMFk1emh5ZGtUa0szUjUya3RuY0U1Vm9NalVEbHl5dUJXalNVbnp4a2xuTDc1dFVuS2Eyd2VQcWVSMUowazdGWmctSlhUcGNXY2c?oc=5",
-   "title": "Two Weeks in Review: 30 November—11 December 2026",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-12-13T18:48:51+00:00",
-   "seen": "2026-12-14T05:01:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iM0JiQjhvS21CQ1V2OG9rWmd5STg0Nm5ReFpLSVQ0TENNR3dUZmsyM3Q3RHlsUElJcVozNlhrdWhBdC1ZMlpjRkZnTC1KRmlLekFQN3BUZmtzNmlqVHhpdWtxVFA?oc=5",
-   "title": "Myanmar forms committee to review ICJ Rohingya ruling",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-13T14:24:00+00:00",
-   "seen": "2026-12-19T16:59:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hdk1OY0lFczNPWDdfZmZEYWVrZjk5Nl9PbmlxRlBYUzBGUzcwZDVuVEF4cTdFT3BKSVIwdjhDTkxCZjNUNk5JYW53QUtTcFlMdXl5NHBWQjV2RUJ0bG1md1pRN2lHX3hrOVlpX0hQUnM1NllTdnluXzRn?oc=5",
-   "title": "Myanmar forms committee to review ICJ Rohingya ruling",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-13T14:24:00+00:00",
-   "seen": "2026-12-18T21:55:19+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JUXdiTmdzR0Z4Nm5SeG5qVFhkcC10aWxpbHRnY2U0d1B6cHdmNUZWZmRqcGJvZzV6M3Znb05yX3AyTmtCTHFWV05WQlVTNmZqMWRzb05uQ1NZQTd3UmhaczRiSHBqQU1OcDFER3ZXazJpQzlCcTdoVFdEbw?oc=5",
-   "title": "Myanmar forms committee to review ICJ Rohingya ruling",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-13T14:24:00+00:00",
-   "seen": "2026-12-18T05:14:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YMi1Hc3liQXptdUFDNlZjMmFaZWpIVV9rTlZpdm55SUFucFBaUGxjQ1h6dlg0bnRMcE15b1pUdzdCYkVpNzBjcFVaVVFWeFBTR2FOcDJEMTJUTHBuaU42aGVGTU9FVVIyQTFoLTdHeTlXVXpJTGlGYXhR?oc=5",
-   "title": "Myanmar forms committee to review ICJ Rohingya ruling",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-13T14:24:00+00:00",
-   "seen": "2026-12-17T07:14:19+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTnB2Y01jb094bnJobHp4cGljWjAtVEx2azJSaGVEX0RlMnRGQTV3NGZOajYzWExYTFdHeEdmNTd2S1JsT3p1eHlGck9Dc0ZCdkpwUVA4TjhSbmprajQ2S0hjZDI5VXFmZTJicFNWeFdzcXlybTV5dVl1aS1CclRfaXJnUF83R1M3SVh1WGhfaTBzQ3Z1OXdkdXptQQ?oc=5",
-   "title": "Myanmar forms committee to review ICJ Rohingya ruling",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-13T14:24:00+00:00",
-   "seen": "2026-12-16T08:01:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTUxZeEgzVHNtLXJJSnk5Tkg3SnJ1b1NLNE5HTlhoZEJLaW5NUEVORng4cTZxSVBUbFFpUkowcjFYaWV2LUlpeXhSV3BZUmJOWGs1VU94eUs1R2dYVWxxc19nYWhaMmV6VEprU3AxRllWVnlkZm5YWDBvSVR3Q3R2RFdZaXBnTjNuSGR1SmJoNDE?oc=5",
-   "title": "Legal experts say Myanmar genocide ruling sets critical precedent",
-   "source": "The Independent",
-   "desk": "courts",
-   "published": "2026-12-13T12:39:00+00:00",
-   "seen": "2026-12-20T19:18:30+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
