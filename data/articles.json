@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:42:55+00:00",
+ "updated": "2027-01-02T03:26:28+00:00",
  "briefing": {
   "headline": "The Central African Republic and victims and reparations",
   "period": "Dec 26–Jan 1",
@@ -20,6 +20,17 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mOVJmWldoblVlR3JIbUl3SzdKQjVMdVV4czJRYzNmNl9hQTRwMjhxX0k2c2JZUjVoUVJPY1lTaHQyZkQwSTAzY3BqWFFLaFZHRGVxcGtpekJRaTdSRU5YOWpSWmVYNHZXRnlHMzYteHg4ZGY0SjlxdTVzUHl4RjA?oc=5",
+   "title": "West Bank excavation unearths ancient history",
+   "source": "NewsCord",
+   "desk": "courts",
+   "published": "2027-01-01T15:12:10+00:00",
+   "seen": "2027-01-02T03:26:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://corbeaunews-centrafrique.org/corruption-touadera-impunite/",
    "title": "Faustin-Archange Touadera, corrupteur des corrompus, maître du détournement, déclare pour la dixième fois en 10 mois le 22 décembre, que « La lutte contre l’impunité, la corruption et le détournement des deniers et biens publics sera poursuivie sans faiblesse »",
@@ -1130,6 +1141,28 @@
     "The Elliott judgment sets a demanding threshold for organ attribution: a public pension fund with separate legal personality is unlikely to be a state organ. An entity with separate legal personality under domestic law will not, save perhaps in exceptional circumstances, be a de jure organ ( Elliott, paras. 126(i), 150). Outside core state functions such as the police, the judiciary, defence, and the treasury, de facto organ status requires something close to the ‘complete dependence’ test of Bosnian Genocide (paras. 126(iii), (vii)). Where the entity undertakes commercial activities, establishing organ status is ‘a very tall order’ (para. 126(v)), and NPS is ‘very far from being completely dependent on the Korean state’ (para. 157). This threshold reflects, in substance, the presumption of separateness that my earlier post drew from investment case law and state immunity practice."
    ],
    "lede": "So far, the climate cases have run out of gas early."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SU25TRlBTZVVyMERyWENuV2FCNkhJR0l0UkI1a3d3bGtpbUY0VmYzemxHUXl0b3pKa0FKbzhqRk8wSVRiS3ZhSzl4d0FlNWhMWk96NXZJNk8zSk1rOHc?oc=5",
+   "title": "Climate Change",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-29T08:00:00+00:00",
+   "seen": "2027-01-02T03:26:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3LTlBXzhobXlzVENQVmRVV2Y5cFR6TVo0LWJpMHdMdElWdUk3NklhTmY5cHBVNTUtTVhKcXpwYU9jODU2ZUFxbzRjd0RHdXJmTVZHTUJVdTdFX1IxTkNKZmtQS0FlY0o2bF82dVgzT2JPb2VN?oc=5",
+   "title": "International Environmental Law",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-29T08:00:00+00:00",
+   "seen": "2027-01-02T03:26:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://corbeaunews-centrafrique.org/arrestations-arbitraires-centrafrique-peur/",
@@ -2442,6 +2475,17 @@
    "desk": "courts",
    "published": "2026-12-23T15:07:25+00:00",
    "seen": "2026-12-23T19:56:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2l6YzFjSzZfeDk1aHdtcGNrSmVxTEw1eHQ2bEgwRjlIeW9wUUNsZHZXWnpJcHI2NHVVMDBsalQ0NWIxcDlUU0lHYzZOSEVCby1HcU1TZmJ1bW9kZ3h2TFU4WUhzbnU3TWxIMjc1eFo1YlAxVW15ZWJfMGFUSFkzSlRxOW9LbmlNTFF5cjhrcXo0dEI2OXloS19BWQ?oc=5",
+   "title": "Special Tribunal for the Crime of Aggression against Ukraine",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-23T14:57:54+00:00",
+   "seen": "2027-01-02T03:26:28+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -5749,6 +5793,17 @@
    "tags": [
     "icc"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85eUZWTHlXZjJ3aDh6b0dVWFM4dEczUVpWZDc3RUEyTHJpU0ZSdlQ1LWYtUmhYdWxnYTBlSmVBQi1SWmtkbFBja3VjYXNHZUM0bS1rVDJOQTQ0UlZQUk9aQ3NkMVRVdzB2XzRWV050OUU0Y1U3?oc=5",
+   "title": "Right to Freedom of Association",
+   "source": "EJIL:Talk!",
+   "desk": "analysis",
+   "published": "2026-12-18T08:08:12+00:00",
+   "seen": "2027-01-02T03:26:28+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN01WRTBUakszUUFaQWpsaWlGeDZEMDJwQ0Q3LXgySUwzdl9WMFR3Ymd2UHMtR0ZBSmRGcmljdzdtUXl6OUFpd0Zsc3lWdld5VUxpdHczeWZPWjhBRTlMSWdvYm83ZTlxbXhCSXZOUElrVmZVNVBlUEZ6NG9xZ0dzckVZUS1BN2pTOXhhelc3eUFWQ3huSng3T3AxVUp6RHpFMU0wTEQ0b0dVdFBKWEhWYkpkbDNlUVFONUNTNms0NGo1RFFNdmVkMWQ4V1Y2NDlmT0FfRk4zbnBoMmxxWmhQU3p2ZngwQQ?oc=5",
@@ -10111,92 +10166,6 @@
     "Practically, the ‘ innovative solution ’ shall be realized through so-called return hubs, which may ‘ serve either as the final destination or as transfer centres facilitating onward return to the country of origin or another third country ’. While the UK-Rwanda arrangement sought to outsource the whole asylum procedure to Rwanda, including the review of asylum claims, the return hubs are intended for individuals who have received a negative decision on their asylum application in the EU. However, little is yet known about the legal architecture of the agreements on return hubs. In their joint press statement, the five countries have now declared their aim for an equal and mutually beneficial partnership with Rwanda, but have not elaborated how this partnership is intended to look like in practice, in particular whether it will be based on multilateral or bilateral agreements. Article 14 of the Return Regulation does not impose any requirements in this regard. The Netherlands, however, have issued a separate letter on this subject, in which they state that they are working on a non-binding Memorandum of Understanding (MoU) with Rwanda, while also seeking to conclude a binding bilateral treaty. There is to be a ‘Dutch part of the return hub’ which is funded by the Dutch Ministry of Justice and Security. The bilateral approach is further confirmed by a bilateral working meeting between Greece and Rwanda on the establishment of return hubs which took place on 18 November 2026. It is therefore to be expected that, in the area of so-called irregular migration and the forced return of persons, we will see bilateral MoUs and treaties instead of multilateral legal instruments. This is consistent with the observation that, also in the field of regular migration, bilateral agreements on comprehensive migration management have become a frequently used instrument for many states."
    ],
    "lede": "On Monday, 16 November 2026, five EU Member States – Austria, Denmark, Germany, Greece, and the Netherlands – announced plans to establish so-called return hubs in Rwanda to facilitate the deportation of rejected asylum seekers."
-  },
-  {
-   "url": "https://www.amnesty.org/en/latest/news/2026/12/maldives-death-penalty-bill-threatens-to-reverse-72-years-without-executions/",
-   "title": "Maldives: Death penalty bill threatens to reverse 72 years without executions",
-   "source": "Amnesty International",
-   "desk": "rights",
-   "published": "2026-12-14T13:21:26+00:00",
-   "seen": "2026-12-14T22:29:24+00:00",
-   "description": "Amnesty International calls on the Maldivian government to withdraw a death penalty bill that risks ending 72 years without executions.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.amnesty.org/en/wp-content/uploads/2023/04/291288-e1797253579423.jpg",
-   "paragraphs": [
-    "The Maldivian government must withdraw a bill that risks ending 72 years without executions and would further entrench violations of international human rights law and standards, Amnesty International said today.",
-    "The Death Penalty Enforcement Bill, which was reviewed by Parliament’s Judiciary Committee on 9 December alongside proposed amendments, sets out a framework for the imposition of death sentences and the carrying out of executions. Its provisions would also apply to drug-related offences punishable by death under existing legislation.",
-    "Maldivian authorities are taking a step backwards by seeking to enforce a punishment that violates the right to life and constitutes the ultimate cruel, inhuman and degrading punishment.",
-    "“Rather than taking steps towards the abolition of the death penalty, the Maldivian authorities are taking a step backwards by seeking to enforce a punishment that violates the right to life and constitutes the ultimate cruel, inhuman and degrading punishment,” said Smriti Singh, Amnesty International’s Regional Director for South Asia.",
-    "“By giving effect to existing legislative provisions that violate international human rights law and standards, including those allowing the death penalty for drug-related offences, the bill would further undermine the Maldives’ international human rights obligations.”",
-    "Under international human rights law, in countries that retain the death penalty, its use must be restricted to the most serious crimes”, which the UN Human Rights Committee has clarified are crimes of extreme gravity involving intentional killing. Drug-related offences do not meet this threshold.",
-    "The bill fails to address longstanding concerns raised by the UN Human Rights Committee, including those about the effectiveness of the clemency process in the Maldives. Instead, it gives the heirs of murder victims a predominant role in determining whether a death sentence is imposed and carried out, raising serious questions about the continued mandatory application of the death penalty and the effective exercise of the right to seek pardon or commutation in murder cases. The Committee has made clear that clemency procedures must not give victims’ families a predominant role in determining whether a death sentence should be carried out and has repeatedly encouraged the authorities to abolish the death penalty instead.",
-    "The introduction of fixed timeframes for carrying out executions also risks undermining safeguards for people under sentence of death, including their right to seek pardon or commutation and to pursue remedies before international human rights bodies.",
-    "The government must immediately withdraw the bill and, should it fail to do so, Parliament must reject it.",
-    "“The government must immediately withdraw the bill and, should it fail to do so, Parliament must reject it. There can be no justification for taking this step. The Maldivian authorities must maintain the longstanding moratorium on executions, commute all existing death sentences and repeal all legislative provisions allowing for the imposition of the death penalty. They should also accede to the Second Optional Protocol to the International Covenant on Civil and Political Rights, aiming at the abolition of the death penalty,” said Smriti Singh."
-   ],
-   "lede": "Amnesty International calls on the Maldivian government to withdraw a death penalty bill that risks ending 72 years without executions."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQkU5MUVtRkUwMG5yS2pRZU1oYzhlY1R4ZnkxOHYxWVRabVpRZnBlTWE4TnhEY00zVGZqeWR0TXlFYWp2ZVFjS01seEwxdzhWMV9odUVQNXZCMFpDSHFwU3JOTGxHYTlmc3JFOW4wb2Q2aDhHSkp2UFFETTE4UEE0bG5qQnNNMDUzenA5X3diWnAtd1Yx?oc=5",
-   "title": "Int’l rights bodies urge pressure for justice for Rohingyas",
-   "source": "New Age BD",
-   "desk": "courts",
-   "published": "2026-12-14T13:12:00+00:00",
-   "seen": "2026-12-17T14:22:15+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY0RFOGI3aUpWakIySXlkTzhYTUFfSDBvajJ5ZEtLNFprbFFKakJlNFlGR0tOYkxSV2VsM3ZTcXNlR0ZIMzk5WE80NF9PeWVvd1dDcU16OHVXSElYRXV5SlpHS2Y3eF93bHd5emZOQVh6R3M2Z3VRMXd6MllpdVhaaTJxbzlTbjdlZ2Q0ck9weVRzTU1iM193Vk52Yk1yaEk?oc=5",
-   "title": "Germany challenges ICJ over Myanmar ruling and Israel arms case",
-   "source": "Periskopi",
-   "desk": "courts",
-   "published": "2026-12-14T13:04:19+00:00",
-   "seen": "2026-12-24T19:58:11+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://opiniojuris.org/2026/12/14/symposium-on-propaganda-for-war-war-propaganda-and-freedom-of-expression-at-the-intersection-of-international-humanitarian-law-and-international-human-rights-law/",
-   "title": "Symposium on Propaganda for War: War Propaganda and Freedom of Expression at the Intersection of International Humanitarian Law and International Human Rights Law",
-   "source": "Opinio Juris",
-   "desk": "analysis",
-   "published": "2026-12-14T13:00:00+00:00",
-   "seen": "2026-12-14T22:29:24+00:00",
-   "cats": [
-    "Europe",
-    "Featured",
-    "General",
-    "International Criminal Law",
-    "International Human Rights Law",
-    "International Humanitarian Law",
-    "Public International Law",
-    "Symposia"
-   ],
-   "description": "[Chantal Joris is the Head of Law and Policy at ARTICLE 19.] There is no shortage of analysis of the propaganda strategies and narratives employed by Russia in its war against Ukraine and their obs…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/opiniojuris.org/wp-content/uploads/black-and-white-wood-white-photography-spiral-pattern-634034-pxhere.com_.jpg?fit=1200%2C900&ssl=1",
-   "paragraphs": [
-    "There is no shortage of analysis of the propaganda strategies and narratives employed by Russia in its war against Ukraine and their observed effects (see, among others, here and here ). They have ranged from efforts to legitimise the full-scale invasion to campaigns to demoralise Ukrainian soldiers, undermine trust in Ukrainian institutions, or mislead civilians seeking safe passage. Certain propaganda activities (at times difficult to attribute to specific actors) can increase the risks and vulnerabilities to which people are already exposed in armed conflict. They can undermine trust in humanitarian organisations; contribute to the dehumanisation of groups; or provide cover for potential international crimes. The reach of propaganda, and its intended audiences, can also extend beyond the States involved in the conflict, as illustrated by Russia’s reported efforts to shape public opinion about the war across different regions.",
-    "At the same time, measures to counter Russian war propaganda, whether by Ukraine or third States, can have implications for freedom of expression, including the right to receive information. This contribution will not seek to legally qualify specific propaganda activities by Russia, nor will it assess discrete responses to them. Instead, drawing on ARTICLE 19’s policy brief Clearing the Fog of War: Protecting Freedom of Expression in Armed Conflict, it seeks to highlight some of the complexities in navigating different legal frameworks relevant to assessing propaganda activities and responses to them, and to clarify some of the applicable legal standards. Greater legal clarity is essential to addressing the challenges posed by war propaganda without undermining the right to freedom of expression. The contribution will focus on international humanitarian law and international human rights law, in particular the International Covenant on Civil and Political Rights (“ICCPR”), while recognising that other bodies of law, such as international criminal law, may also be relevant.",
-    "Several points are, as a matter of principle, well established. First, neither international humanitarian law nor international human rights law prohibit propaganda – a term which is not defined under international law – per se. Second, Article 20 paragraph 1 of the ICCPR provides that “[a]ny propaganda for war shall be prohibited by law”. As clarified by the Human Rights Committee, the prohibition “extends to all forms of propaganda threatening or resulting in an act of aggression or breach of the peace contrary to the Charter of the United Nations”. ‘Propaganda for war’ thus constitutes a narrower concept than that of war propaganda, which may encompass propaganda relating to armed conflict more broadly. Third, international humanitarian law imposes specific limitations on certain propaganda activities. Fourth, international human rights law, including the right to freedom of expression, continues to apply during armed conflict, alongside international humanitarian law."
-   ],
-   "lede": "There is no shortage of analysis of the propaganda strategies and narratives employed by Russia in its war against Ukraine and their observed effects (see, among others, here and here )."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOblR5VXFreHYzSnNXR2pPblpLVUZuMnNqVWVUdmlHTmRpTWpOQlNVS2R5RzkzdFVlRWQxd2U2TVEwZmk2SmhBZ2tscUpKZUxya1R5eEFzMmtHb1hDNW5RRHh4a3dfaTkyc3J3dTRFNVdndDlPWkt3c0xsc0ZGeVZzWnpfeW5Wd3lvUWVlQXFRbmpIMnJtbFVVTWlpMnY3MzE4aUtxdGhwckZTNmdxek9JZ0h2VEhjMThaN2FiMzFlWmJJZw?oc=5",
-   "title": "UN probe detects hate speech spike since Myanmar genocide ruling",
-   "source": "Free Malaysia Today",
-   "desk": "courts",
-   "published": "2026-12-14T12:58:36+00:00",
-   "seen": "2026-12-23T19:56:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": [
