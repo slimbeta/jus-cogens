@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T03:26:28+00:00",
+ "updated": "2027-01-02T11:25:25+00:00",
  "briefing": {
   "headline": "The Central African Republic and victims and reparations",
-  "period": "Dec 26–Jan 1",
-  "made": "2027-01-01T16:38:54+00:00",
+  "period": "Dec 27–Jan 2",
+  "made": "2027-01-02T11:25:25+00:00",
   "bullets": [
    {
     "text": "L’ancienne ministre Marie-Reine Hassen adresse ses vœux aux Centrafricains pour 2027.",
@@ -2532,6 +2532,17 @@
    "tags": [
     "icc"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNDczNFdfZkJRREZLLUNrNWpfajNfQlFTWTJrbmJTTXpnalhFcFJZZmowckJNVlh1UExIam4xREh4VWo4NGFzYXQ5ZFBrSjAtLTYxZGlsQWlHakJHblpwYl9hRklKNEZpaE9CRDM0LVVLdVZhMk1wZnhDMU9WWDFkelh0NXZiOXZNdWJGUXNBSFM2dzIweTYtOTlnWlhsMWVVZlBOQlFFUC1WaVlVREpWcjBIWl8?oc=5",
+   "title": "MSF Statement on the International Court of Justice Judgement in Myanmar Genocide Case",
+   "source": "MSF Australia",
+   "desk": "courts",
+   "published": "2026-12-23T13:37:49+00:00",
+   "seen": "2027-01-02T11:25:25+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
@@ -10138,34 +10149,6 @@
     "Location tracking, however, does not necessarily reveal who is using a chip. As Georgetown’s Center for Security and Emerging Technology has noted, if a chip stays in its licensed facility but serves a different customer, location verification cannot detect it. The bill’s binding requirement is ultimately framed around diversion, not access. It is therefore not sufficient on its own to fully protect against the kind of access by China-headquartered companies that the remote-access rule targets."
    ],
    "lede": "Washington could propose four steps to Taiwan that serve both governments’ interest in protecting advanced servers from unauthorized users."
-  },
-  {
-   "url": "https://www.ejiltalk.org/from-return-hubs-to-comprehensive-migration-partnerships-new-forms-of-migration-bilateralism/",
-   "title": "From Return Hubs to Comprehensive Migration Partnerships: New Forms of Migration Bilateralism",
-   "source": "EJIL:Talk!",
-   "desk": "analysis",
-   "published": "2026-12-14T14:00:17+00:00",
-   "seen": "2026-12-14T22:29:24+00:00",
-   "cats": [
-    "European Union",
-    "Human Rights",
-    "International Organizations",
-    "Migration",
-    "Refugee Law",
-    "Rwanda",
-    "Treaty Law",
-    "Treaty Negotiations"
-   ],
-   "description": "On Monday, 16 November 2026, five EU Member States – Austria, Denmark, Germany, Greece, and the Netherlands – announced plans to establish so-called return hubs in Rwanda to facilitate the deportat…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.ejiltalk.org/wp-content/uploads/2020/04/eu_flagss_0.jpg",
-   "paragraphs": [
-    "On Monday, 16 November 2026, five EU Member States – Austria, Denmark, Germany, Greece, and the Netherlands – announced plans to establish so-called return hubs in Rwanda to facilitate the deportation of rejected asylum seekers. While this is a multilateral initiative, this blog post contends that these plans will most likely be implemented through bilateral agreements between Rwanda and the individual Member States. This approach fits into the context of other forms of bilateral cooperation in recent years in the area of migration. I argue here that while the EU’s New Pact on Migration and Asylum, in effect since 12 June 2026, envisions a stronger EU role in coordinating and harmonizing such partnerships, it remains uncertain to what extent this objective will be put into practice. Rather, Member States are more likely to pursue their own bilateral agreements with third countries independently, reflecting their respective national interests and their preference to keep migration policy within the realm of national sovereignty.",
-    "The EU’s Return Regulation, in force since 16 October 2026, intended to close alleged gaps of the New Pact regarding the return of individuals. The most widely discussed and criticized new provision is that the Member States can forcibly return persons with no legal right to stay in the EU who have received a return decision (Article 5 and 10) to any third country with which a Member State has concluded an agreement or arrangement, Article 14. This agreement or arrangement must respect ‘international human rights standards and principles in accordance with international law, including the principle of non-refoulement’. How the commitment to human rights can be upheld in such externalization schemes remains doubtful: ‘ History shows us that they are not harmless administrative workarounds. There isn’t a single initiative to outsource migration policy that has not raised serious human rights concerns ’, Michael O’Flaherty, the Council of Europe’s Commissioner for Human Rights has argued.",
-    "Practically, the ‘ innovative solution ’ shall be realized through so-called return hubs, which may ‘ serve either as the final destination or as transfer centres facilitating onward return to the country of origin or another third country ’. While the UK-Rwanda arrangement sought to outsource the whole asylum procedure to Rwanda, including the review of asylum claims, the return hubs are intended for individuals who have received a negative decision on their asylum application in the EU. However, little is yet known about the legal architecture of the agreements on return hubs. In their joint press statement, the five countries have now declared their aim for an equal and mutually beneficial partnership with Rwanda, but have not elaborated how this partnership is intended to look like in practice, in particular whether it will be based on multilateral or bilateral agreements. Article 14 of the Return Regulation does not impose any requirements in this regard. The Netherlands, however, have issued a separate letter on this subject, in which they state that they are working on a non-binding Memorandum of Understanding (MoU) with Rwanda, while also seeking to conclude a binding bilateral treaty. There is to be a ‘Dutch part of the return hub’ which is funded by the Dutch Ministry of Justice and Security. The bilateral approach is further confirmed by a bilateral working meeting between Greece and Rwanda on the establishment of return hubs which took place on 18 November 2026. It is therefore to be expected that, in the area of so-called irregular migration and the forced return of persons, we will see bilateral MoUs and treaties instead of multilateral legal instruments. This is consistent with the observation that, also in the field of regular migration, bilateral agreements on comprehensive migration management have become a frequently used instrument for many states."
-   ],
-   "lede": "On Monday, 16 November 2026, five EU Member States – Austria, Denmark, Germany, Greece, and the Netherlands – announced plans to establish so-called return hubs in Rwanda to facilitate the deportation of rejected asylum seekers."
   }
  ],
  "dropped": [
